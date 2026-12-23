@@ -1,7 +1,7 @@
 # Do Now
 
-Spaced-retrieval Do Nows for physics courses (AQA GCSE, OCR A-Level, ...), after Craig Barton's Ultimate
-Retrieval Tool.
+Spaced-retrieval Do Nows for science courses (AQA GCSE Physics, AQA GCSE Chemistry, OCR A-Level
+Physics, ...), after Craig Barton's Ultimate Retrieval Tool.
 
 ## Layout
 

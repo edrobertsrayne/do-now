@@ -69,7 +69,7 @@
 		"specRefs": ["4.6.1.3"],
 		"questions": [
 			{"id": "p2-collision-theory-1", "command": "State", "prompt": "State the two conditions needed for particles to react when using collision theory.", "answer": "They must collide, and collide with enough energy (at least the activation energy).", "status": "draft"},
-			{"id": "p2-collision-theory-2", "command": "Define", "prompt": "Define activation energy.", "answer": "The minimum amount of energy that particles must have in order to react.", "status": "draft"},
+			{"id": "p2-collision-theory-2", "command": "Explain", "prompt": "Explain why a collision between particles with less energy than the activation energy does not lead to a reaction.", "answer": "They do not have enough energy for bonds in the reactants to break, so they bounce apart unchanged.", "status": "draft"},
 			{"id": "p2-collision-theory-3", "command": "Explain", "prompt": "Explain why increasing the concentration of a reactant in solution increases the rate of reaction.", "answer": "More reactant particles in the same volume, so collisions are more frequent.", "status": "draft"},
 			{"id": "p2-collision-theory-4", "command": "Explain", "prompt": "Explain, using collision theory, why raising the temperature increases the rate of reaction.", "answer": "Particles move faster, so collide more often; and more collisions have at least the activation energy.", "status": "draft"},
 			{"id": "p2-collision-theory-5", "command": "Explain", "prompt": "Explain why increasing the pressure of reacting gases increases the rate of reaction.", "answer": "The gas particles are closer together (more per unit volume), so they collide more frequently.", "status": "draft"},

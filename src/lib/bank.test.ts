@@ -42,3 +42,37 @@ test('ids must still be unique within a course', () => {
 	course(root, 'c', 'C', { '1.json': skill('x'), '2.json': skill('x') });
 	assert.throws(() => loadLibrary(root), /duplicate id "x"/);
 });
+
+const BANK_DIR = new URL('../../bank', import.meta.url).pathname;
+
+test('the real bank library loads', () => {
+	const lib = loadLibrary(BANK_DIR);
+	const ids = lib.courses.map((c) => c.id);
+	assert.ok(ids.includes('aqa-gcse-chemistry'), `courses: ${ids.join(', ')}`);
+});
+
+test('aqa-gcse-chemistry has the ten topics in order, with numbered question ids', () => {
+	const course = loadLibrary(BANK_DIR).courses.find((c) => c.id === 'aqa-gcse-chemistry');
+	assert.ok(course, 'aqa-gcse-chemistry is in the bank library');
+	assert.equal(course.name, 'AQA GCSE Chemistry');
+	assert.deepEqual(
+		[...new Set(course.bank.skills.map((s) => s.topic))],
+		[
+			'Atomic structure and the periodic table',
+			'Bonding, structure and the properties of matter',
+			'Quantitative chemistry',
+			'Chemical changes',
+			'Energy changes',
+			'The rate and extent of chemical change',
+			'Organic chemistry',
+			'Chemical analysis',
+			'Chemistry of the atmosphere',
+			'Using resources'
+		]
+	);
+	for (const skill of course.bank.skills) {
+		assert.ok(skill.questions.length > 0, skill.id);
+		for (const q of skill.questions)
+			assert.match(q.id, new RegExp(`^${skill.id}-[1-9]\\d*$`), `question id under ${skill.id}`);
+	}
+});
