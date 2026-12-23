@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { goto } from '$app/navigation';
 	import { resolve } from '$app/paths';
 	import { tick, untrack } from 'svelte';
 	import type { PageProps } from './$types.js';
@@ -51,8 +52,22 @@
 		}
 	}
 
+	async function exitQuiz(e: MouseEvent) {
+		/* Out of fullscreen, or opening in a new tab: the link does the job itself. */
+		if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || !document.fullscreenElement) return;
+		e.preventDefault();
+		try {
+			await document.exitFullscreen();
+		} catch {
+			/* Leave the quiz even if the browser will not leave fullscreen. */
+		}
+		await goto(resolve('/c/[code]', { code: data.code }));
+	}
+
 	function onkey(e: KeyboardEvent) {
 		if (e.ctrlKey || e.metaKey || e.altKey) return;
+		/* Space on the focused exit link must not also move the quiz on. */
+		if (e.key === ' ' && (e.target as Element).closest('.exit')) return;
 		const action = quizKey(e.key);
 		if (!action) return;
 		if (action === 'fullscreen') {
@@ -99,12 +114,13 @@
 <svelte:head><title>Whiteboard Quiz</title></svelte:head>
 <svelte:window onkeydown={onkey} onresize={fit} />
 
+<a class="exit" href={resolve('/c/[code]', { code: data.code })} onclick={exitQuiz}>Exit quiz</a>
+
 {#if count === 0}
 	<div class="stage empty">
 		<main class="empty-view">
 			<div class="end">
 				<p class="prompt">No questions to show. Choose at least one topic you have taught.</p>
-				<a class="cta" href={resolve('/c/[code]', { code: data.code })}>Back to class</a>
 			</div>
 		</main>
 	</div>
@@ -151,8 +167,11 @@
 {/if}
 
 <style>
-	.stage {
+	.stage,
+	.exit {
 		--u: min(1vw, 1.7778vh); /* 1 unit = 1% of a 16:9 screen width */
+	}
+	.stage {
 		position: fixed;
 		inset: 0;
 		display: grid;
@@ -168,6 +187,8 @@
 	}
 	.stage.empty {
 		grid-template-rows: minmax(0, 1fr);
+		/* No header here: keep the same space clear for the exit link. */
+		padding-top: calc(var(--u) * 10.6);
 	}
 	button {
 		font: inherit;
@@ -254,12 +275,6 @@
 		flex-direction: column;
 		min-height: 0;
 	}
-	a.cta {
-		display: inline-flex;
-		align-items: center;
-		text-decoration: none;
-	}
-
 	/* footer */
 	footer {
 		display: flex;
@@ -286,6 +301,24 @@
 		margin-left: calc(var(--u) * 0.5);
 		color: var(--ink);
 	}
+	/* exit link: sits at the right of the header, above every stage */
+	.exit {
+		position: fixed;
+		z-index: 1;
+		top: calc(var(--u) * 3.65);
+		right: calc(var(--u) * 3.1);
+		display: inline-flex;
+		align-items: center;
+		font-family: Nunito, system-ui, sans-serif;
+		line-height: normal;
+		text-decoration: none;
+	}
+	.exit:focus-visible {
+		outline: calc(var(--u) * 0.25) solid var(--accent);
+		outline-offset: calc(var(--u) * 0.2);
+	}
+
+	.exit,
 	.ghost,
 	.cta {
 		height: calc(var(--u) * 4.1);
@@ -295,6 +328,7 @@
 		font-weight: 800;
 		white-space: nowrap;
 	}
+	.exit,
 	.ghost {
 		border: calc(var(--u) * 0.16) solid var(--line-3);
 		background: var(--surface);
