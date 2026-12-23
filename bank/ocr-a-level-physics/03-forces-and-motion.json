@@ -112,7 +112,6 @@
 		"specRefs": ["3.2.1(c)"],
 		"questions": [
 			{"id": "weight-and-mass-1", "command": "Define", "prompt": "Define the weight of an object.", "answer": "The gravitational force acting on the object.", "status": "draft"},
-			{"id": "weight-and-mass-2", "command": "State", "prompt": "State the equation for weight and state what g represents.", "answer": "W = mg, where g is the gravitational field strength (force per unit mass).", "status": "draft"},
 			{"id": "weight-and-mass-3", "command": "State", "prompt": "State the difference between mass and weight.", "answer": "Mass is a scalar measure of the amount of matter (kg); weight is a vector force (N) due to gravity.", "status": "draft"},
 			{"id": "weight-and-mass-4", "command": "State", "prompt": "State the S.I. unit of gravitational field strength.", "answer": "N kg⁻¹ (or m s⁻²).", "status": "draft"}
 		]
@@ -163,10 +162,8 @@
 		"specRefs": ["3.2.3(a)", "3.2.3(b)", "3.2.3(c)"],
 		"questions": [
 			{"id": "moments-and-couples-1", "command": "Define", "prompt": "Define the moment of a force.", "answer": "The force multiplied by the perpendicular distance from the pivot to the line of action of the force.", "status": "draft"},
-			{"id": "moments-and-couples-2", "command": "State", "prompt": "State the equation for the moment of a force and state what x represents.", "answer": "Moment = Fx, where x is the perpendicular distance from the pivot to the line of action of the force.", "status": "draft"},
 			{"id": "moments-and-couples-3", "command": "State", "prompt": "State the S.I. unit of a moment.", "answer": "N m (newton metre).", "status": "draft"},
 			{"id": "moments-and-couples-4", "command": "Define", "prompt": "Define a couple.", "answer": "Two equal and opposite parallel forces whose lines of action do not coincide.", "status": "draft"},
-			{"id": "moments-and-couples-5", "command": "State", "prompt": "State the equation for the torque of a couple and state what d represents.", "answer": "Torque = Fd, where d is the perpendicular distance between the lines of action of the two forces.", "status": "draft"},
 			{"id": "moments-and-couples-6", "command": "State", "prompt": "State the principle of moments.", "answer": "For an object in equilibrium, the sum of the clockwise moments about any point equals the sum of the anticlockwise moments about the same point.", "status": "draft"}
 		]
 	},
@@ -216,7 +213,6 @@
 		"specRefs": ["3.3.1(a)", "3.3.1(b)", "3.3.1(e)"],
 		"questions": [
 			{"id": "work-done-force-1", "command": "Define", "prompt": "Define work done by a force.", "answer": "The force multiplied by the displacement of the object in the direction of the force.", "status": "draft"},
-			{"id": "work-done-force-2", "command": "State", "prompt": "State the equation for work done by a force acting at an angle to the displacement and state what θ represents.", "answer": "W = Fx cos θ, where θ is the angle between the force and the displacement.", "status": "draft"},
 			{"id": "work-done-force-3", "command": "Define", "prompt": "Define one joule.", "answer": "The work done when a force of 1 N moves an object 1 m in the direction of the force.", "status": "draft"},
 			{"id": "work-done-force-4", "command": "State", "prompt": "State the condition for a force to do no work on an object.", "answer": "The force is perpendicular to the displacement (cos 90° = 0).", "status": "draft"},
 			{"id": "work-done-force-5", "command": "State", "prompt": "State the relationship between work done and energy transferred.", "answer": "The work done on an object equals the energy transferred to or from it.", "status": "draft"},
@@ -256,7 +252,6 @@
 		"questions": [
 			{"id": "mechanical-power-efficiency-1", "command": "Define", "prompt": "Define power.", "answer": "The rate of doing work or transferring energy.", "status": "draft"},
 			{"id": "mechanical-power-efficiency-3", "command": "Define", "prompt": "Define the watt.", "answer": "The power of transferring 1 joule of energy per second (1 W = 1 J s⁻¹).", "status": "draft"},
-			{"id": "mechanical-power-efficiency-4", "command": "State", "prompt": "State the equation P = Fv and the condition under which it applies.", "answer": "Power = force × velocity, when the force and velocity are in the same direction.", "status": "draft"},
 			{"id": "mechanical-power-efficiency-6", "command": "State", "prompt": "State what is meant by an efficiency of 20%.", "answer": "20% of the input energy is transferred usefully and 80% is transferred to other, unwanted forms.", "status": "draft"},
 			{"id": "mechanical-power-efficiency-7", "command": "State", "prompt": "State why the efficiency of a machine cannot exceed 100%.", "answer": "Energy cannot be created, so the useful output energy cannot be greater than the total input energy.", "status": "draft"}
 		]
@@ -269,7 +264,6 @@
 		"questions": [
 			{"id": "hookes-law-springs-1", "command": "State", "prompt": "State the difference between tensile and compressive deformation.", "answer": "Tensile deformation is stretching (extension); compressive deformation is squashing (compression).", "status": "draft"},
 			{"id": "hookes-law-springs-2", "command": "State", "prompt": "State Hooke's law.", "answer": "The extension of an object is directly proportional to the force applied, provided the limit of proportionality is not exceeded.", "status": "draft"},
-			{"id": "hookes-law-springs-3", "command": "State", "prompt": "State the equation for Hooke's law and state what x represents.", "answer": "F = kx, where x is the extension (the change in length), not the total length.", "status": "draft"},
 			{"id": "hookes-law-springs-4", "command": "Define", "prompt": "Define the force constant of a spring and state its unit.", "answer": "The force per unit extension; its unit is N m⁻¹.", "status": "draft"},
 			{"id": "hookes-law-springs-5", "command": "State", "prompt": "State what the gradient of the straight-line section of a force-extension graph represents.", "answer": "The force constant k.", "status": "draft"},
 			{"id": "hookes-law-springs-6", "command": "State", "prompt": "State what is meant by the limit of proportionality.", "answer": "The point beyond which the extension is no longer directly proportional to the applied force.", "status": "draft"},

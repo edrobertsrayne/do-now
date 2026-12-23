@@ -118,7 +118,6 @@
 			{"id": "electrical-power-3", "command": "State", "prompt": "State what is meant by a kilowatt-hour.", "answer": "The energy transferred by a device of power 1 kW operating for 1 hour.", "status": "draft"},
 			{"id": "electrical-power-4", "command": "State", "prompt": "State the number of joules in one kilowatt-hour.", "answer": "3.6 × 10⁶ J.", "status": "draft"},
 			{"id": "electrical-power-5", "command": "Calculate", "prompt": "Calculate the energy transferred by a 2 kW heater used for 3 hours. Give your answer in kWh.", "answer": "2 × 3 = 6 kWh.", "status": "draft"},
-			{"id": "electrical-power-6", "command": "State", "prompt": "State how the cost of electrical energy is calculated from the energy used and the cost per kilowatt-hour.", "answer": "Cost = energy used in kWh × cost per kWh.", "status": "draft"},
 			{"id": "electrical-power-7", "command": "Calculate", "prompt": "Calculate the power of a device that transfers 600 J of energy in 30 s.", "answer": "600 ÷ 30 = 20 W.", "status": "draft"}
 		]
 	},

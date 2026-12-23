@@ -21,7 +21,6 @@
 		"specRefs": ["5.4.2"],
 		"questions": [
 			{"id": "newtons-law-of-gravitation-1", "command": "State", "prompt": "State Newton's law of gravitation in words.", "answer": "The gravitational force between two point masses is directly proportional to the product of their masses and inversely proportional to the square of the distance between them; the force is always attractive.", "status": "draft"},
-			{"id": "newtons-law-of-gravitation-2", "command": "State", "prompt": "State the equation for the gravitational force between two point masses, defining the symbols.", "answer": "F = GMm/r², where G is the gravitational constant, M and m are the masses, and r is the distance between their centres.", "status": "draft"},
 			{"id": "newtons-law-of-gravitation-3", "command": "State", "prompt": "State the SI unit of the gravitational constant G.", "answer": "N m² kg⁻².", "status": "draft"},
 			{"id": "newtons-law-of-gravitation-4", "command": "State", "prompt": "State how the gravitational force between two masses changes if the distance between them is doubled.", "answer": "It becomes one quarter of its original value, because the force is inversely proportional to the square of the distance.", "status": "draft"},
 			{"id": "newtons-law-of-gravitation-6", "command": "State", "prompt": "State why gravitational field strength is numerically equal to the acceleration of free fall close to the Earth's surface.", "answer": "Field strength is force per unit mass, and by Newton's second law F/m = a, so 1 N kg⁻¹ = 1 m s⁻²; the field is uniform close to the surface.", "status": "draft"}
@@ -194,7 +193,6 @@
 		"specRefs": ["5.5.2(i)", "5.5.2(j)", "5.5.2(k)"],
 		"questions": [
 			{"id": "wien-stefan-laws-1", "command": "State", "prompt": "State Wien's displacement law.", "answer": "The wavelength of peak emission from a black body is inversely proportional to its absolute temperature: λmax T = 2.9 × 10⁻³ m K.", "status": "draft"},
-			{"id": "wien-stefan-laws-2", "command": "State", "prompt": "State Stefan's law for a star.", "answer": "L = 4πr²σT⁴: the luminosity is proportional to the surface area and to the fourth power of the absolute surface temperature.", "status": "draft"},
 			{"id": "wien-stefan-laws-3", "command": "Define", "prompt": "Define the luminosity of a star.", "answer": "The total power radiated by the star (the energy emitted per second).", "status": "draft"},
 			{"id": "wien-stefan-laws-4", "command": "State", "prompt": "State the SI unit of luminosity.", "answer": "The watt (W).", "status": "draft"},
 			{"id": "wien-stefan-laws-5", "command": "State", "prompt": "State the value and unit of the Stefan constant σ.", "answer": "5.67 × 10⁻⁸ W m⁻² K⁻⁴.", "status": "draft"},

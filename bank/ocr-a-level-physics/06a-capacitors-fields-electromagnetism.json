@@ -56,7 +56,6 @@
 		"specRefs": ["6.1.3(a)", "6.1.3(b)", "6.1.3(d)"],
 		"questions": [
 			{"id": "capacitor-charging-discharging-1", "command": "Define", "prompt": "Define the time constant of a capacitor–resistor circuit.", "answer": "The time taken for the charge (or potential difference) on a discharging capacitor to fall to 1/e, about 37%, of its initial value; it is equal to CR.", "status": "draft"},
-			{"id": "capacitor-charging-discharging-2", "command": "State", "prompt": "State the equation for the time constant of a capacitor–resistor circuit, including its unit.", "answer": "τ = CR, measured in seconds (s).", "status": "draft"},
 			{"id": "capacitor-charging-discharging-4", "command": "Describe", "prompt": "Describe how the rate of discharge of a capacitor changes with time.", "answer": "It is greatest at the start and decreases as the charge and potential difference remaining decrease, giving an exponential decrease in charge.", "status": "draft"},
 			{"id": "capacitor-charging-discharging-6", "command": "Describe", "prompt": "Describe how a data-logger can be used to record the discharge of a capacitor.", "answer": "Connect a voltage sensor across the capacitor (or a current sensor in series) to the data-logger and record the potential difference or current at regular intervals as the capacitor discharges.", "status": "draft"}
 		]
@@ -122,8 +121,7 @@
 			{"id": "uniform-electric-field-2", "command": "Define", "prompt": "Define a uniform electric field.", "answer": "A field whose strength has the same magnitude and direction at every point; its field lines are parallel and equally spaced.", "status": "draft"},
 			{"id": "uniform-electric-field-3", "command": "State", "prompt": "State the direction of the force on an electron in a uniform electric field.", "answer": "Opposite to the direction of the field, towards the positive plate.", "status": "draft"},
 			{"id": "uniform-electric-field-4", "command": "State", "prompt": "State the direction of the force on a proton in a uniform electric field.", "answer": "In the direction of the field, towards the negative plate.", "status": "draft"},
-			{"id": "uniform-electric-field-5", "command": "Describe", "prompt": "Describe the path of a charged particle that enters a uniform electric field at right angles to the field lines.", "answer": "It follows a parabolic path, with constant velocity perpendicular to the field and constant acceleration along the field.", "status": "draft"},
-			{"id": "uniform-electric-field-6", "command": "State", "prompt": "State the acceleration of a charged particle of mass m and charge Q in a uniform electric field of strength E.", "answer": "a = EQ/m (or a = VQ/(md)).", "status": "draft"}
+			{"id": "uniform-electric-field-5", "command": "Describe", "prompt": "Describe the path of a charged particle that enters a uniform electric field at right angles to the field lines.", "answer": "It follows a parabolic path, with constant velocity perpendicular to the field and constant acceleration along the field.", "status": "draft"}
 		]
 	},
 	{
@@ -182,7 +180,6 @@
 		"questions": [
 			{"id": "charged-particles-magnetic-field-2", "command": "State", "prompt": "State the direction of the force on a moving charged particle in a magnetic field.", "answer": "Perpendicular to both the velocity and the magnetic field; the direction is given by Fleming's left-hand rule, taking the current in the direction of motion of a positive charge.", "status": "draft"},
 			{"id": "charged-particles-magnetic-field-3", "command": "Explain", "prompt": "Explain why a charged particle moving in a uniform magnetic field follows a circular path.", "answer": "The magnetic force is always perpendicular to its velocity, so it acts as a centripetal force without changing the particle's speed.", "status": "draft"},
-			{"id": "charged-particles-magnetic-field-4", "command": "State", "prompt": "State the equation relating the magnetic force to the centripetal force for a charged particle in a circular orbit.", "answer": "BQv = mv²/r, so r = mv/(BQ).", "status": "draft"},
 			{"id": "charged-particles-magnetic-field-5", "command": "State", "prompt": "State how the radius of the circular path of a charged particle in a magnetic field changes if its speed increases.", "answer": "The radius increases, because r is proportional to v.", "status": "draft"},
 			{"id": "charged-particles-magnetic-field-6", "command": "State", "prompt": "State what a velocity selector is and the condition for a particle to pass through it undeviated.", "answer": "A region with crossed electric and magnetic fields; a particle passes undeviated when the electric and magnetic forces are equal and opposite, EQ = BQv, so v = E/B.", "status": "draft"}
 		]
