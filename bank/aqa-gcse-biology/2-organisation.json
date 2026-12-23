@@ -1,0 +1,249 @@
+[
+	{
+		"id": "organisation-principles",
+		"title": "Principles of organisation",
+		"topic": "Organisation",
+		"specRefs": ["4.2.1"],
+		"questions": [
+			{"id": "organisation-principles-1", "command": "Name", "prompt": "Name the basic building blocks of all living organisms.", "answer": "Cells.", "status": "draft"},
+			{"id": "organisation-principles-2", "command": "Define", "prompt": "Define a tissue.", "answer": "A group of cells with a similar structure and function.", "status": "draft"},
+			{"id": "organisation-principles-3", "command": "Define", "prompt": "Define an organ.", "answer": "A group of different tissues working together to carry out a specific function.", "status": "draft"},
+			{"id": "organisation-principles-4", "command": "State", "prompt": "State what organs are organised into.", "answer": "Organ systems.", "status": "draft"},
+			{"id": "organisation-principles-5", "command": "Give", "prompt": "Give these in order of size, smallest first: organ, cell, organism, tissue, organ system.", "answer": "Cell, tissue, organ, organ system, organism.", "status": "draft"}
+		]
+	},
+	{
+		"id": "digestive-system",
+		"title": "The digestive system",
+		"topic": "Organisation",
+		"specRefs": ["4.2.2.1"],
+		"questions": [
+			{"id": "digestive-system-1", "command": "Name", "prompt": "Name the organ where most digested food is absorbed into the blood.", "answer": "The small intestine.", "status": "draft"},
+			{"id": "digestive-system-2", "command": "Name", "prompt": "Name the organ that absorbs most of the water from undigested food.", "answer": "The large intestine.", "status": "draft"},
+			{"id": "digestive-system-3", "command": "Name", "prompt": "Name the glands in the mouth that release digestive enzymes.", "answer": "Salivary glands.", "status": "draft"},
+			{"id": "digestive-system-4", "command": "Name", "prompt": "Name the organ that makes digestive enzymes and releases them into the small intestine.", "answer": "The pancreas.", "status": "draft"},
+			{"id": "digestive-system-5", "command": "Describe", "prompt": "Describe the purpose of the digestive system.", "answer": "To break down large insoluble food molecules into small soluble ones that can be absorbed into the blood.", "status": "draft"}
+		]
+	},
+	{
+		"id": "enzyme-action",
+		"title": "How enzymes work",
+		"topic": "Organisation",
+		"specRefs": ["4.2.2.1"],
+		"questions": [
+			{"id": "enzyme-action-1", "command": "Define", "prompt": "Define an enzyme.", "answer": "A biological catalyst: a protein that speeds up a reaction without being used up.", "status": "draft"},
+			{"id": "enzyme-action-2", "command": "Name", "prompt": "Name the part of an enzyme that the substrate fits into.", "answer": "The active site.", "status": "draft"},
+			{"id": "enzyme-action-3", "command": "Name", "prompt": "Name the model used to explain why each enzyme only works on a particular substrate.", "answer": "The lock and key model.", "status": "draft"},
+			{"id": "enzyme-action-4", "command": "Explain", "prompt": "Explain why an enzyme stops working at very high temperatures.", "answer": "The active site changes shape (the enzyme is denatured), so the substrate no longer fits.", "status": "draft"},
+			{"id": "enzyme-action-5", "command": "Describe", "prompt": "Describe how the rate of an enzyme reaction changes as temperature rises from 0 °C to the optimum.", "answer": "The rate increases because particles move faster and collide more often and with more energy.", "status": "draft"}
+		]
+	},
+	{
+		"id": "digestive-enzymes",
+		"title": "Digestive enzymes",
+		"topic": "Organisation",
+		"specRefs": ["4.2.2.1"],
+		"questions": [
+			{"id": "digestive-enzymes-1", "command": "Name", "prompt": "Name the products of starch digestion by carbohydrases.", "answer": "Simple sugars (accept maltose or glucose).", "status": "draft"},
+			{"id": "digestive-enzymes-2", "command": "Name", "prompt": "Name the type of enzyme that breaks down proteins.", "answer": "Protease.", "status": "draft"},
+			{"id": "digestive-enzymes-3", "command": "Name", "prompt": "Name the two products of lipid digestion.", "answer": "Fatty acids and glycerol.", "status": "draft"},
+			{"id": "digestive-enzymes-4", "command": "Name", "prompt": "Name two places in the body where amylase is made.", "answer": "Any two: salivary glands, pancreas, small intestine.", "status": "draft"},
+			{"id": "digestive-enzymes-5", "command": "State", "prompt": "State two uses of the sugars, amino acids and other products of digestion.", "answer": "To build new carbohydrates, lipids and proteins; some glucose is used in respiration.", "status": "draft"}
+		]
+	},
+	{
+		"id": "bile",
+		"title": "Bile",
+		"topic": "Organisation",
+		"specRefs": ["4.2.2.1"],
+		"questions": [
+			{"id": "bile-1", "command": "Name", "prompt": "Name the organ that makes bile.", "answer": "The liver.", "status": "draft"},
+			{"id": "bile-2", "command": "Name", "prompt": "Name the organ that stores bile.", "answer": "The gall bladder.", "status": "draft"},
+			{"id": "bile-3", "command": "State", "prompt": "State the effect of bile on the pH of food leaving the stomach.", "answer": "It neutralises the hydrochloric acid, making conditions alkaline.", "status": "draft"},
+			{"id": "bile-4", "command": "Define", "prompt": "Define emulsification.", "answer": "Breaking large drops of fat into many small droplets.", "status": "draft"},
+			{"id": "bile-5", "command": "Explain", "prompt": "Explain how bile speeds up the digestion of fats.", "answer": "It emulsifies fat, giving lipase a larger surface area, and makes conditions alkaline for lipase to work well.", "status": "draft"}
+		]
+	},
+	{
+		"id": "food-tests",
+		"title": "Food tests",
+		"topic": "Organisation",
+		"specRefs": ["4.2.2.1"],
+		"questions": [
+			{"id": "food-tests-1", "command": "Name", "prompt": "Name the reagent used to test a food for protein.", "answer": "Biuret reagent.", "status": "draft"},
+			{"id": "food-tests-2", "command": "State", "prompt": "State the colour change of iodine solution when starch is present.", "answer": "Orange-brown to blue-black.", "status": "draft"},
+			{"id": "food-tests-3", "command": "Give", "prompt": "Give the reagent used to test for sugars such as glucose, and what must be done for it to work.", "answer": "Benedict's solution; heat it with the sample in a hot water bath.", "status": "draft"},
+			{"id": "food-tests-4", "command": "Name", "prompt": "Name a stain that can be used to test a food for lipids.", "answer": "Sudan III (it gives a red-stained layer). Accept the ethanol emulsion test.", "status": "draft"},
+			{"id": "food-tests-5", "command": "Describe", "prompt": "Describe the result of a Biuret test on a sample that contains protein.", "answer": "The solution turns from blue to purple (lilac).", "status": "draft"}
+		]
+	},
+	{
+		"id": "amylase-practical",
+		"title": "Investigating pH and amylase",
+		"topic": "Organisation",
+		"specRefs": ["4.2.2.1"],
+		"questions": [
+			{"id": "amylase-practical-1", "command": "Name", "prompt": "Name the solution used to keep the pH constant during an enzyme investigation.", "answer": "A buffer solution.", "status": "draft"},
+			{"id": "amylase-practical-2", "command": "Name", "prompt": "Name the piece of equipment used to keep the reaction mixtures at a constant temperature.", "answer": "A water bath (accept electric water heater).", "status": "draft"},
+			{"id": "amylase-practical-3", "command": "Name", "prompt": "Name the dependent variable when investigating the effect of pH on amylase.", "answer": "The time taken for the starch to be broken down (accept rate of reaction).", "status": "draft"},
+			{"id": "amylase-practical-4", "command": "Describe", "prompt": "Describe how to find the time taken for amylase to break down all the starch.", "answer": "Add a sample to iodine in a spotting tile every 30 seconds and record the time when it stops turning blue-black.", "status": "draft"},
+			{"id": "amylase-practical-5", "command": "Explain", "prompt": "Explain why the amylase and starch are warmed separately before being mixed.", "answer": "So both reach the test temperature before the reaction starts.", "status": "draft"}
+		]
+	},
+	{
+		"id": "heart",
+		"title": "The heart",
+		"topic": "Organisation",
+		"specRefs": ["4.2.2.2"],
+		"questions": [
+			{"id": "heart-1", "command": "Name", "prompt": "Name the chamber of the heart that pumps blood to the lungs.", "answer": "The right ventricle.", "status": "draft"},
+			{"id": "heart-2", "command": "Name", "prompt": "Name the blood vessel that carries blood from the left ventricle to the body.", "answer": "The aorta.", "status": "draft"},
+			{"id": "heart-3", "command": "Name", "prompt": "Name the arteries that supply the heart muscle with oxygenated blood.", "answer": "The coronary arteries.", "status": "draft"},
+			{"id": "heart-4", "command": "State", "prompt": "State where the group of cells that controls the natural resting heart rate is found.", "answer": "In the right atrium (accept the pacemaker is in the right atrium).", "status": "draft"},
+			{"id": "heart-5", "command": "Describe", "prompt": "Describe what is meant by a double circulatory system.", "answer": "Blood passes through the heart twice per circuit: one loop goes to the lungs, the other to the rest of the body.", "status": "draft"}
+		]
+	},
+	{
+		"id": "blood-vessels",
+		"title": "Blood vessels",
+		"topic": "Organisation",
+		"specRefs": ["4.2.2.2"],
+		"questions": [
+			{"id": "blood-vessels-1", "command": "Name", "prompt": "Name the type of blood vessel that carries blood back to the heart.", "answer": "A vein.", "status": "draft"},
+			{"id": "blood-vessels-2", "command": "Name", "prompt": "Name the type of blood vessel where substances are exchanged with body cells.", "answer": "A capillary.", "status": "draft"},
+			{"id": "blood-vessels-3", "command": "State", "prompt": "State the structure in veins that stops blood flowing backwards.", "answer": "Valves.", "status": "draft"},
+			{"id": "blood-vessels-4", "command": "Explain", "prompt": "Explain why arteries have thick walls containing muscle and elastic fibres.", "answer": "To withstand and maintain the high pressure of blood pumped from the heart.", "status": "draft"},
+			{"id": "blood-vessels-5", "command": "Explain", "prompt": "Explain how the wall of a capillary is suited to its function.", "answer": "It is one cell thick, giving a short diffusion distance.", "status": "draft"}
+		]
+	},
+	{
+		"id": "lungs-gas-exchange",
+		"title": "Lungs and gas exchange",
+		"topic": "Organisation",
+		"specRefs": ["4.2.2.2"],
+		"questions": [
+			{"id": "lungs-gas-exchange-1", "command": "Name", "prompt": "Name the tube that carries air from the throat towards the lungs.", "answer": "The trachea (windpipe).", "status": "draft"},
+			{"id": "lungs-gas-exchange-2", "command": "Name", "prompt": "Name the two tubes that the trachea splits into.", "answer": "The bronchi.", "status": "draft"},
+			{"id": "lungs-gas-exchange-3", "command": "Name", "prompt": "Name the tiny air sacs in the lungs where gas exchange takes place.", "answer": "Alveoli.", "status": "draft"},
+			{"id": "lungs-gas-exchange-4", "command": "State", "prompt": "State which gas moves from the alveoli into the blood.", "answer": "Oxygen.", "status": "draft"},
+			{"id": "lungs-gas-exchange-5", "command": "Describe", "prompt": "Describe two ways in which alveoli are adapted for gas exchange.", "answer": "Any two: large surface area; walls one cell thick; rich capillary supply; moist lining.", "status": "draft"}
+		]
+	},
+	{
+		"id": "blood",
+		"title": "Blood",
+		"topic": "Organisation",
+		"specRefs": ["4.2.2.3"],
+		"questions": [
+			{"id": "blood-1", "command": "Name", "prompt": "Name the liquid part of the blood.", "answer": "Plasma.", "status": "draft"},
+			{"id": "blood-2", "command": "Name", "prompt": "Name the red pigment in red blood cells that binds to oxygen.", "answer": "Haemoglobin.", "status": "draft"},
+			{"id": "blood-3", "command": "Name", "prompt": "Name the cell fragments that help blood to clot.", "answer": "Platelets.", "status": "draft"},
+			{"id": "blood-4", "command": "State", "prompt": "State the function of white blood cells.", "answer": "To defend the body against pathogens.", "status": "draft"},
+			{"id": "blood-5", "command": "Explain", "prompt": "Explain why red blood cells have a biconcave shape and no nucleus.", "answer": "The shape gives a large surface area for diffusion; no nucleus leaves more room for haemoglobin.", "status": "draft"}
+		]
+	},
+	{
+		"id": "coronary-heart-disease",
+		"title": "Coronary heart disease",
+		"topic": "Organisation",
+		"specRefs": ["4.2.2.4"],
+		"questions": [
+			{"id": "coronary-heart-disease-1", "command": "Name", "prompt": "Name the material that builds up inside the coronary arteries in coronary heart disease.", "answer": "Fatty material (accept cholesterol).", "status": "draft"},
+			{"id": "coronary-heart-disease-2", "command": "Name", "prompt": "Name the device inserted into a coronary artery to keep it open.", "answer": "A stent.", "status": "draft"},
+			{"id": "coronary-heart-disease-3", "command": "Name", "prompt": "Name the group of drugs used to reduce blood cholesterol levels.", "answer": "Statins.", "status": "draft"},
+			{"id": "coronary-heart-disease-4", "command": "Explain", "prompt": "Explain how a narrowed coronary artery can damage the heart.", "answer": "Less blood flows, so heart muscle gets less oxygen for respiration and cells may die.", "status": "draft"},
+			{"id": "coronary-heart-disease-5", "command": "Give", "prompt": "Give one disadvantage of treating a patient with statins.", "answer": "One of: must be taken long term; possible side effects; effect is not immediate; patient may forget to take them.", "status": "draft"}
+		]
+	},
+	{
+		"id": "heart-valves-transplants",
+		"title": "Faulty valves and heart failure",
+		"topic": "Organisation",
+		"specRefs": ["4.2.2.4"],
+		"questions": [
+			{"id": "heart-valves-transplants-1", "command": "State", "prompt": "State one problem that a faulty heart valve may have.", "answer": "It may not open fully (stiff) or it may leak.", "status": "draft"},
+			{"id": "heart-valves-transplants-2", "command": "Name", "prompt": "Name the two types of replacement heart valve.", "answer": "Biological and mechanical.", "status": "draft"},
+			{"id": "heart-valves-transplants-3", "command": "Give", "prompt": "Give one treatment for a patient with heart failure.", "answer": "A heart transplant, or heart and lungs transplant (accept artificial heart).", "status": "draft"},
+			{"id": "heart-valves-transplants-4", "command": "Give", "prompt": "Give one use of an artificial heart.", "answer": "To keep a patient alive while waiting for a transplant, or to let the heart rest and recover.", "status": "draft"},
+			{"id": "heart-valves-transplants-5", "command": "Explain", "prompt": "Explain why a leaking heart valve can make a person feel tired.", "answer": "Some blood flows backwards, so less oxygen reaches the muscles for respiration.", "status": "draft"}
+		]
+	},
+	{
+		"id": "health-and-disease",
+		"title": "Health and disease",
+		"topic": "Organisation",
+		"specRefs": ["4.2.2.5"],
+		"questions": [
+			{"id": "health-and-disease-1", "command": "Define", "prompt": "Define health.", "answer": "The state of physical and mental well-being.", "status": "draft"},
+			{"id": "health-and-disease-2", "command": "Give", "prompt": "Give two factors, other than disease, that can affect physical and mental health.", "answer": "Any two: diet, stress, life situations.", "status": "draft"},
+			{"id": "health-and-disease-3", "command": "State", "prompt": "State what is meant by a communicable disease.", "answer": "A disease that can spread from one person or organism to another.", "status": "draft"},
+			{"id": "health-and-disease-4", "command": "Name", "prompt": "Name the type of disease that a person with a defective immune system is more likely to suffer from.", "answer": "Infectious (communicable) diseases.", "status": "draft"},
+			{"id": "health-and-disease-5", "command": "Describe", "prompt": "Describe one way in which different types of disease can interact.", "answer": "One of: viruses can trigger cancers; immune reactions can trigger allergies; severe physical illness can lead to depression.", "status": "draft"}
+		]
+	},
+	{
+		"id": "risk-factors",
+		"title": "Risk factors for non-communicable disease",
+		"topic": "Organisation",
+		"specRefs": ["4.2.2.6"],
+		"questions": [
+			{"id": "risk-factors-1", "command": "Define", "prompt": "Define a risk factor.", "answer": "Something that is linked to an increased rate (chance) of a disease.", "status": "draft"},
+			{"id": "risk-factors-2", "command": "Name", "prompt": "Name one disease for which obesity is a risk factor.", "answer": "Type 2 diabetes (accept cardiovascular disease or some cancers).", "status": "draft"},
+			{"id": "risk-factors-3", "command": "Name", "prompt": "Name one organ that can be damaged by drinking too much alcohol.", "answer": "The liver (accept the brain).", "status": "draft"},
+			{"id": "risk-factors-4", "command": "Name", "prompt": "Name one disease that is caused by smoking.", "answer": "Lung cancer (accept lung disease or cardiovascular disease).", "status": "draft"},
+			{"id": "risk-factors-5", "command": "Explain", "prompt": "Explain why a correlation between a factor and a disease does not prove that the factor causes it.", "answer": "Another factor could cause both, or it may be chance; a causal mechanism is needed.", "status": "draft"}
+		]
+	},
+	{
+		"id": "cancer",
+		"title": "Cancer",
+		"topic": "Organisation",
+		"specRefs": ["4.2.2.7"],
+		"questions": [
+			{"id": "cancer-1", "command": "State", "prompt": "State what causes a tumour to form.", "answer": "Changes in cells that lead to uncontrolled growth and division.", "status": "draft"},
+			{"id": "cancer-2", "command": "Name", "prompt": "Name the type of tumour that does not invade other parts of the body.", "answer": "A benign tumour.", "status": "draft"},
+			{"id": "cancer-3", "command": "Name", "prompt": "Name the type of tumour that is cancerous.", "answer": "A malignant tumour.", "status": "draft"},
+			{"id": "cancer-4", "command": "Describe", "prompt": "Describe how a cancer can spread to form secondary tumours.", "answer": "Cells from a malignant tumour invade nearby tissue, travel in the blood and form new tumours elsewhere.", "status": "draft"},
+			{"id": "cancer-5", "command": "Give", "prompt": "Give two lifestyle risk factors for cancer.", "answer": "Any two: smoking; obesity; excessive UV exposure; drinking too much alcohol.", "status": "draft"}
+		]
+	},
+	{
+		"id": "plant-tissues",
+		"title": "Plant tissues",
+		"topic": "Organisation",
+		"specRefs": ["4.2.3.1"],
+		"questions": [
+			{"id": "plant-tissues-1", "command": "Name", "prompt": "Name the leaf tissue where most photosynthesis takes place.", "answer": "Palisade mesophyll.", "status": "draft"},
+			{"id": "plant-tissues-2", "command": "Name", "prompt": "Name the plant tissue that covers the surface of leaves.", "answer": "Epidermal tissue (epidermis).", "status": "draft"},
+			{"id": "plant-tissues-3", "command": "State", "prompt": "State where meristem tissue is found in a plant.", "answer": "At the growing tips of shoots and roots.", "status": "draft"},
+			{"id": "plant-tissues-4", "command": "Explain", "prompt": "Explain how the spongy mesophyll is adapted for gas exchange.", "answer": "It has many air spaces, so gases can diffuse to and from the cells.", "status": "draft"},
+			{"id": "plant-tissues-5", "command": "Name", "prompt": "Name the plant organs that make up the transport system.", "answer": "Roots, stem and leaves.", "status": "draft"}
+		]
+	},
+	{
+		"id": "root-hairs-xylem-phloem",
+		"title": "Root hair cells, xylem and phloem",
+		"topic": "Organisation",
+		"specRefs": ["4.2.3.2"],
+		"questions": [
+			{"id": "root-hairs-xylem-phloem-1", "command": "Name", "prompt": "Name the tissue that transports water from the roots to the leaves.", "answer": "Xylem.", "status": "draft"},
+			{"id": "root-hairs-xylem-phloem-2", "command": "Name", "prompt": "Name the process that moves dissolved sugars through phloem.", "answer": "Translocation.", "status": "draft"},
+			{"id": "root-hairs-xylem-phloem-3", "command": "State", "prompt": "State how a root hair cell is adapted to absorb water.", "answer": "It has a long hair-like extension that gives a large surface area.", "status": "draft"},
+			{"id": "root-hairs-xylem-phloem-4", "command": "Describe", "prompt": "Describe the structure of phloem.", "answer": "Tubes of elongated living cells; cell sap moves from one cell to the next through pores in the end walls.", "status": "draft"},
+			{"id": "root-hairs-xylem-phloem-5", "command": "Describe", "prompt": "Describe the structure of xylem tissue.", "answer": "Hollow tubes of dead cells, strengthened by lignin.", "status": "draft"}
+		]
+	},
+	{
+		"id": "transpiration",
+		"title": "Transpiration and stomata",
+		"topic": "Organisation",
+		"specRefs": ["4.2.3.2"],
+		"questions": [
+			{"id": "transpiration-1", "command": "Define", "prompt": "Define transpiration.", "answer": "The loss of water vapour from the leaves of a plant.", "status": "draft"},
+			{"id": "transpiration-2", "command": "Name", "prompt": "Name the cells that open and close stomata.", "answer": "Guard cells.", "status": "draft"},
+			{"id": "transpiration-3", "command": "Give", "prompt": "Give four factors that affect the rate of transpiration.", "answer": "Temperature, humidity, air movement and light intensity.", "status": "draft"},
+			{"id": "transpiration-4", "command": "Name", "prompt": "Name a piece of apparatus used to measure the rate of water uptake by a shoot.", "answer": "A potometer.", "status": "draft"},
+			{"id": "transpiration-5", "command": "Explain", "prompt": "Explain why a plant transpires faster on a windy day.", "answer": "Water vapour is moved away from the leaf, keeping a steep concentration gradient for diffusion.", "status": "draft"}
+		]
+	}
+]
