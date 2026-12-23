@@ -57,7 +57,6 @@
 
 <style>
 	.quiz {
-		flex: 1 1 100%;
 		min-width: 0;
 		display: flex;
 		flex-direction: column;
