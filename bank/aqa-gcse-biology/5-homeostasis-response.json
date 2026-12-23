@@ -1,0 +1,353 @@
+[
+	{
+		"id": "homeostasis",
+		"title": "Homeostasis",
+		"topic": "Homeostasis and response",
+		"specRefs": ["4.5.1"],
+		"questions": [
+			{"id": "homeostasis-1", "command": "Define", "prompt": "Define homeostasis.", "answer": "Regulation of the internal conditions of a cell or organism to keep optimum conditions, in response to internal and external changes.", "status": "draft"},
+			{"id": "homeostasis-2", "command": "Name", "prompt": "Name three conditions that are controlled by homeostasis in the human body.", "answer": "Blood glucose concentration, body temperature, water levels.", "status": "draft"},
+			{"id": "homeostasis-3", "command": "Name", "prompt": "Name the parts of a control system that detect stimuli.", "answer": "Receptors.", "status": "draft"},
+			{"id": "homeostasis-4", "command": "Name", "prompt": "Name the two types of organ or tissue that act as effectors.", "answer": "Muscles and glands.", "status": "draft"},
+			{"id": "homeostasis-5", "command": "State", "prompt": "State what the conditions kept constant by homeostasis are optimum for.", "answer": "Enzyme action and all cell functions.", "status": "draft"}
+		]
+	},
+	{
+		"id": "nervous-system",
+		"title": "The nervous system",
+		"topic": "Homeostasis and response",
+		"specRefs": ["4.5.2.1"],
+		"questions": [
+			{"id": "nervous-system-1", "command": "Name", "prompt": "Name the two parts of the central nervous system.", "answer": "Brain and spinal cord.", "status": "draft"},
+			{"id": "nervous-system-2", "command": "State", "prompt": "State the form in which information travels along a neurone.", "answer": "Electrical impulses.", "status": "draft"},
+			{"id": "nervous-system-3", "command": "Give", "prompt": "Give the role of the central nervous system in a response.", "answer": "It coordinates the response: receives information from receptors and sends impulses to effectors.", "status": "draft"},
+			{"id": "nervous-system-4", "command": "Define", "prompt": "Define stimulus.", "answer": "A change in the environment that is detected by receptors.", "status": "draft"},
+			{"id": "nervous-system-5", "command": "Describe", "prompt": "Describe the pathway of a nervous response, starting with a stimulus.", "answer": "Stimulus, receptor, coordinator (CNS), effector, response.", "status": "draft"}
+		]
+	},
+	{
+		"id": "reflex-actions",
+		"title": "Reflex actions",
+		"topic": "Homeostasis and response",
+		"specRefs": ["4.5.2.1"],
+		"questions": [
+			{"id": "reflex-actions-1", "command": "Name", "prompt": "Name the neurone that carries impulses from a receptor to the central nervous system.", "answer": "Sensory neurone.", "status": "draft"},
+			{"id": "reflex-actions-2", "command": "Name", "prompt": "Name the gap between two neurones.", "answer": "Synapse.", "status": "draft"},
+			{"id": "reflex-actions-3", "command": "State", "prompt": "State how a signal passes across a synapse.", "answer": "A chemical diffuses across the gap.", "status": "draft"},
+			{"id": "reflex-actions-4", "command": "Give", "prompt": "Give two features of a reflex action that help to protect the body from harm.", "answer": "It is automatic and it is rapid (no conscious thought needed).", "status": "draft"},
+			{"id": "reflex-actions-5", "command": "Describe", "prompt": "Describe the path of an impulse through a reflex arc, from receptor to effector.", "answer": "Receptor, sensory neurone, synapse, relay neurone, synapse, motor neurone, effector.", "status": "draft"}
+		]
+	},
+	{
+		"id": "reaction-time-practical",
+		"title": "Investigating reaction time",
+		"topic": "Homeostasis and response",
+		"specRefs": ["4.5.2.1"],
+		"questions": [
+			{"id": "reaction-time-practical-1", "command": "Describe", "prompt": "Describe how the ruler drop test is used to measure reaction time.", "answer": "One person drops a ruler without warning; the other catches it. Record the distance fallen; a shorter distance means a faster reaction.", "status": "draft"},
+			{"id": "reaction-time-practical-2", "command": "Name", "prompt": "Name one factor that could be changed to investigate its effect on human reaction time.", "answer": "Caffeine intake (or practice, tiredness, distraction, which hand is used).", "status": "draft"},
+			{"id": "reaction-time-practical-3", "command": "Give", "prompt": "Give two control variables for the ruler drop test when investigating the effect of caffeine.", "answer": "Any two: same person, same hand, same drop height or starting point, same ruler, same time of day.", "status": "draft"},
+			{"id": "reaction-time-practical-4", "command": "Give", "prompt": "Give one reason for repeating the ruler drop test and calculating a mean.", "answer": "To reduce the effect of random errors and give a more reliable value.", "status": "draft"},
+			{"id": "reaction-time-practical-5", "command": "Give", "prompt": "Give one reason why a computer test can measure reaction time more precisely than a ruler drop.", "answer": "It records very small time intervals and removes human error in reading or releasing the ruler.", "status": "draft"}
+		]
+	},
+	{
+		"id": "brain",
+		"title": "The brain",
+		"topic": "Homeostasis and response",
+		"specRefs": ["4.5.2.2"],
+		"questions": [
+			{"id": "brain-1", "command": "Name", "prompt": "Name the part of the brain that controls conscious thought, memory and language.", "answer": "Cerebral cortex.", "status": "draft"},
+			{"id": "brain-2", "command": "Name", "prompt": "Name the part of the brain that coordinates balance and muscle movement.", "answer": "Cerebellum.", "status": "draft"},
+			{"id": "brain-3", "command": "Name", "prompt": "Name the part of the brain that controls heart rate and breathing rate.", "answer": "Medulla.", "status": "draft"},
+			{"id": "brain-4", "command": "State", "prompt": "State the type of cell that the brain is mainly described as being made of.", "answer": "Neurones.", "status": "draft"},
+			{"id": "brain-5", "command": "Give", "prompt": "Give two functions that could be affected by damage to the cerebellum.", "answer": "Balance and coordination of movement (muscle activity).", "status": "draft"}
+		]
+	},
+	{
+		"id": "brain-investigation",
+		"title": "Investigating and treating the brain (HT)",
+		"topic": "Homeostasis and response",
+		"specRefs": ["4.5.2.2"],
+		"questions": [
+			{"id": "brain-investigation-1", "command": "Name", "prompt": "Name a scanning technique that neuroscientists use to map the functions of the brain.", "answer": "MRI scanning.", "status": "draft"},
+			{"id": "brain-investigation-2", "command": "Give", "prompt": "Give two methods, other than scanning, used to find out what regions of the brain do.", "answer": "Studying patients with brain damage; electrically stimulating parts of the brain.", "status": "draft"},
+			{"id": "brain-investigation-3", "command": "Give", "prompt": "Give one reason why treating damage or disease in the brain is difficult.", "answer": "The brain is very complex and delicate (surgery may damage other parts; drugs may not reach it).", "status": "draft"},
+			{"id": "brain-investigation-4", "command": "Describe", "prompt": "Describe how studying a patient with brain damage can show what a region of the brain does.", "answer": "Find which region is damaged and which function the patient has lost or changed; this links the region to that function.", "status": "draft"},
+			{"id": "brain-investigation-5", "command": "Describe", "prompt": "Describe how electrical stimulation can be used to find the function of a region of the brain.", "answer": "Stimulate a region with a small electric current and observe the response, e.g. a movement or sensation.", "status": "draft"}
+		]
+	},
+	{
+		"id": "eye-structure",
+		"title": "Structure of the eye",
+		"topic": "Homeostasis and response",
+		"specRefs": ["4.5.2.3"],
+		"questions": [
+			{"id": "eye-structure-1", "command": "Name", "prompt": "Name the part of the eye that contains the light receptor cells.", "answer": "Retina.", "status": "draft"},
+			{"id": "eye-structure-2", "command": "Name", "prompt": "Name the structure that carries impulses from the eye to the brain.", "answer": "Optic nerve.", "status": "draft"},
+			{"id": "eye-structure-3", "command": "State", "prompt": "State the function of the sclera.", "answer": "Tough outer layer that protects the eye and supports its shape.", "status": "draft"},
+			{"id": "eye-structure-4", "command": "Give", "prompt": "Give two functions of the cornea.", "answer": "Refracts light into the eye and is a transparent protective layer over the front of the eye.", "status": "draft"},
+			{"id": "eye-structure-5", "command": "Describe", "prompt": "Describe how the iris responds when a person moves into dim light.", "answer": "Muscles in the iris make the pupil dilate (get wider), so more light enters the eye.", "status": "draft"}
+		]
+	},
+	{
+		"id": "eye-accommodation",
+		"title": "Accommodation",
+		"topic": "Homeostasis and response",
+		"specRefs": ["4.5.2.3"],
+		"questions": [
+			{"id": "eye-accommodation-1", "command": "Define", "prompt": "Define accommodation.", "answer": "Changing the shape of the lens to focus on near or distant objects.", "status": "draft"},
+			{"id": "eye-accommodation-2", "command": "State", "prompt": "State what happens to the ciliary muscles when the eye focuses on a near object.", "answer": "They contract.", "status": "draft"},
+			{"id": "eye-accommodation-3", "command": "State", "prompt": "State what happens to the suspensory ligaments when the eye focuses on a distant object.", "answer": "They are pulled tight.", "status": "draft"},
+			{"id": "eye-accommodation-4", "command": "Describe", "prompt": "Describe the shape of the lens when the eye focuses on a near object, and its effect on light.", "answer": "The lens is thicker and refracts light rays strongly.", "status": "draft"},
+			{"id": "eye-accommodation-5", "command": "Describe", "prompt": "Describe the changes in the eye that allow it to focus on a distant object.", "answer": "Ciliary muscles relax, suspensory ligaments tighten, lens is pulled thin and refracts light only slightly.", "status": "draft"}
+		]
+	},
+	{
+		"id": "eye-defects",
+		"title": "Eye defects",
+		"topic": "Homeostasis and response",
+		"specRefs": ["4.5.2.3"],
+		"questions": [
+			{"id": "eye-defects-1", "command": "Give", "prompt": "Give the medical name for short sight.", "answer": "Myopia.", "status": "draft"},
+			{"id": "eye-defects-2", "command": "Give", "prompt": "Give the medical name for long sight.", "answer": "Hyperopia.", "status": "draft"},
+			{"id": "eye-defects-3", "command": "State", "prompt": "State what goes wrong with light rays in an eye with a defect such as myopia or hyperopia.", "answer": "They do not focus on the retina.", "status": "draft"},
+			{"id": "eye-defects-4", "command": "Give", "prompt": "Give two ways, other than spectacles, of correcting a defect of vision.", "answer": "Any two: contact lenses, laser surgery on the cornea, replacement lens in the eye.", "status": "draft"},
+			{"id": "eye-defects-5", "command": "State", "prompt": "State what spectacle lenses do to light rays to correct a defect of vision.", "answer": "Refract them before they enter the eye so that they focus on the retina.", "status": "draft"}
+		]
+	},
+	{
+		"id": "body-temperature",
+		"title": "Control of body temperature",
+		"topic": "Homeostasis and response",
+		"specRefs": ["4.5.2.4"],
+		"questions": [
+			{"id": "body-temperature-1", "command": "Name", "prompt": "Name the part of the brain that monitors and controls body temperature.", "answer": "Thermoregulatory centre.", "status": "draft"},
+			{"id": "body-temperature-2", "command": "State", "prompt": "State what the receptors in the thermoregulatory centre detect.", "answer": "The temperature of the blood.", "status": "draft"},
+			{"id": "body-temperature-3", "command": "State", "prompt": "State how information about skin temperature reaches the thermoregulatory centre.", "answer": "As nervous impulses from temperature receptors in the skin.", "status": "draft"},
+			{"id": "body-temperature-4", "command": "Give", "prompt": "Give two responses of the body when its temperature is too high.", "answer": "Blood vessels in the skin dilate (vasodilation) and sweat glands produce sweat.", "status": "draft"},
+			{"id": "body-temperature-5", "command": "Describe", "prompt": "Describe how the body responds when its temperature is too low.", "answer": "Blood vessels constrict (vasoconstriction), sweating stops and skeletal muscles contract (shivering).", "status": "draft"}
+		]
+	},
+	{
+		"id": "body-temperature-mechanisms",
+		"title": "How the body warms and cools (HT)",
+		"topic": "Homeostasis and response",
+		"specRefs": ["4.5.2.4"],
+		"questions": [
+			{"id": "body-temperature-mechanisms-1", "command": "Explain", "prompt": "Explain how sweating helps to cool the body.", "answer": "Water in sweat evaporates from the skin, transferring energy from the skin to the environment.", "status": "draft"},
+			{"id": "body-temperature-mechanisms-2", "command": "Explain", "prompt": "Explain how vasodilation helps to lower body temperature.", "answer": "Blood vessels supplying skin capillaries widen, more blood flows near the surface, so more energy is transferred to the environment.", "status": "draft"},
+			{"id": "body-temperature-mechanisms-3", "command": "Explain", "prompt": "Explain how vasoconstriction reduces heat loss.", "answer": "Blood vessels supplying skin capillaries narrow, less blood flows near the surface, so less energy is transferred to the environment.", "status": "draft"},
+			{"id": "body-temperature-mechanisms-4", "command": "Name", "prompt": "Name the process that releases extra energy in muscles when a person shivers.", "answer": "Respiration.", "status": "draft"},
+			{"id": "body-temperature-mechanisms-5", "command": "Name", "prompt": "Name the change in blood vessels that makes a runner's skin look red during a race.", "answer": "Vasodilation (vessels supplying skin capillaries widen).", "status": "draft"}
+		]
+	},
+	{
+		"id": "endocrine-system",
+		"title": "The endocrine system",
+		"topic": "Homeostasis and response",
+		"specRefs": ["4.5.3.1"],
+		"questions": [
+			{"id": "endocrine-system-1", "command": "Name", "prompt": "Name the gland known as the master gland.", "answer": "Pituitary gland.", "status": "draft"},
+			{"id": "endocrine-system-2", "command": "Define", "prompt": "Define hormone.", "answer": "A chemical secreted by a gland into the blood that produces an effect in a target organ.", "status": "draft"},
+			{"id": "endocrine-system-3", "command": "State", "prompt": "State how hormones are transported to their target organs.", "answer": "In the blood.", "status": "draft"},
+			{"id": "endocrine-system-4", "command": "Give", "prompt": "Give two differences between hormonal and nervous responses.", "answer": "Hormonal: slower and longer-lasting. Nervous: faster and shorter-lived. (Also chemical in blood vs electrical impulses in neurones.)", "status": "draft"},
+			{"id": "endocrine-system-5", "command": "Name", "prompt": "Name the gland in the neck that produces thyroxine.", "answer": "Thyroid gland.", "status": "draft"}
+		]
+	},
+	{
+		"id": "blood-glucose-insulin",
+		"title": "Blood glucose and insulin",
+		"topic": "Homeostasis and response",
+		"specRefs": ["4.5.3.2"],
+		"questions": [
+			{"id": "blood-glucose-insulin-1", "command": "Name", "prompt": "Name the organ that monitors and controls blood glucose concentration.", "answer": "Pancreas.", "status": "draft"},
+			{"id": "blood-glucose-insulin-2", "command": "Name", "prompt": "Name the hormone released when blood glucose concentration is too high.", "answer": "Insulin.", "status": "draft"},
+			{"id": "blood-glucose-insulin-3", "command": "Name", "prompt": "Name the storage substance that excess glucose is converted into in the liver.", "answer": "Glycogen.", "status": "draft"},
+			{"id": "blood-glucose-insulin-4", "command": "Name", "prompt": "Name two organs or tissues that store excess glucose as glycogen.", "answer": "Liver and muscles.", "status": "draft"},
+			{"id": "blood-glucose-insulin-5", "command": "Describe", "prompt": "Describe how insulin lowers blood glucose concentration.", "answer": "It causes glucose to move from the blood into cells; in liver and muscle cells excess glucose is converted to glycogen.", "status": "draft"}
+		]
+	},
+	{
+		"id": "diabetes",
+		"title": "Diabetes",
+		"topic": "Homeostasis and response",
+		"specRefs": ["4.5.3.2"],
+		"questions": [
+			{"id": "diabetes-1", "command": "State", "prompt": "State the cause of Type 1 diabetes.", "answer": "The pancreas fails to produce enough insulin.", "status": "draft"},
+			{"id": "diabetes-2", "command": "State", "prompt": "State the cause of Type 2 diabetes.", "answer": "Body cells no longer respond to the insulin produced by the pancreas.", "status": "draft"},
+			{"id": "diabetes-3", "command": "Name", "prompt": "Name the usual treatment for Type 1 diabetes.", "answer": "Insulin injections.", "status": "draft"},
+			{"id": "diabetes-4", "command": "Give", "prompt": "Give two common treatments for Type 2 diabetes.", "answer": "A carbohydrate-controlled diet and regular exercise.", "status": "draft"},
+			{"id": "diabetes-5", "command": "Name", "prompt": "Name one major risk factor for Type 2 diabetes.", "answer": "Obesity.", "status": "draft"}
+		]
+	},
+	{
+		"id": "glucagon",
+		"title": "Glucagon and negative feedback (HT)",
+		"topic": "Homeostasis and response",
+		"specRefs": ["4.5.3.2"],
+		"questions": [
+			{"id": "glucagon-1", "command": "Name", "prompt": "Name the hormone released when blood glucose concentration is too low.", "answer": "Glucagon.", "status": "draft"},
+			{"id": "glucagon-2", "command": "Name", "prompt": "Name the organ that secretes glucagon.", "answer": "Pancreas.", "status": "draft"},
+			{"id": "glucagon-3", "command": "State", "prompt": "State the effect of glucagon on glycogen.", "answer": "It causes glycogen to be converted into glucose, which is released into the blood.", "status": "draft"},
+			{"id": "glucagon-4", "command": "Explain", "prompt": "Explain how insulin and glucagon keep blood glucose concentration steady.", "answer": "High glucose: insulin lowers it. Low glucose: glucagon raises it. Each change is reversed back towards normal (negative feedback).", "status": "draft"},
+			{"id": "glucagon-5", "command": "Explain", "prompt": "Explain why blood glucose concentration does not stay low during a long period without food.", "answer": "Pancreas releases glucagon, so stored glycogen is converted to glucose and released into the blood.", "status": "draft"}
+		]
+	},
+	{
+		"id": "water-balance",
+		"title": "Water and ion balance",
+		"topic": "Homeostasis and response",
+		"specRefs": ["4.5.3.3"],
+		"questions": [
+			{"id": "water-balance-1", "command": "Name", "prompt": "Name the process by which water moves into or out of body cells.", "answer": "Osmosis.", "status": "draft"},
+			{"id": "water-balance-2", "command": "Name", "prompt": "Name the organs that remove excess water, ions and urea from the body in urine.", "answer": "Kidneys.", "status": "draft"},
+			{"id": "water-balance-3", "command": "Name", "prompt": "Name two substances, other than water, that are lost from the skin in sweat.", "answer": "Ions and urea.", "status": "draft"},
+			{"id": "water-balance-4", "command": "State", "prompt": "State one way, other than in sweat and urine, that water leaves the body.", "answer": "From the lungs during exhalation (breathing out).", "status": "draft"},
+			{"id": "water-balance-5", "command": "Explain", "prompt": "Explain why body cells may not work efficiently if the blood is too dilute.", "answer": "Water moves into the cells by osmosis, so they gain too much water and may swell or burst.", "status": "draft"}
+		]
+	},
+	{
+		"id": "kidney-function",
+		"title": "Kidney function",
+		"topic": "Homeostasis and response",
+		"specRefs": ["4.5.3.3"],
+		"questions": [
+			{"id": "kidney-function-1", "command": "Name", "prompt": "Name the first process by which the kidneys make urine from blood.", "answer": "Filtration.", "status": "draft"},
+			{"id": "kidney-function-2", "command": "Name", "prompt": "Name the process by which useful substances are taken back into the blood in the kidney.", "answer": "Selective reabsorption.", "status": "draft"},
+			{"id": "kidney-function-3", "command": "Name", "prompt": "Name three substances that can be reabsorbed by the kidney.", "answer": "Glucose, ions and water.", "status": "draft"},
+			{"id": "kidney-function-4", "command": "Explain", "prompt": "Explain why there is normally no glucose in the urine of a healthy person.", "answer": "Glucose is filtered out of the blood but is all selectively reabsorbed.", "status": "draft"},
+			{"id": "kidney-function-5", "command": "Describe", "prompt": "Describe how the urine changes on a day when a person drinks very little water.", "answer": "Smaller volume and more concentrated, because more water is reabsorbed.", "status": "draft"}
+		]
+	},
+	{
+		"id": "kidney-failure-treatment",
+		"title": "Treating kidney failure",
+		"topic": "Homeostasis and response",
+		"specRefs": ["4.5.3.3"],
+		"questions": [
+			{"id": "kidney-failure-treatment-1", "command": "Name", "prompt": "Name two treatments for kidney failure.", "answer": "Kidney dialysis and kidney transplant.", "status": "draft"},
+			{"id": "kidney-failure-treatment-2", "command": "State", "prompt": "State what the partially permeable membrane in a dialysis machine separates.", "answer": "The patient's blood from the dialysis fluid.", "status": "draft"},
+			{"id": "kidney-failure-treatment-3", "command": "State", "prompt": "State the concentration of glucose in dialysis fluid compared with that in healthy blood.", "answer": "The same (so useful glucose is not lost from the blood).", "status": "draft"},
+			{"id": "kidney-failure-treatment-4", "command": "Give", "prompt": "Give one advantage of a kidney transplant compared with dialysis.", "answer": "No need for regular, lengthy dialysis sessions (more freedom, fewer diet restrictions, cheaper in the long term).", "status": "draft"},
+			{"id": "kidney-failure-treatment-5", "command": "Give", "prompt": "Give one disadvantage of treating kidney failure with a transplant.", "answer": "The kidney may be rejected (needs immunosuppressant drugs; surgery has risks; shortage of donors).", "status": "draft"}
+		]
+	},
+	{
+		"id": "deamination-adh",
+		"title": "Deamination and ADH (HT)",
+		"topic": "Homeostasis and response",
+		"specRefs": ["4.5.3.3"],
+		"questions": [
+			{"id": "deamination-adh-1", "command": "Name", "prompt": "Name the organ where excess amino acids are deaminated.", "answer": "Liver.", "status": "draft"},
+			{"id": "deamination-adh-2", "command": "Explain", "prompt": "Explain why ammonia produced by deamination is converted into urea.", "answer": "Ammonia is toxic, so it is converted to urea for safe excretion.", "status": "draft"},
+			{"id": "deamination-adh-3", "command": "Name", "prompt": "Name the gland that releases ADH.", "answer": "Pituitary gland.", "status": "draft"},
+			{"id": "deamination-adh-4", "command": "State", "prompt": "State the effect of ADH on the kidney tubules.", "answer": "Increases their permeability to water, so more water is reabsorbed into the blood.", "status": "draft"},
+			{"id": "deamination-adh-5", "command": "Describe", "prompt": "Describe how the body responds when the blood becomes too concentrated.", "answer": "Pituitary releases more ADH; kidney tubules become more permeable; more water is reabsorbed until the blood returns to normal.", "status": "draft"}
+		]
+	},
+	{
+		"id": "reproductive-hormones",
+		"title": "Hormones in reproduction",
+		"topic": "Homeostasis and response",
+		"specRefs": ["4.5.3.4"],
+		"questions": [
+			{"id": "reproductive-hormones-1", "command": "Name", "prompt": "Name the main female reproductive hormone produced by the ovaries.", "answer": "Oestrogen.", "status": "draft"},
+			{"id": "reproductive-hormones-2", "command": "Name", "prompt": "Name the main male reproductive hormone and the organs that produce it.", "answer": "Testosterone, produced by the testes.", "status": "draft"},
+			{"id": "reproductive-hormones-3", "command": "State", "prompt": "State the role of follicle stimulating hormone (FSH) in the menstrual cycle.", "answer": "Causes an egg to mature in the ovary.", "status": "draft"},
+			{"id": "reproductive-hormones-4", "command": "Name", "prompt": "Name the hormone that stimulates the release of an egg.", "answer": "Luteinising hormone (LH).", "status": "draft"},
+			{"id": "reproductive-hormones-5", "command": "Name", "prompt": "Name two hormones involved in maintaining the lining of the uterus.", "answer": "Oestrogen and progesterone.", "status": "draft"}
+		]
+	},
+	{
+		"id": "menstrual-cycle-interactions",
+		"title": "Hormone interactions in the menstrual cycle (HT)",
+		"topic": "Homeostasis and response",
+		"specRefs": ["4.5.3.4"],
+		"questions": [
+			{"id": "menstrual-cycle-interactions-1", "command": "Name", "prompt": "Name the gland that secretes FSH and LH.", "answer": "Pituitary gland.", "status": "draft"},
+			{"id": "menstrual-cycle-interactions-2", "command": "State", "prompt": "State the effect of FSH on the production of oestrogen.", "answer": "FSH stimulates the ovaries to produce oestrogen.", "status": "draft"},
+			{"id": "menstrual-cycle-interactions-3", "command": "Describe", "prompt": "Describe the effects of oestrogen on the release of FSH and LH.", "answer": "Oestrogen inhibits the release of FSH and stimulates the release of LH.", "status": "draft"},
+			{"id": "menstrual-cycle-interactions-4", "command": "State", "prompt": "State the effect of progesterone on the release of FSH and LH.", "answer": "It inhibits both.", "status": "draft"},
+			{"id": "menstrual-cycle-interactions-5", "command": "Explain", "prompt": "Explain why a fall in progesterone leads to menstruation.", "answer": "Progesterone maintains the uterus lining, so when its level falls the lining breaks down and is shed.", "status": "draft"}
+		]
+	},
+	{
+		"id": "contraception",
+		"title": "Contraception",
+		"topic": "Homeostasis and response",
+		"specRefs": ["4.5.3.5"],
+		"questions": [
+			{"id": "contraception-1", "command": "Explain", "prompt": "Explain how oral contraceptives prevent pregnancy.", "answer": "Their hormones inhibit FSH production, so no eggs mature.", "status": "draft"},
+			{"id": "contraception-2", "command": "Name", "prompt": "Name the hormone slowly released by a contraceptive implant, injection or skin patch.", "answer": "Progesterone.", "status": "draft"},
+			{"id": "contraception-3", "command": "Give", "prompt": "Give two examples of barrier methods of contraception.", "answer": "Condom and diaphragm.", "status": "draft"},
+			{"id": "contraception-4", "command": "State", "prompt": "State the function of a spermicidal agent.", "answer": "Kills or disables sperm.", "status": "draft"},
+			{"id": "contraception-5", "command": "Give", "prompt": "Give two ways that intrauterine devices can prevent pregnancy.", "answer": "Prevent an embryo implanting in the uterus, or release a hormone.", "status": "draft"}
+		]
+	},
+	{
+		"id": "infertility-treatment",
+		"title": "Treating infertility (HT)",
+		"topic": "Homeostasis and response",
+		"specRefs": ["4.5.3.6"],
+		"questions": [
+			{"id": "infertility-treatment-1", "command": "Name", "prompt": "Name the two hormones given in a fertility drug.", "answer": "FSH and LH.", "status": "draft"},
+			{"id": "infertility-treatment-2", "command": "State", "prompt": "State what IVF stands for.", "answer": "In vitro fertilisation.", "status": "draft"},
+			{"id": "infertility-treatment-3", "command": "Describe", "prompt": "Describe the main steps of IVF after the mother has been given FSH and LH.", "answer": "Eggs are collected and fertilised by the father's sperm in a laboratory; embryos develop; one or two are inserted into the uterus.", "status": "draft"},
+			{"id": "infertility-treatment-4", "command": "Give", "prompt": "Give two disadvantages of IVF treatment.", "answer": "Any two: emotionally and physically stressful, low success rate, risk of multiple births.", "status": "draft"},
+			{"id": "infertility-treatment-5", "command": "Explain", "prompt": "Explain why only one or two embryos are usually inserted into the uterus during IVF.", "answer": "To reduce the chance of multiple births, which are a risk to the mother and babies.", "status": "draft"}
+		]
+	},
+	{
+		"id": "adrenaline-thyroxine",
+		"title": "Adrenaline and thyroxine (HT)",
+		"topic": "Homeostasis and response",
+		"specRefs": ["4.5.3.7"],
+		"questions": [
+			{"id": "adrenaline-thyroxine-1", "command": "Name", "prompt": "Name the glands that produce adrenaline.", "answer": "Adrenal glands.", "status": "draft"},
+			{"id": "adrenaline-thyroxine-2", "command": "Explain", "prompt": "Explain how adrenaline prepares the body for fight or flight.", "answer": "Increases heart rate, so more oxygen and glucose are delivered to the brain and muscles.", "status": "draft"},
+			{"id": "adrenaline-thyroxine-3", "command": "State", "prompt": "State the effect of thyroxine on basal metabolic rate.", "answer": "It stimulates (increases) it.", "status": "draft"},
+			{"id": "adrenaline-thyroxine-4", "command": "Give", "prompt": "Give two processes, other than metabolic rate, in which thyroxine plays an important role.", "answer": "Growth and development.", "status": "draft"},
+			{"id": "adrenaline-thyroxine-5", "command": "Explain", "prompt": "Explain how negative feedback returns a high thyroxine level to normal.", "answer": "High thyroxine inhibits release of TSH from the pituitary, so the thyroid releases less thyroxine.", "status": "draft"}
+		]
+	},
+	{
+		"id": "plant-tropisms",
+		"title": "Auxin and tropisms",
+		"topic": "Homeostasis and response",
+		"specRefs": ["4.5.4.1"],
+		"questions": [
+			{"id": "plant-tropisms-1", "command": "Define", "prompt": "Define phototropism.", "answer": "A growth response of a plant to light.", "status": "draft"},
+			{"id": "plant-tropisms-2", "command": "Give", "prompt": "Give the name for a plant's growth response to gravity.", "answer": "Gravitropism (geotropism).", "status": "draft"},
+			{"id": "plant-tropisms-3", "command": "Name", "prompt": "Name the plant hormone whose unequal distribution causes tropisms.", "answer": "Auxin.", "status": "draft"},
+			{"id": "plant-tropisms-4", "command": "Explain", "prompt": "Explain why a shoot bends towards light from one side.", "answer": "More auxin collects on the shaded side, so cells there grow (elongate) faster.", "status": "draft"},
+			{"id": "plant-tropisms-5", "command": "Explain", "prompt": "Explain why a root placed horizontally grows downwards.", "answer": "Auxin collects on the lower side, where it inhibits growth, so the upper side grows faster and the root bends down.", "status": "draft"}
+		]
+	},
+	{
+		"id": "seedling-practical",
+		"title": "Investigating plant responses",
+		"topic": "Homeostasis and response",
+		"specRefs": ["4.5.4.1"],
+		"questions": [
+			{"id": "seedling-practical-1", "command": "Describe", "prompt": "Describe a method to investigate the effect of light direction on newly germinated seedlings.", "answer": "Grow seedlings with light from one side, all round or none; after several days measure shoot length and draw them.", "status": "draft"},
+			{"id": "seedling-practical-2", "command": "Give", "prompt": "Give two variables to control when investigating the effect of light on seedling growth.", "answer": "Any two: type and number of seeds, temperature, volume of water, growth medium, growing time.", "status": "draft"},
+			{"id": "seedling-practical-3", "command": "Name", "prompt": "Name two ways of recording the results of a seedling growth investigation.", "answer": "Length measurements and labelled biological drawings.", "status": "draft"},
+			{"id": "seedling-practical-4", "command": "Give", "prompt": "Give one reason for growing several seedlings in each condition.", "answer": "To allow for natural variation (so a mean can be calculated and results are more reliable).", "status": "draft"},
+			{"id": "seedling-practical-5", "command": "Describe", "prompt": "Describe the appearance of seedlings grown in complete darkness.", "answer": "Tall, thin, weak and pale or yellow.", "status": "draft"}
+		]
+	},
+	{
+		"id": "plant-hormone-uses",
+		"title": "Plant hormones and their uses (HT)",
+		"topic": "Homeostasis and response",
+		"specRefs": ["4.5.4.1", "4.5.4.2"],
+		"questions": [
+			{"id": "plant-hormone-uses-1", "command": "Name", "prompt": "Name the plant hormones that are important in starting seed germination.", "answer": "Gibberellins.", "status": "draft"},
+			{"id": "plant-hormone-uses-2", "command": "Name", "prompt": "Name the plant hormone used to control the ripening of fruit during storage and transport.", "answer": "Ethene.", "status": "draft"},
+			{"id": "plant-hormone-uses-3", "command": "Give", "prompt": "Give two commercial uses of auxins.", "answer": "Any two: weed killers, rooting powders, promoting growth in tissue culture.", "status": "draft"},
+			{"id": "plant-hormone-uses-4", "command": "Give", "prompt": "Give two uses of gibberellins, other than ending seed dormancy.", "answer": "Promoting flowering and increasing fruit size.", "status": "draft"},
+			{"id": "plant-hormone-uses-5", "command": "Explain", "prompt": "Explain why fruit is often transported unripe and treated with ethene later.", "answer": "Unripe fruit is firm so is less easily damaged or spoiled; ethene then ripens it when needed for sale.", "status": "draft"}
+		]
+	}
+]

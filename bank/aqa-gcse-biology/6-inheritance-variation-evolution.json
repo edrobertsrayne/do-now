@@ -1,0 +1,314 @@
+[
+	{
+		"id": "sexual-asexual-reproduction",
+		"title": "Sexual and asexual reproduction",
+		"topic": "Inheritance, variation and evolution",
+		"specRefs": ["4.6.1.1"],
+		"questions": [
+			{"id": "sexual-asexual-reproduction-1", "command": "Name", "prompt": "Name the male and female gametes in flowering plants.", "answer": "Pollen and egg cells.", "status": "draft"},
+			{"id": "sexual-asexual-reproduction-2", "command": "Give", "prompt": "Give the number of parents needed for asexual reproduction.", "answer": "One.", "status": "draft"},
+			{"id": "sexual-asexual-reproduction-3", "command": "State", "prompt": "State the type of cell division involved in asexual reproduction.", "answer": "Mitosis.", "status": "draft"},
+			{"id": "sexual-asexual-reproduction-4", "command": "Define", "prompt": "Define clone.", "answer": "An organism that is genetically identical to its parent (or to another organism).", "status": "draft"},
+			{"id": "sexual-asexual-reproduction-5", "command": "Explain", "prompt": "Explain why sexual reproduction produces variation in the offspring.", "answer": "Gametes from two parents fuse, so genetic information is mixed.", "status": "draft"}
+		]
+	},
+	{
+		"id": "meiosis",
+		"title": "Meiosis",
+		"topic": "Inheritance, variation and evolution",
+		"specRefs": ["4.6.1.2"],
+		"questions": [
+			{"id": "meiosis-1", "command": "Name", "prompt": "Name the type of cell division that produces gametes.", "answer": "Meiosis.", "status": "draft"},
+			{"id": "meiosis-2", "command": "State", "prompt": "State the number of cells produced when one cell divides by meiosis.", "answer": "Four.", "status": "draft"},
+			{"id": "meiosis-3", "command": "State", "prompt": "State the number of chromosomes in a human gamete.", "answer": "23.", "status": "draft"},
+			{"id": "meiosis-4", "command": "Describe", "prompt": "Describe what happens to a cell during meiosis.", "answer": "Genetic information is copied, then the cell divides twice to form four genetically different gametes with single sets of chromosomes.", "status": "draft"},
+			{"id": "meiosis-5", "command": "State", "prompt": "State what happens to the number of chromosomes when two gametes fuse at fertilisation.", "answer": "The full (normal) number is restored.", "status": "draft"}
+		]
+	},
+	{
+		"id": "reproduction-advantages",
+		"title": "Advantages of sexual and asexual reproduction",
+		"topic": "Inheritance, variation and evolution",
+		"specRefs": ["4.6.1.3"],
+		"questions": [
+			{"id": "reproduction-advantages-1", "command": "Give", "prompt": "Give two advantages of asexual reproduction.", "answer": "Any two: only one parent needed, no need to find a mate, faster, uses less energy, many offspring when conditions are good.", "status": "draft"},
+			{"id": "reproduction-advantages-2", "command": "Explain", "prompt": "Explain why variation can help a species survive when the environment changes.", "answer": "Some individuals may have features suited to the new conditions; they survive and breed (natural selection).", "status": "draft"},
+			{"id": "reproduction-advantages-3", "command": "Name", "prompt": "Name the host in which malarial parasites reproduce sexually.", "answer": "The mosquito.", "status": "draft"},
+			{"id": "reproduction-advantages-4", "command": "Name", "prompt": "Name the method of asexual reproduction used by strawberry plants.", "answer": "Runners.", "status": "draft"},
+			{"id": "reproduction-advantages-5", "command": "Explain", "prompt": "Explain one disadvantage of asexual reproduction for a crop attacked by a new disease.", "answer": "Plants are genetically identical, so if one is susceptible they all are and the whole crop may be lost.", "status": "draft"}
+		]
+	},
+	{
+		"id": "dna-genome",
+		"title": "DNA and the genome",
+		"topic": "Inheritance, variation and evolution",
+		"specRefs": ["4.6.1.4"],
+		"questions": [
+			{"id": "dna-genome-1", "command": "Define", "prompt": "Define genome.", "answer": "The entire genetic material of an organism.", "status": "draft"},
+			{"id": "dna-genome-2", "command": "Define", "prompt": "Define gene.", "answer": "A small section of DNA on a chromosome that codes for a particular sequence of amino acids to make a specific protein.", "status": "draft"},
+			{"id": "dna-genome-3", "command": "State", "prompt": "State the shape of a DNA molecule.", "answer": "Double helix (two strands).", "status": "draft"},
+			{"id": "dna-genome-4", "command": "Name", "prompt": "Name the structures in the nucleus that contain DNA.", "answer": "Chromosomes.", "status": "draft"},
+			{"id": "dna-genome-5", "command": "Give", "prompt": "Give two ways in which understanding the human genome is useful.", "answer": "Any two: finding genes linked to diseases, understanding and treating inherited disorders, tracing past human migration.", "status": "draft"}
+		]
+	},
+	{
+		"id": "dna-structure",
+		"title": "DNA structure",
+		"topic": "Inheritance, variation and evolution",
+		"specRefs": ["4.6.1.5"],
+		"questions": [
+			{"id": "dna-structure-1", "command": "Name", "prompt": "Name the repeating units that make up DNA.", "answer": "Nucleotides.", "status": "draft"},
+			{"id": "dna-structure-2", "command": "Name", "prompt": "Name the three parts of a DNA nucleotide.", "answer": "A sugar, a phosphate group and a base.", "status": "draft"},
+			{"id": "dna-structure-3", "command": "State", "prompt": "State the letters used to represent the four bases in DNA.", "answer": "A, C, G and T.", "status": "draft"},
+			{"id": "dna-structure-4", "command": "State", "prompt": "State the number of bases that code for one amino acid.", "answer": "Three.", "status": "draft"},
+			{"id": "dna-structure-5", "command": "Explain", "prompt": "Explain how DNA determines which protein a cell makes.", "answer": "The order of bases controls the order of amino acids joined together, which makes a particular protein.", "status": "draft"}
+		]
+	},
+	{
+		"id": "protein-synthesis",
+		"title": "Protein synthesis (HT)",
+		"topic": "Inheritance, variation and evolution",
+		"specRefs": ["4.6.1.5"],
+		"questions": [
+			{"id": "protein-synthesis-1", "command": "Name", "prompt": "Name the part of the cell where proteins are synthesised.", "answer": "Ribosomes.", "status": "draft"},
+			{"id": "protein-synthesis-2", "command": "State", "prompt": "State what carrier molecules bring to the ribosome.", "answer": "Specific amino acids.", "status": "draft"},
+			{"id": "protein-synthesis-3", "command": "Name", "prompt": "Name the base that pairs with C, and the base that pairs with A, in DNA.", "answer": "C pairs with G; A pairs with T.", "status": "draft"},
+			{"id": "protein-synthesis-4", "command": "Describe", "prompt": "Describe how a protein is made at a ribosome.", "answer": "Carrier molecules bring specific amino acids in the order given by the template; they join into a chain that then folds.", "status": "draft"},
+			{"id": "protein-synthesis-5", "command": "Explain", "prompt": "Explain why the shape of a protein is important.", "answer": "Its unique shape lets it do its job, e.g. as an enzyme, hormone or structural protein.", "status": "draft"}
+		]
+	},
+	{
+		"id": "mutations",
+		"title": "Mutations and non-coding DNA (HT)",
+		"topic": "Inheritance, variation and evolution",
+		"specRefs": ["4.6.1.5"],
+		"questions": [
+			{"id": "mutations-1", "command": "State", "prompt": "State the effect that most mutations have on the protein made.", "answer": "None, or only a slight change that does not affect its function.", "status": "draft"},
+			{"id": "mutations-2", "command": "Explain", "prompt": "Explain how a mutation can stop an enzyme from working.", "answer": "It changes the amino acid sequence, so the active site changes shape and the substrate no longer fits.", "status": "draft"},
+			{"id": "mutations-3", "command": "Give", "prompt": "Give one function of non-coding parts of DNA.", "answer": "Switching genes on and off.", "status": "draft"},
+			{"id": "mutations-4", "command": "Explain", "prompt": "Explain how a mutation in non-coding DNA could affect an organism's phenotype.", "answer": "It may change how a gene is expressed, e.g. whether it is switched on or off.", "status": "draft"},
+			{"id": "mutations-5", "command": "Give", "prompt": "Give one effect that a mutation could have on a structural protein such as collagen.", "answer": "It may lose its strength.", "status": "draft"}
+		]
+	},
+	{
+		"id": "genetic-terms",
+		"title": "Genetic terms",
+		"topic": "Inheritance, variation and evolution",
+		"specRefs": ["4.6.1.6"],
+		"questions": [
+			{"id": "genetic-terms-1", "command": "Define", "prompt": "Define allele.", "answer": "A different form of a gene.", "status": "draft"},
+			{"id": "genetic-terms-2", "command": "Define", "prompt": "Define homozygous.", "answer": "Having two of the same alleles for a gene.", "status": "draft"},
+			{"id": "genetic-terms-3", "command": "Define", "prompt": "Define heterozygous.", "answer": "Having two different alleles for a gene.", "status": "draft"},
+			{"id": "genetic-terms-4", "command": "Define", "prompt": "Define phenotype.", "answer": "The characteristics expressed, resulting from the genotype (and environment).", "status": "draft"},
+			{"id": "genetic-terms-5", "command": "Define", "prompt": "Define recessive allele.", "answer": "An allele that is only expressed if two copies are present.", "status": "draft"}
+		]
+	},
+	{
+		"id": "genetic-crosses",
+		"title": "Genetic crosses",
+		"topic": "Inheritance, variation and evolution",
+		"specRefs": ["4.6.1.6"],
+		"questions": [
+			{"id": "genetic-crosses-1", "command": "State", "prompt": "State the ratio of dominant to recessive phenotypes expected when two heterozygous parents are crossed.", "answer": "3 dominant : 1 recessive.", "status": "draft"},
+			{"id": "genetic-crosses-2", "command": "State", "prompt": "State the probability that offspring of two heterozygous parents will be homozygous recessive.", "answer": "1 in 4 (25% or 0.25).", "status": "draft"},
+			{"id": "genetic-crosses-3", "command": "State", "prompt": "State the ratio of phenotypes expected from a heterozygous parent crossed with a homozygous recessive parent.", "answer": "1 dominant : 1 recessive.", "status": "draft"},
+			{"id": "genetic-crosses-4", "command": "Give", "prompt": "Give the genotype of all offspring from a BB parent crossed with a bb parent.", "answer": "Bb (heterozygous).", "status": "draft"},
+			{"id": "genetic-crosses-5", "command": "Explain", "prompt": "Explain why a cross between two heterozygous parents may not give exactly a 3:1 ratio.", "answer": "Fertilisation is random, so the ratio is only a probability, especially with few offspring.", "status": "draft"}
+		]
+	},
+	{
+		"id": "inherited-disorders",
+		"title": "Inherited disorders",
+		"topic": "Inheritance, variation and evolution",
+		"specRefs": ["4.6.1.7"],
+		"questions": [
+			{"id": "inherited-disorders-1", "command": "Name", "prompt": "Name an inherited disorder that causes extra fingers or toes and is caused by a dominant allele.", "answer": "Polydactyly.", "status": "draft"},
+			{"id": "inherited-disorders-2", "command": "Name", "prompt": "Name a disorder of cell membranes that is caused by a recessive allele.", "answer": "Cystic fibrosis.", "status": "draft"},
+			{"id": "inherited-disorders-3", "command": "State", "prompt": "State the probability that a child of two carriers of cystic fibrosis will have the disorder.", "answer": "1 in 4 (25% or 0.25).", "status": "draft"},
+			{"id": "inherited-disorders-4", "command": "Explain", "prompt": "Explain how two parents without cystic fibrosis can have a child with the disorder.", "answer": "Both are heterozygous carriers, and the child inherits the recessive allele from each parent.", "status": "draft"},
+			{"id": "inherited-disorders-5", "command": "Give", "prompt": "Give one ethical concern about screening embryos for inherited disorders.", "answer": "E.g. embryos may be destroyed; it could lead to choosing other traits; it may suggest people with disorders are less valued.", "status": "draft"}
+		]
+	},
+	{
+		"id": "sex-determination",
+		"title": "Sex determination",
+		"topic": "Inheritance, variation and evolution",
+		"specRefs": ["4.6.1.8"],
+		"questions": [
+			{"id": "sex-determination-1", "command": "State", "prompt": "State the number of pairs of chromosomes in an ordinary human body cell.", "answer": "23.", "status": "draft"},
+			{"id": "sex-determination-2", "command": "Give", "prompt": "Give the sex chromosomes of a human female.", "answer": "XX.", "status": "draft"},
+			{"id": "sex-determination-3", "command": "Give", "prompt": "Give the sex chromosomes of a human male.", "answer": "XY.", "status": "draft"},
+			{"id": "sex-determination-4", "command": "State", "prompt": "State the probability that a human baby will be male.", "answer": "1 in 2 (50% or 0.5).", "status": "draft"},
+			{"id": "sex-determination-5", "command": "Name", "prompt": "Name the sex chromosomes that a human sperm cell may carry.", "answer": "X or Y (one of them).", "status": "draft"}
+		]
+	},
+	{
+		"id": "variation",
+		"title": "Variation",
+		"topic": "Inheritance, variation and evolution",
+		"specRefs": ["4.6.2.1"],
+		"questions": [
+			{"id": "variation-1", "command": "Define", "prompt": "Define variation.", "answer": "Differences in the characteristics of individuals in a population.", "status": "draft"},
+			{"id": "variation-2", "command": "Name", "prompt": "Name the process that produces all new genetic variants.", "answer": "Mutation.", "status": "draft"},
+			{"id": "variation-3", "command": "Give", "prompt": "Give one human characteristic that is caused only by genes.", "answer": "Blood group (or eye colour, inherited disorders).", "status": "draft"},
+			{"id": "variation-4", "command": "Give", "prompt": "Give one human characteristic that is caused only by the environment.", "answer": "Scars (or tattoos, spoken language).", "status": "draft"},
+			{"id": "variation-5", "command": "Explain", "prompt": "Explain why identical twins may have different body masses.", "answer": "Their genes are the same, so the difference is due to the environment, e.g. diet or exercise.", "status": "draft"}
+		]
+	},
+	{
+		"id": "natural-selection",
+		"title": "Evolution by natural selection",
+		"topic": "Inheritance, variation and evolution",
+		"specRefs": ["4.6.2.2"],
+		"questions": [
+			{"id": "natural-selection-1", "command": "Define", "prompt": "Define evolution.", "answer": "A change in the inherited characteristics of a population over time through natural selection.", "status": "draft"},
+			{"id": "natural-selection-2", "command": "State", "prompt": "State how long ago the first simple life forms are thought to have developed.", "answer": "More than three billion years ago.", "status": "draft"},
+			{"id": "natural-selection-3", "command": "Explain", "prompt": "Explain how a population evolves by natural selection.", "answer": "There is variation; individuals best suited to the environment survive and breed; their alleles pass to offspring over generations.", "status": "draft"},
+			{"id": "natural-selection-4", "command": "State", "prompt": "State when two populations of a species are considered to have become two separate species.", "answer": "When they can no longer interbreed to produce fertile offspring.", "status": "draft"},
+			{"id": "natural-selection-5", "command": "Give", "prompt": "Give two things an organism with a suitable characteristic is more likely to do than others.", "answer": "Survive and reproduce (breed).", "status": "draft"}
+		]
+	},
+	{
+		"id": "selective-breeding",
+		"title": "Selective breeding",
+		"topic": "Inheritance, variation and evolution",
+		"specRefs": ["4.6.2.3"],
+		"questions": [
+			{"id": "selective-breeding-1", "command": "Give", "prompt": "Give another name for selective breeding.", "answer": "Artificial selection.", "status": "draft"},
+			{"id": "selective-breeding-2", "command": "Describe", "prompt": "Describe the steps used to selectively breed cows that produce more milk.", "answer": "Choose cows with high yields and bulls from high-yield families, breed them, select the best offspring and repeat for many generations.", "status": "draft"},
+			{"id": "selective-breeding-3", "command": "Give", "prompt": "Give two characteristics that farmers may select for in food crops or farm animals.", "answer": "Any two: disease resistance, high yield, more meat, more milk.", "status": "draft"},
+			{"id": "selective-breeding-4", "command": "Name", "prompt": "Name the problem caused by breeding closely related animals over many generations.", "answer": "Inbreeding.", "status": "draft"},
+			{"id": "selective-breeding-5", "command": "Explain", "prompt": "Explain why inbreeding can be harmful.", "answer": "It reduces variation, so offspring are more likely to inherit defects or all be prone to the same disease.", "status": "draft"}
+		]
+	},
+	{
+		"id": "genetic-engineering",
+		"title": "Genetic engineering",
+		"topic": "Inheritance, variation and evolution",
+		"specRefs": ["4.6.2.4"],
+		"questions": [
+			{"id": "genetic-engineering-1", "command": "Define", "prompt": "Define genetic engineering.", "answer": "Modifying the genome of an organism by introducing a gene from another organism to give a desired characteristic.", "status": "draft"},
+			{"id": "genetic-engineering-2", "command": "Name", "prompt": "Name a human protein made by genetically engineered bacteria to treat diabetes.", "answer": "Insulin.", "status": "draft"},
+			{"id": "genetic-engineering-3", "command": "Give", "prompt": "Give two characteristics that genetically modified crops may be given.", "answer": "Any two: resistance to insects, herbicides or disease; bigger or better fruit; higher yield.", "status": "draft"},
+			{"id": "genetic-engineering-4", "command": "Give", "prompt": "Give two concerns people have about growing or eating GM crops.", "answer": "Effects on wild flowers and insects; possible effects on human health not fully explored.", "status": "draft"},
+			{"id": "genetic-engineering-5", "command": "Explain", "prompt": "Explain how growing an insect-resistant GM crop could increase yield.", "answer": "Fewer plants are eaten or damaged by insects, so more of the crop can be harvested.", "status": "draft"}
+		]
+	},
+	{
+		"id": "genetic-engineering-process",
+		"title": "The process of genetic engineering (HT)",
+		"topic": "Inheritance, variation and evolution",
+		"specRefs": ["4.6.2.4"],
+		"questions": [
+			{"id": "genetic-engineering-process-1", "command": "Name", "prompt": "Name the type of molecule used to cut out a required gene.", "answer": "Enzyme.", "status": "draft"},
+			{"id": "genetic-engineering-process-2", "command": "Name", "prompt": "Name two types of vector used in genetic engineering.", "answer": "Bacterial plasmid and virus.", "status": "draft"},
+			{"id": "genetic-engineering-process-3", "command": "Define", "prompt": "Define vector, as used in genetic engineering.", "answer": "Something, such as a plasmid or virus, used to carry a gene into the required cells.", "status": "draft"},
+			{"id": "genetic-engineering-process-4", "command": "Explain", "prompt": "Explain why genes are transferred into organisms at an early stage of development.", "answer": "So that all cells formed by division contain the gene and the organism develops the desired characteristic.", "status": "draft"},
+			{"id": "genetic-engineering-process-5", "command": "Describe", "prompt": "Describe the main steps in genetically engineering a bacterium to make a human protein.", "answer": "Use enzymes to isolate the human gene, insert it into a plasmid vector, then use the vector to insert it into the bacterium.", "status": "draft"}
+		]
+	},
+	{
+		"id": "cloning",
+		"title": "Cloning",
+		"topic": "Inheritance, variation and evolution",
+		"specRefs": ["4.6.2.5"],
+		"questions": [
+			{"id": "cloning-1", "command": "Name", "prompt": "Name the cloning method that grows new plants from small groups of cells.", "answer": "Tissue culture.", "status": "draft"},
+			{"id": "cloning-2", "command": "Name", "prompt": "Name a simple method gardeners use to produce many identical plants from a parent plant.", "answer": "Taking cuttings.", "status": "draft"},
+			{"id": "cloning-3", "command": "Describe", "prompt": "Describe how embryo transplants are used to clone animals.", "answer": "Cells of an early embryo are split apart before specialising, and the identical embryos are transplanted into host mothers.", "status": "draft"},
+			{"id": "cloning-4", "command": "Describe", "prompt": "Describe the steps in adult cell cloning up to the formation of an embryo.", "answer": "Remove the nucleus from an egg cell, insert the nucleus from an adult body cell, then give an electric shock so the cell divides.", "status": "draft"},
+			{"id": "cloning-5", "command": "State", "prompt": "State what a cloned embryo from adult cell cloning is inserted into.", "answer": "The womb (uterus) of an adult female.", "status": "draft"}
+		]
+	},
+	{
+		"id": "theory-of-evolution",
+		"title": "Darwin, Lamarck and the theory of evolution",
+		"topic": "Inheritance, variation and evolution",
+		"specRefs": ["4.6.3.1"],
+		"questions": [
+			{"id": "theory-of-evolution-1", "command": "Name", "prompt": "Name the book in which Charles Darwin published his theory of evolution in 1859.", "answer": "On the Origin of Species.", "status": "draft"},
+			{"id": "theory-of-evolution-2", "command": "Give", "prompt": "Give two reasons why Darwin's theory was only gradually accepted.", "answer": "Any two: challenged the belief that God made all living things; not enough evidence; mechanism of inheritance was unknown.", "status": "draft"},
+			{"id": "theory-of-evolution-3", "command": "State", "prompt": "State the main idea of Lamarck's theory of inheritance.", "answer": "Changes that happen to an organism during its lifetime can be passed to its offspring.", "status": "draft"},
+			{"id": "theory-of-evolution-4", "command": "Explain", "prompt": "Explain why Lamarck's theory is mostly rejected today.", "answer": "Changes acquired in a lifetime do not alter the genes in gametes, so in the vast majority of cases they are not inherited.", "status": "draft"},
+			{"id": "theory-of-evolution-5", "command": "Give", "prompt": "Give two sources of evidence or knowledge that Darwin drew on to develop his theory.", "answer": "Any two: observations on a round-the-world voyage, experiments, discussion, geology, fossils.", "status": "draft"}
+		]
+	},
+	{
+		"id": "speciation",
+		"title": "Wallace and speciation",
+		"topic": "Inheritance, variation and evolution",
+		"specRefs": ["4.6.3.2"],
+		"questions": [
+			{"id": "speciation-1", "command": "Name", "prompt": "Name the scientist who proposed natural selection independently of Darwin.", "answer": "Alfred Russel Wallace.", "status": "draft"},
+			{"id": "speciation-2", "command": "Give", "prompt": "Give the year in which Darwin and Wallace published joint writings on natural selection.", "answer": "1858.", "status": "draft"},
+			{"id": "speciation-3", "command": "Give", "prompt": "Give two topics that Wallace is best known for working on.", "answer": "Warning colouration in animals and the theory of speciation.", "status": "draft"},
+			{"id": "speciation-4", "command": "Define", "prompt": "Define speciation.", "answer": "The formation of a new species.", "status": "draft"},
+			{"id": "speciation-5", "command": "Describe", "prompt": "Describe how two populations separated by a mountain range could become two species.", "answer": "Each varies; different features are selected in each place and alleles passed on, until they cannot interbreed to give fertile offspring.", "status": "draft"}
+		]
+	},
+	{
+		"id": "genetics-history",
+		"title": "Mendel and the understanding of genetics",
+		"topic": "Inheritance, variation and evolution",
+		"specRefs": ["4.6.3.3"],
+		"questions": [
+			{"id": "genetics-history-1", "command": "Name", "prompt": "Name the scientist whose breeding experiments on plants began our understanding of genetics.", "answer": "Gregor Mendel.", "status": "draft"},
+			{"id": "genetics-history-2", "command": "State", "prompt": "State what Mendel concluded determines the inheritance of each characteristic.", "answer": "'Units' that are passed on to descendants unchanged.", "status": "draft"},
+			{"id": "genetics-history-3", "command": "Explain", "prompt": "Explain why the importance of Mendel's work was not recognised until after his death.", "answer": "Chromosomes and genes had not yet been observed or understood, so there was no known mechanism for his 'units'.", "status": "draft"},
+			{"id": "genetics-history-4", "command": "Name", "prompt": "Name the structures whose behaviour was seen, in the early 20th century, to match that of Mendel's units.", "answer": "Chromosomes.", "status": "draft"},
+			{"id": "genetics-history-5", "command": "State", "prompt": "State the major discovery about DNA made in the mid-20th century.", "answer": "Its structure was determined (and how genes work was then worked out).", "status": "draft"}
+		]
+	},
+	{
+		"id": "fossils-evidence",
+		"title": "Fossils and evidence for evolution",
+		"topic": "Inheritance, variation and evolution",
+		"specRefs": ["4.6.3.4", "4.6.3.5"],
+		"questions": [
+			{"id": "fossils-evidence-1", "command": "Define", "prompt": "Define fossil.", "answer": "The remains or traces of an organism from millions of years ago, found in rocks.", "status": "draft"},
+			{"id": "fossils-evidence-2", "command": "Give", "prompt": "Give two ways in which fossils can be formed.", "answer": "Any two: parts do not decay as a condition for decay is absent; parts replaced by minerals; preserved traces such as footprints.", "status": "draft"},
+			{"id": "fossils-evidence-3", "command": "Give", "prompt": "Give two examples of traces of organisms that can be preserved as fossils.", "answer": "Any two: footprints, burrows, rootlet traces.", "status": "draft"},
+			{"id": "fossils-evidence-4", "command": "Explain", "prompt": "Explain why scientists cannot be certain how life began on Earth.", "answer": "Early life was mostly soft-bodied so left few traces, and most traces were destroyed by geological activity.", "status": "draft"},
+			{"id": "fossils-evidence-5", "command": "State", "prompt": "State what fossils can show about how organisms have changed over time.", "answer": "How much or how little different organisms have changed as life developed.", "status": "draft"}
+		]
+	},
+	{
+		"id": "extinction",
+		"title": "Extinction",
+		"topic": "Inheritance, variation and evolution",
+		"specRefs": ["4.6.3.6"],
+		"questions": [
+			{"id": "extinction-1", "command": "Define", "prompt": "Define extinction.", "answer": "When there are no individuals of a species still alive.", "status": "draft"},
+			{"id": "extinction-2", "command": "Give", "prompt": "Give two living (biotic) factors that could cause a species to become extinct.", "answer": "Any two: new predator, new disease, a more successful competitor, loss of food species, hunting by humans.", "status": "draft"},
+			{"id": "extinction-3", "command": "Give", "prompt": "Give two non-living factors that could cause a species to become extinct.", "answer": "Any two: climate change, volcanic eruption, asteroid impact, flood, drought.", "status": "draft"},
+			{"id": "extinction-4", "command": "Explain", "prompt": "Explain how a new disease could lead to the extinction of a species.", "answer": "If no individuals are resistant, all may die, or too few survive to breed and sustain the population.", "status": "draft"},
+			{"id": "extinction-5", "command": "Explain", "prompt": "Explain why a species with little genetic variation is at greater risk of extinction.", "answer": "If conditions change, it is less likely any individuals can survive and breed.", "status": "draft"}
+		]
+	},
+	{
+		"id": "resistant-bacteria",
+		"title": "Resistant bacteria",
+		"topic": "Inheritance, variation and evolution",
+		"specRefs": ["4.6.3.7"],
+		"questions": [
+			{"id": "resistant-bacteria-1", "command": "State", "prompt": "State why bacteria can evolve quickly.", "answer": "They reproduce at a fast rate.", "status": "draft"},
+			{"id": "resistant-bacteria-2", "command": "Name", "prompt": "Name a strain of bacteria that is resistant to antibiotics.", "answer": "MRSA.", "status": "draft"},
+			{"id": "resistant-bacteria-3", "command": "Explain", "prompt": "Explain how a population of antibiotic-resistant bacteria develops.", "answer": "A mutation gives resistance; the antibiotic kills the others; resistant bacteria survive and reproduce.", "status": "draft"},
+			{"id": "resistant-bacteria-4", "command": "Give", "prompt": "Give two ways to reduce the rate at which antibiotic-resistant strains develop.", "answer": "Any two: do not prescribe for viral or minor infections; patients finish the course; restrict agricultural use.", "status": "draft"},
+			{"id": "resistant-bacteria-5", "command": "Give", "prompt": "Give two reasons why it is hard for new antibiotics to keep up with resistant strains.", "answer": "Developing them is costly and slow (while new resistant strains appear quickly).", "status": "draft"}
+		]
+	},
+	{
+		"id": "classification",
+		"title": "Classification",
+		"topic": "Inheritance, variation and evolution",
+		"specRefs": ["4.6.4"],
+		"questions": [
+			{"id": "classification-1", "command": "Name", "prompt": "Name the scientist who developed the system of classifying organisms into kingdoms and smaller groups.", "answer": "Carl Linnaeus.", "status": "draft"},
+			{"id": "classification-2", "command": "State", "prompt": "State the seven groups of the Linnaean system, from largest to smallest.", "answer": "Kingdom, phylum, class, order, family, genus, species.", "status": "draft"},
+			{"id": "classification-3", "command": "Name", "prompt": "Name the two groups used in an organism's binomial name.", "answer": "Genus and species.", "status": "draft"},
+			{"id": "classification-4", "command": "Name", "prompt": "Name the three domains in Carl Woese's system.", "answer": "Archaea, bacteria and eukaryota.", "status": "draft"},
+			{"id": "classification-5", "command": "Explain", "prompt": "Explain why new classification systems such as the three-domain system were proposed.", "answer": "Better microscopes showed internal structures and chemical analysis gave new evidence about how organisms are related.", "status": "draft"}
+		]
+	}
+]
