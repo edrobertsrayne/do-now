@@ -33,10 +33,7 @@
 		"topic": "Motion",
 		"specRefs": ["3.1.2(a)(i)", "3.1.2(b)(i)"],
 		"questions": [
-			{"id": "equations-of-motion-1", "command": "State", "prompt": "State the four equations of motion for constant acceleration in a straight line.", "answer": "v = u + at; s = ½(u + v)t; s = ut + ½at²; v² = u² + 2as.", "status": "draft"},
 			{"id": "equations-of-motion-2", "command": "State", "prompt": "State the condition for using the equations of motion.", "answer": "The acceleration must be constant (uniform) and the motion must be in a straight line.", "status": "draft"},
-			{"id": "equations-of-motion-3", "command": "State", "prompt": "State the equation of motion that does not contain displacement.", "answer": "v = u + at.", "status": "draft"},
-			{"id": "equations-of-motion-4", "command": "State", "prompt": "State the equation of motion that does not contain time.", "answer": "v² = u² + 2as.", "status": "draft"},
 			{"id": "equations-of-motion-5", "command": "State", "prompt": "State the value of the acceleration of free fall near the Earth's surface.", "answer": "9.81 m s⁻².", "status": "draft"},
 			{"id": "equations-of-motion-6", "command": "Define", "prompt": "Define free fall.", "answer": "Motion under gravity alone, with no other forces such as air resistance acting.", "status": "draft"},
 			{"id": "equations-of-motion-7", "command": "State", "prompt": "State whether the acceleration of free fall depends on the mass of the falling object.", "answer": "No; in the absence of air resistance all objects have the same acceleration.", "status": "draft"}
@@ -103,7 +100,6 @@
 		"topic": "Forces in action",
 		"specRefs": ["3.2.1(a)", "3.2.1(b)", "3.2.1(f)"],
 		"questions": [
-			{"id": "force-mass-acceleration-1", "command": "State", "prompt": "State the equation relating resultant force, mass and acceleration.", "answer": "F = ma.", "status": "draft"},
 			{"id": "force-mass-acceleration-2", "command": "Define", "prompt": "Define the newton.", "answer": "The force that gives a mass of 1 kg an acceleration of 1 m s⁻² in the direction of the force.", "status": "draft"},
 			{"id": "force-mass-acceleration-3", "command": "State", "prompt": "State the newton in terms of S.I. base units.", "answer": "kg m s⁻².", "status": "draft"},
 			{"id": "force-mass-acceleration-4", "command": "State", "prompt": "State the direction of the acceleration caused by a resultant force.", "answer": "In the same direction as the resultant force.", "status": "draft"},
@@ -118,7 +114,7 @@
 		"specRefs": ["3.2.1(c)"],
 		"questions": [
 			{"id": "weight-and-mass-1", "command": "Define", "prompt": "Define the weight of an object.", "answer": "The gravitational force acting on the object.", "status": "draft"},
-			{"id": "weight-and-mass-2", "command": "State", "prompt": "State the equation for weight and state what g represents.", "answer": "W = mg, where g is the gravitational field strength (force per unit mass).", "status": "draft"},
+			{"id": "weight-and-mass-2", "command": "State", "prompt": "State what g represents in the equation W = mg.", "answer": "The gravitational field strength (force per unit mass).", "status": "draft"},
 			{"id": "weight-and-mass-3", "command": "State", "prompt": "State the difference between mass and weight.", "answer": "Mass is a scalar measure of the amount of matter (kg); weight is a vector force (N) due to gravity.", "status": "draft"},
 			{"id": "weight-and-mass-4", "command": "State", "prompt": "State the S.I. unit of gravitational field strength.", "answer": "N kg⁻¹ (or m s⁻²).", "status": "draft"}
 		]
@@ -169,10 +165,10 @@
 		"specRefs": ["3.2.3(a)", "3.2.3(b)", "3.2.3(c)"],
 		"questions": [
 			{"id": "moments-and-couples-1", "command": "Define", "prompt": "Define the moment of a force.", "answer": "The force multiplied by the perpendicular distance from the pivot to the line of action of the force.", "status": "draft"},
-			{"id": "moments-and-couples-2", "command": "State", "prompt": "State the equation for the moment of a force and state what x represents.", "answer": "Moment = Fx, where x is the perpendicular distance from the pivot to the line of action of the force.", "status": "draft"},
+			{"id": "moments-and-couples-2", "command": "State", "prompt": "State what x represents in the equation moment = Fx.", "answer": "The perpendicular distance from the pivot to the line of action of the force.", "status": "draft"},
 			{"id": "moments-and-couples-3", "command": "State", "prompt": "State the S.I. unit of a moment.", "answer": "N m (newton metre).", "status": "draft"},
 			{"id": "moments-and-couples-4", "command": "Define", "prompt": "Define a couple.", "answer": "Two equal and opposite parallel forces whose lines of action do not coincide.", "status": "draft"},
-			{"id": "moments-and-couples-5", "command": "State", "prompt": "State the equation for the torque of a couple and state what d represents.", "answer": "Torque = Fd, where d is the perpendicular distance between the lines of action of the two forces.", "status": "draft"},
+			{"id": "moments-and-couples-5", "command": "State", "prompt": "State what d represents in the equation torque of a couple = Fd.", "answer": "The perpendicular distance between the lines of action of the two forces.", "status": "draft"},
 			{"id": "moments-and-couples-6", "command": "State", "prompt": "State the principle of moments.", "answer": "For an object in equilibrium, the sum of the clockwise moments about any point equals the sum of the anticlockwise moments about the same point.", "status": "draft"}
 		]
 	},
@@ -197,10 +193,8 @@
 		"specRefs": ["3.2.4(a)", "3.2.4(b)"],
 		"questions": [
 			{"id": "density-and-pressure-1", "command": "Define", "prompt": "Define density.", "answer": "Mass per unit volume.", "status": "draft"},
-			{"id": "density-and-pressure-2", "command": "State", "prompt": "State the equation for density.", "answer": "ρ = m/V.", "status": "draft"},
 			{"id": "density-and-pressure-3", "command": "State", "prompt": "State the S.I. unit of density.", "answer": "kg m⁻³.", "status": "draft"},
 			{"id": "density-and-pressure-4", "command": "Define", "prompt": "Define pressure.", "answer": "The force acting normally (perpendicularly) per unit area.", "status": "draft"},
-			{"id": "density-and-pressure-5", "command": "State", "prompt": "State the equation for pressure.", "answer": "p = F/A.", "status": "draft"},
 			{"id": "density-and-pressure-6", "command": "State", "prompt": "State the pascal in terms of S.I. base units.", "answer": "kg m⁻¹ s⁻².", "status": "draft"}
 		]
 	},
@@ -210,7 +204,6 @@
 		"topic": "Forces in action",
 		"specRefs": ["3.2.4(c)"],
 		"questions": [
-			{"id": "upthrust-archimedes-1", "command": "State", "prompt": "State the equation for the pressure due to a column of fluid.", "answer": "p = hρg.", "status": "draft"},
 			{"id": "upthrust-archimedes-2", "command": "Explain", "prompt": "Explain why an object submerged in a fluid experiences an upward force.", "answer": "Pressure increases with depth, so the pressure on the lower surface is greater than on the upper surface, giving a resultant upward force.", "status": "draft"},
 			{"id": "upthrust-archimedes-3", "command": "State", "prompt": "State Archimedes' principle.", "answer": "The upthrust on an object in a fluid is equal to the weight of the fluid displaced by the object.", "status": "draft"},
 			{"id": "upthrust-archimedes-4", "command": "State", "prompt": "State the condition for an object to float in a fluid.", "answer": "The upthrust must equal the weight of the object.", "status": "draft"},
@@ -225,7 +218,7 @@
 		"specRefs": ["3.3.1(a)", "3.3.1(b)", "3.3.1(e)"],
 		"questions": [
 			{"id": "work-done-force-1", "command": "Define", "prompt": "Define work done by a force.", "answer": "The force multiplied by the displacement of the object in the direction of the force.", "status": "draft"},
-			{"id": "work-done-force-2", "command": "State", "prompt": "State the equation for work done by a force acting at an angle to the displacement and state what θ represents.", "answer": "W = Fx cos θ, where θ is the angle between the force and the displacement.", "status": "draft"},
+			{"id": "work-done-force-2", "command": "State", "prompt": "State what θ represents in the equation W = Fx cos θ.", "answer": "The angle between the force and the displacement.", "status": "draft"},
 			{"id": "work-done-force-3", "command": "Define", "prompt": "Define one joule.", "answer": "The work done when a force of 1 N moves an object 1 m in the direction of the force.", "status": "draft"},
 			{"id": "work-done-force-4", "command": "State", "prompt": "State the condition for a force to do no work on an object.", "answer": "The force is perpendicular to the displacement (cos 90° = 0).", "status": "draft"},
 			{"id": "work-done-force-5", "command": "State", "prompt": "State the relationship between work done and energy transferred.", "answer": "The work done on an object equals the energy transferred to or from it.", "status": "draft"},
@@ -251,8 +244,6 @@
 		"topic": "Work, energy and power",
 		"specRefs": ["3.3.2(a)", "3.3.2(b)", "3.3.2(c)"],
 		"questions": [
-			{"id": "kinetic-gpe-exchange-1", "command": "State", "prompt": "State the equation for the kinetic energy of an object.", "answer": "Ek = ½mv².", "status": "draft"},
-			{"id": "kinetic-gpe-exchange-2", "command": "State", "prompt": "State the equation for the gravitational potential energy gained by an object in a uniform gravitational field.", "answer": "Ep = mgh.", "status": "draft"},
 			{"id": "kinetic-gpe-exchange-3", "command": "Define", "prompt": "Define gravitational potential energy.", "answer": "The energy stored by an object because of its position in a gravitational field.", "status": "draft"},
 			{"id": "kinetic-gpe-exchange-4", "command": "State", "prompt": "State the assumption about the gravitational field when using Ep = mgh.", "answer": "The field is uniform, so g is constant over the height change.", "status": "draft"},
 			{"id": "kinetic-gpe-exchange-5", "command": "State", "prompt": "State how the kinetic energy of an object changes if its speed doubles.", "answer": "It becomes four times as large.", "status": "draft"},
@@ -266,10 +257,8 @@
 		"specRefs": ["3.3.3(a)", "3.3.3(b)", "3.3.3(c)"],
 		"questions": [
 			{"id": "mechanical-power-efficiency-1", "command": "Define", "prompt": "Define power.", "answer": "The rate of doing work or transferring energy.", "status": "draft"},
-			{"id": "mechanical-power-efficiency-2", "command": "State", "prompt": "State the equation for average power.", "answer": "P = W/t.", "status": "draft"},
 			{"id": "mechanical-power-efficiency-3", "command": "Define", "prompt": "Define the watt.", "answer": "The power of transferring 1 joule of energy per second (1 W = 1 J s⁻¹).", "status": "draft"},
-			{"id": "mechanical-power-efficiency-4", "command": "State", "prompt": "State the equation P = Fv and the condition under which it applies.", "answer": "Power = force × velocity, when the force and velocity are in the same direction.", "status": "draft"},
-			{"id": "mechanical-power-efficiency-5", "command": "State", "prompt": "State the equation for the efficiency of a mechanical system.", "answer": "Efficiency = (useful output energy ÷ total input energy) × 100%.", "status": "draft"},
+			{"id": "mechanical-power-efficiency-4", "command": "State", "prompt": "State the condition under which the equation P = Fv applies.", "answer": "The force and velocity are in the same direction.", "status": "draft"},
 			{"id": "mechanical-power-efficiency-6", "command": "State", "prompt": "State what is meant by an efficiency of 20%.", "answer": "20% of the input energy is transferred usefully and 80% is transferred to other, unwanted forms.", "status": "draft"},
 			{"id": "mechanical-power-efficiency-7", "command": "State", "prompt": "State why the efficiency of a machine cannot exceed 100%.", "answer": "Energy cannot be created, so the useful output energy cannot be greater than the total input energy.", "status": "draft"}
 		]
@@ -282,7 +271,7 @@
 		"questions": [
 			{"id": "hookes-law-springs-1", "command": "State", "prompt": "State the difference between tensile and compressive deformation.", "answer": "Tensile deformation is stretching (extension); compressive deformation is squashing (compression).", "status": "draft"},
 			{"id": "hookes-law-springs-2", "command": "State", "prompt": "State Hooke's law.", "answer": "The extension of an object is directly proportional to the force applied, provided the limit of proportionality is not exceeded.", "status": "draft"},
-			{"id": "hookes-law-springs-3", "command": "State", "prompt": "State the equation for Hooke's law and state what x represents.", "answer": "F = kx, where x is the extension (the change in length), not the total length.", "status": "draft"},
+			{"id": "hookes-law-springs-3", "command": "State", "prompt": "State what x represents in the equation F = kx.", "answer": "The extension (the change in length), not the total length.", "status": "draft"},
 			{"id": "hookes-law-springs-4", "command": "Define", "prompt": "Define the force constant of a spring and state its unit.", "answer": "The force per unit extension; its unit is N m⁻¹.", "status": "draft"},
 			{"id": "hookes-law-springs-5", "command": "State", "prompt": "State what the gradient of the straight-line section of a force-extension graph represents.", "answer": "The force constant k.", "status": "draft"},
 			{"id": "hookes-law-springs-6", "command": "State", "prompt": "State what is meant by the limit of proportionality.", "answer": "The point beyond which the extension is no longer directly proportional to the applied force.", "status": "draft"},
@@ -311,7 +300,7 @@
 			{"id": "stress-strain-young-modulus-2", "command": "Define", "prompt": "Define tensile strain.", "answer": "The extension per unit original length: ε = Δx/x.", "status": "draft"},
 			{"id": "stress-strain-young-modulus-3", "command": "Explain", "prompt": "Explain why strain has no unit.", "answer": "It is the ratio of two lengths, so the units cancel.", "status": "draft"},
 			{"id": "stress-strain-young-modulus-4", "command": "Define", "prompt": "Define the ultimate tensile strength of a material.", "answer": "The maximum stress the material can withstand before it breaks.", "status": "draft"},
-			{"id": "stress-strain-young-modulus-5", "command": "Define", "prompt": "Define the Young modulus and state its equation.", "answer": "The ratio of tensile stress to tensile strain in the linear region: E = stress/strain = Fl/(AΔx).", "status": "draft"},
+			{"id": "stress-strain-young-modulus-5", "command": "Define", "prompt": "Define the Young modulus.", "answer": "The ratio of tensile stress to tensile strain in the linear region.", "status": "draft"},
 			{"id": "stress-strain-young-modulus-6", "command": "State", "prompt": "State the S.I. unit of the Young modulus.", "answer": "The pascal (Pa), i.e. N m⁻².", "status": "draft"},
 			{"id": "stress-strain-young-modulus-7", "command": "State", "prompt": "State the measurements needed to determine the Young modulus of a metal wire.", "answer": "The original length of the wire, its diameter (to find the cross-sectional area), the applied force and the extension.", "status": "draft"}
 		]
@@ -337,7 +326,6 @@
 		"specRefs": ["3.4.2(a)", "3.4.2(b)"],
 		"questions": [
 			{"id": "elastic-potential-energy-1", "command": "State", "prompt": "State what the area under a force-extension graph represents.", "answer": "The work done in stretching the object, equal to the elastic potential energy stored.", "status": "draft"},
-			{"id": "elastic-potential-energy-2", "command": "State", "prompt": "State the equations for the elastic potential energy stored in a spring.", "answer": "E = ½Fx or E = ½kx².", "status": "draft"},
 			{"id": "elastic-potential-energy-3", "command": "State", "prompt": "State the condition under which E = ½kx² applies.", "answer": "Hooke's law is obeyed (the force-extension graph is a straight line through the origin).", "status": "draft"},
 			{"id": "elastic-potential-energy-4", "command": "Define", "prompt": "Define elastic potential energy.", "answer": "The energy stored in an object when it is stretched or compressed.", "status": "draft"},
 			{"id": "elastic-potential-energy-5", "command": "State", "prompt": "State how the elastic potential energy stored in a spring changes if its extension doubles.", "answer": "It becomes four times as large.", "status": "draft"}

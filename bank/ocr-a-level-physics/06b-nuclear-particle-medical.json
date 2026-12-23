@@ -46,7 +46,6 @@
 		"topic": "Nuclear and particle physics",
 		"specRefs": ["6.4.1(f)", "6.4.1(g)"],
 		"questions": [
-			{"id": "nuclear-radius-density-1", "command": "State", "prompt": "State the relationship between the radius of a nucleus and its nucleon number.", "answer": "R = r₀A^(1/3), where r₀ is a constant and A is the nucleon number.", "status": "draft"},
 			{"id": "nuclear-radius-density-2", "command": "Give", "prompt": "Give the meaning and approximate value of the constant r₀ in R = r₀A^(1/3).", "answer": "r₀ is a constant of about 1.2 fm (1.2 × 10⁻¹⁵ m).", "status": "draft"},
 			{"id": "nuclear-radius-density-3", "command": "State", "prompt": "State what happens to the radius of a nucleus when its nucleon number increases by a factor of 8.", "answer": "The radius doubles, because R is proportional to A^(1/3) and 8^(1/3) = 2.", "status": "draft"},
 			{"id": "nuclear-radius-density-4", "command": "State", "prompt": "State how the mean density of nuclear matter depends on the nucleon number A.", "answer": "It is approximately constant (independent of A), because both the mass and the volume of a nucleus are proportional to A.", "status": "draft"},
@@ -161,9 +160,7 @@
 			{"id": "activity-and-half-life-1", "command": "Define", "prompt": "Define the activity of a radioactive source.", "answer": "The number of nuclei that decay per unit time (per second).", "status": "draft"},
 			{"id": "activity-and-half-life-2", "command": "State", "prompt": "State the unit of activity and what one unit represents.", "answer": "The becquerel (Bq), which is one decay per second.", "status": "draft"},
 			{"id": "activity-and-half-life-3", "command": "Define", "prompt": "Define the decay constant of an isotope.", "answer": "The probability that an individual nucleus will decay per unit time.", "status": "draft"},
-			{"id": "activity-and-half-life-4", "command": "State", "prompt": "State the equation relating the activity of a source to the decay constant and the number of undecayed nuclei.", "answer": "A = λN", "status": "draft"},
 			{"id": "activity-and-half-life-5", "command": "Define", "prompt": "Define the half-life of a radioactive isotope.", "answer": "The time taken for the number of undecayed nuclei (or the activity) of the isotope to halve.", "status": "draft"},
-			{"id": "activity-and-half-life-6", "command": "State", "prompt": "State the equation relating the decay constant to the half-life.", "answer": "λt₁/₂ = ln 2, so t₁/₂ = ln 2 / λ.", "status": "draft"},
 			{"id": "activity-and-half-life-7", "command": "Calculate", "prompt": "The activity of a source falls to one eighth of its initial value in 30 days. Calculate its half-life.", "answer": "Three half-lives have passed, so the half-life is 30 / 3 = 10 days.", "status": "draft"},
 			{"id": "activity-and-half-life-8", "command": "Describe", "prompt": "Describe how the half-life of a short-lived isotope such as protactinium can be found experimentally.", "answer": "Measure the count rate at regular time intervals and subtract the background count rate; plot a decay curve and find the time for the corrected count rate to halve (or plot ln A against time and use the gradient to find λ).", "status": "draft"}
 		]
@@ -174,8 +171,6 @@
 		"topic": "Nuclear and particle physics",
 		"specRefs": ["6.4.3(f)(i)", "6.4.3(f)(ii)", "6.4.3(g)"],
 		"questions": [
-			{"id": "radioactive-exponential-decay-1", "command": "State", "prompt": "State the equation for the activity of a source as a function of time.", "answer": "A = A₀e^(−λt)", "status": "draft"},
-			{"id": "radioactive-exponential-decay-2", "command": "State", "prompt": "State the equation for the number of undecayed nuclei as a function of time.", "answer": "N = N₀e^(−λt)", "status": "draft"},
 			{"id": "radioactive-exponential-decay-3", "command": "State", "prompt": "State what is plotted on the axes to produce a straight-line graph for radioactive decay.", "answer": "ln A (or ln N) on the vertical axis against time t on the horizontal axis.", "status": "draft"},
 			{"id": "radioactive-exponential-decay-4", "command": "State", "prompt": "State what the gradient of a graph of ln A against time represents.", "answer": "−λ, the negative of the decay constant.", "status": "draft"},
 			{"id": "radioactive-exponential-decay-5", "command": "State", "prompt": "State how the decay of a radioactive sample can be modelled using dice.", "answer": "Each die represents a nucleus, a chosen score means the nucleus has decayed, and decayed dice are removed after each throw; the number remaining plotted against the number of throws models exponential decay.", "status": "draft"},
@@ -201,10 +196,8 @@
 		"topic": "Nuclear and particle physics",
 		"specRefs": ["6.4.4(a)", "6.4.4(b)"],
 		"questions": [
-			{"id": "einstein-mass-energy-1", "command": "State", "prompt": "State Einstein's mass-energy equation.", "answer": "E = mc²", "status": "draft"},
 			{"id": "einstein-mass-energy-2", "command": "State", "prompt": "State the meaning of each symbol in E = mc².", "answer": "E is energy, m is mass and c is the speed of light in a vacuum.", "status": "draft"},
 			{"id": "einstein-mass-energy-3", "command": "State", "prompt": "State the value of the speed of light in a vacuum.", "answer": "3.0 × 10⁸ m s⁻¹.", "status": "draft"},
-			{"id": "einstein-mass-energy-4", "command": "State", "prompt": "State how the energy released in a nuclear reaction is related to the change in mass.", "answer": "E = Δmc²: the energy released equals the mass lost multiplied by the speed of light squared.", "status": "draft"},
 			{"id": "einstein-mass-energy-5", "command": "State", "prompt": "State what happens to the total mass of the particles in a reaction that releases energy.", "answer": "It decreases; the lost mass (the mass defect) is converted into energy.", "status": "draft"},
 			{"id": "einstein-mass-energy-6", "command": "State", "prompt": "State whether mass is conserved in a nuclear reaction.", "answer": "No; mass and energy together are conserved, and mass is converted into energy (or energy into mass).", "status": "draft"}
 		]
@@ -231,7 +224,6 @@
 		"questions": [
 			{"id": "binding-energy-mass-defect-1", "command": "Define", "prompt": "Define the mass defect of a nucleus.", "answer": "The difference between the mass of the separate nucleons and the mass of the nucleus they form.", "status": "draft"},
 			{"id": "binding-energy-mass-defect-2", "command": "Define", "prompt": "Define the binding energy of a nucleus.", "answer": "The minimum energy required to separate all the nucleons in the nucleus to infinity.", "status": "draft"},
-			{"id": "binding-energy-mass-defect-3", "command": "State", "prompt": "State the relationship between the mass defect of a nucleus and its binding energy.", "answer": "Binding energy = Δmc², where Δm is the mass defect.", "status": "draft"},
 			{"id": "binding-energy-mass-defect-4", "command": "Define", "prompt": "Define the binding energy per nucleon of a nucleus.", "answer": "The binding energy of the nucleus divided by its nucleon number.", "status": "draft"},
 			{"id": "binding-energy-mass-defect-5", "command": "State", "prompt": "State the significance of the maximum in the binding-energy-per-nucleon curve.", "answer": "It occurs at about iron-56, so nuclei near this nucleon number are the most stable.", "status": "draft"},
 			{"id": "binding-energy-mass-defect-6", "command": "State", "prompt": "State how the binding energy per nucleon changes with nucleon number for nuclei lighter than iron.", "answer": "It increases with nucleon number up to a maximum at about A = 56.", "status": "draft"},
@@ -290,7 +282,6 @@
 		"questions": [
 			{"id": "x-ray-attenuation-1", "command": "State", "prompt": "State what is meant by the attenuation of an X-ray beam.", "answer": "The reduction in intensity of the beam as it passes through matter.", "status": "draft"},
 			{"id": "x-ray-attenuation-2", "command": "Name", "prompt": "Name the four processes by which X-rays are attenuated in a material.", "answer": "Simple scatter, photoelectric effect, Compton effect and pair production.", "status": "draft"},
-			{"id": "x-ray-attenuation-3", "command": "State", "prompt": "State the equation for the attenuation of X-rays by a material.", "answer": "I = I₀e^(−μx)", "status": "draft"},
 			{"id": "x-ray-attenuation-4", "command": "State", "prompt": "State what μ represents in I = I₀e^(−μx) and give its SI unit.", "answer": "The attenuation (absorption) coefficient, measured in m⁻¹.", "status": "draft"},
 			{"id": "x-ray-attenuation-5", "command": "State", "prompt": "State the attenuation process that can only occur if the X-ray photon energy is greater than 1.02 MeV.", "answer": "Pair production.", "status": "draft"},
 			{"id": "x-ray-attenuation-6", "command": "State", "prompt": "State what is meant by the half-value thickness of an X-ray absorber.", "answer": "The thickness of material that reduces the intensity of the X-ray beam to half of its incident value.", "status": "draft"},
@@ -392,7 +383,6 @@
 		"questions": [
 			{"id": "acoustic-impedance-1", "command": "Define", "prompt": "Define the acoustic impedance of a medium.", "answer": "The product of the density of the medium and the speed of ultrasound in it, Z = ρc.", "status": "draft"},
 			{"id": "acoustic-impedance-2", "command": "State", "prompt": "State the SI unit of acoustic impedance.", "answer": "kg m⁻² s⁻¹.", "status": "draft"},
-			{"id": "acoustic-impedance-3", "command": "State", "prompt": "State the equation for the fraction of ultrasound intensity reflected at a boundary between two media.", "answer": "I_r/I₀ = (Z₂ − Z₁)² / (Z₂ + Z₁)²", "status": "draft"},
 			{"id": "acoustic-impedance-4", "command": "State", "prompt": "State what happens to the reflected intensity when the acoustic impedances of two media are equal.", "answer": "It is zero; all of the ultrasound is transmitted.", "status": "draft"},
 			{"id": "acoustic-impedance-5", "command": "State", "prompt": "State what is meant by the intensity reflection coefficient.", "answer": "The fraction of the incident ultrasound intensity that is reflected at a boundary.", "status": "draft"},
 			{"id": "acoustic-impedance-6", "command": "Explain", "prompt": "Explain why a gel is used between the ultrasound transducer and the skin.", "answer": "The gel has an acoustic impedance similar to that of skin, so it removes the air layer and reduces reflection at the skin surface, allowing more ultrasound to enter the body.", "status": "draft"},
