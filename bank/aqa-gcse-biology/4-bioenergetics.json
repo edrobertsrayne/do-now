@@ -1,0 +1,132 @@
+[
+	{
+		"id": "photosynthesis-reaction",
+		"title": "The photosynthesis reaction",
+		"topic": "Bioenergetics",
+		"specRefs": ["4.4.1.1"],
+		"questions": [
+			{"id": "photosynthesis-reaction-1", "command": "State", "prompt": "State the word equation for photosynthesis.", "answer": "Carbon dioxide + water → glucose + oxygen (light).", "status": "draft"},
+			{"id": "photosynthesis-reaction-2", "command": "Name", "prompt": "Name the green substance that absorbs light for photosynthesis.", "answer": "Chlorophyll.", "status": "draft"},
+			{"id": "photosynthesis-reaction-3", "command": "Name", "prompt": "Name the part of a plant cell where photosynthesis takes place.", "answer": "The chloroplast.", "status": "draft"},
+			{"id": "photosynthesis-reaction-4", "command": "State", "prompt": "State what is meant by an endothermic reaction, such as photosynthesis.", "answer": "One that takes in energy from the surroundings (here transferred by light).", "status": "draft"},
+			{"id": "photosynthesis-reaction-5", "command": "Describe", "prompt": "Describe how the reactants of photosynthesis reach the cells of a leaf.", "answer": "Water comes from the roots in the xylem; carbon dioxide diffuses in through stomata.", "status": "draft"}
+		]
+	},
+	{
+		"id": "photosynthesis-rate",
+		"title": "Rate of photosynthesis",
+		"topic": "Bioenergetics",
+		"specRefs": ["4.4.1.2"],
+		"questions": [
+			{"id": "photosynthesis-rate-1", "command": "Give", "prompt": "Give four factors that can affect the rate of photosynthesis.", "answer": "Light intensity, carbon dioxide concentration, temperature and amount of chlorophyll.", "status": "draft"},
+			{"id": "photosynthesis-rate-2", "command": "State", "prompt": "State what happens to the rate of photosynthesis as carbon dioxide rises from a very low concentration.", "answer": "The rate increases.", "status": "draft"},
+			{"id": "photosynthesis-rate-3", "command": "State", "prompt": "State the effect on a pond plant's rate of photosynthesis of moving its lamp further away.", "answer": "The rate decreases.", "status": "draft"},
+			{"id": "photosynthesis-rate-4", "command": "State", "prompt": "State why photosynthesis slows down at very high temperatures.", "answer": "The enzymes involved are denatured.", "status": "draft"},
+			{"id": "photosynthesis-rate-5", "command": "Explain", "prompt": "Explain why a plant with yellow patches on its leaves photosynthesises more slowly.", "answer": "It has less chlorophyll, so it absorbs less light.", "status": "draft"}
+		]
+	},
+	{
+		"id": "photosynthesis-practical",
+		"title": "Investigating light intensity and photosynthesis",
+		"topic": "Bioenergetics",
+		"specRefs": ["4.4.1.2"],
+		"questions": [
+			{"id": "photosynthesis-practical-1", "command": "Name", "prompt": "Name a water plant often used to investigate the rate of photosynthesis.", "answer": "Pondweed (accept Elodea or Cabomba).", "status": "draft"},
+			{"id": "photosynthesis-practical-2", "command": "State", "prompt": "State how light intensity is changed when using a single lamp.", "answer": "Change the distance between the lamp and the plant.", "status": "draft"},
+			{"id": "photosynthesis-practical-3", "command": "State", "prompt": "State how the rate of photosynthesis can be estimated using pondweed.", "answer": "Count the bubbles produced, or measure the volume of gas collected, in a set time.", "status": "draft"},
+			{"id": "photosynthesis-practical-4", "command": "Explain", "prompt": "Explain why measuring the volume of gas is better than counting bubbles.", "answer": "Bubbles vary in size and some may be missed, so volume is more accurate.", "status": "draft"},
+			{"id": "photosynthesis-practical-5", "command": "Explain", "prompt": "Explain why a beaker of water may be placed between the lamp and the pondweed.", "answer": "It absorbs heat from the lamp, keeping the temperature of the plant constant.", "status": "draft"}
+		]
+	},
+	{
+		"id": "limiting-factors",
+		"title": "Interacting limiting factors (HT)",
+		"topic": "Bioenergetics",
+		"specRefs": ["4.4.1.2"],
+		"questions": [
+			{"id": "limiting-factors-1", "command": "State", "prompt": "State what is meant by a limiting factor.", "answer": "The factor in shortest supply, which stops the rate of photosynthesis from increasing.", "status": "draft"},
+			{"id": "limiting-factors-2", "command": "State", "prompt": "State what happens to light intensity as the distance from a lamp is doubled.", "answer": "It falls to one quarter.", "status": "draft"},
+			{"id": "limiting-factors-3", "command": "Give", "prompt": "Give three conditions that can be controlled in a greenhouse to increase crop growth.", "answer": "Any three: light, temperature, carbon dioxide concentration, water, mineral ions.", "status": "draft"},
+			{"id": "limiting-factors-4", "command": "Explain", "prompt": "Explain why the rate levels off as light intensity rises, although more light is available.", "answer": "Another factor, such as carbon dioxide concentration or temperature, has become limiting.", "status": "draft"},
+			{"id": "limiting-factors-5", "command": "Explain", "prompt": "Explain why a grower may not heat a greenhouse to give the fastest possible growth.", "answer": "The extra cost of heating may be more than the extra money made from the crop.", "status": "draft"}
+		]
+	},
+	{
+		"id": "glucose-uses",
+		"title": "Uses of glucose from photosynthesis",
+		"topic": "Bioenergetics",
+		"specRefs": ["4.4.1.3"],
+		"questions": [
+			{"id": "glucose-uses-1", "command": "Name", "prompt": "Name the insoluble substance in which plants store glucose.", "answer": "Starch.", "status": "draft"},
+			{"id": "glucose-uses-2", "command": "Name", "prompt": "Name the substance made from glucose that strengthens plant cell walls.", "answer": "Cellulose.", "status": "draft"},
+			{"id": "glucose-uses-3", "command": "Name", "prompt": "Name the ion that plants need, along with glucose, to make amino acids.", "answer": "Nitrate ions.", "status": "draft"},
+			{"id": "glucose-uses-4", "command": "Give", "prompt": "Give two uses of glucose in a plant, other than making starch or cellulose.", "answer": "Any two: respiration; making fats or oils for storage; making amino acids for protein synthesis.", "status": "draft"},
+			{"id": "glucose-uses-5", "command": "Explain", "prompt": "Explain why it is an advantage for a plant to store starch rather than glucose.", "answer": "Starch is insoluble, so it does not affect water movement into cells by osmosis.", "status": "draft"}
+		]
+	},
+	{
+		"id": "aerobic-respiration",
+		"title": "Aerobic respiration",
+		"topic": "Bioenergetics",
+		"specRefs": ["4.4.2.1"],
+		"questions": [
+			{"id": "aerobic-respiration-1", "command": "State", "prompt": "State the word equation for aerobic respiration.", "answer": "Glucose + oxygen → carbon dioxide + water.", "status": "draft"},
+			{"id": "aerobic-respiration-2", "command": "Define", "prompt": "Define cellular respiration.", "answer": "A reaction in living cells that transfers energy from glucose so that the organism can use it.", "status": "draft"},
+			{"id": "aerobic-respiration-3", "command": "Give", "prompt": "Give three things that animals need energy from respiration for.", "answer": "Chemical reactions to build larger molecules, movement and keeping warm.", "status": "draft"},
+			{"id": "aerobic-respiration-4", "command": "State", "prompt": "State the type of reaction, in terms of energy transfer, that respiration is.", "answer": "Exothermic.", "status": "draft"},
+			{"id": "aerobic-respiration-5", "command": "Describe", "prompt": "Describe the difference in energy transfer between aerobic and anaerobic respiration.", "answer": "Aerobic transfers much more energy, because glucose is completely oxidised.", "status": "draft"}
+		]
+	},
+	{
+		"id": "anaerobic-respiration",
+		"title": "Anaerobic respiration",
+		"topic": "Bioenergetics",
+		"specRefs": ["4.4.2.1"],
+		"questions": [
+			{"id": "anaerobic-respiration-1", "command": "State", "prompt": "State the word equation for anaerobic respiration in muscles.", "answer": "Glucose → lactic acid.", "status": "draft"},
+			{"id": "anaerobic-respiration-2", "command": "State", "prompt": "State the word equation for anaerobic respiration in yeast.", "answer": "Glucose → ethanol + carbon dioxide.", "status": "draft"},
+			{"id": "anaerobic-respiration-3", "command": "Name", "prompt": "Name the process of anaerobic respiration in yeast that is used to make bread and alcoholic drinks.", "answer": "Fermentation.", "status": "draft"},
+			{"id": "anaerobic-respiration-4", "command": "State", "prompt": "State what is meant by anaerobic.", "answer": "Without oxygen.", "status": "draft"},
+			{"id": "anaerobic-respiration-5", "command": "Explain", "prompt": "Explain why anaerobic respiration transfers less energy than aerobic respiration.", "answer": "The glucose is only partly (incompletely) oxidised.", "status": "draft"}
+		]
+	},
+	{
+		"id": "exercise-response",
+		"title": "Response to exercise",
+		"topic": "Bioenergetics",
+		"specRefs": ["4.4.2.2"],
+		"questions": [
+			{"id": "exercise-response-1", "command": "Give", "prompt": "Give three changes in heart or breathing that happen during exercise.", "answer": "Heart rate, breathing rate and breath volume all increase.", "status": "draft"},
+			{"id": "exercise-response-2", "command": "Name", "prompt": "Name the substance that builds up in muscles during anaerobic respiration.", "answer": "Lactic acid.", "status": "draft"},
+			{"id": "exercise-response-3", "command": "State", "prompt": "State what happens to muscles during long periods of vigorous activity.", "answer": "They become fatigued and stop contracting efficiently.", "status": "draft"},
+			{"id": "exercise-response-4", "command": "Explain", "prompt": "Explain why heart rate increases during exercise.", "answer": "To supply muscles with more oxygenated blood (oxygen and glucose) for respiration.", "status": "draft"},
+			{"id": "exercise-response-5", "command": "Explain", "prompt": "Explain why a person keeps breathing heavily for a while after hard exercise.", "answer": "Extra oxygen is needed to repay the oxygen debt caused by anaerobic respiration.", "status": "draft"}
+		]
+	},
+	{
+		"id": "oxygen-debt",
+		"title": "Lactic acid and oxygen debt (HT)",
+		"topic": "Bioenergetics",
+		"specRefs": ["4.4.2.2"],
+		"questions": [
+			{"id": "oxygen-debt-1", "command": "Define", "prompt": "Define oxygen debt.", "answer": "The extra oxygen needed after exercise to react with the built-up lactic acid and remove it from cells.", "status": "draft"},
+			{"id": "oxygen-debt-2", "command": "Name", "prompt": "Name the organ to which the blood carries lactic acid from the muscles.", "answer": "The liver.", "status": "draft"},
+			{"id": "oxygen-debt-3", "command": "Name", "prompt": "Name the substance that lactic acid is converted back into in the liver.", "answer": "Glucose.", "status": "draft"},
+			{"id": "oxygen-debt-4", "command": "State", "prompt": "State when the body repays an oxygen debt.", "answer": "After exercise, while breathing stays faster and deeper than at rest.", "status": "draft"},
+			{"id": "oxygen-debt-5", "command": "Describe", "prompt": "Describe what happens to the lactic acid made in muscles during a sprint once exercise stops.", "answer": "Blood carries it to the liver, where it is converted back to glucose, using extra oxygen.", "status": "draft"}
+		]
+	},
+	{
+		"id": "metabolism",
+		"title": "Metabolism",
+		"topic": "Bioenergetics",
+		"specRefs": ["4.4.2.3"],
+		"questions": [
+			{"id": "metabolism-1", "command": "Define", "prompt": "Define metabolism.", "answer": "The sum of all the reactions in a cell or the body.", "status": "draft"},
+			{"id": "metabolism-2", "command": "Name", "prompt": "Name the molecules needed to form one lipid molecule.", "answer": "One molecule of glycerol and three fatty acids.", "status": "draft"},
+			{"id": "metabolism-3", "command": "Name", "prompt": "Name the storage carbohydrate that animals make from glucose.", "answer": "Glycogen.", "status": "draft"},
+			{"id": "metabolism-4", "command": "Name", "prompt": "Name the waste product formed when excess proteins are broken down.", "answer": "Urea.", "status": "draft"},
+			{"id": "metabolism-5", "command": "State", "prompt": "State where the energy used by enzymes to build new molecules comes from.", "answer": "Respiration.", "status": "draft"}
+		]
+	}
+]

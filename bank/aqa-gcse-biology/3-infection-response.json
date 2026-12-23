@@ -1,0 +1,197 @@
+[
+	{
+		"id": "communicable-disease",
+		"title": "Pathogens and the spread of disease",
+		"topic": "Infection and response",
+		"specRefs": ["4.3.1.1"],
+		"questions": [
+			{"id": "communicable-disease-1", "command": "Define", "prompt": "Define a pathogen.", "answer": "A microorganism that causes infectious disease.", "status": "draft"},
+			{"id": "communicable-disease-2", "command": "Name", "prompt": "Name the four types of pathogen.", "answer": "Viruses, bacteria, protists and fungi.", "status": "draft"},
+			{"id": "communicable-disease-3", "command": "Give", "prompt": "Give three ways in which pathogens can be spread.", "answer": "Direct contact, water and air.", "status": "draft"},
+			{"id": "communicable-disease-4", "command": "State", "prompt": "State how viruses cause damage to cells.", "answer": "They live and reproduce inside cells, causing cell damage.", "status": "draft"},
+			{"id": "communicable-disease-5", "command": "Explain", "prompt": "Explain how some bacteria make a person feel ill.", "answer": "They reproduce rapidly and release toxins that damage tissues.", "status": "draft"}
+		]
+	},
+	{
+		"id": "viral-diseases",
+		"title": "Viral diseases",
+		"topic": "Infection and response",
+		"specRefs": ["4.3.1.2"],
+		"questions": [
+			{"id": "viral-diseases-1", "command": "Name", "prompt": "Name the viral disease that causes a fever and a red skin rash.", "answer": "Measles.", "status": "draft"},
+			{"id": "viral-diseases-2", "command": "State", "prompt": "State how the measles virus is spread.", "answer": "By inhaling droplets from sneezes and coughs.", "status": "draft"},
+			{"id": "viral-diseases-3", "command": "Name", "prompt": "Name the type of drug used to control HIV.", "answer": "Antiretroviral drugs.", "status": "draft"},
+			{"id": "viral-diseases-4", "command": "Give", "prompt": "Give two ways in which HIV can be spread.", "answer": "Sexual contact and exchange of body fluids such as blood (e.g. sharing needles).", "status": "draft"},
+			{"id": "viral-diseases-5", "command": "Explain", "prompt": "Explain why tobacco mosaic virus reduces the growth of a plant.", "answer": "The leaves become discoloured in a mosaic pattern, so less photosynthesis takes place.", "status": "draft"}
+		]
+	},
+	{
+		"id": "bacterial-diseases",
+		"title": "Bacterial diseases",
+		"topic": "Infection and response",
+		"specRefs": ["4.3.1.3"],
+		"questions": [
+			{"id": "bacterial-diseases-1", "command": "Name", "prompt": "Name the bacterial disease spread by eating contaminated food.", "answer": "Salmonella food poisoning.", "status": "draft"},
+			{"id": "bacterial-diseases-2", "command": "Give", "prompt": "Give two symptoms of Salmonella food poisoning.", "answer": "Any two: fever, abdominal cramps, vomiting, diarrhoea.", "status": "draft"},
+			{"id": "bacterial-diseases-3", "command": "State", "prompt": "State how gonorrhoea is spread.", "answer": "By sexual contact.", "status": "draft"},
+			{"id": "bacterial-diseases-4", "command": "State", "prompt": "State how the spread of Salmonella is controlled in the UK poultry industry.", "answer": "Poultry are vaccinated against Salmonella.", "status": "draft"},
+			{"id": "bacterial-diseases-5", "command": "Explain", "prompt": "Explain why gonorrhoea has become harder to treat with penicillin.", "answer": "Many resistant strains of the bacterium have appeared, so penicillin no longer kills them.", "status": "draft"}
+		]
+	},
+	{
+		"id": "fungal-protist-diseases",
+		"title": "Fungal and protist diseases",
+		"topic": "Infection and response",
+		"specRefs": ["4.3.1.4", "4.3.1.5"],
+		"questions": [
+			{"id": "fungal-protist-diseases-1", "command": "Name", "prompt": "Name the fungal disease that causes purple or black spots on rose leaves.", "answer": "Rose black spot.", "status": "draft"},
+			{"id": "fungal-protist-diseases-2", "command": "Give", "prompt": "Give two ways of treating rose black spot.", "answer": "Use fungicides, and remove and destroy the affected leaves.", "status": "draft"},
+			{"id": "fungal-protist-diseases-3", "command": "Name", "prompt": "Name the type of pathogen that causes malaria.", "answer": "A protist.", "status": "draft"},
+			{"id": "fungal-protist-diseases-4", "command": "Name", "prompt": "Name the vector that spreads the malarial protist.", "answer": "The mosquito.", "status": "draft"},
+			{"id": "fungal-protist-diseases-5", "command": "Explain", "prompt": "Explain how mosquito nets help to control malaria.", "answer": "They stop mosquitoes biting people, so the protist is not passed on.", "status": "draft"}
+		]
+	},
+	{
+		"id": "non-specific-defences",
+		"title": "Non-specific defences",
+		"topic": "Infection and response",
+		"specRefs": ["4.3.1.6"],
+		"questions": [
+			{"id": "non-specific-defences-1", "command": "State", "prompt": "State one way in which the skin defends the body against pathogens.", "answer": "It acts as a physical barrier (accept produces antimicrobial secretions).", "status": "draft"},
+			{"id": "non-specific-defences-2", "command": "Name", "prompt": "Name the substance in the stomach that kills many pathogens in food.", "answer": "Hydrochloric acid.", "status": "draft"},
+			{"id": "non-specific-defences-3", "command": "Name", "prompt": "Name the sticky substance in the airways that traps pathogens.", "answer": "Mucus.", "status": "draft"},
+			{"id": "non-specific-defences-4", "command": "State", "prompt": "State the function of the cilia in the trachea and bronchi.", "answer": "To move mucus (with trapped pathogens) up to the throat.", "status": "draft"},
+			{"id": "non-specific-defences-5", "command": "Describe", "prompt": "Describe how the nose helps to stop pathogens reaching the lungs.", "answer": "Hairs and mucus in the nose trap particles containing pathogens.", "status": "draft"}
+		]
+	},
+	{
+		"id": "white-blood-cells",
+		"title": "The immune system",
+		"topic": "Infection and response",
+		"specRefs": ["4.3.1.6"],
+		"questions": [
+			{"id": "white-blood-cells-1", "command": "Name", "prompt": "Name the process in which a white blood cell engulfs and digests a pathogen.", "answer": "Phagocytosis.", "status": "draft"},
+			{"id": "white-blood-cells-2", "command": "Name", "prompt": "Name the proteins made by white blood cells that attach to specific pathogens.", "answer": "Antibodies.", "status": "draft"},
+			{"id": "white-blood-cells-3", "command": "Name", "prompt": "Name the substances made by white blood cells that neutralise poisons from bacteria.", "answer": "Antitoxins.", "status": "draft"},
+			{"id": "white-blood-cells-4", "command": "Explain", "prompt": "Explain why an antibody against one pathogen does not work against a different one.", "answer": "Each antibody fits only a specific antigen, and different pathogens have different antigens.", "status": "draft"},
+			{"id": "white-blood-cells-5", "command": "Give", "prompt": "Give three ways in which white blood cells defend the body.", "answer": "Phagocytosis, antibody production and antitoxin production.", "status": "draft"}
+		]
+	},
+	{
+		"id": "vaccination",
+		"title": "Vaccination",
+		"topic": "Infection and response",
+		"specRefs": ["4.3.1.7"],
+		"questions": [
+			{"id": "vaccination-1", "command": "State", "prompt": "State what a vaccine contains.", "answer": "Small quantities of dead or inactive forms of a pathogen.", "status": "draft"},
+			{"id": "vaccination-2", "command": "Name", "prompt": "Name the cells that a vaccine stimulates to produce antibodies.", "answer": "White blood cells.", "status": "draft"},
+			{"id": "vaccination-3", "command": "State", "prompt": "State what is meant by herd immunity.", "answer": "So many people are immune that the pathogen is unlikely to spread to those who are not.", "status": "draft"},
+			{"id": "vaccination-4", "command": "Explain", "prompt": "Explain why a vaccinated person is unlikely to become ill if infected later.", "answer": "White blood cells quickly produce the correct antibodies, killing the pathogen before symptoms develop.", "status": "draft"},
+			{"id": "vaccination-5", "command": "Give", "prompt": "Give one reason why a high proportion of a population should be vaccinated.", "answer": "To reduce the spread of the pathogen (protecting people who cannot be vaccinated).", "status": "draft"}
+		]
+	},
+	{
+		"id": "antibiotics-painkillers",
+		"title": "Antibiotics and painkillers",
+		"topic": "Infection and response",
+		"specRefs": ["4.3.1.8"],
+		"questions": [
+			{"id": "antibiotics-painkillers-1", "command": "Name", "prompt": "Name the first antibiotic to be discovered.", "answer": "Penicillin.", "status": "draft"},
+			{"id": "antibiotics-painkillers-2", "command": "State", "prompt": "State the type of pathogen that antibiotics can kill.", "answer": "Bacteria.", "status": "draft"},
+			{"id": "antibiotics-painkillers-3", "command": "State", "prompt": "State what painkillers do to treat a disease.", "answer": "They relieve the symptoms but do not kill the pathogens.", "status": "draft"},
+			{"id": "antibiotics-painkillers-4", "command": "Explain", "prompt": "Explain why antibiotics are not used to treat colds.", "answer": "Colds are caused by viruses, and antibiotics do not kill viruses.", "status": "draft"},
+			{"id": "antibiotics-painkillers-5", "command": "Explain", "prompt": "Explain why it is difficult to develop drugs that kill viruses.", "answer": "Viruses live and reproduce inside cells, so drugs that kill them may also damage body tissues.", "status": "draft"}
+		]
+	},
+	{
+		"id": "drug-origins",
+		"title": "Discovery of drugs",
+		"topic": "Infection and response",
+		"specRefs": ["4.3.1.9"],
+		"questions": [
+			{"id": "drug-origins-1", "command": "Name", "prompt": "Name the plant from which the heart drug digitalis was obtained.", "answer": "Foxglove.", "status": "draft"},
+			{"id": "drug-origins-2", "command": "Name", "prompt": "Name the tree from which the painkiller aspirin originates.", "answer": "Willow.", "status": "draft"},
+			{"id": "drug-origins-3", "command": "Name", "prompt": "Name the scientist who discovered penicillin.", "answer": "Alexander Fleming.", "status": "draft"},
+			{"id": "drug-origins-4", "command": "Name", "prompt": "Name the type of organism that penicillin was first obtained from.", "answer": "A mould (the fungus Penicillium).", "status": "draft"},
+			{"id": "drug-origins-5", "command": "Describe", "prompt": "Describe how most new drugs are now produced.", "answer": "Chemists in the pharmaceutical industry synthesise them; the starting chemical may still come from a plant.", "status": "draft"}
+		]
+	},
+	{
+		"id": "drug-testing",
+		"title": "Testing new drugs",
+		"topic": "Infection and response",
+		"specRefs": ["4.3.1.9"],
+		"questions": [
+			{"id": "drug-testing-1", "command": "State", "prompt": "State three things that new drugs are tested for.", "answer": "Toxicity, efficacy and dose.", "status": "draft"},
+			{"id": "drug-testing-2", "command": "Give", "prompt": "Give two things used to test a new drug in preclinical trials.", "answer": "Any two: cells, tissues, live animals.", "status": "draft"},
+			{"id": "drug-testing-3", "command": "Define", "prompt": "Define a placebo.", "answer": "A substance that looks like the drug but has no active ingredient.", "status": "draft"},
+			{"id": "drug-testing-4", "command": "State", "prompt": "State what is meant by a double blind trial.", "answer": "Neither the patients nor the doctors know who has the drug and who has the placebo.", "status": "draft"},
+			{"id": "drug-testing-5", "command": "Explain", "prompt": "Explain why clinical trials start with very low doses given to healthy volunteers.", "answer": "To check that the drug is safe and has few side effects before higher doses are used.", "status": "draft"}
+		]
+	},
+	{
+		"id": "monoclonal-antibodies-production",
+		"title": "Producing monoclonal antibodies (HT)",
+		"topic": "Infection and response",
+		"specRefs": ["4.3.2.1"],
+		"questions": [
+			{"id": "monoclonal-antibodies-production-1", "command": "Name", "prompt": "Name the type of mouse cell stimulated to make a particular antibody.", "answer": "A lymphocyte.", "status": "draft"},
+			{"id": "monoclonal-antibodies-production-2", "command": "Name", "prompt": "Name the kind of cell combined with a lymphocyte when making monoclonal antibodies.", "answer": "A tumour cell.", "status": "draft"},
+			{"id": "monoclonal-antibodies-production-3", "command": "Name", "prompt": "Name the cell formed by fusing a lymphocyte and a tumour cell.", "answer": "A hybridoma cell.", "status": "draft"},
+			{"id": "monoclonal-antibodies-production-4", "command": "State", "prompt": "State what is meant by monoclonal antibodies.", "answer": "Identical antibodies made by clones of one cell, specific to one binding site on one antigen.", "status": "draft"},
+			{"id": "monoclonal-antibodies-production-5", "command": "Describe", "prompt": "Describe how monoclonal antibodies are obtained once a hybridoma cell has been made.", "answer": "The hybridoma is cloned to make many identical cells; the antibodies they produce are collected and purified.", "status": "draft"}
+		]
+	},
+	{
+		"id": "monoclonal-antibodies-uses",
+		"title": "Uses of monoclonal antibodies (HT)",
+		"topic": "Infection and response",
+		"specRefs": ["4.3.2.2"],
+		"questions": [
+			{"id": "monoclonal-antibodies-uses-1", "command": "Name", "prompt": "Name the hormone detected by monoclonal antibodies in a pregnancy test.", "answer": "HCG (human chorionic gonadotrophin).", "status": "draft"},
+			{"id": "monoclonal-antibodies-uses-2", "command": "Give", "prompt": "Give one use of monoclonal antibodies in a laboratory.", "answer": "One of: measuring hormone or chemical levels in blood; detecting pathogens; locating molecules in cells or tissues.", "status": "draft"},
+			{"id": "monoclonal-antibodies-uses-3", "command": "State", "prompt": "State how monoclonal antibodies can be made visible when locating molecules in tissues.", "answer": "A fluorescent dye is attached to them.", "status": "draft"},
+			{"id": "monoclonal-antibodies-uses-4", "command": "Explain", "prompt": "Explain how monoclonal antibodies can deliver a drug to cancer cells only.", "answer": "The antibody is joined to the drug and binds only to antigens on the cancer cells.", "status": "draft"},
+			{"id": "monoclonal-antibodies-uses-5", "command": "Give", "prompt": "Give one reason why monoclonal antibodies are not yet used as widely as first hoped.", "answer": "They cause more side effects than expected.", "status": "draft"}
+		]
+	},
+	{
+		"id": "plant-diseases-deficiencies",
+		"title": "Plant diseases and ion deficiencies",
+		"topic": "Infection and response",
+		"specRefs": ["4.3.3.1"],
+		"questions": [
+			{"id": "plant-diseases-deficiencies-1", "command": "State", "prompt": "State the effect on a plant of a lack of nitrate ions.", "answer": "Stunted growth.", "status": "draft"},
+			{"id": "plant-diseases-deficiencies-2", "command": "Name", "prompt": "Name the mineral ion a plant needs to make chlorophyll.", "answer": "Magnesium.", "status": "draft"},
+			{"id": "plant-diseases-deficiencies-3", "command": "Define", "prompt": "Define chlorosis.", "answer": "Yellowing of leaves caused by a lack of chlorophyll.", "status": "draft"},
+			{"id": "plant-diseases-deficiencies-4", "command": "Name", "prompt": "Name the insect pests that feed on the sap of plants.", "answer": "Aphids.", "status": "draft"},
+			{"id": "plant-diseases-deficiencies-5", "command": "Explain", "prompt": "Explain why a plant that lacks nitrate ions grows poorly.", "answer": "Nitrates are needed to make proteins, which are needed for growth.", "status": "draft"}
+		]
+	},
+	{
+		"id": "plant-disease-detection",
+		"title": "Detecting and identifying plant disease (HT)",
+		"topic": "Infection and response",
+		"specRefs": ["4.3.3.1"],
+		"questions": [
+			{"id": "plant-disease-detection-1", "command": "Give", "prompt": "Give two visible signs that a plant may be diseased.", "answer": "Any two: stunted growth; spots on leaves; areas of decay; growths; malformed stems or leaves; discolouration; pests.", "status": "draft"},
+			{"id": "plant-disease-detection-2", "command": "Name", "prompt": "Name one source a gardener could use to identify a plant disease.", "answer": "A gardening manual or gardening website.", "status": "draft"},
+			{"id": "plant-disease-detection-3", "command": "Name", "prompt": "Name a type of test kit that can identify plant pathogens.", "answer": "A testing kit containing monoclonal antibodies.", "status": "draft"},
+			{"id": "plant-disease-detection-4", "command": "State", "prompt": "State where infected plant material can be taken to identify the pathogen.", "answer": "A laboratory.", "status": "draft"},
+			{"id": "plant-disease-detection-5", "command": "Explain", "prompt": "Explain why symptoms alone may not be enough to identify a plant disease.", "answer": "Different causes, such as pathogens or mineral ion deficiencies, can give similar symptoms.", "status": "draft"}
+		]
+	},
+	{
+		"id": "plant-defences",
+		"title": "Plant defence responses",
+		"topic": "Infection and response",
+		"specRefs": ["4.3.3.2"],
+		"questions": [
+			{"id": "plant-defences-1", "command": "Give", "prompt": "Give two physical barriers that help a plant to resist invasion by microorganisms.", "answer": "Any two: cellulose cell walls; tough waxy cuticle on leaves; layer of dead cells (bark) around stems.", "status": "draft"},
+			{"id": "plant-defences-2", "command": "Name", "prompt": "Name one type of chemical that plants produce to defend themselves against bacteria.", "answer": "Antibacterial chemicals (accept a named example such as those in witch hazel or mint).", "status": "draft"},
+			{"id": "plant-defences-3", "command": "Give", "prompt": "Give one mechanical defence that stops animals eating a plant.", "answer": "One of: thorns; hairs.", "status": "draft"},
+			{"id": "plant-defences-4", "command": "State", "prompt": "State how some plants use mimicry as a defence.", "answer": "They look like something else to trick animals, e.g. into not laying eggs on them or not eating them.", "status": "draft"},
+			{"id": "plant-defences-5", "command": "Explain", "prompt": "Explain how leaves that droop or curl when touched can protect a plant.", "answer": "The movement can dislodge insects or deter animals from feeding.", "status": "draft"}
+		]
+	}
+]
