@@ -12,6 +12,22 @@ import {
 
 type Event = { params: { code: string }; request: Request };
 
+/** Tick or untick every skill in one topic, one skill at a time through the scheduler. */
+async function setTopic({ params, request }: Event, taught: boolean) {
+	const form = await request.formData();
+	const { code, doc } = openClass(params.code);
+	const topic = formString(form, 'topic');
+	const bank = getBank(doc.course);
+	const skills = bank.skills.filter((s) => s.topic === topic);
+	if (skills.length === 0) return fail(400, { message: `Unknown topic: ${topic}` });
+	let { state } = doc;
+	for (const { id } of skills) {
+		if (Object.hasOwn(state.skills, id) === taught) continue;
+		state = taught ? markTaught(bank, state, id) : unmarkTaught(state, id);
+	}
+	getStore().save(code, { ...doc, state });
+}
+
 export function load({ params }: { params: { code: string } }) {
 	const { code, doc } = openClass(params.code);
 	const bank = getBank(doc.course);
@@ -59,6 +75,8 @@ export const actions = {
 			return fail(400, { message: `Unknown skill: ${skillId}` });
 		}
 	},
+	tickAll: (event: Event) => setTopic(event, true),
+	untickAll: (event: Event) => setTopic(event, false),
 	size: async ({ params, request }: Event) => {
 		const size = Number((await request.formData()).get('size'));
 		const { code, doc } = openClass(params.code);
