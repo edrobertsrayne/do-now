@@ -3,6 +3,8 @@
 	import { resolve } from '$app/paths';
 	import { page } from '$app/state';
 
+	import QuizCard from '#lib/QuizCard.svelte';
+
 	import type { PageProps } from './$types.js';
 
 	let { data, form }: PageProps = $props();
@@ -197,6 +199,8 @@
 					</p>
 				{/if}
 			</section>
+
+			<QuizCard code={data.code} topics={data.topics} skills={data.skills} />
 		</div>
 	</div>
 </div>
