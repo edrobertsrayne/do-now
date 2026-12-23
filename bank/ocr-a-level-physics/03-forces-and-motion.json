@@ -33,10 +33,7 @@
 		"topic": "Motion",
 		"specRefs": ["3.1.2(a)(i)", "3.1.2(b)(i)"],
 		"questions": [
-			{"id": "equations-of-motion-1", "command": "State", "prompt": "State the four equations of motion for constant acceleration in a straight line.", "answer": "v = u + at; s = ½(u + v)t; s = ut + ½at²; v² = u² + 2as.", "status": "draft"},
 			{"id": "equations-of-motion-2", "command": "State", "prompt": "State the condition for using the equations of motion.", "answer": "The acceleration must be constant (uniform) and the motion must be in a straight line.", "status": "draft"},
-			{"id": "equations-of-motion-3", "command": "State", "prompt": "State the equation of motion that does not contain displacement.", "answer": "v = u + at.", "status": "draft"},
-			{"id": "equations-of-motion-4", "command": "State", "prompt": "State the equation of motion that does not contain time.", "answer": "v² = u² + 2as.", "status": "draft"},
 			{"id": "equations-of-motion-5", "command": "State", "prompt": "State the value of the acceleration of free fall near the Earth's surface.", "answer": "9.81 m s⁻².", "status": "draft"},
 			{"id": "equations-of-motion-6", "command": "Define", "prompt": "Define free fall.", "answer": "Motion under gravity alone, with no other forces such as air resistance acting.", "status": "draft"},
 			{"id": "equations-of-motion-7", "command": "State", "prompt": "State whether the acceleration of free fall depends on the mass of the falling object.", "answer": "No; in the absence of air resistance all objects have the same acceleration.", "status": "draft"}
@@ -50,10 +47,8 @@
 		"questions": [
 			{"id": "free-fall-g-1", "command": "State", "prompt": "State the apparatus used to determine g with the trapdoor and electromagnet method.", "answer": "An electromagnet, a steel ball, a trapdoor switch, a timer and a metre rule.", "status": "draft"},
 			{"id": "free-fall-g-2", "command": "State", "prompt": "State the measurements needed to find g using the trapdoor and electromagnet method.", "answer": "The height h fallen by the ball and the time t taken to fall.", "status": "draft"},
-			{"id": "free-fall-g-3", "command": "State", "prompt": "State the equation used to calculate g from the height h and time t for a ball released from rest.", "answer": "g = 2h/t².", "status": "draft"},
 			{"id": "free-fall-g-4", "command": "State", "prompt": "State one advantage of using light gates rather than a stopwatch when determining g.", "answer": "Light gates remove the effect of the experimenter's reaction time.", "status": "draft"},
-			{"id": "free-fall-g-5", "command": "State", "prompt": "State two precautions that improve the accuracy of a determination of g.", "answer": "Repeat the measurement and average; use a small dense ball to reduce air resistance; measure the height to the same point on the ball; release the ball from rest; shield the apparatus from draughts.", "status": "draft"},
-			{"id": "free-fall-g-6", "command": "State", "prompt": "State how g is calculated from the speeds u and v measured at two light gates a distance s apart.", "answer": "Use a = (v² − u²)/2s.", "status": "draft"}
+			{"id": "free-fall-g-5", "command": "State", "prompt": "State two precautions that improve the accuracy of a determination of g.", "answer": "Repeat the measurement and average; use a small dense ball to reduce air resistance; measure the height to the same point on the ball; release the ball from rest; shield the apparatus from draughts.", "status": "draft"}
 		]
 	},
 	{
@@ -103,7 +98,6 @@
 		"topic": "Forces in action",
 		"specRefs": ["3.2.1(a)", "3.2.1(b)", "3.2.1(f)"],
 		"questions": [
-			{"id": "force-mass-acceleration-1", "command": "State", "prompt": "State the equation relating resultant force, mass and acceleration.", "answer": "F = ma.", "status": "draft"},
 			{"id": "force-mass-acceleration-2", "command": "Define", "prompt": "Define the newton.", "answer": "The force that gives a mass of 1 kg an acceleration of 1 m s⁻² in the direction of the force.", "status": "draft"},
 			{"id": "force-mass-acceleration-3", "command": "State", "prompt": "State the newton in terms of S.I. base units.", "answer": "kg m s⁻².", "status": "draft"},
 			{"id": "force-mass-acceleration-4", "command": "State", "prompt": "State the direction of the acceleration caused by a resultant force.", "answer": "In the same direction as the resultant force.", "status": "draft"},
@@ -197,10 +191,8 @@
 		"specRefs": ["3.2.4(a)", "3.2.4(b)"],
 		"questions": [
 			{"id": "density-and-pressure-1", "command": "Define", "prompt": "Define density.", "answer": "Mass per unit volume.", "status": "draft"},
-			{"id": "density-and-pressure-2", "command": "State", "prompt": "State the equation for density.", "answer": "ρ = m/V.", "status": "draft"},
 			{"id": "density-and-pressure-3", "command": "State", "prompt": "State the S.I. unit of density.", "answer": "kg m⁻³.", "status": "draft"},
 			{"id": "density-and-pressure-4", "command": "Define", "prompt": "Define pressure.", "answer": "The force acting normally (perpendicularly) per unit area.", "status": "draft"},
-			{"id": "density-and-pressure-5", "command": "State", "prompt": "State the equation for pressure.", "answer": "p = F/A.", "status": "draft"},
 			{"id": "density-and-pressure-6", "command": "State", "prompt": "State the pascal in terms of S.I. base units.", "answer": "kg m⁻¹ s⁻².", "status": "draft"}
 		]
 	},
@@ -210,7 +202,6 @@
 		"topic": "Forces in action",
 		"specRefs": ["3.2.4(c)"],
 		"questions": [
-			{"id": "upthrust-archimedes-1", "command": "State", "prompt": "State the equation for the pressure due to a column of fluid.", "answer": "p = hρg.", "status": "draft"},
 			{"id": "upthrust-archimedes-2", "command": "Explain", "prompt": "Explain why an object submerged in a fluid experiences an upward force.", "answer": "Pressure increases with depth, so the pressure on the lower surface is greater than on the upper surface, giving a resultant upward force.", "status": "draft"},
 			{"id": "upthrust-archimedes-3", "command": "State", "prompt": "State Archimedes' principle.", "answer": "The upthrust on an object in a fluid is equal to the weight of the fluid displaced by the object.", "status": "draft"},
 			{"id": "upthrust-archimedes-4", "command": "State", "prompt": "State the condition for an object to float in a fluid.", "answer": "The upthrust must equal the weight of the object.", "status": "draft"},
@@ -251,8 +242,6 @@
 		"topic": "Work, energy and power",
 		"specRefs": ["3.3.2(a)", "3.3.2(b)", "3.3.2(c)"],
 		"questions": [
-			{"id": "kinetic-gpe-exchange-1", "command": "State", "prompt": "State the equation for the kinetic energy of an object.", "answer": "Ek = ½mv².", "status": "draft"},
-			{"id": "kinetic-gpe-exchange-2", "command": "State", "prompt": "State the equation for the gravitational potential energy gained by an object in a uniform gravitational field.", "answer": "Ep = mgh.", "status": "draft"},
 			{"id": "kinetic-gpe-exchange-3", "command": "Define", "prompt": "Define gravitational potential energy.", "answer": "The energy stored by an object because of its position in a gravitational field.", "status": "draft"},
 			{"id": "kinetic-gpe-exchange-4", "command": "State", "prompt": "State the assumption about the gravitational field when using Ep = mgh.", "answer": "The field is uniform, so g is constant over the height change.", "status": "draft"},
 			{"id": "kinetic-gpe-exchange-5", "command": "State", "prompt": "State how the kinetic energy of an object changes if its speed doubles.", "answer": "It becomes four times as large.", "status": "draft"},
@@ -266,10 +255,8 @@
 		"specRefs": ["3.3.3(a)", "3.3.3(b)", "3.3.3(c)"],
 		"questions": [
 			{"id": "mechanical-power-efficiency-1", "command": "Define", "prompt": "Define power.", "answer": "The rate of doing work or transferring energy.", "status": "draft"},
-			{"id": "mechanical-power-efficiency-2", "command": "State", "prompt": "State the equation for average power.", "answer": "P = W/t.", "status": "draft"},
 			{"id": "mechanical-power-efficiency-3", "command": "Define", "prompt": "Define the watt.", "answer": "The power of transferring 1 joule of energy per second (1 W = 1 J s⁻¹).", "status": "draft"},
 			{"id": "mechanical-power-efficiency-4", "command": "State", "prompt": "State the equation P = Fv and the condition under which it applies.", "answer": "Power = force × velocity, when the force and velocity are in the same direction.", "status": "draft"},
-			{"id": "mechanical-power-efficiency-5", "command": "State", "prompt": "State the equation for the efficiency of a mechanical system.", "answer": "Efficiency = (useful output energy ÷ total input energy) × 100%.", "status": "draft"},
 			{"id": "mechanical-power-efficiency-6", "command": "State", "prompt": "State what is meant by an efficiency of 20%.", "answer": "20% of the input energy is transferred usefully and 80% is transferred to other, unwanted forms.", "status": "draft"},
 			{"id": "mechanical-power-efficiency-7", "command": "State", "prompt": "State why the efficiency of a machine cannot exceed 100%.", "answer": "Energy cannot be created, so the useful output energy cannot be greater than the total input energy.", "status": "draft"}
 		]
@@ -337,7 +324,6 @@
 		"specRefs": ["3.4.2(a)", "3.4.2(b)"],
 		"questions": [
 			{"id": "elastic-potential-energy-1", "command": "State", "prompt": "State what the area under a force-extension graph represents.", "answer": "The work done in stretching the object, equal to the elastic potential energy stored.", "status": "draft"},
-			{"id": "elastic-potential-energy-2", "command": "State", "prompt": "State the equations for the elastic potential energy stored in a spring.", "answer": "E = ½Fx or E = ½kx².", "status": "draft"},
 			{"id": "elastic-potential-energy-3", "command": "State", "prompt": "State the condition under which E = ½kx² applies.", "answer": "Hooke's law is obeyed (the force-extension graph is a straight line through the origin).", "status": "draft"},
 			{"id": "elastic-potential-energy-4", "command": "Define", "prompt": "Define elastic potential energy.", "answer": "The energy stored in an object when it is stretched or compressed.", "status": "draft"},
 			{"id": "elastic-potential-energy-5", "command": "State", "prompt": "State how the elastic potential energy stored in a spring changes if its extension doubles.", "answer": "It becomes four times as large.", "status": "draft"}
