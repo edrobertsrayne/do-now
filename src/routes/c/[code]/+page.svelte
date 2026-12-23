@@ -17,6 +17,23 @@
 	const skills = $derived(data.skills.filter((s) => s.topic === topic?.name));
 	const topicTaught = $derived(skills.filter((s) => s.taught).length);
 
+	/* Whiteboard quiz: one toggle per topic that has taught skills, all on by default. */
+	const quizTopics = $derived(
+		data.topics
+			.map((t) => ({
+				...t,
+				taught: data.skills.filter((s) => s.topic === t.name && s.taught).length
+			}))
+			.filter((t) => t.taught > 0)
+	);
+	let excludedTopics = $state<string[]>([]);
+	const quizSelection = $derived(quizTopics.filter((t) => !excludedTopics.includes(t.name)));
+	function toggleQuizTopic(name: string) {
+		excludedTopics = excludedTopics.includes(name)
+			? excludedTopics.filter((n) => n !== name)
+			: [...excludedTopics, name];
+	}
+
 	let copied = $state(false);
 	let copiedTimer: ReturnType<typeof setTimeout> | undefined;
 	async function copyLink() {
@@ -198,6 +215,49 @@
 				{/if}
 			</section>
 		</div>
+
+		<section class="card quiz" aria-labelledby="quiz-heading">
+			<div class="row between baseline">
+				<div>
+					<span class="eyebrow quiz-eyebrow">Quick-fire revision</span>
+					<h2 id="quiz-heading">Whiteboard quiz</h2>
+				</div>
+				<span class="quiz-mix">{taughtCount} skill{taughtCount === 1 ? '' : 's'} taught</span>
+			</div>
+			<p class="quiz-hint">
+				A blitz through everything you have taught, outside the Do Now schedule. Nothing is saved.
+			</p>
+
+			{#if quizTopics.length === 0}
+				<p class="quiz-sub">Tick at least one skill you have taught to start a whiteboard quiz.</p>
+			{:else}
+				<div class="quiz-topics" role="group" aria-label="Topics to include">
+					{#each quizTopics as t (t.name)}
+						{@const on = !excludedTopics.includes(t.name)}
+						<label class="quiz-topic" style:background={on ? t.tint : undefined}>
+							<input type="checkbox" checked={on} onchange={() => toggleQuizTopic(t.name)} />
+							<span class="dot" style:background={t.dot}></span>
+							<span class="quiz-name">{t.name}</span>
+							<span class="quiz-count">{t.taught} taught</span>
+						</label>
+					{/each}
+				</div>
+			{/if}
+
+			<form
+				class="row between wrap-row"
+				method="GET"
+				action={resolve('/c/[code]/quiz', { code: data.code })}
+			>
+				{#each quizSelection as t (t.name)}
+					<input type="hidden" name="topics" value={t.name} />
+				{/each}
+				<span class="quiz-sub">
+					Every taught skill comes up once before any repeats, and no question repeats.
+				</span>
+				<button class="btn" type="submit" disabled={quizSelection.length === 0}>Start</button>
+			</form>
+		</section>
 	</div>
 </div>
 
@@ -384,6 +444,72 @@
 		min-width: 28px;
 		text-align: right;
 		color: var(--accent-deep);
+	}
+
+	/* Whiteboard quiz */
+	.quiz {
+		display: flex;
+		flex-direction: column;
+		gap: 14px;
+	}
+	.quiz-eyebrow {
+		color: var(--accent-deep);
+	}
+	.quiz h2 {
+		margin: 4px 0 0;
+		font-size: 22px;
+	}
+	.quiz-mix {
+		font-size: 13px;
+		font-weight: 800;
+		color: var(--accent-deep);
+		background: var(--accent-soft);
+		padding: 6px 12px;
+		border-radius: 999px;
+		white-space: nowrap;
+	}
+	.quiz-hint,
+	.quiz-sub {
+		margin: 0;
+		font-size: 14px;
+		font-weight: 700;
+		color: var(--muted);
+	}
+	.quiz-topics {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 10px;
+	}
+	.quiz-topic {
+		display: inline-flex;
+		align-items: center;
+		gap: 10px;
+		min-height: 44px;
+		padding: 8px 14px;
+		border-radius: var(--r-row);
+		background: var(--field);
+		font-size: 15px;
+		font-weight: 700;
+		cursor: pointer;
+	}
+	.quiz-topic input {
+		width: 20px;
+		height: 20px;
+		margin: 0;
+		accent-color: var(--accent);
+		flex-shrink: 0;
+	}
+	.quiz-name {
+		line-height: 1.25;
+	}
+	.quiz-count {
+		font-size: 12px;
+		font-weight: 700;
+		color: var(--muted);
+		white-space: nowrap;
+	}
+	.quiz .btn {
+		margin-left: auto;
 	}
 
 	/* Generator */
