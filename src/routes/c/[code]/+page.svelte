@@ -85,6 +85,18 @@
 						Tick a skill when you teach it. Unticking resets its schedule when the next Do Now is
 						generated.
 					</p>
+					<form class="bulk" method="POST" action="?/tickAll" use:enhance>
+						<input type="hidden" name="topic" value={topic.name} />
+						<button class="btn ghost small" type="submit" aria-describedby="topic-heading"
+							>Select all</button
+						>
+						<button
+							class="btn ghost small"
+							type="submit"
+							formaction="?/untickAll"
+							aria-describedby="topic-heading">Deselect all</button
+						>
+					</form>
 					<ul>
 						{#each skills as skill (skill.id)}
 							<li>
@@ -348,6 +360,11 @@
 		margin: 0 0 4px;
 		font-size: 14px;
 		color: var(--muted);
+	}
+	.bulk {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 8px;
 	}
 	.skills ul {
 		list-style: none;
