@@ -216,14 +216,52 @@ test('state transitions are immutable', () => {
 	assert.deepEqual(a, snapshot);
 });
 
-test('unticking a skill drops its schedule; re-ticking restarts from the current lesson', () => {
-	const bank = makeBank(1);
+test('untick then retick restores the counter and schedule exactly', () => {
+	const bank = makeBank(2);
+	let state = markTaught(bank, markTaught(bank, newClass(), 's0'), 's1');
+	state = generateDoNow(bank, state).state;
+	const unticked = unmarkTaught(state, 's0');
+	assert.deepEqual(Object.keys(unticked.skills), ['s1']);
+	assert.deepEqual(unticked.unticked, { s0: state.skills.s0 });
+	assert.deepEqual(markTaught(bank, unticked, 's0'), state);
+});
+
+test('untick, generate, retick starts fresh and the Do Now leaves the skill out', () => {
+	const bank = makeBank(2);
 	let state = markTaught(bank, newClass(), 's0');
 	state = generateDoNow(bank, state).state;
-	state = unmarkTaught(state, 's0');
-	assert.equal(state.skills.s0, undefined);
-	state = markTaught(bank, state, 's0');
-	assert.deepEqual(state.skills.s0, { taughtAt: 1, practices: 0, lastPracticed: 1 });
+	state = markTaught(bank, state, 's1');
+	const gen = generateDoNow(bank, unmarkTaught(state, 's0'));
+	assert.deepEqual(
+		gen.doNow.items.map((i) => i.skillId),
+		['s1']
+	);
+	assert.equal(gen.state.unticked, undefined);
+	assert.equal(gen.doNow.base?.unticked, undefined);
+	state = markTaught(bank, gen.state, 's0');
+	assert.deepEqual(state.skills.s0, { taughtAt: 2, practices: 0, lastPracticed: 2 });
+});
+
+test('unticked history is kept when there is nothing taught to generate from', () => {
+	const bank = makeBank(1);
+	const state = unmarkTaught(markTaught(bank, newClass(), 's0'), 's0');
+	assert.equal(generateDoNow(bank, state).state, state);
+});
+
+test('replacing the question of a skill unticked since generation', () => {
+	const bank = makeBank(2);
+	const taught = markTaught(bank, newClass(), 's0');
+	const gen = generateDoNow(bank, taught);
+	const unticked = unmarkTaught(gen.state, 's0');
+	// Nothing else is taught: never offer another question from the unticked skill.
+	assert.equal(replaceItem(bank, unticked, gen.doNow, 0), null);
+	// With another skill to swap in, the unshown practice is rolled back in the kept history.
+	const two = generateDoNow(bank, markTaught(bank, taught, 's1'), { ...DEFAULT_CONFIG, size: 1 });
+	const id = two.doNow.items[0]?.skillId ?? '';
+	const r = replaceItem(bank, unmarkTaught(two.state, id), two.doNow, 0);
+	assert.ok(r);
+	assert.notEqual(r.doNow.items[0]?.skillId, id);
+	assert.deepEqual(markTaught(bank, r.state, id).skills[id], two.doNow.base?.skills[id]);
 });
 
 test('markTaught rejects unknown skills', () => {

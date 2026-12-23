@@ -48,6 +48,8 @@ export interface ClassState {
 	/** Number of Do Nows generated so far. */
 	lesson: number;
 	skills: Record<string, SkillState>;
+	/** Unticked since the last Do Now: not taught, but kept so re-ticking restores it. */
+	unticked?: Record<string, SkillState>;
 	/** Question id -> lesson it was last shown. */
 	lastUsed: Record<string, number>;
 }
