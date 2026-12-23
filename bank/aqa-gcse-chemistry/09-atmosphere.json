@@ -1,0 +1,128 @@
+[
+	{
+		"id": "p2-atmosphere-today",
+		"title": "Gases in the atmosphere today",
+		"topic": "Chemistry of the atmosphere",
+		"specRefs": ["4.9.1.1"],
+		"questions": [
+			{"id": "p2-atmosphere-today-1", "command": "State", "prompt": "State the approximate percentage of nitrogen in the atmosphere today.", "answer": "About 80% (four-fifths).", "status": "draft"},
+			{"id": "p2-atmosphere-today-2", "command": "State", "prompt": "State the approximate percentage of oxygen in the atmosphere today.", "answer": "About 20% (one-fifth).", "status": "draft"},
+			{"id": "p2-atmosphere-today-3", "command": "Name", "prompt": "Name two gases present in small proportions in the atmosphere today.", "answer": "Any two: carbon dioxide, water vapour, argon or another noble gas.", "status": "draft"},
+			{"id": "p2-atmosphere-today-4", "command": "Calculate", "prompt": "Calculate the volume of oxygen in 250 cm³ of air that is 21% oxygen.", "answer": "52.5 cm³ (0.21 × 250), about 53 cm³.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-early-atmosphere",
+		"title": "The Earth's early atmosphere",
+		"topic": "Chemistry of the atmosphere",
+		"specRefs": ["4.9.1.2"],
+		"questions": [
+			{"id": "p2-early-atmosphere-1", "command": "Name", "prompt": "Name the main gas in the Earth's early atmosphere, according to one theory.", "answer": "Carbon dioxide.", "status": "draft"},
+			{"id": "p2-early-atmosphere-2", "command": "State", "prompt": "State the natural activity thought to have released the gases of the early atmosphere.", "answer": "Intense volcanic activity.", "status": "draft"},
+			{"id": "p2-early-atmosphere-3", "command": "Describe", "prompt": "Describe how the oceans are thought to have formed.", "answer": "Water vapour from volcanoes condensed as the Earth cooled.", "status": "draft"},
+			{"id": "p2-early-atmosphere-4", "command": "Explain", "prompt": "Explain why scientists are uncertain about the Earth's early atmosphere.", "answer": "It was about 4.6 billion years ago, so there is very little evidence.", "status": "draft"},
+			{"id": "p2-early-atmosphere-5", "command": "Suggest", "prompt": "Suggest what these figures tell us about the early Earth, if it was like Mars: Mars has 95% CO₂, 0.1% O₂.", "answer": "The early atmosphere may have been mainly carbon dioxide with little or no oxygen.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-oxygen-increase",
+		"title": "How oxygen increased",
+		"topic": "Chemistry of the atmosphere",
+		"specRefs": ["4.9.1.3"],
+		"questions": [
+			{"id": "p2-oxygen-increase-1", "command": "Name", "prompt": "Name the process by which algae and plants released oxygen into the atmosphere.", "answer": "Photosynthesis.", "status": "draft"},
+			{"id": "p2-oxygen-increase-2", "command": "Write", "prompt": "Write a balanced equation for photosynthesis, using formulae.", "answer": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂.", "status": "draft"},
+			{"id": "p2-oxygen-increase-3", "command": "State", "prompt": "State roughly when algae first produced oxygen.", "answer": "About 2.7 billion years ago.", "status": "draft"},
+			{"id": "p2-oxygen-increase-4", "command": "Explain", "prompt": "Explain why animals could not evolve until long after algae first produced oxygen.", "answer": "Oxygen levels built up only gradually, as plants evolved, to a level that could support animals.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-carbon-dioxide-decrease",
+		"title": "How carbon dioxide decreased",
+		"topic": "Chemistry of the atmosphere",
+		"specRefs": ["4.9.1.4"],
+		"questions": [
+			{"id": "p2-carbon-dioxide-decrease-1", "command": "Explain", "prompt": "Explain how the oceans reduced the amount of carbon dioxide in the early atmosphere.", "answer": "CO₂ dissolved in the water and carbonates were precipitated, forming sediments.", "status": "draft"},
+			{"id": "p2-carbon-dioxide-decrease-2", "command": "Name", "prompt": "Name the process in plants and algae that removed carbon dioxide from the atmosphere.", "answer": "Photosynthesis.", "status": "draft"},
+			{"id": "p2-carbon-dioxide-decrease-3", "command": "Describe", "prompt": "Describe how limestone deposits formed.", "answer": "Shells and skeletons of marine organisms (calcium carbonate) and carbonate precipitates settled and were compressed.", "status": "draft"},
+			{"id": "p2-carbon-dioxide-decrease-4", "command": "Describe", "prompt": "Describe how coal was formed.", "answer": "Thick layers of plant material were buried and compressed over millions of years.", "status": "draft"},
+			{"id": "p2-carbon-dioxide-decrease-5", "command": "Describe", "prompt": "Describe how crude oil and natural gas formed.", "answer": "Plankton was buried in mud and compressed over millions of years, without oxygen.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-greenhouse-effect",
+		"title": "Greenhouse gases and the greenhouse effect",
+		"topic": "Chemistry of the atmosphere",
+		"specRefs": ["4.9.2.1"],
+		"questions": [
+			{"id": "p2-greenhouse-effect-1", "command": "Name", "prompt": "Name three greenhouse gases.", "answer": "Carbon dioxide, methane and water vapour.", "status": "draft"},
+			{"id": "p2-greenhouse-effect-2", "command": "State", "prompt": "State why greenhouse gases are important for life on Earth.", "answer": "They keep temperatures high enough to support life.", "status": "draft"},
+			{"id": "p2-greenhouse-effect-3", "command": "State", "prompt": "State the type of radiation that greenhouse gases absorb from the Earth's surface.", "answer": "Long wavelength (infrared) radiation.", "status": "draft"},
+			{"id": "p2-greenhouse-effect-4", "command": "Describe", "prompt": "Describe how the greenhouse effect warms the Earth.", "answer": "Short wavelength radiation passes in and warms the surface, which emits long wavelength radiation that greenhouse gases absorb.", "status": "draft"},
+			{"id": "p2-greenhouse-effect-5", "command": "Explain", "prompt": "Explain why short wavelength radiation from the Sun reaches the Earth's surface.", "answer": "Greenhouse gases do not absorb it strongly, so it passes through the atmosphere.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-human-greenhouse-gases",
+		"title": "Human activities and greenhouse gases",
+		"topic": "Chemistry of the atmosphere",
+		"specRefs": ["4.9.2.2"],
+		"questions": [
+			{"id": "p2-human-greenhouse-gases-1", "command": "Give", "prompt": "Give two human activities that increase the amount of carbon dioxide in the atmosphere.", "answer": "Any two: burning fossil fuels; deforestation; making cement.", "status": "draft"},
+			{"id": "p2-human-greenhouse-gases-2", "command": "Give", "prompt": "Give two human activities that increase the amount of methane in the atmosphere.", "answer": "Any two: cattle farming; growing rice; waste decaying in landfill; extracting oil and gas.", "status": "draft"},
+			{"id": "p2-human-greenhouse-gases-3", "command": "Explain", "prompt": "Explain why peer review is important for research on climate change.", "answer": "Other experts check the methods and conclusions, finding errors and bias before publication.", "status": "draft"},
+			{"id": "p2-human-greenhouse-gases-4", "command": "Suggest", "prompt": "Suggest why predictions about climate change contain uncertainty.", "answer": "The climate is very complex, so scientists use simplified models that cannot include every factor exactly.", "status": "draft"},
+			{"id": "p2-human-greenhouse-gases-5", "command": "Evaluate", "prompt": "Evaluate this claim: 'It was cold in my town last winter, so global warming is not happening.'", "answer": "Weak evidence: one place and one season. Climate needs global data over many years, ideally peer reviewed.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-climate-change",
+		"title": "Global climate change",
+		"topic": "Chemistry of the atmosphere",
+		"specRefs": ["4.9.2.3"],
+		"questions": [
+			{"id": "p2-climate-change-1", "command": "State", "prompt": "State the change in the atmosphere's temperature that is a major cause of climate change.", "answer": "An increase in average global temperature.", "status": "draft"},
+			{"id": "p2-climate-change-2", "command": "Describe", "prompt": "Describe four potential effects of global climate change.", "answer": "Any four: rising sea levels and flooding; more extreme weather; changed food production; loss of habitats or species; water shortages.", "status": "draft"},
+			{"id": "p2-climate-change-3", "command": "Explain", "prompt": "Explain why a rise in global temperature can raise sea levels.", "answer": "Ice on land melts and sea water expands as it warms.", "status": "draft"},
+			{"id": "p2-climate-change-4", "command": "Describe", "prompt": "Describe the trend and suggest a link. CO₂ (ppm): 1960 317, 2000 370, 2020 414. Temperature rose over the same period.", "answer": "CO₂ rose steadily; as a greenhouse gas it is likely to contribute to warming, though correlation alone does not prove it.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-carbon-footprint",
+		"title": "The carbon footprint",
+		"topic": "Chemistry of the atmosphere",
+		"specRefs": ["4.9.2.4"],
+		"questions": [
+			{"id": "p2-carbon-footprint-1", "command": "Define", "prompt": "Define carbon footprint.", "answer": "The total carbon dioxide and other greenhouse gases emitted over the full life cycle of a product, service or event.", "status": "draft"},
+			{"id": "p2-carbon-footprint-2", "command": "Describe", "prompt": "Describe two actions that would reduce carbon dioxide emissions.", "answer": "Any two: use renewable or nuclear energy; use public transport; insulate homes; carbon capture and storage.", "status": "draft"},
+			{"id": "p2-carbon-footprint-3", "command": "Give", "prompt": "Give two reasons why actions to reduce carbon footprints may be limited.", "answer": "Any two: cost; lack of public information; unwillingness to change lifestyle; lack of international agreement; technology not ready.", "status": "draft"},
+			{"id": "p2-carbon-footprint-4", "command": "Identify", "prompt": "Identify the journey with the smaller footprint per passenger: car, 24 kg CO₂ shared by 3 people; train, 6 kg each.", "answer": "The train: 6 kg each, compared with 24 ÷ 3 = 8 kg each by car.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-pollutant-sources",
+		"title": "Atmospheric pollutants from fuels",
+		"topic": "Chemistry of the atmosphere",
+		"specRefs": ["4.9.3.1"],
+		"questions": [
+			{"id": "p2-pollutant-sources-1", "command": "Explain", "prompt": "Explain how carbon monoxide is produced when fuels burn.", "answer": "Incomplete combustion: there is not enough oxygen to oxidise the carbon fully to CO₂.", "status": "draft"},
+			{"id": "p2-pollutant-sources-2", "command": "Explain", "prompt": "Explain how sulfur dioxide is produced when some fuels burn.", "answer": "Sulfur impurities in the fuel react with oxygen.", "status": "draft"},
+			{"id": "p2-pollutant-sources-3", "command": "Explain", "prompt": "Explain how oxides of nitrogen are formed in car engines.", "answer": "Nitrogen and oxygen from the air react at the high temperatures in the engine.", "status": "draft"},
+			{"id": "p2-pollutant-sources-4", "command": "Name", "prompt": "Name two types of solid or unburned substances from fuels that form particulates.", "answer": "Soot (carbon particles) and unburned hydrocarbons.", "status": "draft"},
+			{"id": "p2-pollutant-sources-5", "command": "Predict", "prompt": "Predict the products when a fuel containing carbon, hydrogen and sulfur burns in plenty of air.", "answer": "Carbon dioxide, water (vapour) and sulfur dioxide.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-pollutant-effects",
+		"title": "Effects of atmospheric pollutants",
+		"topic": "Chemistry of the atmosphere",
+		"specRefs": ["4.9.3.2"],
+		"questions": [
+			{"id": "p2-pollutant-effects-1", "command": "Explain", "prompt": "Explain why carbon monoxide is difficult to detect without a detector.", "answer": "It is colourless and odourless.", "status": "draft"},
+			{"id": "p2-pollutant-effects-2", "command": "State", "prompt": "State two problems caused by sulfur dioxide in the air.", "answer": "Respiratory problems in humans and acid rain.", "status": "draft"},
+			{"id": "p2-pollutant-effects-3", "command": "State", "prompt": "State two problems caused by particulates.", "answer": "Global dimming and health problems for humans.", "status": "draft"},
+			{"id": "p2-pollutant-effects-4", "command": "Explain", "prompt": "Explain why carbon monoxide is dangerous to breathe in.", "answer": "It is toxic: it binds to haemoglobin, so the blood carries less oxygen.", "status": "draft"},
+			{"id": "p2-pollutant-effects-5", "command": "Identify", "prompt": "Identify the likely pollutant gases: rain near a coal power station is unusually acidic and is damaging limestone.", "answer": "Sulfur dioxide and/or oxides of nitrogen, forming acid rain.", "status": "draft"}
+		]
+	}
+]
