@@ -77,7 +77,6 @@
 		"specRefs": ["2.2.1(c)"],
 		"questions": [
 			{"id": "combining-uncertainties-1", "command": "Define", "prompt": "Define absolute uncertainty.", "answer": "The uncertainty in a measurement expressed in the same units as the measurement, e.g. 2.0 ± 0.1 cm.", "status": "draft"},
-			{"id": "combining-uncertainties-2", "command": "State", "prompt": "State how percentage uncertainty is calculated from absolute uncertainty.", "answer": "Percentage uncertainty = (absolute uncertainty ÷ measured value) × 100%.", "status": "draft"},
 			{"id": "combining-uncertainties-3", "command": "State", "prompt": "State the rule for combining uncertainties when two quantities are added or subtracted.", "answer": "Add their absolute uncertainties.", "status": "draft"},
 			{"id": "combining-uncertainties-4", "command": "State", "prompt": "State the rule for combining uncertainties when two quantities are multiplied or divided.", "answer": "Add their percentage uncertainties.", "status": "draft"},
 			{"id": "combining-uncertainties-5", "command": "State", "prompt": "State the rule for combining uncertainties when a quantity is raised to a power.", "answer": "Multiply the percentage uncertainty by the power.", "status": "draft"},
@@ -94,7 +93,6 @@
 			{"id": "uncertainty-graphs-2", "command": "State", "prompt": "State what is meant by the line of best fit.", "answer": "A line drawn so that data points are balanced above and below it and it passes through as many error bars as possible.", "status": "draft"},
 			{"id": "uncertainty-graphs-3", "command": "State", "prompt": "State what is meant by the worst line on a graph.", "answer": "The steepest or shallowest line that is still consistent with all the error bars.", "status": "draft"},
 			{"id": "uncertainty-graphs-4", "command": "State", "prompt": "State how the uncertainty in a gradient is estimated from a graph.", "answer": "Take half the difference between the gradients of the steepest and shallowest acceptable lines.", "status": "draft"},
-			{"id": "uncertainty-graphs-5", "command": "State", "prompt": "State how percentage difference between an experimental value and an accepted value is calculated.", "answer": "Percentage difference = (difference between the values ÷ accepted value) × 100%.", "status": "draft"},
 			{"id": "uncertainty-graphs-6", "command": "State", "prompt": "State what is meant by an anomalous result and what should be done with it.", "answer": "A point that does not fit the trend; it should be ignored when drawing the line of best fit.", "status": "draft"}
 		]
 	},
@@ -119,11 +117,8 @@
 		"specRefs": ["2.3.1(c)", "2.3.1(d)"],
 		"questions": [
 			{"id": "vector-resolution-1", "command": "State", "prompt": "State how a vector triangle is used to find the resultant of two coplanar vectors.", "answer": "Draw the two vectors tip to tail; the resultant is the third side, from the tail of the first vector to the head of the second.", "status": "draft"},
-			{"id": "vector-resolution-2", "command": "State", "prompt": "State the equation for the horizontal component of a force F acting at an angle θ to the horizontal.", "answer": "Fx = F cos θ.", "status": "draft"},
-			{"id": "vector-resolution-3", "command": "State", "prompt": "State the equation for the vertical component of a force F acting at an angle θ to the horizontal.", "answer": "Fy = F sin θ.", "status": "draft"},
 			{"id": "vector-resolution-4", "command": "State", "prompt": "State what θ represents in the equation Fx = F cos θ.", "answer": "The angle between the force and the horizontal (x-axis).", "status": "draft"},
 			{"id": "vector-resolution-5", "command": "Define", "prompt": "Define resolving a vector.", "answer": "Splitting a vector into two perpendicular components.", "status": "draft"},
-			{"id": "vector-resolution-6", "command": "State", "prompt": "State how the magnitude of the resultant of two perpendicular components is calculated.", "answer": "Using Pythagoras: R = √(Fx² + Fy²).", "status": "draft"},
 			{"id": "vector-resolution-7", "command": "State", "prompt": "State how the magnitude of the resultant of two forces changes as the angle between them increases.", "answer": "It decreases (for forces of fixed magnitude).", "status": "draft"}
 		]
 	}

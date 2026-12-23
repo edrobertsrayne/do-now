@@ -279,7 +279,6 @@
 		"topic": "Forces",
 		"specRefs": ["4.5.7.3"],
 		"questions": [
-			{"id": "momentum-change-2", "command": "State", "prompt": "State what force is equal to, in words.", "answer": "The rate of change of momentum.", "status": "draft"},
 			{"id": "momentum-change-3", "command": "Explain", "prompt": "Explain how a cushioned surface or air bag reduces the force on a person in a collision.", "answer": "It increases the time over which the momentum changes, so the rate of change of momentum, and therefore the force, is reduced.", "status": "draft"}
 		]
 	}
