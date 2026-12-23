@@ -112,7 +112,7 @@
 			{"id": "chromosomes-1", "command": "Name", "prompt": "Name the molecule that chromosomes are made of.", "answer": "DNA.", "status": "draft"},
 			{"id": "chromosomes-2", "command": "State", "prompt": "State where chromosomes are found in a human body cell.", "answer": "In the nucleus.", "status": "draft"},
 			{"id": "chromosomes-3", "command": "State", "prompt": "State how many pairs of chromosomes a normal human body cell contains.", "answer": "23 pairs.", "status": "draft"},
-			{"id": "chromosomes-4", "command": "Define", "prompt": "Define a gene.", "answer": "A small section of DNA on a chromosome (that codes for a particular sequence of amino acids to make a specific protein).", "status": "draft"},
+			{"id": "chromosomes-4", "command": "State", "prompt": "State why chromosomes are normally found in pairs in body cells.", "answer": "One chromosome of each pair was inherited from each parent.", "status": "draft"},
 			{"id": "chromosomes-5", "command": "State", "prompt": "State how many chromosomes a human gamete contains.", "answer": "23.", "status": "draft"}
 		]
 	},
