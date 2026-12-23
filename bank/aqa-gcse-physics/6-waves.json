@@ -147,7 +147,6 @@
 			{"id": "lenses-1", "command": "Define", "prompt": "Define the focal length of a lens.", "answer": "The distance from the lens to the principal focus.", "status": "draft"},
 			{"id": "lenses-2", "command": "State", "prompt": "State whether the image produced by a concave lens is real or virtual.", "answer": "Always virtual.", "status": "draft"},
 			{"id": "lenses-3", "command": "Define", "prompt": "Define the principal focus of a convex lens.", "answer": "The point where parallel rays of light are brought to a focus by the lens.", "status": "draft"},
-			{"id": "lenses-4", "command": "Define", "prompt": "Define magnification.", "answer": "Image height ÷ object height (a ratio, so it has no units).", "status": "draft"},
 			{"id": "lenses-5", "command": "State", "prompt": "State how a lens forms an image.", "answer": "By refracting light.", "status": "draft"}
 		]
 	},

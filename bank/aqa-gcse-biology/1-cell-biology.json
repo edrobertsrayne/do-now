@@ -1,0 +1,223 @@
+[
+	{
+		"id": "eukaryotes-prokaryotes",
+		"title": "Eukaryotes and prokaryotes",
+		"topic": "Cell biology",
+		"specRefs": ["4.1.1.1"],
+		"questions": [
+			{"id": "eukaryotes-prokaryotes-1", "command": "Name", "prompt": "Name the type of cell that does not have a nucleus.", "answer": "A prokaryotic cell (accept bacterial cell).", "status": "draft"},
+			{"id": "eukaryotes-prokaryotes-2", "command": "Name", "prompt": "Name the small rings of DNA found in many bacterial cells.", "answer": "Plasmids.", "status": "draft"},
+			{"id": "eukaryotes-prokaryotes-3", "command": "State", "prompt": "State how the size of a prokaryotic cell compares with that of a eukaryotic cell.", "answer": "It is much smaller.", "status": "draft"},
+			{"id": "eukaryotes-prokaryotes-4", "command": "Give", "prompt": "Give one type of organism that is made of prokaryotic cells.", "answer": "Bacteria.", "status": "draft"},
+			{"id": "eukaryotes-prokaryotes-5", "command": "Describe", "prompt": "Describe how the genetic material is arranged in a bacterial cell.", "answer": "A single loop of DNA free in the cytoplasm (not in a nucleus); there may also be plasmids.", "status": "draft"}
+		]
+	},
+	{
+		"id": "animal-plant-cells",
+		"title": "Animal and plant cells",
+		"topic": "Cell biology",
+		"specRefs": ["4.1.1.2"],
+		"questions": [
+			{"id": "animal-plant-cells-1", "command": "Name", "prompt": "Name the part of a cell where most of the reactions of aerobic respiration take place.", "answer": "Mitochondria.", "status": "draft"},
+			{"id": "animal-plant-cells-2", "command": "State", "prompt": "State the function of ribosomes.", "answer": "To make proteins (protein synthesis).", "status": "draft"},
+			{"id": "animal-plant-cells-3", "command": "Give", "prompt": "Give three structures found in plant cells such as leaf cells but not in animal cells.", "answer": "Cell wall, chloroplasts and permanent vacuole.", "status": "draft"},
+			{"id": "animal-plant-cells-4", "command": "Name", "prompt": "Name the substance that strengthens the cell walls of plant and algal cells.", "answer": "Cellulose.", "status": "draft"},
+			{"id": "animal-plant-cells-5", "command": "State", "prompt": "State the function of the cell membrane.", "answer": "It controls what enters and leaves the cell.", "status": "draft"}
+		]
+	},
+	{
+		"id": "cell-specialisation",
+		"title": "Cell specialisation",
+		"topic": "Cell biology",
+		"specRefs": ["4.1.1.3"],
+		"questions": [
+			{"id": "cell-specialisation-1", "command": "Name", "prompt": "Name the specialised cell that carries electrical impulses around the body.", "answer": "A nerve cell (neurone).", "status": "draft"},
+			{"id": "cell-specialisation-2", "command": "State", "prompt": "State why sperm cells contain many mitochondria.", "answer": "To release energy (by respiration) for swimming.", "status": "draft"},
+			{"id": "cell-specialisation-3", "command": "Give", "prompt": "Give the function of the acrosome, the tip of a sperm cell's head.", "answer": "It contains enzymes that digest a way into the egg.", "status": "draft"},
+			{"id": "cell-specialisation-4", "command": "Explain", "prompt": "Explain how a muscle cell is adapted to its function.", "answer": "It has many mitochondria, which release the energy needed for contraction (accept protein fibres that can shorten).", "status": "draft"},
+			{"id": "cell-specialisation-5", "command": "Describe", "prompt": "Describe one way in which a xylem cell is adapted to carry water.", "answer": "One of: it forms a hollow tube; no end walls between cells; walls strengthened with lignin.", "status": "draft"}
+		]
+	},
+	{
+		"id": "cell-differentiation",
+		"title": "Cell differentiation",
+		"topic": "Cell biology",
+		"specRefs": ["4.1.1.4"],
+		"questions": [
+			{"id": "cell-differentiation-1", "command": "Define", "prompt": "Define cell differentiation.", "answer": "The process by which a cell changes to become specialised for a particular job.", "status": "draft"},
+			{"id": "cell-differentiation-2", "command": "State", "prompt": "State the stage of life at which most types of animal cell differentiate.", "answer": "At an early stage (in the embryo).", "status": "draft"},
+			{"id": "cell-differentiation-3", "command": "State", "prompt": "State how long many types of plant cell keep the ability to differentiate.", "answer": "Throughout the life of the plant.", "status": "draft"},
+			{"id": "cell-differentiation-4", "command": "Give", "prompt": "Give the main purposes of cell division in mature animals.", "answer": "Repair and replacement (of cells).", "status": "draft"},
+			{"id": "cell-differentiation-5", "command": "Describe", "prompt": "Describe what happens inside a cell as it differentiates.", "answer": "It gains different sub-cellular structures that let it carry out a particular function.", "status": "draft"}
+		]
+	},
+	{
+		"id": "microscopy",
+		"title": "Microscopy",
+		"topic": "Cell biology",
+		"specRefs": ["4.1.1.5"],
+		"questions": [
+			{"id": "microscopy-1", "command": "Name", "prompt": "Name the type of microscope that uses a beam of electrons to form an image.", "answer": "An electron microscope.", "status": "draft"},
+			{"id": "microscopy-2", "command": "Define", "prompt": "Define resolution, as used in microscopy.", "answer": "The ability to see two points that are close together as separate.", "status": "draft"},
+			{"id": "microscopy-3", "command": "Give", "prompt": "Give two advantages of an electron microscope over a light microscope.", "answer": "Higher magnification and higher resolution.", "status": "draft"},
+			{"id": "microscopy-4", "command": "Define", "prompt": "Define magnification.", "answer": "How many times bigger the image is than the real object.", "status": "draft"},
+			{"id": "microscopy-5", "command": "Explain", "prompt": "Explain why electron microscopes have improved our understanding of cells.", "answer": "They have higher magnification and resolution, so sub-cellular structures can be seen in much finer detail.", "status": "draft"}
+		]
+	},
+	{
+		"id": "microscopy-practical",
+		"title": "Using a light microscope",
+		"topic": "Cell biology",
+		"specRefs": ["4.1.1.2"],
+		"questions": [
+			{"id": "microscopy-practical-1", "command": "Name", "prompt": "Name the stain often used to make onion epidermis cells easier to see.", "answer": "Iodine solution.", "status": "draft"},
+			{"id": "microscopy-practical-2", "command": "Name", "prompt": "Name the part of a light microscope that the slide is placed on.", "answer": "The stage.", "status": "draft"},
+			{"id": "microscopy-practical-3", "command": "State", "prompt": "State which objective lens should be used first when viewing a slide.", "answer": "The lowest power (shortest) objective lens.", "status": "draft"},
+			{"id": "microscopy-practical-4", "command": "Describe", "prompt": "Describe how to lower a cover slip onto a specimen without trapping air bubbles.", "answer": "Rest one edge on the slide and lower it slowly at an angle, for example using a mounted needle.", "status": "draft"},
+			{"id": "microscopy-practical-5", "command": "Give", "prompt": "Give two rules for making a good scientific drawing of cells seen through a microscope.", "answer": "Any two: sharp pencil; clear unbroken lines; no shading; label parts with ruled lines; add the magnification or a scale.", "status": "draft"}
+		]
+	},
+	{
+		"id": "culturing-microorganisms",
+		"title": "Culturing microorganisms",
+		"topic": "Cell biology",
+		"specRefs": ["4.1.1.6"],
+		"questions": [
+			{"id": "culturing-microorganisms-1", "command": "Name", "prompt": "Name the type of cell division by which bacteria multiply.", "answer": "Binary fission.", "status": "draft"},
+			{"id": "culturing-microorganisms-2", "command": "State", "prompt": "State two conditions bacteria need to divide as often as every 20 minutes.", "answer": "Enough nutrients and a suitable temperature.", "status": "draft"},
+			{"id": "culturing-microorganisms-3", "command": "Name", "prompt": "Name the two forms of nutrient medium that can be used to grow bacteria.", "answer": "Nutrient broth solution and nutrient agar gel (colonies).", "status": "draft"},
+			{"id": "culturing-microorganisms-4", "command": "State", "prompt": "State why Petri dishes and culture media are sterilised before use.", "answer": "To kill unwanted microorganisms so they do not contaminate the culture.", "status": "draft"},
+			{"id": "culturing-microorganisms-5", "command": "Explain", "prompt": "Explain why an inoculating loop is passed through a flame before it is used.", "answer": "Heat kills any microorganisms on it, so only the intended bacteria are transferred.", "status": "draft"}
+		]
+	},
+	{
+		"id": "culturing-practical",
+		"title": "Testing antiseptics and antibiotics",
+		"topic": "Cell biology",
+		"specRefs": ["4.1.1.6"],
+		"questions": [
+			{"id": "culturing-practical-1", "command": "Name", "prompt": "Name the clear area around an antibiotic disc where bacteria have not grown.", "answer": "The zone of inhibition.", "status": "draft"},
+			{"id": "culturing-practical-2", "command": "State", "prompt": "State the maximum temperature usually used to incubate cultures in a school laboratory.", "answer": "25 °C.", "status": "draft"},
+			{"id": "culturing-practical-3", "command": "Give", "prompt": "Give the control disc you would use when testing antiseptics on a bacterial lawn.", "answer": "A paper disc soaked in sterile water.", "status": "draft"},
+			{"id": "culturing-practical-4", "command": "Explain", "prompt": "Explain why the lid of a Petri dish is taped but not sealed all the way round.", "answer": "The lid stays on to prevent contamination, while oxygen can still enter so harmful anaerobic bacteria are less likely to grow.", "status": "draft"},
+			{"id": "culturing-practical-5", "command": "Explain", "prompt": "Explain why Petri dishes are incubated upside down.", "answer": "To stop drops of condensation falling onto the agar and spreading the bacteria.", "status": "draft"}
+		]
+	},
+	{
+		"id": "chromosomes",
+		"title": "Chromosomes",
+		"topic": "Cell biology",
+		"specRefs": ["4.1.2.1"],
+		"questions": [
+			{"id": "chromosomes-1", "command": "Name", "prompt": "Name the molecule that chromosomes are made of.", "answer": "DNA.", "status": "draft"},
+			{"id": "chromosomes-2", "command": "State", "prompt": "State where chromosomes are found in a human body cell.", "answer": "In the nucleus.", "status": "draft"},
+			{"id": "chromosomes-3", "command": "State", "prompt": "State how many pairs of chromosomes a normal human body cell contains.", "answer": "23 pairs.", "status": "draft"},
+			{"id": "chromosomes-4", "command": "State", "prompt": "State why chromosomes are normally found in pairs in body cells.", "answer": "One chromosome of each pair was inherited from each parent.", "status": "draft"},
+			{"id": "chromosomes-5", "command": "State", "prompt": "State how many chromosomes a human gamete contains.", "answer": "23.", "status": "draft"}
+		]
+	},
+	{
+		"id": "cell-cycle-mitosis",
+		"title": "Mitosis and the cell cycle",
+		"topic": "Cell biology",
+		"specRefs": ["4.1.2.2"],
+		"questions": [
+			{"id": "cell-cycle-mitosis-1", "command": "Name", "prompt": "Name the type of cell division used for growth and repair.", "answer": "Mitosis.", "status": "draft"},
+			{"id": "cell-cycle-mitosis-2", "command": "State", "prompt": "State what happens to the DNA before a cell divides by mitosis.", "answer": "It replicates to form two copies of each chromosome.", "status": "draft"},
+			{"id": "cell-cycle-mitosis-3", "command": "State", "prompt": "State how many daughter cells are produced when a cell divides by mitosis.", "answer": "Two (genetically identical cells).", "status": "draft"},
+			{"id": "cell-cycle-mitosis-4", "command": "Describe", "prompt": "Describe what happens to the chromosomes and nucleus during mitosis.", "answer": "One set of chromosomes is pulled to each end of the cell and the nucleus divides.", "status": "draft"},
+			{"id": "cell-cycle-mitosis-5", "command": "Describe", "prompt": "Describe what happens in the cell cycle before mitosis begins.", "answer": "The cell grows, increases its number of sub-cellular structures (ribosomes, mitochondria) and replicates its DNA.", "status": "draft"}
+		]
+	},
+	{
+		"id": "stem-cells",
+		"title": "Stem cells",
+		"topic": "Cell biology",
+		"specRefs": ["4.1.2.3"],
+		"questions": [
+			{"id": "stem-cells-1", "command": "Define", "prompt": "Define a stem cell.", "answer": "An undifferentiated cell that can divide to make more cells of the same type and can differentiate into other cell types.", "status": "draft"},
+			{"id": "stem-cells-2", "command": "Name", "prompt": "Name the tissue in plants that contains stem cells.", "answer": "Meristem.", "status": "draft"},
+			{"id": "stem-cells-3", "command": "Name", "prompt": "Name one place in an adult human where stem cells are found.", "answer": "Bone marrow.", "status": "draft"},
+			{"id": "stem-cells-4", "command": "State", "prompt": "State one difference between embryonic stem cells and adult bone marrow stem cells.", "answer": "Embryonic stem cells can become most cell types; bone marrow stem cells can only form some, such as blood cells.", "status": "draft"},
+			{"id": "stem-cells-5", "command": "Give", "prompt": "Give one type of cell that adult bone marrow stem cells can form.", "answer": "Blood cells (accept red blood cells, white blood cells or platelets).", "status": "draft"}
+		]
+	},
+	{
+		"id": "stem-cell-uses",
+		"title": "Uses and risks of stem cells",
+		"topic": "Cell biology",
+		"specRefs": ["4.1.2.3"],
+		"questions": [
+			{"id": "stem-cell-uses-1", "command": "Name", "prompt": "Name two conditions that stem cell treatment may be able to help.", "answer": "Diabetes and paralysis.", "status": "draft"},
+			{"id": "stem-cell-uses-2", "command": "Give", "prompt": "Give one risk of using stem cells to treat patients.", "answer": "Transfer of a viral infection (accept rejection, or tumour formation).", "status": "draft"},
+			{"id": "stem-cell-uses-3", "command": "Give", "prompt": "Give one reason why some people object to using embryonic stem cells.", "answer": "Ethical or religious objections, e.g. a potential human life is destroyed.", "status": "draft"},
+			{"id": "stem-cell-uses-4", "command": "Explain", "prompt": "Explain why the patient's body does not reject cells made by therapeutic cloning.", "answer": "The embryo is made with the patient's genes, so the stem cells match the patient.", "status": "draft"},
+			{"id": "stem-cell-uses-5", "command": "Give", "prompt": "Give one reason for using meristem cells to clone plants.", "answer": "One of: to save rare species from extinction; to produce many disease-resistant crop plants quickly and cheaply.", "status": "draft"}
+		]
+	},
+	{
+		"id": "diffusion",
+		"title": "Diffusion",
+		"topic": "Cell biology",
+		"specRefs": ["4.1.3.1"],
+		"questions": [
+			{"id": "diffusion-1", "command": "Define", "prompt": "Define diffusion.", "answer": "The net movement of particles from an area of higher concentration to an area of lower concentration.", "status": "draft"},
+			{"id": "diffusion-2", "command": "Name", "prompt": "Name the waste gas that diffuses from body cells into the blood plasma.", "answer": "Carbon dioxide.", "status": "draft"},
+			{"id": "diffusion-3", "command": "Name", "prompt": "Name the organ that removes urea from the blood and excretes it in urine.", "answer": "The kidney.", "status": "draft"},
+			{"id": "diffusion-4", "command": "Give", "prompt": "Give three factors that affect the rate of diffusion.", "answer": "Concentration gradient, temperature and surface area of the membrane.", "status": "draft"},
+			{"id": "diffusion-5", "command": "Explain", "prompt": "Explain why diffusion happens faster at a higher temperature.", "answer": "Particles have more kinetic energy, so they move faster.", "status": "draft"}
+		]
+	},
+	{
+		"id": "exchange-surfaces",
+		"title": "Exchange surfaces",
+		"topic": "Cell biology",
+		"specRefs": ["4.1.3.1"],
+		"questions": [
+			{"id": "exchange-surfaces-1", "command": "Give", "prompt": "Give the meaning of surface area to volume ratio.", "answer": "The size of an organism's (or object's) surface compared with its volume.", "status": "draft"},
+			{"id": "exchange-surfaces-2", "command": "Name", "prompt": "Name the finger-like structures that increase the surface area of the small intestine.", "answer": "Villi.", "status": "draft"},
+			{"id": "exchange-surfaces-3", "command": "Name", "prompt": "Name the structures in fish where oxygen diffuses from water into the blood.", "answer": "Gills.", "status": "draft"},
+			{"id": "exchange-surfaces-4", "command": "Give", "prompt": "Give two features of an exchange surface in animals that make diffusion efficient.", "answer": "Any two: large surface area; thin membrane (short diffusion path); good blood supply; ventilation.", "status": "draft"},
+			{"id": "exchange-surfaces-5", "command": "Explain", "prompt": "Explain why large multicellular organisms need specialised exchange surfaces.", "answer": "Their surface area to volume ratio is small, so diffusion through the outer surface alone cannot supply their needs.", "status": "draft"}
+		]
+	},
+	{
+		"id": "osmosis",
+		"title": "Osmosis",
+		"topic": "Cell biology",
+		"specRefs": ["4.1.3.2"],
+		"questions": [
+			{"id": "osmosis-1", "command": "Define", "prompt": "Define osmosis.", "answer": "The diffusion of water from a dilute solution to a concentrated solution through a partially permeable membrane.", "status": "draft"},
+			{"id": "osmosis-2", "command": "Name", "prompt": "Name the type of membrane needed for osmosis to happen.", "answer": "A partially permeable membrane.", "status": "draft"},
+			{"id": "osmosis-3", "command": "State", "prompt": "State what happens to an animal cell placed in pure water.", "answer": "It takes in water, swells and may burst.", "status": "draft"},
+			{"id": "osmosis-4", "command": "Explain", "prompt": "Explain why a plant cell does not burst when placed in pure water.", "answer": "The strong cell wall resists the pressure as the cell takes in water.", "status": "draft"},
+			{"id": "osmosis-5", "command": "Describe", "prompt": "Describe what happens to plant tissue placed in a very concentrated sugar solution.", "answer": "Water leaves the cells by osmosis, so the tissue loses mass and becomes soft (flaccid).", "status": "draft"}
+		]
+	},
+	{
+		"id": "osmosis-practical",
+		"title": "Investigating osmosis",
+		"topic": "Cell biology",
+		"specRefs": ["4.1.3.2"],
+		"questions": [
+			{"id": "osmosis-practical-1", "command": "Name", "prompt": "Name the independent variable when potato cylinders are placed in different sugar solutions.", "answer": "The concentration of the sugar (or salt) solution.", "status": "draft"},
+			{"id": "osmosis-practical-2", "command": "State", "prompt": "State why potato cylinders are blotted dry before their mass is measured.", "answer": "To remove surface water that would add to the measured mass.", "status": "draft"},
+			{"id": "osmosis-practical-3", "command": "Give", "prompt": "Give two variables to control when investigating osmosis in potato cylinders.", "answer": "Any two: temperature; time in solution; volume of solution; size of cylinder; type or age of potato.", "status": "draft"},
+			{"id": "osmosis-practical-4", "command": "Explain", "prompt": "Explain why percentage change in mass is used to compare potato cylinders.", "answer": "The cylinders have different starting masses, so percentage change allows a fair comparison.", "status": "draft"},
+			{"id": "osmosis-practical-5", "command": "State", "prompt": "State what it shows if a potato cylinder does not change mass in a solution.", "answer": "There is no net movement of water: the solution has the same concentration as the potato cells.", "status": "draft"}
+		]
+	},
+	{
+		"id": "active-transport",
+		"title": "Active transport",
+		"topic": "Cell biology",
+		"specRefs": ["4.1.3.3"],
+		"questions": [
+			{"id": "active-transport-1", "command": "Define", "prompt": "Define active transport.", "answer": "Movement of substances from a dilute to a more concentrated solution (against the concentration gradient), using energy from respiration.", "status": "draft"},
+			{"id": "active-transport-2", "command": "Name", "prompt": "Name the process that releases the energy needed for active transport.", "answer": "Respiration.", "status": "draft"},
+			{"id": "active-transport-3", "command": "Name", "prompt": "Name the substances that root hair cells take in from the soil by active transport.", "answer": "Mineral ions.", "status": "draft"},
+			{"id": "active-transport-4", "command": "Name", "prompt": "Name the sugar that is absorbed from the gut into the blood by active transport.", "answer": "Glucose.", "status": "draft"},
+			{"id": "active-transport-5", "command": "Explain", "prompt": "Explain why root hair cells contain many mitochondria.", "answer": "Mitochondria release energy by respiration, which is needed for active transport of mineral ions.", "status": "draft"}
+		]
+	}
+]
