@@ -32,24 +32,30 @@ export function dueLesson(skill: SkillState, config: Config): number {
 	return skill.lastPracticed + intervalAfter(config, skill.practices);
 }
 
-/** Tick a skill as taught at the current lesson. No-op if already taught. */
+/** Replace the unticked history, leaving the field off when there is none. */
+function withUnticked(state: ClassState, unticked: Record<string, SkillState>): ClassState {
+	const { unticked: _old, ...rest } = state;
+	return Object.keys(unticked).length > 0 ? { ...rest, unticked } : rest;
+}
+
+/**
+ * Tick a skill as taught at the current lesson, or restore its schedule if it was
+ * unticked since the last Do Now. No-op if already taught.
+ */
 export function markTaught(bank: Bank, state: ClassState, skillId: string): ClassState {
 	if (!bank.skills.some((s) => s.id === skillId)) throw new Error(`Unknown skill: ${skillId}`);
 	if (state.skills[skillId]) return state;
-	return {
-		...state,
-		skills: {
-			...state.skills,
-			[skillId]: { taughtAt: state.lesson, practices: 0, lastPracticed: state.lesson }
-		}
-	};
+	const { [skillId]: kept, ...unticked } = state.unticked ?? {};
+	const skill = kept ?? { taughtAt: state.lesson, practices: 0, lastPracticed: state.lesson };
+	return withUnticked({ ...state, skills: { ...state.skills, [skillId]: skill } }, unticked);
 }
 
-/** Untick a skill. Drops its schedule state. */
+/** Untick a skill. Its schedule state is kept until the next Do Now is generated. */
 export function unmarkTaught(state: ClassState, skillId: string): ClassState {
-	if (!state.skills[skillId]) return state;
+	const skill = state.skills[skillId];
+	if (!skill) return state;
 	const { [skillId]: _removed, ...rest } = state.skills;
-	return { ...state, skills: rest };
+	return { ...state, skills: rest, unticked: { ...state.unticked, [skillId]: skill } };
 }
 
 interface Candidate {
@@ -90,7 +96,8 @@ function pickQuestion(skill: Skill, lastUsed: Record<string, number>): Question 
 /**
  * Generate the next Do Now. Pure: returns the new class state and the quiz.
  * With no taught skills the state is returned unchanged and the quiz is empty,
- * so the lesson counter does not advance. If skills are taught but none is due
+ * so the lesson counter does not advance. Otherwise generating permanently
+ * discards the history of unticked skills. If skills are taught but none is due
  * (and padding is off) the lesson still advances with an empty quiz.
  *
  * When more skills are due than there are slots, the due skills are sampled
@@ -117,6 +124,7 @@ export function generateDoNow(
 	if (candidates.length === 0)
 		return { state, doNow: { lesson: state.lesson, items: [], base: state } };
 	candidates.sort(byPriority);
+	const { unticked: _discarded, ...taught } = state;
 
 	const latestTaught = Math.max(...candidates.map((c) => c.s.taughtAt));
 	const reserved = candidates.find(
@@ -147,7 +155,7 @@ export function generateDoNow(
 	picked.sort((a, b) => byPriority(a.c, b.c));
 
 	if (picked.length === 0)
-		return { state: { ...state, lesson }, doNow: { lesson, items: [], base: state } };
+		return { state: { ...taught, lesson }, doNow: { lesson, items: [], base: taught } };
 
 	const skills = { ...state.skills };
 	const lastUsed = { ...state.lastUsed };
@@ -167,7 +175,7 @@ export function generateDoNow(
 			skills[c.skill.id] = { ...c.s, practices: c.s.practices + 1, lastPracticed: lesson };
 		lastUsed[question.id] = lesson;
 	}
-	return { state: { lesson, skills, lastUsed }, doNow: { lesson, items, base: state } };
+	return { state: { lesson, skills, lastUsed }, doNow: { lesson, items, base: taught } };
 }
 
 /**
@@ -193,9 +201,12 @@ export function replaceItem(
 	const skills = { ...state.skills };
 	const { [old.question.id]: _shown, ...otherUsed } = state.lastUsed;
 	const lastUsed = otherUsed;
-	const current = skills[old.skillId];
+	// Unticked since generation: roll back the kept history instead.
+	const unticked = { ...state.unticked };
+	const record = skills[old.skillId] ? skills : unticked;
+	const current = record[old.skillId];
 	if (current && old.reason !== 'early' && current.practices === old.priorPractices + 1) {
-		skills[old.skillId] = {
+		record[old.skillId] = {
 			...current,
 			practices: old.priorPractices,
 			lastPracticed: base.skills[old.skillId]?.lastPracticed ?? current.taughtAt
@@ -240,7 +251,7 @@ export function replaceItem(
 		// No other skill to offer: try a different question for the same skill.
 		const skill = bank.skills.find((s) => s.id === old.skillId);
 		const alternatives = skill?.questions.filter((q) => q.id !== old.question.id) ?? [];
-		if (!skill || alternatives.length === 0) return null;
+		if (!skill || !skills[old.skillId] || alternatives.length === 0) return null;
 		const question = pickQuestion({ ...skill, questions: alternatives }, lastUsed);
 		if (!question) return null;
 		item = { ...old, question };
@@ -252,5 +263,8 @@ export function replaceItem(
 	lastUsed[item.question.id] = lesson;
 
 	const items = doNow.items.map((it, i) => (i === index ? item : it));
-	return { state: { ...state, skills, lastUsed }, doNow: { ...doNow, items, dismissed } };
+	return {
+		state: withUnticked({ ...state, skills, lastUsed }, unticked),
+		doNow: { ...doNow, items, dismissed }
+	};
 }

@@ -81,7 +81,10 @@
 							style:background={topic.dot}
 						></div>
 					</div>
-					<p class="hint">Tick a skill when you teach it. Unticking resets its schedule.</p>
+					<p class="hint">
+						Tick a skill when you teach it. Unticking resets its schedule when the next Do Now is
+						generated.
+					</p>
 					<ul>
 						{#each skills as skill (skill.id)}
 							<li>
