@@ -1,0 +1,177 @@
+[
+	{
+		"id": "p1-chemical-bonds",
+		"title": "Types of chemical bond",
+		"topic": "Bonding, structure and the properties of matter",
+		"specRefs": ["4.2.1.1"],
+		"questions": [
+			{"id": "p1-chemical-bonds-1", "command": "Name", "prompt": "Name the three types of strong chemical bond.", "answer": "Ionic, covalent and metallic.", "status": "draft"},
+			{"id": "p1-chemical-bonds-2", "command": "State", "prompt": "State the type of bonding in magnesium oxide and in carbon dioxide.", "answer": "Magnesium oxide: ionic. Carbon dioxide: covalent.", "status": "draft"},
+			{"id": "p1-chemical-bonds-3", "command": "Describe", "prompt": "Describe what happens to outer electrons in ionic and in covalent bonding.", "answer": "Ionic: electrons are transferred from metal to non-metal atoms. Covalent: pairs of electrons are shared between atoms.", "status": "draft"},
+			{"id": "p1-chemical-bonds-4", "command": "State", "prompt": "State the type of bonding in brass, an alloy of copper and zinc.", "answer": "Metallic.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-ionic-bonding",
+		"title": "Ionic bonding",
+		"topic": "Bonding, structure and the properties of matter",
+		"specRefs": ["4.2.1.2"],
+		"questions": [
+			{"id": "p1-ionic-bonding-1", "command": "State", "prompt": "State the charge on the ions formed by Group 2 and Group 6 elements.", "answer": "Group 2: 2+. Group 6: 2−.", "status": "draft"},
+			{"id": "p1-ionic-bonding-2", "command": "Describe", "prompt": "Describe what happens when a sodium atom reacts with a chlorine atom.", "answer": "Sodium loses its one outer electron to chlorine, forming Na⁺ and Cl⁻ ions, which attract each other.", "status": "draft"},
+			{"id": "p1-ionic-bonding-3", "command": "Describe", "prompt": "Describe the electron transfer when magnesium oxide forms.", "answer": "A magnesium atom transfers two electrons to an oxygen atom, forming Mg²⁺ and O²⁻.", "status": "draft"},
+			{"id": "p1-ionic-bonding-4", "command": "Deduce", "prompt": "Deduce the formula of the ionic compound formed from calcium and fluorine.", "answer": "CaF₂ (one Ca²⁺ to two F⁻).", "status": "draft"},
+			{"id": "p1-ionic-bonding-5", "command": "Explain", "prompt": "Explain why a potassium ion, K⁺, has a charge of 1+.", "answer": "The atom has lost one electron, so it has 19 protons but only 18 electrons.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-ionic-compounds",
+		"title": "Structure and properties of ionic compounds",
+		"topic": "Bonding, structure and the properties of matter",
+		"specRefs": ["4.2.1.3", "4.2.2.3"],
+		"questions": [
+			{"id": "p1-ionic-compounds-1", "command": "Describe", "prompt": "Describe the structure of solid sodium chloride.", "answer": "A giant ionic lattice of Na⁺ and Cl⁻ ions held by strong electrostatic forces acting in all directions.", "status": "draft"},
+			{"id": "p1-ionic-compounds-2", "command": "Explain", "prompt": "Explain why sodium chloride has a high melting point.", "answer": "A large amount of energy is needed to break the many strong electrostatic forces between oppositely charged ions.", "status": "draft"},
+			{"id": "p1-ionic-compounds-3", "command": "Explain", "prompt": "Explain why ionic compounds conduct electricity when molten but not when solid.", "answer": "When molten the ions are free to move and carry charge; in the solid they are held in fixed positions.", "status": "draft"},
+			{"id": "p1-ionic-compounds-4", "command": "Deduce", "prompt": "Deduce the empirical formula: a model of an ionic lattice contains 4 ions of X²⁺ and 8 ions of Y⁻.", "answer": "XY₂ (the ratio 4 : 8 simplifies to 1 : 2).", "status": "draft"},
+			{"id": "p1-ionic-compounds-5", "command": "Give", "prompt": "Give one limitation of a ball and stick model of sodium chloride.", "answer": "Any one: ions are not held by sticks; the gaps between ions are not real; it shows only a tiny part of the lattice.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-covalent-bonding",
+		"title": "Covalent bonding",
+		"topic": "Bonding, structure and the properties of matter",
+		"specRefs": ["4.2.1.4"],
+		"questions": [
+			{"id": "p1-covalent-bonding-1", "command": "Define", "prompt": "Define a covalent bond.", "answer": "A shared pair of electrons between two atoms.", "status": "draft"},
+			{"id": "p1-covalent-bonding-2", "command": "State", "prompt": "State the number of covalent bonds in a methane molecule, CH₄.", "answer": "Four single bonds.", "status": "draft"},
+			{"id": "p1-covalent-bonding-3", "command": "State", "prompt": "State the type of covalent bond in an oxygen molecule, O₂.", "answer": "A double bond (two shared pairs of electrons).", "status": "draft"},
+			{"id": "p1-covalent-bonding-4", "command": "Deduce", "prompt": "Deduce the molecular formula: a model shows 2 carbon atoms joined to each other and each joined to 3 hydrogen atoms.", "answer": "C₂H₆", "status": "draft"},
+			{"id": "p1-covalent-bonding-5", "command": "Give", "prompt": "Give one limitation of a dot and cross diagram of a water molecule.", "answer": "Any one: does not show the 3D shape; suggests electrons from different atoms are different; does not show relative sizes of atoms.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-metallic-bonding",
+		"title": "Metallic bonding",
+		"topic": "Bonding, structure and the properties of matter",
+		"specRefs": ["4.2.1.5"],
+		"questions": [
+			{"id": "p1-metallic-bonding-1", "command": "Describe", "prompt": "Describe the structure of a metal.", "answer": "A giant structure of atoms (positive ions) arranged in a regular pattern, surrounded by delocalised outer electrons.", "status": "draft"},
+			{"id": "p1-metallic-bonding-2", "command": "State", "prompt": "State what is meant by delocalised electrons.", "answer": "Electrons that are not fixed to one atom and are free to move through the whole structure.", "status": "draft"},
+			{"id": "p1-metallic-bonding-3", "command": "Explain", "prompt": "Explain why metallic bonds are strong.", "answer": "There is strong electrostatic attraction between the positive metal ions and the delocalised electrons.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-states-of-matter",
+		"title": "States of matter and state symbols",
+		"topic": "Bonding, structure and the properties of matter",
+		"specRefs": ["4.2.2.1", "4.2.2.2"],
+		"questions": [
+			{"id": "p1-states-of-matter-1", "command": "Name", "prompt": "Name the changes of state that take place at the melting point.", "answer": "Melting and freezing.", "status": "draft"},
+			{"id": "p1-states-of-matter-2", "command": "State", "prompt": "State the meaning of the state symbol (aq).", "answer": "Aqueous: dissolved in water.", "status": "draft"},
+			{"id": "p1-states-of-matter-3", "command": "Add", "prompt": "Add state symbols for magnesium reacting with hydrochloric acid: Mg + 2HCl → MgCl₂ + H₂", "answer": "Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g)", "status": "draft"},
+			{"id": "p1-states-of-matter-4", "command": "Determine", "prompt": "Determine the state at 25 °C of a substance that melts at −7 °C and boils at 59 °C.", "answer": "Liquid (25 °C is above its melting point and below its boiling point).", "status": "draft"},
+			{"id": "p1-states-of-matter-5", "command": "Explain", "prompt": "Explain why a substance with strong forces between its particles has a high boiling point.", "answer": "More energy is needed to overcome the forces and separate the particles.", "status": "draft"},
+			{"id": "p1-states-of-matter-6", "command": "Explain", "prompt": "Explain why a single atom of copper does not have the bulk properties of copper.", "answer": "Properties such as melting point and conductivity depend on how very many atoms are arranged and interact.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-particle-model-limits",
+		"title": "Limitations of the particle model (HT only)",
+		"topic": "Bonding, structure and the properties of matter",
+		"specRefs": ["4.2.2.1"],
+		"questions": [
+			{"id": "p1-particle-model-limits-1", "command": "Give", "prompt": "Give two limitations of the simple particle model.", "answer": "Any two: it shows no forces between particles; all particles are shown as spheres; the spheres are shown as solid.", "status": "draft"},
+			{"id": "p1-particle-model-limits-2", "command": "Explain", "prompt": "Explain why the simple particle model cannot predict different melting points.", "answer": "It does not show the forces between particles, whose strength determines the energy needed to melt.", "status": "draft"},
+			{"id": "p1-particle-model-limits-3", "command": "Explain", "prompt": "Explain why showing all particles as solid spheres is a limitation.", "answer": "Particles are atoms, molecules or ions with different shapes and structures, and atoms are mostly empty space.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-small-molecules",
+		"title": "Properties of small molecules",
+		"topic": "Bonding, structure and the properties of matter",
+		"specRefs": ["4.2.2.4"],
+		"questions": [
+			{"id": "p1-small-molecules-1", "command": "Explain", "prompt": "Explain why carbon dioxide has a low boiling point.", "answer": "It is made of small molecules with weak intermolecular forces, which need little energy to overcome.", "status": "draft"},
+			{"id": "p1-small-molecules-2", "command": "State", "prompt": "State what is overcome when liquid water boils.", "answer": "The weak intermolecular forces between molecules (not the covalent bonds).", "status": "draft"},
+			{"id": "p1-small-molecules-3", "command": "Explain", "prompt": "Explain the trend in boiling point: methane −162 °C, propane −42 °C, pentane 36 °C.", "answer": "Boiling point rises as molecules get larger because intermolecular forces increase, needing more energy to overcome.", "status": "draft"},
+			{"id": "p1-small-molecules-4", "command": "Explain", "prompt": "Explain why small molecular substances do not conduct electricity.", "answer": "The molecules have no overall electric charge.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-polymer-structure",
+		"title": "Structure of polymers",
+		"topic": "Bonding, structure and the properties of matter",
+		"specRefs": ["4.2.2.5"],
+		"questions": [
+			{"id": "p1-polymer-structure-1", "command": "State", "prompt": "State the type of bond that links the atoms within a polymer molecule.", "answer": "Strong covalent bonds.", "status": "draft"},
+			{"id": "p1-polymer-structure-2", "command": "Explain", "prompt": "Explain why polymers are solids at room temperature.", "answer": "Their very large molecules have relatively strong intermolecular forces, which need a lot of energy to overcome.", "status": "draft"},
+			{"id": "p1-polymer-structure-3", "command": "Deduce", "prompt": "Deduce the molecular formula of poly(ethene) if its repeating unit is –CH₂–CH₂– and it repeats n times.", "answer": "(C₂H₄)ₙ, where n is a large number.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-giant-covalent",
+		"title": "Giant covalent structures",
+		"topic": "Bonding, structure and the properties of matter",
+		"specRefs": ["4.2.2.6"],
+		"questions": [
+			{"id": "p1-giant-covalent-1", "command": "Name", "prompt": "Name three substances with giant covalent structures.", "answer": "Diamond, graphite and silicon dioxide.", "status": "draft"},
+			{"id": "p1-giant-covalent-2", "command": "Explain", "prompt": "Explain why silicon dioxide has a very high melting point.", "answer": "It is a giant covalent structure: many strong covalent bonds must be broken, needing a lot of energy.", "status": "draft"},
+			{"id": "p1-giant-covalent-3", "command": "Deduce", "prompt": "Deduce the structure type: solid Z melts at 1600 °C and does not conduct electricity when solid or molten.", "answer": "Giant covalent (very high melting point and no mobile charged particles).", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-metals-alloys",
+		"title": "Properties of metals and alloys",
+		"topic": "Bonding, structure and the properties of matter",
+		"specRefs": ["4.2.2.7", "4.2.2.8"],
+		"questions": [
+			{"id": "p1-metals-alloys-1", "command": "Explain", "prompt": "Explain why pure metals can be bent and shaped.", "answer": "Their atoms are arranged in layers that can slide over each other.", "status": "draft"},
+			{"id": "p1-metals-alloys-2", "command": "Define", "prompt": "Define an alloy.", "answer": "A mixture of a metal with one or more other elements, usually other metals.", "status": "draft"},
+			{"id": "p1-metals-alloys-3", "command": "Explain", "prompt": "Explain why alloys are harder than pure metals.", "answer": "The different-sized atoms distort the layers, so they cannot slide over each other easily.", "status": "draft"},
+			{"id": "p1-metals-alloys-4", "command": "Explain", "prompt": "Explain why metals are good conductors of electricity.", "answer": "Delocalised electrons can move through the structure and carry electrical charge.", "status": "draft"},
+			{"id": "p1-metals-alloys-5", "command": "Explain", "prompt": "Explain why metals are good conductors of thermal energy.", "answer": "Delocalised electrons transfer energy through the metal.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-diamond-graphite",
+		"title": "Diamond and graphite",
+		"topic": "Bonding, structure and the properties of matter",
+		"specRefs": ["4.2.3.1", "4.2.3.2"],
+		"questions": [
+			{"id": "p1-diamond-graphite-1", "command": "State", "prompt": "State the number of covalent bonds formed by each carbon atom in diamond and in graphite.", "answer": "Diamond: 4. Graphite: 3.", "status": "draft"},
+			{"id": "p1-diamond-graphite-2", "command": "Explain", "prompt": "Explain why diamond is very hard.", "answer": "Each carbon atom has four strong covalent bonds in a giant covalent structure.", "status": "draft"},
+			{"id": "p1-diamond-graphite-3", "command": "Explain", "prompt": "Explain why graphite is soft and slippery.", "answer": "It has layers with no covalent bonds between them, so the layers can slide over each other.", "status": "draft"},
+			{"id": "p1-diamond-graphite-4", "command": "Explain", "prompt": "Explain why graphite conducts electricity.", "answer": "One electron from each carbon atom is delocalised and can move and carry charge.", "status": "draft"},
+			{"id": "p1-diamond-graphite-5", "command": "Explain", "prompt": "Explain why diamond does not conduct electricity.", "answer": "All four outer electrons of each carbon are used in covalent bonds, so there are no delocalised electrons.", "status": "draft"},
+			{"id": "p1-diamond-graphite-6", "command": "State", "prompt": "State one way in which graphite is similar to a metal.", "answer": "It has delocalised electrons (so conducts electricity and thermal energy).", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-graphene-fullerenes",
+		"title": "Graphene and fullerenes",
+		"topic": "Bonding, structure and the properties of matter",
+		"specRefs": ["4.2.3.3"],
+		"questions": [
+			{"id": "p1-graphene-fullerenes-1", "command": "Describe", "prompt": "Describe the structure of graphene.", "answer": "A single layer of graphite: a one-atom-thick sheet of carbon atoms in hexagonal rings.", "status": "draft"},
+			{"id": "p1-graphene-fullerenes-2", "command": "Define", "prompt": "Define a fullerene.", "answer": "A molecule of carbon atoms with a hollow shape.", "status": "draft"},
+			{"id": "p1-graphene-fullerenes-3", "command": "State", "prompt": "State the formula and shape of Buckminsterfullerene.", "answer": "C₆₀; spherical.", "status": "draft"},
+			{"id": "p1-graphene-fullerenes-4", "command": "Explain", "prompt": "Explain why graphene is useful in electronics.", "answer": "Delocalised electrons let it conduct electricity, and its strong covalent bonds make a strong, very thin sheet.", "status": "draft"},
+			{"id": "p1-graphene-fullerenes-5", "command": "Identify", "prompt": "Identify this structure: a hollow cylinder of carbon atoms with a very high length to diameter ratio. Give one use.", "answer": "A carbon nanotube. Uses: electronics, nanotechnology or reinforcing materials.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-nanoparticles",
+		"title": "Nanoparticles (chemistry only)",
+		"topic": "Bonding, structure and the properties of matter",
+		"specRefs": ["4.2.4.1", "4.2.4.2"],
+		"questions": [
+			{"id": "p1-nanoparticles-1", "command": "State", "prompt": "State the size range of nanoparticles.", "answer": "1 to 100 nm.", "status": "draft"},
+			{"id": "p1-nanoparticles-2", "command": "Calculate", "prompt": "Calculate the surface area to volume ratio of a cube with sides of 10 nm.", "answer": "Area = 6 × 10² = 600 nm²; volume = 10³ = 1000 nm³; ratio = 600 ÷ 1000 = 0.6 nm⁻¹ (0.6 : 1).", "status": "draft"},
+			{"id": "p1-nanoparticles-3", "command": "Deduce", "prompt": "Deduce the effect on the surface area to volume ratio when a cube's side decreases from 100 nm to 10 nm.", "answer": "It becomes 10 times bigger (from 0.06 to 0.6 nm⁻¹).", "status": "draft"},
+			{"id": "p1-nanoparticles-4", "command": "Explain", "prompt": "Explain why less of a catalyst may be needed when it is used as nanoparticles.", "answer": "Nanoparticles have a high surface area to volume ratio, so more of the material is exposed to react.", "status": "draft"},
+			{"id": "p1-nanoparticles-5", "command": "Give", "prompt": "Give one possible risk of using nanoparticles in sun creams.", "answer": "Any one: they may be absorbed into the body or enter cells; long-term effects are unknown; they may harm the environment.", "status": "draft"},
+			{"id": "p1-nanoparticles-6", "command": "Determine", "prompt": "Determine whether a particle of diameter 2 × 10⁻⁶ m is a nanoparticle, fine particle or coarse particle.", "answer": "Fine particle (PM2.5): 2000 nm is between 100 nm and 2500 nm.", "status": "draft"}
+		]
+	}
+]

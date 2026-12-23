@@ -1,0 +1,206 @@
+[
+	{
+		"id": "p1-metal-oxides",
+		"title": "Metal oxides, oxidation and reduction",
+		"topic": "Chemical changes",
+		"specRefs": ["4.4.1.1"],
+		"questions": [
+			{"id": "p1-metal-oxides-1", "command": "Define", "prompt": "Define oxidation in terms of oxygen.", "answer": "Gain of oxygen.", "status": "draft"},
+			{"id": "p1-metal-oxides-2", "command": "Name", "prompt": "Name the product formed when zinc reacts with oxygen and state the type of reaction.", "answer": "Zinc oxide; oxidation.", "status": "draft"},
+			{"id": "p1-metal-oxides-3", "command": "Identify", "prompt": "Identify the substance reduced: CuO + H₂ → Cu + H₂O", "answer": "Copper oxide, because it loses oxygen.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-reactivity-series",
+		"title": "The reactivity series",
+		"topic": "Chemical changes",
+		"specRefs": ["4.4.1.2"],
+		"questions": [
+			{"id": "p1-reactivity-series-1", "command": "State", "prompt": "State the order of reactivity, most reactive first: copper, magnesium, potassium, iron.", "answer": "Potassium, magnesium, iron, copper.", "status": "draft"},
+			{"id": "p1-reactivity-series-2", "command": "State", "prompt": "State what a metal atom forms when it reacts.", "answer": "A positive ion.", "status": "draft"},
+			{"id": "p1-reactivity-series-3", "command": "Explain", "prompt": "Explain why potassium is more reactive than magnesium.", "answer": "Potassium has a greater tendency to form its positive ion.", "status": "draft"},
+			{"id": "p1-reactivity-series-4", "command": "Describe", "prompt": "Describe what happens when copper is added to dilute hydrochloric acid.", "answer": "No reaction, because copper is less reactive than hydrogen.", "status": "draft"},
+			{"id": "p1-reactivity-series-5", "command": "Deduce", "prompt": "Deduce the order of reactivity: metal X fizzes quickly in acid, Y does not react and Z fizzes slowly.", "answer": "X is most reactive, then Z, then Y.", "status": "draft"},
+			{"id": "p1-reactivity-series-6", "command": "Predict", "prompt": "Predict what you would see when zinc is added to copper sulfate solution.", "answer": "A brown/pink solid (copper) coats the zinc and the blue colour fades.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-metal-extraction",
+		"title": "Extraction of metals and reduction",
+		"topic": "Chemical changes",
+		"specRefs": ["4.4.1.3"],
+		"questions": [
+			{"id": "p1-metal-extraction-1", "command": "Explain", "prompt": "Explain why gold is found in the Earth as the metal itself.", "answer": "It is very unreactive, so it does not combine with other elements.", "status": "draft"},
+			{"id": "p1-metal-extraction-2", "command": "Name", "prompt": "Name the element used to reduce iron oxide in the extraction of iron.", "answer": "Carbon.", "status": "draft"},
+			{"id": "p1-metal-extraction-3", "command": "Balance", "prompt": "Balance this equation and identify what is reduced: ZnO + C → Zn + CO₂", "answer": "2ZnO + C → 2Zn + CO₂; zinc oxide is reduced (loses oxygen).", "status": "draft"},
+			{"id": "p1-metal-extraction-4", "command": "Deduce", "prompt": "Deduce which can be extracted by heating with carbon, aluminium oxide or lead oxide. Explain.", "answer": "Lead oxide, because lead is less reactive than carbon; aluminium is more reactive than carbon.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-redox-electrons",
+		"title": "Redox in terms of electrons (HT only)",
+		"topic": "Chemical changes",
+		"specRefs": ["4.1.1.1", "4.4.1.4", "4.4.2.1"],
+		"questions": [
+			{"id": "p1-redox-electrons-1", "command": "Define", "prompt": "Define oxidation and reduction in terms of electrons.", "answer": "Oxidation is loss of electrons; reduction is gain of electrons.", "status": "draft"},
+			{"id": "p1-redox-electrons-2", "command": "Write", "prompt": "Write an ionic equation for the reaction of zinc with copper(II) sulfate solution.", "answer": "Zn + Cu²⁺ → Zn²⁺ + Cu", "status": "draft"},
+			{"id": "p1-redox-electrons-3", "command": "Identify", "prompt": "Identify what is oxidised and reduced: Mg + Cu²⁺ → Mg²⁺ + Cu", "answer": "Mg is oxidised (loses 2e⁻); Cu²⁺ is reduced (gains 2e⁻).", "status": "draft"},
+			{"id": "p1-redox-electrons-4", "command": "Write", "prompt": "Write an ionic equation for the reaction of iron with silver ions, forming Fe²⁺.", "answer": "Fe + 2Ag⁺ → Fe²⁺ + 2Ag", "status": "draft"},
+			{"id": "p1-redox-electrons-5", "command": "Explain", "prompt": "Explain why the reaction Mg + 2H⁺ → Mg²⁺ + H₂ is a redox reaction.", "answer": "Mg atoms lose electrons (oxidised) and H⁺ ions gain electrons (reduced).", "status": "draft"},
+			{"id": "p1-redox-electrons-6", "command": "Identify", "prompt": "Identify whether this is oxidation or reduction: 2Cl⁻ → Cl₂ + 2e⁻", "answer": "Oxidation, because chloride ions lose electrons.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-acids-metals",
+		"title": "Reactions of acids with metals",
+		"topic": "Chemical changes",
+		"specRefs": ["4.4.2.1"],
+		"questions": [
+			{"id": "p1-acids-metals-1", "command": "Name", "prompt": "Name the two products when magnesium reacts with hydrochloric acid.", "answer": "Magnesium chloride and hydrogen.", "status": "draft"},
+			{"id": "p1-acids-metals-2", "command": "Write", "prompt": "Write a balanced equation for the reaction of zinc with sulfuric acid.", "answer": "Zn + H₂SO₄ → ZnSO₄ + H₂", "status": "draft"},
+			{"id": "p1-acids-metals-3", "command": "Describe", "prompt": "Describe the test for the gas produced when a metal reacts with an acid.", "answer": "Hold a burning splint at the open end of the tube; hydrogen burns with a squeaky pop.", "status": "draft"},
+			{"id": "p1-acids-metals-4", "command": "Name", "prompt": "Name the salt formed when iron reacts with sulfuric acid.", "answer": "Iron(II) sulfate.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-neutralisation-salts",
+		"title": "Neutralisation and salt production",
+		"topic": "Chemical changes",
+		"specRefs": ["4.4.2.2"],
+		"questions": [
+			{"id": "p1-neutralisation-salts-1", "command": "Name", "prompt": "Name the salt made from nitric acid and potassium hydroxide.", "answer": "Potassium nitrate.", "status": "draft"},
+			{"id": "p1-neutralisation-salts-2", "command": "Name", "prompt": "Name the three products when an acid reacts with a metal carbonate.", "answer": "A salt, water and carbon dioxide.", "status": "draft"},
+			{"id": "p1-neutralisation-salts-3", "command": "State", "prompt": "State the difference between a base and an alkali.", "answer": "An alkali is a base that is soluble in water.", "status": "draft"},
+			{"id": "p1-neutralisation-salts-4", "command": "Write", "prompt": "Write a balanced equation for copper oxide reacting with hydrochloric acid.", "answer": "CuO + 2HCl → CuCl₂ + H₂O", "status": "draft"},
+			{"id": "p1-neutralisation-salts-5", "command": "Write", "prompt": "Write a balanced equation for sodium carbonate reacting with hydrochloric acid.", "answer": "Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂", "status": "draft"},
+			{"id": "p1-neutralisation-salts-6", "command": "Deduce", "prompt": "Deduce the formula of aluminium sulfate from the ions Al³⁺ and SO₄²⁻.", "answer": "Al₂(SO₄)₃", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-soluble-salts",
+		"title": "Making soluble salts (required practical 1)",
+		"topic": "Chemical changes",
+		"specRefs": ["4.4.2.3"],
+		"questions": [
+			{"id": "p1-soluble-salts-1", "command": "Name", "prompt": "Name two substances that could be used to make copper sulfate crystals.", "answer": "Sulfuric acid and copper oxide (or copper carbonate).", "status": "draft"},
+			{"id": "p1-soluble-salts-2", "command": "Explain", "prompt": "Explain why excess copper oxide is added to warm sulfuric acid when making copper sulfate.", "answer": "To make sure all the acid reacts, so none is left to contaminate the salt.", "status": "draft"},
+			{"id": "p1-soluble-salts-3", "command": "Describe", "prompt": "Describe how the excess solid is removed from the salt solution.", "answer": "Filter the mixture; the excess solid stays on the filter paper and the salt solution passes through.", "status": "draft"},
+			{"id": "p1-soluble-salts-4", "command": "Describe", "prompt": "Describe how to obtain dry crystals from copper sulfate solution.", "answer": "Heat on a water bath to evaporate some water, leave to cool and crystallise, then filter and pat dry with filter paper.", "status": "draft"},
+			{"id": "p1-soluble-salts-5", "command": "Suggest", "prompt": "Suggest why boiling a salt solution dry gave a student only a powder, and give an improvement.", "answer": "The water was removed too quickly for large crystals to form. Evaporate only some water on a water bath, then leave to cool slowly.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-ph-scale",
+		"title": "The pH scale and neutralisation",
+		"topic": "Chemical changes",
+		"specRefs": ["4.4.2.4"],
+		"questions": [
+			{"id": "p1-ph-scale-1", "command": "Name", "prompt": "Name the ion that acids produce in aqueous solution.", "answer": "The hydrogen ion, H⁺.", "status": "draft"},
+			{"id": "p1-ph-scale-2", "command": "Name", "prompt": "Name the ion that aqueous solutions of alkalis contain.", "answer": "The hydroxide ion, OH⁻.", "status": "draft"},
+			{"id": "p1-ph-scale-3", "command": "Write", "prompt": "Write the ionic equation for neutralisation between an acid and an alkali.", "answer": "H⁺(aq) + OH⁻(aq) → H₂O(l)", "status": "draft"},
+			{"id": "p1-ph-scale-4", "command": "State", "prompt": "State the pH of a neutral solution.", "answer": "7", "status": "draft"},
+			{"id": "p1-ph-scale-5", "command": "Deduce", "prompt": "Deduce which solution is acidic: solution A has pH 3 and solution B has pH 11.", "answer": "A is acidic (pH below 7); B is alkaline.", "status": "draft"},
+			{"id": "p1-ph-scale-6", "command": "Describe", "prompt": "Describe two ways of measuring the pH of a solution.", "answer": "Add universal indicator and compare with the colour chart, or use a pH probe (meter).", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-titration",
+		"title": "Titration (required practical 2, chemistry only)",
+		"topic": "Chemical changes",
+		"specRefs": ["4.4.2.5"],
+		"questions": [
+			{"id": "p1-titration-1", "command": "Name", "prompt": "Name the piece of apparatus used to measure exactly 25.0 cm³ of alkali in a titration.", "answer": "A (volumetric) pipette with a pipette filler.", "status": "draft"},
+			{"id": "p1-titration-2", "command": "Name", "prompt": "Name the piece of apparatus used to add acid and measure the volume used.", "answer": "A burette.", "status": "draft"},
+			{"id": "p1-titration-3", "command": "Describe", "prompt": "Describe how to find the end point accurately in a titration.", "answer": "Add acid slowly, drop by drop near the end point, swirling, until the indicator just changes colour.", "status": "draft"},
+			{"id": "p1-titration-4", "command": "Calculate", "prompt": "Calculate the mean titre using only concordant results: 26.50, 25.20, 25.30 and 25.25 cm³.", "answer": "26.50 is not concordant. (25.20 + 25.30 + 25.25) ÷ 3 = 25.25 cm³", "status": "draft"},
+			{"id": "p1-titration-5", "command": "Explain", "prompt": "Explain why universal indicator is not suitable for a titration.", "answer": "It changes colour gradually through many colours, so there is no sharp end point.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-titration-calculations",
+		"title": "Titration calculations (chemistry only, HT only)",
+		"topic": "Chemical changes",
+		"specRefs": ["4.4.2.5"],
+		"questions": [
+			{"id": "p1-titration-calculations-1", "command": "Calculate", "prompt": "Calculate the NaOH concentration: 25.0 cm³ of NaOH is neutralised by 20.0 cm³ of 0.100 mol/dm³ HCl.", "answer": "HCl: 0.00200 mol; 1 : 1, so NaOH = 0.00200 ÷ 0.0250 = 0.0800 mol/dm³", "status": "draft"},
+			{"id": "p1-titration-calculations-2", "command": "Calculate", "prompt": "Calculate the NaOH concentration: 25.0 cm³ needs 15.0 cm³ of 0.100 mol/dm³ H₂SO₄. 2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O", "answer": "H₂SO₄: 0.00150 mol; NaOH: 0.00300 mol; 0.00300 ÷ 0.0250 = 0.120 mol/dm³", "status": "draft"},
+			{"id": "p1-titration-calculations-3", "command": "Calculate", "prompt": "Calculate the concentration in g/dm³ of 0.150 mol/dm³ sodium hydroxide. (Mr of NaOH = 40)", "answer": "0.150 × 40 = 6.00 g/dm³", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-strong-weak-acids",
+		"title": "Strong and weak acids (HT only)",
+		"topic": "Chemical changes",
+		"specRefs": ["4.4.2.6"],
+		"questions": [
+			{"id": "p1-strong-weak-acids-1", "command": "Define", "prompt": "Define a strong acid.", "answer": "An acid that is completely ionised in aqueous solution.", "status": "draft"},
+			{"id": "p1-strong-weak-acids-2", "command": "Name", "prompt": "Name a weak acid.", "answer": "Ethanoic acid (also citric or carbonic acid).", "status": "draft"},
+			{"id": "p1-strong-weak-acids-3", "command": "Compare", "prompt": "Compare the pH of hydrochloric acid and ethanoic acid of the same concentration.", "answer": "Hydrochloric acid has the lower pH: it is completely ionised, so has a higher H⁺ concentration.", "status": "draft"},
+			{"id": "p1-strong-weak-acids-4", "command": "State", "prompt": "State how the hydrogen ion concentration changes when pH falls from 4 to 2.", "answer": "It increases by a factor of 100.", "status": "draft"},
+			{"id": "p1-strong-weak-acids-5", "command": "Explain", "prompt": "Explain the difference between a concentrated acid and a strong acid.", "answer": "Concentrated: a large amount of acid per unit volume. Strong: the acid is completely ionised in water.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-electrolysis-process",
+		"title": "The process of electrolysis",
+		"topic": "Chemical changes",
+		"specRefs": ["4.4.3.1"],
+		"questions": [
+			{"id": "p1-electrolysis-process-1", "command": "Define", "prompt": "Define an electrolyte.", "answer": "A molten or dissolved ionic compound that can conduct electricity.", "status": "draft"},
+			{"id": "p1-electrolysis-process-2", "command": "State", "prompt": "State which electrode positive ions move to.", "answer": "The negative electrode (cathode).", "status": "draft"},
+			{"id": "p1-electrolysis-process-3", "command": "State", "prompt": "State the charge on the anode.", "answer": "Positive.", "status": "draft"},
+			{"id": "p1-electrolysis-process-4", "command": "Explain", "prompt": "Explain why solid lead bromide cannot be electrolysed.", "answer": "Its ions are held in fixed positions, so they cannot move to the electrodes.", "status": "draft"},
+			{"id": "p1-electrolysis-process-5", "command": "Describe", "prompt": "Describe what happens to ions when they reach the electrodes.", "answer": "They are discharged: they lose or gain electrons to form elements.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-electrolysis-molten",
+		"title": "Electrolysis of molten ionic compounds",
+		"topic": "Chemical changes",
+		"specRefs": ["4.4.3.2"],
+		"questions": [
+			{"id": "p1-electrolysis-molten-1", "command": "Name", "prompt": "Name the products of the electrolysis of molten lead bromide.", "answer": "Lead at the cathode and bromine at the anode.", "status": "draft"},
+			{"id": "p1-electrolysis-molten-2", "command": "Predict", "prompt": "Predict the product at each electrode when molten zinc chloride is electrolysed.", "answer": "Cathode: zinc. Anode: chlorine.", "status": "draft"},
+			{"id": "p1-electrolysis-molten-3", "command": "Predict", "prompt": "Predict the product at each electrode when molten potassium iodide is electrolysed.", "answer": "Cathode: potassium. Anode: iodine.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-electrolysis-aluminium",
+		"title": "Extracting metals using electrolysis",
+		"topic": "Chemical changes",
+		"specRefs": ["4.4.3.3"],
+		"questions": [
+			{"id": "p1-electrolysis-aluminium-1", "command": "Explain", "prompt": "Explain why aluminium is not extracted by heating its oxide with carbon.", "answer": "Aluminium is more reactive than carbon, so carbon cannot reduce aluminium oxide.", "status": "draft"},
+			{"id": "p1-electrolysis-aluminium-2", "command": "Explain", "prompt": "Explain why aluminium oxide is mixed with cryolite before electrolysis.", "answer": "It lowers the melting temperature, so less energy is needed and costs are lower.", "status": "draft"},
+			{"id": "p1-electrolysis-aluminium-3", "command": "Name", "prompt": "Name the products formed at each electrode in the extraction of aluminium.", "answer": "Cathode (negative): aluminium. Anode (positive): oxygen.", "status": "draft"},
+			{"id": "p1-electrolysis-aluminium-4", "command": "Explain", "prompt": "Explain why the positive carbon electrodes must be replaced regularly.", "answer": "Oxygen formed there reacts with the hot carbon to make carbon dioxide, so the electrodes wear away.", "status": "draft"},
+			{"id": "p1-electrolysis-aluminium-5", "command": "Explain", "prompt": "Explain why extracting aluminium by electrolysis is expensive.", "answer": "Large amounts of energy are needed to melt the mixture and to supply the electric current.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-electrolysis-aqueous",
+		"title": "Electrolysis of solutions (required practical 3)",
+		"topic": "Chemical changes",
+		"specRefs": ["4.4.3.4"],
+		"questions": [
+			{"id": "p1-electrolysis-aqueous-1", "command": "Name", "prompt": "Name the two ions produced when water molecules break down.", "answer": "Hydrogen ions (H⁺) and hydroxide ions (OH⁻).", "status": "draft"},
+			{"id": "p1-electrolysis-aqueous-2", "command": "Predict", "prompt": "Predict the products at each electrode when aqueous sodium chloride is electrolysed.", "answer": "Cathode: hydrogen. Anode: chlorine.", "status": "draft"},
+			{"id": "p1-electrolysis-aqueous-3", "command": "Predict", "prompt": "Predict the products at each electrode when aqueous copper sulfate is electrolysed with inert electrodes.", "answer": "Cathode: copper. Anode: oxygen.", "status": "draft"},
+			{"id": "p1-electrolysis-aqueous-4", "command": "Explain", "prompt": "Explain why hydrogen, not potassium, forms at the cathode with potassium nitrate solution.", "answer": "Potassium is more reactive than hydrogen, so hydrogen is produced.", "status": "draft"},
+			{"id": "p1-electrolysis-aqueous-5", "command": "Describe", "prompt": "Describe the test for the gas formed at the anode when sodium chloride solution is electrolysed.", "answer": "Damp litmus paper is bleached (turns white), showing chlorine.", "status": "draft"},
+			{"id": "p1-electrolysis-aqueous-6", "command": "Deduce", "prompt": "Deduce the solution: electrolysis gives a brown solid at the cathode and a gas that bleaches litmus at the anode.", "answer": "Copper chloride solution (copper and chlorine are formed).", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-electrode-half-equations",
+		"title": "Half equations at electrodes (HT only)",
+		"topic": "Chemical changes",
+		"specRefs": ["4.4.3.5"],
+		"questions": [
+			{"id": "p1-electrode-half-equations-1", "command": "Write", "prompt": "Write the half equation for the formation of hydrogen at the cathode.", "answer": "2H⁺ + 2e⁻ → H₂", "status": "draft"},
+			{"id": "p1-electrode-half-equations-2", "command": "Write", "prompt": "Write the half equation for the formation of oxygen from hydroxide ions at the anode.", "answer": "4OH⁻ → O₂ + 2H₂O + 4e⁻", "status": "draft"},
+			{"id": "p1-electrode-half-equations-3", "command": "Write", "prompt": "Write the half equations for the electrolysis of molten lead bromide.", "answer": "Cathode: Pb²⁺ + 2e⁻ → Pb. Anode: 2Br⁻ → Br₂ + 2e⁻", "status": "draft"},
+			{"id": "p1-electrode-half-equations-4", "command": "Complete", "prompt": "Complete and balance Al³⁺ + ___ → Al, and state whether it is oxidation or reduction.", "answer": "Al³⁺ + 3e⁻ → Al; reduction.", "status": "draft"}
+		]
+	}
+]
