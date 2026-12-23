@@ -1,0 +1,198 @@
+[
+	{
+		"id": "p1-atoms-elements-compounds",
+		"title": "Atoms, elements and compounds",
+		"topic": "Atomic structure and the periodic table",
+		"specRefs": ["4.1.1.1"],
+		"questions": [
+			{"id": "p1-atoms-elements-compounds-1", "command": "Define", "prompt": "Define an atom.", "answer": "The smallest part of an element that can exist.", "status": "draft"},
+			{"id": "p1-atoms-elements-compounds-2", "command": "Define", "prompt": "Define a compound.", "answer": "A substance containing two or more elements chemically combined in fixed proportions.", "status": "draft"},
+			{"id": "p1-atoms-elements-compounds-3", "command": "Explain", "prompt": "Explain why water is a compound but oxygen gas, O₂, is not.", "answer": "Water contains two different elements (H and O) chemically combined. O₂ contains only one element, so it is an element.", "status": "draft"},
+			{"id": "p1-atoms-elements-compounds-4", "command": "State", "prompt": "State how the elements in a compound can be separated.", "answer": "Only by chemical reactions (not by physical methods such as filtration or distillation).", "status": "draft"},
+			{"id": "p1-atoms-elements-compounds-5", "command": "Deduce", "prompt": "Deduce whether this is an element, compound or mixture: a silvery solid contains only one type of atom.", "answer": "An element, because all of its atoms are the same type.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-symbols-formulae-equations",
+		"title": "Chemical symbols, formulae and equations",
+		"topic": "Atomic structure and the periodic table",
+		"specRefs": ["4.1.1.1"],
+		"questions": [
+			{"id": "p1-symbols-formulae-equations-1", "command": "Give", "prompt": "Give the chemical symbols for sodium and potassium.", "answer": "Sodium: Na. Potassium: K.", "status": "draft"},
+			{"id": "p1-symbols-formulae-equations-2", "command": "Name", "prompt": "Name the compound with the formula MgSO₄.", "answer": "Magnesium sulfate.", "status": "draft"},
+			{"id": "p1-symbols-formulae-equations-3", "command": "State", "prompt": "State the number of atoms of each element in one formula unit of Ca(OH)₂.", "answer": "1 calcium, 2 oxygen, 2 hydrogen.", "status": "draft"},
+			{"id": "p1-symbols-formulae-equations-4", "command": "Write", "prompt": "Write a word equation for the reaction of magnesium with oxygen.", "answer": "magnesium + oxygen → magnesium oxide", "status": "draft"},
+			{"id": "p1-symbols-formulae-equations-5", "command": "Balance", "prompt": "Balance this equation: Na + Cl₂ → NaCl", "answer": "2Na + Cl₂ → 2NaCl", "status": "draft"},
+			{"id": "p1-symbols-formulae-equations-6", "command": "Balance", "prompt": "Balance this equation: CH₄ + O₂ → CO₂ + H₂O", "answer": "CH₄ + 2O₂ → CO₂ + 2H₂O", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-mixtures-separation",
+		"title": "Mixtures and separation techniques",
+		"topic": "Atomic structure and the periodic table",
+		"specRefs": ["4.1.1.2"],
+		"questions": [
+			{"id": "p1-mixtures-separation-1", "command": "Define", "prompt": "Define a mixture.", "answer": "Two or more elements or compounds that are not chemically combined.", "status": "draft"},
+			{"id": "p1-mixtures-separation-2", "command": "Name", "prompt": "Name the method used to separate an insoluble solid from a liquid.", "answer": "Filtration.", "status": "draft"},
+			{"id": "p1-mixtures-separation-3", "command": "Name", "prompt": "Name the method used to obtain pure water from salt solution.", "answer": "Simple distillation.", "status": "draft"},
+			{"id": "p1-mixtures-separation-4", "command": "Explain", "prompt": "Explain how fractional distillation separates ethanol from water.", "answer": "They have different boiling points. Ethanol boils first (78 °C), its vapour rises up the column, then condenses and is collected; water mostly stays in the flask.", "status": "draft"},
+			{"id": "p1-mixtures-separation-5", "command": "Describe", "prompt": "Describe how to obtain pure, dry salt from a mixture of sand and salt.", "answer": "Add water and stir to dissolve the salt. Filter off the sand. Evaporate or crystallise the filtrate, then dry the salt crystals.", "status": "draft"},
+			{"id": "p1-mixtures-separation-6", "command": "Deduce", "prompt": "Deduce what this shows: a black ink on a chromatogram separates into three spots of different colours.", "answer": "The ink is a mixture containing at least three different coloured substances (dyes).", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-atomic-model-history",
+		"title": "Development of the model of the atom",
+		"topic": "Atomic structure and the periodic table",
+		"specRefs": ["4.1.1.3"],
+		"questions": [
+			{"id": "p1-atomic-model-history-1", "command": "Describe", "prompt": "Describe the plum pudding model of the atom.", "answer": "A ball of positive charge with negative electrons embedded in it.", "status": "draft"},
+			{"id": "p1-atomic-model-history-2", "command": "Name", "prompt": "Name the particle whose discovery led to the plum pudding model.", "answer": "The electron.", "status": "draft"},
+			{"id": "p1-atomic-model-history-3", "command": "Explain", "prompt": "Explain what this shows: in the scattering experiment, most alpha particles passed straight through thin gold foil.", "answer": "Most of the atom is empty space.", "status": "draft"},
+			{"id": "p1-atomic-model-history-4", "command": "Explain", "prompt": "Explain what this shows: a very small number of alpha particles bounced back from thin gold foil.", "answer": "The atom has a tiny, dense, positively charged nucleus containing most of its mass.", "status": "draft"},
+			{"id": "p1-atomic-model-history-5", "command": "Describe", "prompt": "Describe how Niels Bohr changed the nuclear model.", "answer": "He suggested that electrons orbit the nucleus at specific distances (in shells or energy levels).", "status": "draft"},
+			{"id": "p1-atomic-model-history-6", "command": "Name", "prompt": "Name the scientist whose experiments provided evidence for the neutron.", "answer": "James Chadwick.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-subatomic-particles",
+		"title": "Protons, neutrons and electrons",
+		"topic": "Atomic structure and the periodic table",
+		"specRefs": ["4.1.1.4", "4.1.1.5"],
+		"questions": [
+			{"id": "p1-subatomic-particles-1", "command": "State", "prompt": "State the relative charges of a proton, a neutron and an electron.", "answer": "Proton +1, neutron 0, electron −1.", "status": "draft"},
+			{"id": "p1-subatomic-particles-2", "command": "State", "prompt": "State the relative masses of a proton and a neutron.", "answer": "Both have a relative mass of 1.", "status": "draft"},
+			{"id": "p1-subatomic-particles-3", "command": "Explain", "prompt": "Explain why atoms have no overall electrical charge.", "answer": "They have equal numbers of positive protons and negative electrons, so the charges cancel.", "status": "draft"},
+			{"id": "p1-subatomic-particles-4", "command": "Define", "prompt": "Define atomic number.", "answer": "The number of protons in the nucleus of an atom.", "status": "draft"},
+			{"id": "p1-subatomic-particles-5", "command": "Deduce", "prompt": "Deduce the numbers of protons, neutrons and electrons in an atom with atomic number 13 and mass number 27.", "answer": "13 protons, 14 neutrons, 13 electrons.", "status": "draft"},
+			{"id": "p1-subatomic-particles-6", "command": "Deduce", "prompt": "Deduce the numbers of protons and electrons in an O²⁻ ion. (Atomic number of oxygen = 8)", "answer": "8 protons and 10 electrons.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-atom-size-isotopes",
+		"title": "Size of atoms, mass number and isotopes",
+		"topic": "Atomic structure and the periodic table",
+		"specRefs": ["4.1.1.5"],
+		"questions": [
+			{"id": "p1-atom-size-isotopes-1", "command": "State", "prompt": "State the approximate radius of an atom in metres.", "answer": "About 1 × 10⁻¹⁰ m (0.1 nm).", "status": "draft"},
+			{"id": "p1-atom-size-isotopes-2", "command": "Calculate", "prompt": "Calculate how many times bigger an atom of radius 1 × 10⁻¹⁰ m is than a nucleus of radius 1 × 10⁻¹⁴ m.", "answer": "(1 × 10⁻¹⁰) ÷ (1 × 10⁻¹⁴) = 10 000 times.", "status": "draft"},
+			{"id": "p1-atom-size-isotopes-3", "command": "Define", "prompt": "Define mass number.", "answer": "The total number of protons and neutrons in an atom.", "status": "draft"},
+			{"id": "p1-atom-size-isotopes-4", "command": "Define", "prompt": "Define isotopes.", "answer": "Atoms of the same element (same number of protons) with different numbers of neutrons.", "status": "draft"},
+			{"id": "p1-atom-size-isotopes-5", "command": "Compare", "prompt": "Compare the numbers of particles in an atom of chlorine-35 and an atom of chlorine-37. (Atomic number 17)", "answer": "Both have 17 protons and 17 electrons. Chlorine-35 has 18 neutrons; chlorine-37 has 20.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-relative-atomic-mass",
+		"title": "Relative atomic mass",
+		"topic": "Atomic structure and the periodic table",
+		"specRefs": ["4.1.1.6"],
+		"questions": [
+			{"id": "p1-relative-atomic-mass-1", "command": "Define", "prompt": "Define relative atomic mass.", "answer": "An average mass of the atoms of an element that takes account of the abundance of its isotopes.", "status": "draft"},
+			{"id": "p1-relative-atomic-mass-2", "command": "Calculate", "prompt": "Calculate the relative atomic mass of chlorine: 75% is chlorine-35 and 25% is chlorine-37. Give your answer to 3 significant figures.", "answer": "(75 × 35 + 25 × 37) ÷ 100 = 35.5 (no unit).", "status": "draft"},
+			{"id": "p1-relative-atomic-mass-3", "command": "Calculate", "prompt": "Calculate the relative atomic mass of boron: 20% is boron-10 and 80% is boron-11. Give your answer to 3 significant figures.", "answer": "(20 × 10 + 80 × 11) ÷ 100 = 10.8 (no unit).", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-electronic-structure",
+		"title": "Electronic structure",
+		"topic": "Atomic structure and the periodic table",
+		"specRefs": ["4.1.1.7"],
+		"questions": [
+			{"id": "p1-electronic-structure-1", "command": "Give", "prompt": "Give the electronic structure of sodium. (Atomic number 11)", "answer": "2,8,1", "status": "draft"},
+			{"id": "p1-electronic-structure-2", "command": "Give", "prompt": "Give the electronic structure of calcium. (Atomic number 20)", "answer": "2,8,8,2", "status": "draft"},
+			{"id": "p1-electronic-structure-3", "command": "State", "prompt": "State the maximum number of electrons in the first and second energy levels.", "answer": "First: 2. Second: 8.", "status": "draft"},
+			{"id": "p1-electronic-structure-4", "command": "Identify", "prompt": "Identify the element whose atoms have the electronic structure 2,8,7.", "answer": "Chlorine.", "status": "draft"},
+			{"id": "p1-electronic-structure-5", "command": "Give", "prompt": "Give the electronic structure of a magnesium ion, Mg²⁺. (Atomic number 12)", "answer": "2,8 (with an overall charge of 2+).", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-periodic-table-arrangement",
+		"title": "Arrangement of the periodic table",
+		"topic": "Atomic structure and the periodic table",
+		"specRefs": ["4.1.2.1"],
+		"questions": [
+			{"id": "p1-periodic-table-arrangement-1", "command": "State", "prompt": "State how the elements are ordered in the modern periodic table.", "answer": "In order of increasing atomic (proton) number.", "status": "draft"},
+			{"id": "p1-periodic-table-arrangement-2", "command": "State", "prompt": "State what elements in the same group have in common about their electrons.", "answer": "The same number of electrons in their outer shell.", "status": "draft"},
+			{"id": "p1-periodic-table-arrangement-3", "command": "Deduce", "prompt": "Deduce the group and period of an element with electronic structure 2,8,3.", "answer": "Group 3, period 3.", "status": "draft"},
+			{"id": "p1-periodic-table-arrangement-4", "command": "Explain", "prompt": "Explain why lithium and sodium have similar chemical properties.", "answer": "Both have one electron in their outer shell.", "status": "draft"},
+			{"id": "p1-periodic-table-arrangement-5", "command": "Explain", "prompt": "Explain why the table of elements is described as 'periodic'.", "answer": "Elements with similar properties occur at regular intervals.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-periodic-table-history",
+		"title": "Development of the periodic table",
+		"topic": "Atomic structure and the periodic table",
+		"specRefs": ["4.1.2.2"],
+		"questions": [
+			{"id": "p1-periodic-table-history-1", "command": "State", "prompt": "State what early chemists used to order the elements before protons were discovered.", "answer": "Atomic weight.", "status": "draft"},
+			{"id": "p1-periodic-table-history-2", "command": "Explain", "prompt": "Explain why Mendeleev left gaps in his periodic table.", "answer": "For elements that had not yet been discovered, so that elements with similar properties stayed in the same group.", "status": "draft"},
+			{"id": "p1-periodic-table-history-3", "command": "Explain", "prompt": "Explain why the discovery of gallium, with properties close to Mendeleev's predictions, mattered.", "answer": "It supported his idea: a tested prediction that proved correct made scientists more likely to accept his table.", "status": "draft"},
+			{"id": "p1-periodic-table-history-4", "command": "Explain", "prompt": "Explain how knowledge of isotopes shows why ordering by atomic weight was not always correct.", "answer": "Atomic weight depends on isotope abundance, so an element with fewer protons can have a greater atomic weight (e.g. tellurium and iodine).", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-metals-non-metals",
+		"title": "Metals and non-metals",
+		"topic": "Atomic structure and the periodic table",
+		"specRefs": ["4.1.2.3"],
+		"questions": [
+			{"id": "p1-metals-non-metals-1", "command": "State", "prompt": "State what type of ion metals form when they react.", "answer": "Positive ions.", "status": "draft"},
+			{"id": "p1-metals-non-metals-2", "command": "State", "prompt": "State where non-metals are found in the periodic table.", "answer": "Towards the right and top of the periodic table.", "status": "draft"},
+			{"id": "p1-metals-non-metals-3", "command": "Deduce", "prompt": "Deduce whether element X is a metal: X is shiny, conducts electricity and its oxide reacts with acid.", "answer": "X is a metal: it is shiny, conducts electricity and forms a basic oxide.", "status": "draft"},
+			{"id": "p1-metals-non-metals-4", "command": "Explain", "prompt": "Explain why the elements in Groups 1 and 2 are metals.", "answer": "They have only one or two outer electrons, which they lose to form positive ions.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-group-0",
+		"title": "Group 0: the noble gases",
+		"topic": "Atomic structure and the periodic table",
+		"specRefs": ["4.1.2.4"],
+		"questions": [
+			{"id": "p1-group-0-1", "command": "Explain", "prompt": "Explain why noble gases are unreactive.", "answer": "Their atoms have stable arrangements of electrons (full outer shells), so they do not tend to lose, gain or share electrons.", "status": "draft"},
+			{"id": "p1-group-0-2", "command": "State", "prompt": "State the number of outer electrons in helium and in neon.", "answer": "Helium: 2. Neon: 8.", "status": "draft"},
+			{"id": "p1-group-0-3", "command": "State", "prompt": "State the trend in boiling point going down Group 0.", "answer": "Boiling point increases (as relative atomic mass increases).", "status": "draft"},
+			{"id": "p1-group-0-4", "command": "Predict", "prompt": "Predict the boiling point of krypton, given argon −186 °C and xenon −108 °C.", "answer": "About −150 °C (actual value −153 °C; accept −170 to −130 °C).", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-group-1",
+		"title": "Group 1: the alkali metals",
+		"topic": "Atomic structure and the periodic table",
+		"specRefs": ["4.1.2.5"],
+		"questions": [
+			{"id": "p1-group-1-1", "command": "Name", "prompt": "Name the products when sodium reacts with water.", "answer": "Sodium hydroxide and hydrogen.", "status": "draft"},
+			{"id": "p1-group-1-2", "command": "Describe", "prompt": "Describe two observations when potassium reacts with water.", "answer": "Any two: floats; moves around; fizzes; melts into a ball; lilac flame; gets smaller and disappears.", "status": "draft"},
+			{"id": "p1-group-1-3", "command": "Write", "prompt": "Write a balanced equation for the reaction of lithium with water.", "answer": "2Li + 2H₂O → 2LiOH + H₂", "status": "draft"},
+			{"id": "p1-group-1-4", "command": "Name", "prompt": "Name the compound formed when sodium reacts with chlorine, and state its colour.", "answer": "Sodium chloride, a white solid.", "status": "draft"},
+			{"id": "p1-group-1-5", "command": "State", "prompt": "State the trend in reactivity going down Group 1.", "answer": "Reactivity increases.", "status": "draft"},
+			{"id": "p1-group-1-6", "command": "Explain", "prompt": "Explain why potassium is more reactive than sodium.", "answer": "Its outer electron is further from the nucleus with more shielding, so it is less strongly attracted and more easily lost.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-group-7",
+		"title": "Group 7: the halogens",
+		"topic": "Atomic structure and the periodic table",
+		"specRefs": ["4.1.2.6"],
+		"questions": [
+			{"id": "p1-group-7-1", "command": "State", "prompt": "State what is meant by the statement that chlorine is diatomic.", "answer": "It exists as molecules made of pairs of atoms, Cl₂.", "status": "draft"},
+			{"id": "p1-group-7-2", "command": "State", "prompt": "State the trend in reactivity going down Group 7.", "answer": "Reactivity decreases.", "status": "draft"},
+			{"id": "p1-group-7-3", "command": "Explain", "prompt": "Explain why fluorine is more reactive than chlorine.", "answer": "Its outer shell is closer to the nucleus with less shielding, so it attracts and gains an electron more easily.", "status": "draft"},
+			{"id": "p1-group-7-4", "command": "Explain", "prompt": "Explain what you would see when chlorine water is added to potassium bromide solution.", "answer": "The colourless solution turns orange because chlorine is more reactive and displaces bromine.", "status": "draft"},
+			{"id": "p1-group-7-5", "command": "Write", "prompt": "Write a balanced equation for the reaction of bromine with potassium iodide solution.", "answer": "Br₂ + 2KI → 2KBr + I₂", "status": "draft"},
+			{"id": "p1-group-7-6", "command": "Predict", "prompt": "Predict the state of astatine at room temperature, given chlorine is a gas, bromine a liquid and iodine a solid.", "answer": "Solid, because melting and boiling points increase down Group 7.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-transition-metals",
+		"title": "Transition metals (chemistry only)",
+		"topic": "Atomic structure and the periodic table",
+		"specRefs": ["4.1.3.1", "4.1.3.2"],
+		"questions": [
+			{"id": "p1-transition-metals-1", "command": "Compare", "prompt": "Compare the melting points and densities of transition metals with those of Group 1 metals.", "answer": "Transition metals generally have higher melting points and higher densities.", "status": "draft"},
+			{"id": "p1-transition-metals-2", "command": "Compare", "prompt": "Compare the reactivity of iron and sodium with water.", "answer": "Sodium reacts vigorously with cold water; iron reacts only very slowly (rusting needs water and oxygen).", "status": "draft"},
+			{"id": "p1-transition-metals-3", "command": "Give", "prompt": "Give three typical properties of transition metals and their compounds.", "answer": "Ions with different charges, coloured compounds, and use as catalysts.", "status": "draft"},
+			{"id": "p1-transition-metals-4", "command": "Name", "prompt": "Name the transition metal used as the catalyst in the Haber process.", "answer": "Iron.", "status": "draft"},
+			{"id": "p1-transition-metals-5", "command": "Deduce", "prompt": "Deduce whether metal M is in Group 1 or a transition metal: M forms a green chloride and a brown chloride.", "answer": "A transition metal: its compounds are coloured and it forms ions with different charges.", "status": "draft"}
+		]
+	}
+]

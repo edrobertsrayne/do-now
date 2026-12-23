@@ -1,0 +1,131 @@
+[
+	{
+		"id": "p2-pure-substances",
+		"title": "Pure substances and mixtures",
+		"topic": "Chemical analysis",
+		"specRefs": ["4.8.1.1"],
+		"questions": [
+			{"id": "p2-pure-substances-1", "command": "Define", "prompt": "Define a pure substance in chemistry.", "answer": "A single element or compound, not mixed with any other substance.", "status": "draft"},
+			{"id": "p2-pure-substances-2", "command": "Explain", "prompt": "Explain why 'pure orange juice' is not pure in the chemical sense.", "answer": "It is a mixture of water and other compounds; in everyday use 'pure' only means nothing has been added.", "status": "draft"},
+			{"id": "p2-pure-substances-3", "command": "Identify", "prompt": "Identify the pure solid. X melts sharply at 122 °C. Y melts between 108 °C and 117 °C.", "answer": "X: a pure substance melts at a specific temperature; Y melts over a range.", "status": "draft"},
+			{"id": "p2-pure-substances-4", "command": "Suggest", "prompt": "Suggest what a sample of water that boils at 103 °C shows, at normal pressure.", "answer": "It is impure: it contains dissolved substances, as pure water boils at 100 °C.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-formulations",
+		"title": "Formulations",
+		"topic": "Chemical analysis",
+		"specRefs": ["4.8.1.2"],
+		"questions": [
+			{"id": "p2-formulations-1", "command": "Define", "prompt": "Define a formulation.", "answer": "A mixture designed as a useful product, made from components in carefully measured quantities.", "status": "draft"},
+			{"id": "p2-formulations-2", "command": "Give", "prompt": "Give two examples of products that are formulations.", "answer": "Any two: fuels, cleaning agents, paints, medicines, alloys, fertilisers, foods.", "status": "draft"},
+			{"id": "p2-formulations-3", "command": "Explain", "prompt": "Explain why the amounts of the components in a medicine tablet are carefully measured.", "answer": "So that the product has the required properties, e.g. each tablet gives a safe and effective dose.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-chromatography",
+		"title": "How chromatography works",
+		"topic": "Chemical analysis",
+		"specRefs": ["4.8.1.3"],
+		"questions": [
+			{"id": "p2-chromatography-1", "command": "Name", "prompt": "Name the stationary phase in paper chromatography.", "answer": "The paper.", "status": "draft"},
+			{"id": "p2-chromatography-2", "command": "Name", "prompt": "Name the mobile phase in paper chromatography.", "answer": "The solvent.", "status": "draft"},
+			{"id": "p2-chromatography-3", "command": "Explain", "prompt": "Explain how paper chromatography separates a mixture of dyes.", "answer": "Dyes are distributed differently between the phases: those more soluble and less attracted to the paper travel further.", "status": "draft"},
+			{"id": "p2-chromatography-4", "command": "Determine", "prompt": "Determine what this chromatogram shows: ink X gives three separate spots.", "answer": "X is a mixture of at least three substances.", "status": "draft"},
+			{"id": "p2-chromatography-5", "command": "Suggest", "prompt": "Suggest why a food colouring giving one spot in water cannot yet be called pure.", "answer": "A mixture might not separate in that solvent; a pure compound gives one spot in all solvents.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-rf-values",
+		"title": "Chromatography and Rf values (required practical 6)",
+		"topic": "Chemical analysis",
+		"specRefs": ["4.8.1.3"],
+		"questions": [
+			{"id": "p2-rf-values-1", "command": "Calculate", "prompt": "Calculate the Rf value of a spot that moved 3.0 cm when the solvent moved 7.5 cm.", "answer": "0.40 (3.0 ÷ 7.5).", "status": "draft"},
+			{"id": "p2-rf-values-2", "command": "Calculate", "prompt": "Calculate the Rf value of a dye that travelled 5.4 cm when the solvent front travelled 9.0 cm.", "answer": "0.60 (5.4 ÷ 9.0).", "status": "draft"},
+			{"id": "p2-rf-values-3", "command": "Calculate", "prompt": "Calculate the distance moved by a spot with Rf 0.75 if the solvent moved 8.0 cm.", "answer": "6.0 cm (0.75 × 8.0).", "status": "draft"},
+			{"id": "p2-rf-values-4", "command": "Explain", "prompt": "Explain why the start line on a chromatogram is drawn in pencil and kept above the solvent level.", "answer": "Pencil does not dissolve and run; if below the solvent, the samples would dissolve into the beaker.", "status": "draft"},
+			{"id": "p2-rf-values-5", "command": "Identify", "prompt": "Identify the dye. A spot moved 4.2 cm; solvent 6.0 cm. Rf in this solvent: dye P 0.45, dye Q 0.70, dye R 0.85.", "answer": "Dye Q: Rf = 4.2 ÷ 6.0 = 0.70.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-gas-tests",
+		"title": "Tests for common gases",
+		"topic": "Chemical analysis",
+		"specRefs": ["4.8.2.1", "4.8.2.2", "4.8.2.3", "4.8.2.4"],
+		"questions": [
+			{"id": "p2-gas-tests-1", "command": "Describe", "prompt": "Describe the test for hydrogen and its positive result.", "answer": "Hold a burning splint at the open end of the tube: there is a squeaky pop.", "status": "draft"},
+			{"id": "p2-gas-tests-2", "command": "Describe", "prompt": "Describe the test for oxygen and its positive result.", "answer": "Insert a glowing splint: it relights.", "status": "draft"},
+			{"id": "p2-gas-tests-3", "command": "Describe", "prompt": "Describe the test for carbon dioxide and its positive result.", "answer": "Bubble it through limewater: the limewater turns milky (cloudy).", "status": "draft"},
+			{"id": "p2-gas-tests-4", "command": "Describe", "prompt": "Describe the test for chlorine and its positive result.", "answer": "Put damp litmus paper into the gas: it is bleached white.", "status": "draft"},
+			{"id": "p2-gas-tests-5", "command": "Identify", "prompt": "Identify the gas. It puts out a lit splint and turns limewater cloudy.", "answer": "Carbon dioxide.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-flame-tests",
+		"title": "Flame tests (chemistry only)",
+		"topic": "Chemical analysis",
+		"specRefs": ["4.8.3.1"],
+		"questions": [
+			{"id": "p2-flame-tests-1", "command": "State", "prompt": "State the flame colour produced by lithium compounds.", "answer": "Crimson.", "status": "draft"},
+			{"id": "p2-flame-tests-2", "command": "State", "prompt": "State the flame colour produced by potassium compounds.", "answer": "Lilac.", "status": "draft"},
+			{"id": "p2-flame-tests-3", "command": "Identify", "prompt": "Identify the metal ion in a compound that gives a yellow flame.", "answer": "Sodium, Na⁺.", "status": "draft"},
+			{"id": "p2-flame-tests-4", "command": "Identify", "prompt": "Identify the metal ion in a compound that gives an orange-red flame.", "answer": "Calcium, Ca²⁺.", "status": "draft"},
+			{"id": "p2-flame-tests-5", "command": "State", "prompt": "State the flame colour produced by copper compounds.", "answer": "Green.", "status": "draft"},
+			{"id": "p2-flame-tests-6", "command": "Explain", "prompt": "Explain why a flame test can give misleading results for a mixture of metal ions.", "answer": "One flame colour can mask another, so some ions are not detected.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-metal-hydroxides",
+		"title": "Sodium hydroxide tests for metal ions (chemistry only)",
+		"topic": "Chemical analysis",
+		"specRefs": ["4.8.3.2"],
+		"questions": [
+			{"id": "p2-metal-hydroxides-1", "command": "State", "prompt": "State the colour of the precipitate when sodium hydroxide solution is added to copper(II) ions.", "answer": "Blue.", "status": "draft"},
+			{"id": "p2-metal-hydroxides-2", "command": "Identify", "prompt": "Identify the ion that gives a brown precipitate with sodium hydroxide solution.", "answer": "Iron(III), Fe³⁺.", "status": "draft"},
+			{"id": "p2-metal-hydroxides-3", "command": "Identify", "prompt": "Identify the ion that gives a green precipitate with sodium hydroxide solution.", "answer": "Iron(II), Fe²⁺.", "status": "draft"},
+			{"id": "p2-metal-hydroxides-4", "command": "Identify", "prompt": "Identify the ion: adding sodium hydroxide gives a white precipitate that dissolves in excess.", "answer": "Aluminium, Al³⁺.", "status": "draft"},
+			{"id": "p2-metal-hydroxides-5", "command": "Describe", "prompt": "Describe how to tell magnesium ions from aluminium ions using sodium hydroxide solution.", "answer": "Both give a white precipitate; add excess: only the aluminium one dissolves.", "status": "draft"},
+			{"id": "p2-metal-hydroxides-6", "command": "Write", "prompt": "Write a balanced ionic equation for the precipitate formed from Cu²⁺ ions and hydroxide ions.", "answer": "Cu²⁺(aq) + 2OH⁻(aq) → Cu(OH)₂(s).", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-negative-ion-tests",
+		"title": "Tests for carbonates, halides and sulfates (chemistry only)",
+		"topic": "Chemical analysis",
+		"specRefs": ["4.8.3.3", "4.8.3.4", "4.8.3.5"],
+		"questions": [
+			{"id": "p2-negative-ion-tests-1", "command": "Describe", "prompt": "Describe the test for carbonate ions.", "answer": "Add dilute acid and bubble the gas through limewater: it fizzes and the limewater turns cloudy.", "status": "draft"},
+			{"id": "p2-negative-ion-tests-2", "command": "Name", "prompt": "Name the two solutions added to test for halide ions.", "answer": "Dilute nitric acid and silver nitrate solution.", "status": "draft"},
+			{"id": "p2-negative-ion-tests-3", "command": "Identify", "prompt": "Identify the halide ion that gives a cream precipitate with acidified silver nitrate.", "answer": "Bromide, Br⁻.", "status": "draft"},
+			{"id": "p2-negative-ion-tests-4", "command": "State", "prompt": "State the colours of the precipitates formed by chloride and iodide ions with acidified silver nitrate.", "answer": "Chloride: white. Iodide: yellow.", "status": "draft"},
+			{"id": "p2-negative-ion-tests-5", "command": "Describe", "prompt": "Describe the test for sulfate ions and its positive result.", "answer": "Add dilute hydrochloric acid, then barium chloride solution: a white precipitate forms.", "status": "draft"},
+			{"id": "p2-negative-ion-tests-6", "command": "Explain", "prompt": "Explain why dilute hydrochloric acid is added when testing for sulfate ions.", "answer": "It removes carbonate ions, which would also give a white precipitate with barium chloride.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-identifying-ions",
+		"title": "Identifying unknown ionic compounds (required practical 7, chemistry only)",
+		"topic": "Chemical analysis",
+		"specRefs": ["4.8.3.1", "4.8.3.2", "4.8.3.3", "4.8.3.4", "4.8.3.5"],
+		"questions": [
+			{"id": "p2-identifying-ions-1", "command": "Identify", "prompt": "Identify the compound: lilac flame; yellow precipitate with dilute nitric acid and silver nitrate.", "answer": "Potassium iodide, KI.", "status": "draft"},
+			{"id": "p2-identifying-ions-2", "command": "Identify", "prompt": "Identify the compound: blue precipitate with sodium hydroxide; white precipitate with hydrochloric acid and barium chloride.", "answer": "Copper(II) sulfate, CuSO₄.", "status": "draft"},
+			{"id": "p2-identifying-ions-3", "command": "Identify", "prompt": "Identify the compound: orange-red flame; fizzes with dilute acid, giving a gas that turns limewater cloudy.", "answer": "Calcium carbonate, CaCO₃.", "status": "draft"},
+			{"id": "p2-identifying-ions-4", "command": "Explain", "prompt": "Explain why sulfuric acid should not be used to acidify a solution before testing for sulfate ions.", "answer": "It adds sulfate ions, giving a white precipitate even if the sample contains none.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-instrumental-methods",
+		"title": "Instrumental methods (chemistry only)",
+		"topic": "Chemical analysis",
+		"specRefs": ["4.8.3.6", "4.8.3.7"],
+		"questions": [
+			{"id": "p2-instrumental-methods-1", "command": "Give", "prompt": "Give three advantages of instrumental methods over chemical tests.", "answer": "They are more accurate, more sensitive and faster.", "status": "draft"},
+			{"id": "p2-instrumental-methods-2", "command": "Describe", "prompt": "Describe how flame emission spectroscopy works.", "answer": "The sample is put in a flame and the light given out passes through a spectroscope, producing a line spectrum.", "status": "draft"},
+			{"id": "p2-instrumental-methods-3", "command": "State", "prompt": "State two things flame emission spectroscopy can tell you about a solution.", "answer": "Which metal ions are present and their concentrations.", "status": "draft"},
+			{"id": "p2-instrumental-methods-4", "command": "Identify", "prompt": "Identify the ions present. Lines (nm): Li 671; Na 589; K 766, 770. A sample shows lines at 589, 766 and 770 nm.", "answer": "Sodium and potassium ions; no lithium.", "status": "draft"},
+			{"id": "p2-instrumental-methods-5", "command": "Suggest", "prompt": "Suggest why an instrumental method is better than a flame test for a tiny sample containing several metal ions.", "answer": "It is sensitive enough for tiny amounts, and each ion's lines can be picked out rather than colours masking each other.", "status": "draft"}
+		]
+	}
+]

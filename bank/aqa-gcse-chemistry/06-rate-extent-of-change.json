@@ -1,0 +1,143 @@
+[
+	{
+		"id": "p2-mean-rate",
+		"title": "Calculating mean rate of reaction",
+		"topic": "The rate and extent of chemical change",
+		"specRefs": ["4.6.1.1"],
+		"questions": [
+			{"id": "p2-mean-rate-1", "command": "Calculate", "prompt": "Calculate the mean rate of a reaction that produces 48 cm³ of gas in 60 s.", "answer": "0.80 cm³/s (48 ÷ 60).", "status": "draft"},
+			{"id": "p2-mean-rate-2", "command": "Calculate", "prompt": "Calculate the mean rate of reaction if a flask loses 1.8 g of gas in the first 120 s.", "answer": "0.015 g/s (1.8 ÷ 120).", "status": "draft"},
+			{"id": "p2-mean-rate-3", "command": "Calculate", "prompt": "Calculate the mean rate between 20 s and 50 s if the gas volume rises from 30 cm³ to 54 cm³.", "answer": "0.80 cm³/s ((54 − 30) ÷ (50 − 20) = 24 ÷ 30).", "status": "draft"},
+			{"id": "p2-mean-rate-4", "command": "Calculate", "prompt": "Calculate the volume of gas made in 40 s by a reaction with a mean rate of 1.5 cm³/s.", "answer": "60 cm³ (1.5 × 40).", "status": "draft"},
+			{"id": "p2-mean-rate-5", "command": "Determine", "prompt": "Determine which reaction is faster on average: A makes 36 cm³ of gas in 45 s; B makes 50 cm³ in 80 s.", "answer": "A: 36 ÷ 45 = 0.80 cm³/s, but B is 50 ÷ 80 = 0.63 cm³/s.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-rate-graphs",
+		"title": "Rate of reaction graphs",
+		"topic": "The rate and extent of chemical change",
+		"specRefs": ["4.6.1.1"],
+		"questions": [
+			{"id": "p2-rate-graphs-1", "command": "Describe", "prompt": "Describe what a horizontal line at the end of a graph of gas volume against time shows.", "answer": "No more gas is being made: the reaction has stopped because a reactant has been used up.", "status": "draft"},
+			{"id": "p2-rate-graphs-2", "command": "Describe", "prompt": "Describe how the rate changes if a curve of product against time starts steep and gradually levels off.", "answer": "The rate is fastest at the start, then decreases until the reaction stops (rate zero).", "status": "draft"},
+			{"id": "p2-rate-graphs-3", "command": "Explain", "prompt": "Explain how a tangent to a curve of gas volume against time shows the rate at one moment.", "answer": "The slope of the tangent gives the rate at that time: the steeper the tangent, the faster the reaction.", "status": "draft"},
+			{"id": "p2-rate-graphs-4", "command": "Determine", "prompt": "Determine when this reaction finished. Time (s): 0, 20, 40, 60, 80, 100. Gas (cm³): 0, 35, 52, 60, 60, 60.", "answer": "By 60 s: the volume stays at 60 cm³ from then on.", "status": "draft"},
+			{"id": "p2-rate-graphs-5", "command": "Calculate", "prompt": "Calculate the mean rate in the first 20 s and in the next 20 s. Time (s): 0, 20, 40. Gas volume (cm³): 0, 30, 42.", "answer": "First: 30 ÷ 20 = 1.5 cm³/s. Next: (42 − 30) ÷ 20 = 0.60 cm³/s.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-rate-gradients-moles",
+		"title": "Rates from gradients and in mol/s (HT only)",
+		"topic": "The rate and extent of chemical change",
+		"specRefs": ["4.6.1.1"],
+		"questions": [
+			{"id": "p2-rate-gradients-moles-1", "command": "Calculate", "prompt": "Calculate the rate at 30 s. A tangent drawn to the curve at 30 s passes through (10 s, 20 cm³) and (50 s, 68 cm³).", "answer": "1.2 cm³/s ((68 − 20) ÷ (50 − 10) = 48 ÷ 40).", "status": "draft"},
+			{"id": "p2-rate-gradients-moles-2", "command": "Calculate", "prompt": "Calculate the mean rate in mol/s if 0.030 mol of carbon dioxide forms in 60 s.", "answer": "0.00050 mol/s (0.030 ÷ 60), or 5.0 × 10⁻⁴ mol/s.", "status": "draft"},
+			{"id": "p2-rate-gradients-moles-3", "command": "Calculate", "prompt": "Calculate the mean rate in mol/s if 0.88 g of CO₂ forms in 40 s. (Mr of CO₂ = 44)", "answer": "0.00050 mol/s (0.88 ÷ 44 = 0.020 mol; 0.020 ÷ 40).", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-rate-factors",
+		"title": "Factors affecting the rate of reaction",
+		"topic": "The rate and extent of chemical change",
+		"specRefs": ["4.6.1.2"],
+		"questions": [
+			{"id": "p2-rate-factors-1", "command": "State", "prompt": "State the effect on the rate of reaction of increasing the temperature.", "answer": "The rate increases.", "status": "draft"},
+			{"id": "p2-rate-factors-2", "command": "Name", "prompt": "Name four factors, other than using a catalyst, that can affect the rate of a chemical reaction.", "answer": "Concentration of solutions, pressure of gases, surface area of solids and temperature.", "status": "draft"},
+			{"id": "p2-rate-factors-3", "command": "Predict", "prompt": "Predict how the rate changes when marble chips are replaced by the same mass of marble powder.", "answer": "The rate increases, because the powder has a larger surface area.", "status": "draft"},
+			{"id": "p2-rate-factors-4", "command": "Suggest", "prompt": "Suggest two ways to slow down the reaction between magnesium ribbon and hydrochloric acid.", "answer": "Any two: use less concentrated acid; lower the temperature; use larger pieces of magnesium (smaller surface area).", "status": "draft"},
+			{"id": "p2-rate-factors-5", "command": "Identify", "prompt": "Identify the factor being tested and its effect. 1 g of zinc with acid at 20 °C took 90 s; the same zinc and acid at 40 °C took 25 s.", "answer": "Temperature: a higher temperature gives a shorter time, so a faster rate.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-rate-practical",
+		"title": "Investigating rates (required practical 5)",
+		"topic": "The rate and extent of chemical change",
+		"specRefs": ["4.6.1.2"],
+		"questions": [
+			{"id": "p2-rate-practical-1", "command": "Describe", "prompt": "Describe how to measure the rate when marble chips react with acid, using a method based on gas volume.", "answer": "Collect the CO₂ in a gas syringe (or upturned measuring cylinder of water) and record the volume at regular time intervals.", "status": "draft"},
+			{"id": "p2-rate-practical-2", "command": "State", "prompt": "State two control variables when investigating how acid concentration affects the rate of its reaction with magnesium.", "answer": "Any two: mass or length of magnesium; volume of acid; temperature; surface area of magnesium.", "status": "draft"},
+			{"id": "p2-rate-practical-3", "command": "Explain", "prompt": "Explain how timing a cross disappearing measures the rate of the sodium thiosulfate and hydrochloric acid reaction.", "answer": "Solid sulfur makes the mixture cloudy. Time how long until the cross cannot be seen: a shorter time means a faster rate.", "status": "draft"},
+			{"id": "p2-rate-practical-4", "command": "Suggest", "prompt": "Suggest one reason why using a light sensor is better than judging by eye when a cross disappears.", "answer": "It is objective: it stops at the same level of cloudiness every time, so results are more repeatable.", "status": "draft"},
+			{"id": "p2-rate-practical-5", "command": "Describe", "prompt": "Describe the pattern. Thiosulfate concentration (g/dm³): 8, 16, 32. Time for cross to disappear (s): 120, 60, 30.", "answer": "Doubling the concentration halves the time, so the rate is directly proportional to the concentration.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-collision-theory",
+		"title": "Collision theory and activation energy",
+		"topic": "The rate and extent of chemical change",
+		"specRefs": ["4.6.1.3"],
+		"questions": [
+			{"id": "p2-collision-theory-1", "command": "State", "prompt": "State the two conditions needed for particles to react when using collision theory.", "answer": "They must collide, and collide with enough energy (at least the activation energy).", "status": "draft"},
+			{"id": "p2-collision-theory-2", "command": "Explain", "prompt": "Explain why a collision between particles with less energy than the activation energy does not lead to a reaction.", "answer": "They do not have enough energy for bonds in the reactants to break, so they bounce apart unchanged.", "status": "draft"},
+			{"id": "p2-collision-theory-3", "command": "Explain", "prompt": "Explain why increasing the concentration of a reactant in solution increases the rate of reaction.", "answer": "More reactant particles in the same volume, so collisions are more frequent.", "status": "draft"},
+			{"id": "p2-collision-theory-4", "command": "Explain", "prompt": "Explain, using collision theory, why raising the temperature increases the rate of reaction.", "answer": "Particles move faster, so collide more often; and more collisions have at least the activation energy.", "status": "draft"},
+			{"id": "p2-collision-theory-5", "command": "Explain", "prompt": "Explain why increasing the pressure of reacting gases increases the rate of reaction.", "answer": "The gas particles are closer together (more per unit volume), so they collide more frequently.", "status": "draft"},
+			{"id": "p2-collision-theory-6", "command": "Explain", "prompt": "Explain why cutting a solid into smaller pieces speeds up its reaction.", "answer": "It increases the surface area to volume ratio, so more particles are exposed and collisions are more frequent.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-catalysts",
+		"title": "Catalysts",
+		"topic": "The rate and extent of chemical change",
+		"specRefs": ["4.6.1.4"],
+		"questions": [
+			{"id": "p2-catalysts-1", "command": "Define", "prompt": "Define a catalyst.", "answer": "A substance that increases the rate of a reaction but is not used up in it.", "status": "draft"},
+			{"id": "p2-catalysts-2", "command": "Explain", "prompt": "Explain how a catalyst increases the rate of a reaction.", "answer": "It provides a different reaction pathway with a lower activation energy.", "status": "draft"},
+			{"id": "p2-catalysts-3", "command": "Name", "prompt": "Name the type of biological molecule that acts as a catalyst in living things.", "answer": "Enzyme.", "status": "draft"},
+			{"id": "p2-catalysts-4", "command": "Explain", "prompt": "Explain why a catalyst is not included in the chemical equation for a reaction.", "answer": "It is not used up: it is neither a reactant nor a product overall.", "status": "draft"},
+			{"id": "p2-catalysts-5", "command": "Identify", "prompt": "Identify which solid is the better catalyst. Time to collect 40 cm³ of O₂ from H₂O₂: no solid 600 s; solid X 45 s; solid Y 150 s. Same mass of each.", "answer": "Solid X: it gives the shortest time, so the fastest rate.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-reversible-reactions",
+		"title": "Reversible reactions and energy changes",
+		"topic": "The rate and extent of chemical change",
+		"specRefs": ["4.6.2.1", "4.6.2.2"],
+		"questions": [
+			{"id": "p2-reversible-reactions-1", "command": "State", "prompt": "State what the symbol ⇌ shows about a reaction.", "answer": "It is reversible: the products can react to re-form the reactants.", "status": "draft"},
+			{"id": "p2-reversible-reactions-2", "command": "Describe", "prompt": "Describe what happens when blue hydrated copper sulfate is heated, then water is added to the product.", "answer": "It turns white as water is driven off; adding water turns it blue again.", "status": "draft"},
+			{"id": "p2-reversible-reactions-3", "command": "State", "prompt": "State the energy change in the reverse direction if a reversible reaction is exothermic in the forward direction.", "answer": "It is endothermic, transferring the same amount of energy.", "status": "draft"},
+			{"id": "p2-reversible-reactions-4", "command": "Predict", "prompt": "Predict the energy change for the reverse reaction if the forward reaction takes in 78 kJ.", "answer": "78 kJ is released (given out).", "status": "draft"},
+			{"id": "p2-reversible-reactions-5", "command": "Explain", "prompt": "Explain how the direction of a reversible reaction can be changed.", "answer": "By changing the conditions, for example heating or cooling: NH₄Cl ⇌ NH₃ + HCl goes forward on heating and back on cooling.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-equilibrium",
+		"title": "Dynamic equilibrium",
+		"topic": "The rate and extent of chemical change",
+		"specRefs": ["4.6.2.3"],
+		"questions": [
+			{"id": "p2-equilibrium-1", "command": "Describe", "prompt": "Describe what is happening to the rates of the forward and reverse reactions at equilibrium.", "answer": "They are equal: both reactions continue at exactly the same rate.", "status": "draft"},
+			{"id": "p2-equilibrium-2", "command": "Explain", "prompt": "Explain why equilibrium can only be reached in a closed system.", "answer": "No reactants or products can escape, so they are still there to react in both directions.", "status": "draft"},
+			{"id": "p2-equilibrium-3", "command": "Explain", "prompt": "Explain why the amounts of reactants and products stay constant at equilibrium although reactions continue.", "answer": "Each substance is made as fast as it is used up, because the forward and reverse rates are equal.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-le-chatelier-concentration",
+		"title": "Le Chatelier's principle and concentration (HT only)",
+		"topic": "The rate and extent of chemical change",
+		"specRefs": ["4.6.2.4", "4.6.2.5"],
+		"questions": [
+			{"id": "p2-le-chatelier-concentration-1", "command": "State", "prompt": "State what Le Chatelier's principle says happens when a system at equilibrium is disturbed by a change.", "answer": "The system responds to counteract (oppose) the change.", "status": "draft"},
+			{"id": "p2-le-chatelier-concentration-2", "command": "Predict", "prompt": "Predict the effect on A + B ⇌ C + D at equilibrium of adding more A.", "answer": "The equilibrium shifts to the right, making more C and D, until equilibrium is re-established.", "status": "draft"},
+			{"id": "p2-le-chatelier-concentration-3", "command": "Predict", "prompt": "Predict the effect on N₂ + 3H₂ ⇌ 2NH₃ of removing ammonia as it forms.", "answer": "The equilibrium shifts to the right, so more nitrogen and hydrogen react to make ammonia.", "status": "draft"},
+			{"id": "p2-le-chatelier-concentration-4", "command": "Explain", "prompt": "Explain what happens to the yellow-brown colour in Fe³⁺ + SCN⁻ ⇌ FeSCN²⁺ (red) when more SCN⁻ is added.", "answer": "The mixture turns darker red: the equilibrium shifts right to use up some of the added SCN⁻.", "status": "draft"},
+			{"id": "p2-le-chatelier-concentration-5", "command": "Predict", "prompt": "Predict the effect of adding alkali. Cr₂O₇²⁻ (orange) + H₂O ⇌ 2CrO₄²⁻ (yellow) + 2H⁺. Alkali removes H⁺ ions.", "answer": "It turns yellow: the equilibrium shifts right to replace the H⁺ ions.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-equilibrium-temperature-pressure",
+		"title": "Temperature, pressure and equilibrium (HT only)",
+		"topic": "The rate and extent of chemical change",
+		"specRefs": ["4.6.2.6", "4.6.2.7"],
+		"questions": [
+			{"id": "p2-equilibrium-temperature-pressure-1", "command": "Predict", "prompt": "Predict the effect of raising the temperature on the yield of an exothermic forward reaction at equilibrium.", "answer": "The yield of products decreases: the equilibrium shifts in the endothermic (reverse) direction.", "status": "draft"},
+			{"id": "p2-equilibrium-temperature-pressure-2", "command": "Predict", "prompt": "Predict the effect of raising the temperature on N₂O₄ ⇌ 2NO₂, where the forward reaction is endothermic.", "answer": "The equilibrium shifts right, so the amount of NO₂ increases.", "status": "draft"},
+			{"id": "p2-equilibrium-temperature-pressure-3", "command": "Predict", "prompt": "Predict the effect of increasing the pressure on 2SO₂(g) + O₂(g) ⇌ 2SO₃(g).", "answer": "It shifts right, towards fewer gas molecules (2 rather than 3), so more SO₃ forms.", "status": "draft"},
+			{"id": "p2-equilibrium-temperature-pressure-4", "command": "Explain", "prompt": "Explain why changing the pressure does not move the position of equilibrium for H₂(g) + I₂(g) ⇌ 2HI(g).", "answer": "There are two gas molecules on each side, so neither direction is favoured.", "status": "draft"},
+			{"id": "p2-equilibrium-temperature-pressure-5", "command": "Deduce", "prompt": "Deduce whether the forward reaction is exothermic. Yield of product at equilibrium: 200 °C 70%; 300 °C 45%; 400 °C 25%.", "answer": "Exothermic: the yield falls as temperature rises, so heating favours the reverse (endothermic) direction.", "status": "draft"},
+			{"id": "p2-equilibrium-temperature-pressure-6", "command": "Deduce", "prompt": "Deduce which side of a gaseous equilibrium has fewer molecules. Yield of product: 1 atm 20%; 50 atm 38%; 200 atm 61%.", "answer": "The product side: increasing pressure increases the yield, so equilibrium shifts towards fewer molecules.", "status": "draft"}
+		]
+	}
+]

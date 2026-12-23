@@ -1,0 +1,89 @@
+[
+	{
+		"id": "p1-exothermic-endothermic",
+		"title": "Exothermic and endothermic reactions",
+		"topic": "Energy changes",
+		"specRefs": ["4.5.1.1"],
+		"questions": [
+			{"id": "p1-exothermic-endothermic-1", "command": "Define", "prompt": "Define an exothermic reaction.", "answer": "A reaction that transfers energy to the surroundings.", "status": "draft"},
+			{"id": "p1-exothermic-endothermic-2", "command": "State", "prompt": "State what happens to the temperature of the surroundings in an endothermic reaction.", "answer": "It decreases.", "status": "draft"},
+			{"id": "p1-exothermic-endothermic-3", "command": "Give", "prompt": "Give two examples of exothermic reactions.", "answer": "Any two: combustion, neutralisation, many oxidation reactions.", "status": "draft"},
+			{"id": "p1-exothermic-endothermic-4", "command": "Give", "prompt": "Give one use of an endothermic reaction.", "answer": "Sports injury (cold) packs.", "status": "draft"},
+			{"id": "p1-exothermic-endothermic-5", "command": "Deduce", "prompt": "Deduce the type of reaction: citric acid and sodium hydrogencarbonate solution cools from 20 °C to 14 °C.", "answer": "Endothermic, because energy is taken in from the surroundings and the temperature falls.", "status": "draft"},
+			{"id": "p1-exothermic-endothermic-6", "command": "State", "prompt": "State what happens to the total amount of energy in the universe during a chemical reaction.", "answer": "It stays the same: energy is conserved.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-temperature-changes",
+		"title": "Temperature changes (required practical 4)",
+		"topic": "Energy changes",
+		"specRefs": ["4.5.1.1"],
+		"questions": [
+			{"id": "p1-temperature-changes-1", "command": "Explain", "prompt": "Explain why a polystyrene cup with a lid is used when measuring temperature changes.", "answer": "It reduces energy transfer to or from the surroundings, so the temperature change is more accurate.", "status": "draft"},
+			{"id": "p1-temperature-changes-2", "command": "Calculate", "prompt": "Calculate the temperature change: acid at 19.5 °C reaches a maximum of 26.0 °C when alkali is added.", "answer": "26.0 − 19.5 = 6.5 °C (an increase, so exothermic).", "status": "draft"},
+			{"id": "p1-temperature-changes-3", "command": "Deduce", "prompt": "Deduce the neutralising volume: temperature peaks when 30 cm³ of acid has been added to an alkali. Explain.", "answer": "30 cm³. Until then more reaction releases more energy; after that no more reaction occurs and extra cool acid lowers the temperature.", "status": "draft"},
+			{"id": "p1-temperature-changes-4", "command": "Name", "prompt": "Name two variables to control when investigating how the mass of magnesium added to acid affects temperature change.", "answer": "Any two: volume of acid, concentration of acid, starting temperature, surface area of magnesium, same type of cup.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-reaction-profiles",
+		"title": "Reaction profiles and activation energy",
+		"topic": "Energy changes",
+		"specRefs": ["4.5.1.2"],
+		"questions": [
+			{"id": "p1-reaction-profiles-1", "command": "Define", "prompt": "Define activation energy.", "answer": "The minimum amount of energy that particles must have to react.", "status": "draft"},
+			{"id": "p1-reaction-profiles-2", "command": "Describe", "prompt": "Describe the relative energies of reactants and products on an exothermic reaction profile.", "answer": "The products are at a lower energy level than the reactants.", "status": "draft"},
+			{"id": "p1-reaction-profiles-3", "command": "Identify", "prompt": "Identify the type of reaction: a profile shows reactants at 50 kJ and products at 120 kJ.", "answer": "Endothermic, because the products have more energy than the reactants.", "status": "draft"},
+			{"id": "p1-reaction-profiles-4", "command": "Determine", "prompt": "Determine the activation energy: reactants are at 80 kJ, the peak is at 230 kJ and products are at 30 kJ.", "answer": "230 − 80 = 150 kJ", "status": "draft"},
+			{"id": "p1-reaction-profiles-5", "command": "State", "prompt": "State what two conditions are needed for particles to react.", "answer": "They must collide, and with at least the activation energy.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-bond-energies",
+		"title": "Bond energy calculations (HT only)",
+		"topic": "Energy changes",
+		"specRefs": ["4.5.1.3"],
+		"questions": [
+			{"id": "p1-bond-energies-1", "command": "Explain", "prompt": "Explain, in terms of bonds, why a reaction is exothermic.", "answer": "More energy is released forming bonds in the products than is needed to break bonds in the reactants.", "status": "draft"},
+			{"id": "p1-bond-energies-2", "command": "Calculate", "prompt": "Calculate the energy change for H₂ + Cl₂ → 2HCl. Bond energies in kJ/mol: H–H 436, Cl–Cl 242, H–Cl 431.", "answer": "In: 436 + 242 = 678; out: 2 × 431 = 862; change = 678 − 862 = −184 kJ/mol (exothermic).", "status": "draft"},
+			{"id": "p1-bond-energies-3", "command": "Calculate", "prompt": "Calculate the energy change for 2H₂ + O₂ → 2H₂O. Bond energies in kJ/mol: H–H 436, O=O 498, O–H 464.", "answer": "In: 2 × 436 + 498 = 1370; out: 4 × 464 = 1856; change = −486 kJ/mol (exothermic).", "status": "draft"},
+			{"id": "p1-bond-energies-4", "command": "Calculate", "prompt": "Calculate the energy change for 2HI → H₂ + I₂. Bond energies in kJ/mol: H–I 299, H–H 436, I–I 151.", "answer": "In: 2 × 299 = 598; out: 436 + 151 = 587; change = 598 − 587 = +11 kJ/mol (endothermic).", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-cells-batteries",
+		"title": "Cells and batteries (chemistry only)",
+		"topic": "Energy changes",
+		"specRefs": ["4.5.2.1"],
+		"questions": [
+			{"id": "p1-cells-batteries-1", "command": "State", "prompt": "State how a simple cell can be made.", "answer": "Connect two different metals in contact with an electrolyte.", "status": "draft"},
+			{"id": "p1-cells-batteries-2", "command": "Define", "prompt": "Define a battery.", "answer": "Two or more cells connected in series to give a greater voltage.", "status": "draft"},
+			{"id": "p1-cells-batteries-3", "command": "Explain", "prompt": "Explain why a non-rechargeable cell eventually stops working.", "answer": "One of the reactants is used up, so the chemical reaction stops.", "status": "draft"},
+			{"id": "p1-cells-batteries-4", "command": "State", "prompt": "State how a rechargeable cell is recharged.", "answer": "An external electric current is supplied, which reverses the chemical reactions.", "status": "draft"},
+			{"id": "p1-cells-batteries-5", "command": "Deduce", "prompt": "Deduce which pair differs most in reactivity: zinc/copper gives 1.1 V, iron/copper 0.8 V, magnesium/copper 2.7 V.", "answer": "Magnesium and copper, because they give the largest voltage.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-fuel-cells",
+		"title": "Fuel cells (chemistry only)",
+		"topic": "Energy changes",
+		"specRefs": ["4.5.2.2"],
+		"questions": [
+			{"id": "p1-fuel-cells-1", "command": "Write", "prompt": "Write the overall equation for the reaction in a hydrogen fuel cell.", "answer": "2H₂ + O₂ → 2H₂O", "status": "draft"},
+			{"id": "p1-fuel-cells-2", "command": "Give", "prompt": "Give one advantage of a hydrogen fuel cell car over a rechargeable battery car.", "answer": "Any one: quicker to refuel; longer range; keeps producing a voltage as long as fuel is supplied.", "status": "draft"},
+			{"id": "p1-fuel-cells-3", "command": "Give", "prompt": "Give one disadvantage of using hydrogen as a fuel in fuel cells.", "answer": "Any one: hydrogen is flammable and hard to store; few filling stations; making it often uses energy from fossil fuels.", "status": "draft"},
+			{"id": "p1-fuel-cells-4", "command": "Suggest", "prompt": "Suggest why \"hydrogen fuel cell cars cause no pollution\" is wrong if the hydrogen is made from methane.", "answer": "The car emits only water, but making hydrogen from methane releases carbon dioxide.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p1-fuel-cell-half-equations",
+		"title": "Fuel cell half equations (chemistry only, HT only)",
+		"topic": "Energy changes",
+		"specRefs": ["4.5.2.2"],
+		"questions": [
+			{"id": "p1-fuel-cell-half-equations-1", "command": "Write", "prompt": "Write the half equation at the negative electrode of an acidic hydrogen fuel cell.", "answer": "H₂ → 2H⁺ + 2e⁻", "status": "draft"},
+			{"id": "p1-fuel-cell-half-equations-2", "command": "Write", "prompt": "Write the half equation at the positive electrode of an acidic hydrogen fuel cell.", "answer": "O₂ + 4H⁺ + 4e⁻ → 2H₂O", "status": "draft"},
+			{"id": "p1-fuel-cell-half-equations-3", "command": "Identify", "prompt": "Identify which gas is oxidised in a hydrogen fuel cell and explain your answer.", "answer": "Hydrogen, because it loses electrons.", "status": "draft"}
+		]
+	}
+]
