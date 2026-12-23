@@ -36,6 +36,8 @@ before(async () => {
 	// both share one Svelte runtime instance (importing svelte/server directly does not).
 	vite = await createServer({
 		configFile: false,
+		// Own cache: parallel test processes invalidate a shared one.
+		cacheDir: 'node_modules/.vite/test-quiz-question-card',
 		plugins: [svelte()],
 		appType: 'custom',
 		logLevel: 'silent',

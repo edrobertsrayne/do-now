@@ -4,6 +4,8 @@ import type { Component } from 'svelte';
 import { createServer } from 'vite';
 
 const vite = await createServer({
+	// Each SSR test file needs its own cache: parallel test processes invalidate a shared one.
+	cacheDir: 'node_modules/.vite/test-quiz-card',
 	server: { middlewareMode: true, hmr: false, ws: false },
 	appType: 'custom',
 	logLevel: 'error'
