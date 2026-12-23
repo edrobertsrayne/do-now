@@ -1,0 +1,194 @@
+[
+	{
+		"id": "p2-crude-oil",
+		"title": "Crude oil and hydrocarbons",
+		"topic": "Organic chemistry",
+		"specRefs": ["4.7.1.1"],
+		"questions": [
+			{"id": "p2-crude-oil-1", "command": "Describe", "prompt": "Describe how crude oil was formed.", "answer": "From the remains of ancient biomass, mainly plankton, buried in mud over millions of years.", "status": "draft"},
+			{"id": "p2-crude-oil-2", "command": "Define", "prompt": "Define a hydrocarbon.", "answer": "A compound made of hydrogen and carbon atoms only.", "status": "draft"},
+			{"id": "p2-crude-oil-3", "command": "Explain", "prompt": "Explain why crude oil is described as a finite resource.", "answer": "It takes millions of years to form, so it is being used up much faster than it can be replaced.", "status": "draft"},
+			{"id": "p2-crude-oil-4", "command": "Describe", "prompt": "Describe what crude oil is, in terms of the substances in it.", "answer": "A mixture of a very large number of compounds, mostly hydrocarbons (mainly alkanes).", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-alkanes",
+		"title": "Alkanes",
+		"topic": "Organic chemistry",
+		"specRefs": ["4.7.1.1"],
+		"questions": [
+			{"id": "p2-alkanes-1", "command": "State", "prompt": "State the general formula of the alkanes.", "answer": "CₙH₂ₙ₊₂.", "status": "draft"},
+			{"id": "p2-alkanes-2", "command": "Name", "prompt": "Name the first four alkanes, in order of size.", "answer": "Methane, ethane, propane and butane.", "status": "draft"},
+			{"id": "p2-alkanes-3", "command": "Give", "prompt": "Give the molecular formula of propane.", "answer": "C₃H₈.", "status": "draft"},
+			{"id": "p2-alkanes-4", "command": "Predict", "prompt": "Predict the molecular formula of an alkane with 12 carbon atoms.", "answer": "C₁₂H₂₆.", "status": "draft"},
+			{"id": "p2-alkanes-5", "command": "Identify", "prompt": "Identify which of C₃H₆, C₄H₁₀, C₅H₁₀ and C₆H₁₄ are alkanes.", "answer": "C₄H₁₀ and C₆H₁₄: they fit CₙH₂ₙ₊₂.", "status": "draft"},
+			{"id": "p2-alkanes-6", "command": "Explain", "prompt": "Explain why the alkanes are described as a homologous series.", "answer": "They share a general formula and similar chemical properties, and each differs from the next by CH₂.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-fractional-distillation",
+		"title": "Fractional distillation of crude oil",
+		"topic": "Organic chemistry",
+		"specRefs": ["4.7.1.2"],
+		"questions": [
+			{"id": "p2-fractional-distillation-1", "command": "Describe", "prompt": "Describe what happens to crude oil when it enters the fractionating column.", "answer": "It has been heated so that most of it evaporates; the vapour rises up the column.", "status": "draft"},
+			{"id": "p2-fractional-distillation-2", "command": "Explain", "prompt": "Explain how fractional distillation separates crude oil.", "answer": "Oil is evaporated; the column is cooler higher up; hydrocarbons condense at different heights according to their boiling points.", "status": "draft"},
+			{"id": "p2-fractional-distillation-3", "command": "Explain", "prompt": "Explain why small hydrocarbon molecules are collected near the top of the fractionating column.", "answer": "They have low boiling points, so stay as gases until they reach the cool top of the column.", "status": "draft"},
+			{"id": "p2-fractional-distillation-4", "command": "Describe", "prompt": "Describe what a fraction of crude oil contains.", "answer": "A mixture of hydrocarbon molecules with a similar number of carbon atoms (similar boiling points).", "status": "draft"},
+			{"id": "p2-fractional-distillation-5", "command": "Name", "prompt": "Name three fuels that are produced from crude oil.", "answer": "Any three: petrol, diesel oil, kerosene, heavy fuel oil, liquefied petroleum gas.", "status": "draft"},
+			{"id": "p2-fractional-distillation-6", "command": "Name", "prompt": "Name two useful materials, other than fuels, produced by the petrochemical industry.", "answer": "Any two: solvents, lubricants, polymers, detergents.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-hydrocarbon-properties",
+		"title": "Trends in the properties of hydrocarbons",
+		"topic": "Organic chemistry",
+		"specRefs": ["4.7.1.3"],
+		"questions": [
+			{"id": "p2-hydrocarbon-properties-1", "command": "State", "prompt": "State how the boiling point of hydrocarbons changes as the molecules get larger.", "answer": "It increases.", "status": "draft"},
+			{"id": "p2-hydrocarbon-properties-2", "command": "Describe", "prompt": "Describe how viscosity and flammability change as hydrocarbon molecules get longer.", "answer": "Viscosity increases (thicker, flows less easily) and flammability decreases (harder to ignite).", "status": "draft"},
+			{"id": "p2-hydrocarbon-properties-3", "command": "Identify", "prompt": "Identify the more viscous and the more flammable: alkane X boils at 36 °C, alkane Y boils at 216 °C.", "answer": "Y is more viscous (larger molecules); X is more flammable (smaller molecules).", "status": "draft"},
+			{"id": "p2-hydrocarbon-properties-4", "command": "Explain", "prompt": "Explain why a hydrocarbon with very long molecules is not used as a fuel for a camping stove.", "answer": "It has a high boiling point, is very viscous and is hard to ignite.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-hydrocarbon-combustion",
+		"title": "Combustion of hydrocarbons",
+		"topic": "Organic chemistry",
+		"specRefs": ["4.7.1.3"],
+		"questions": [
+			{"id": "p2-hydrocarbon-combustion-1", "command": "Name", "prompt": "Name the two products of the complete combustion of a hydrocarbon.", "answer": "Carbon dioxide and water.", "status": "draft"},
+			{"id": "p2-hydrocarbon-combustion-2", "command": "Write", "prompt": "Write a balanced equation for the complete combustion of methane, CH₄.", "answer": "CH₄ + 2O₂ → CO₂ + 2H₂O.", "status": "draft"},
+			{"id": "p2-hydrocarbon-combustion-3", "command": "Write", "prompt": "Write a balanced equation for the complete combustion of propane, C₃H₈.", "answer": "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O.", "status": "draft"},
+			{"id": "p2-hydrocarbon-combustion-4", "command": "State", "prompt": "State what happens to the carbon and hydrogen in a fuel during combustion, in terms of oxidation.", "answer": "Both are oxidised (they gain oxygen).", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-cracking",
+		"title": "Cracking",
+		"topic": "Organic chemistry",
+		"specRefs": ["4.7.1.4"],
+		"questions": [
+			{"id": "p2-cracking-1", "command": "Describe", "prompt": "Describe what happens in cracking.", "answer": "Long-chain hydrocarbons are broken down into smaller, more useful molecules.", "status": "draft"},
+			{"id": "p2-cracking-2", "command": "Describe", "prompt": "Describe the conditions for catalytic cracking and for steam cracking.", "answer": "Catalytic: vapour passed over a hot catalyst. Steam: vapour mixed with steam and heated to a very high temperature.", "status": "draft"},
+			{"id": "p2-cracking-3", "command": "Explain", "prompt": "Explain why cracking is useful to an oil refinery.", "answer": "It turns surplus long molecules into smaller ones in high demand as fuels, and makes alkenes for polymers.", "status": "draft"},
+			{"id": "p2-cracking-4", "command": "Write", "prompt": "Write a balanced equation for cracking C₁₀H₂₂ to form C₈H₁₈ and one other product.", "answer": "C₁₀H₂₂ → C₈H₁₈ + C₂H₄.", "status": "draft"},
+			{"id": "p2-cracking-5", "command": "Determine", "prompt": "Determine the formula of X in this cracking reaction: C₁₆H₃₄ → C₈H₁₈ + 2C₃H₆ + X.", "answer": "C₂H₄ (C: 16 − 8 − 6 = 2; H: 34 − 18 − 12 = 4).", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-alkene-test",
+		"title": "Alkenes and the bromine water test",
+		"topic": "Organic chemistry",
+		"specRefs": ["4.7.1.4"],
+		"questions": [
+			{"id": "p2-alkene-test-1", "command": "Describe", "prompt": "Describe the test for an alkene and the positive result.", "answer": "Shake with bromine water: it changes from orange to colourless.", "status": "draft"},
+			{"id": "p2-alkene-test-2", "command": "State", "prompt": "State what is seen when bromine water is shaken with an alkane.", "answer": "No change: it stays orange.", "status": "draft"},
+			{"id": "p2-alkene-test-3", "command": "Identify", "prompt": "Identify which liquid contains an alkene. P: bromine water stays orange. Q: bromine water turns colourless.", "answer": "Q contains an alkene.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-alkene-structure",
+		"title": "Structure and formulae of alkenes (chemistry only)",
+		"topic": "Organic chemistry",
+		"specRefs": ["4.7.2.1"],
+		"questions": [
+			{"id": "p2-alkene-structure-1", "command": "State", "prompt": "State the general formula of the alkenes.", "answer": "CₙH₂ₙ.", "status": "draft"},
+			{"id": "p2-alkene-structure-2", "command": "Name", "prompt": "Name the first four alkenes, in order of size.", "answer": "Ethene, propene, butene and pentene.", "status": "draft"},
+			{"id": "p2-alkene-structure-3", "command": "Explain", "prompt": "Explain why alkenes are described as unsaturated.", "answer": "They have a C=C double bond, and two fewer hydrogen atoms than the alkane with the same number of carbons.", "status": "draft"},
+			{"id": "p2-alkene-structure-4", "command": "Give", "prompt": "Give the molecular formula of pentene.", "answer": "C₅H₁₀.", "status": "draft"},
+			{"id": "p2-alkene-structure-5", "command": "State", "prompt": "State the functional group found in all alkenes.", "answer": "The carbon–carbon double bond, C=C.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-alkene-reactions",
+		"title": "Reactions of alkenes (chemistry only)",
+		"topic": "Organic chemistry",
+		"specRefs": ["4.7.2.2"],
+		"questions": [
+			{"id": "p2-alkene-reactions-1", "command": "Name", "prompt": "Name the product formed when ethene reacts with hydrogen, and state the condition needed.", "answer": "Ethane; a catalyst (nickel).", "status": "draft"},
+			{"id": "p2-alkene-reactions-2", "command": "State", "prompt": "State the reactant and conditions needed to make ethanol from ethene.", "answer": "Steam, with a high temperature and a catalyst (phosphoric acid).", "status": "draft"},
+			{"id": "p2-alkene-reactions-3", "command": "Write", "prompt": "Write the formula of the product when ethene, C₂H₄, reacts with bromine.", "answer": "C₂H₄Br₂ (CH₂BrCH₂Br).", "status": "draft"},
+			{"id": "p2-alkene-reactions-4", "command": "Explain", "prompt": "Explain why alkenes burn in air with a smoky flame.", "answer": "Incomplete combustion occurs, releasing carbon particles (soot).", "status": "draft"},
+			{"id": "p2-alkene-reactions-5", "command": "Describe", "prompt": "Describe what happens to the carbon–carbon double bond when a halogen adds to an alkene.", "answer": "It becomes a single bond, and a halogen atom joins each of the two carbon atoms.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-alcohols",
+		"title": "Alcohols (chemistry only)",
+		"topic": "Organic chemistry",
+		"specRefs": ["4.7.2.3"],
+		"questions": [
+			{"id": "p2-alcohols-1", "command": "State", "prompt": "State the functional group of the alcohols.", "answer": "–OH.", "status": "draft"},
+			{"id": "p2-alcohols-2", "command": "Name", "prompt": "Name the first four alcohols, in order of size.", "answer": "Methanol, ethanol, propanol and butanol.", "status": "draft"},
+			{"id": "p2-alcohols-3", "command": "Name", "prompt": "Name the gas produced when sodium is added to ethanol.", "answer": "Hydrogen.", "status": "draft"},
+			{"id": "p2-alcohols-4", "command": "State", "prompt": "State the conditions needed to make ethanol by fermentation of sugar solution.", "answer": "Yeast, warm (about 25–35 °C) and anaerobic (no oxygen).", "status": "draft"},
+			{"id": "p2-alcohols-5", "command": "Name", "prompt": "Name the type of compound formed when an alcohol reacts with an oxidising agent.", "answer": "A carboxylic acid (ethanol gives ethanoic acid).", "status": "draft"},
+			{"id": "p2-alcohols-6", "command": "Give", "prompt": "Give two main uses of the first four alcohols.", "answer": "Any two: fuels; solvents; ethanol in alcoholic drinks.", "status": "draft"},
+			{"id": "p2-alcohols-7", "command": "Write", "prompt": "Write a balanced equation for the complete combustion of ethanol, C₂H₅OH.", "answer": "C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-carboxylic-acids",
+		"title": "Carboxylic acids (chemistry only)",
+		"topic": "Organic chemistry",
+		"specRefs": ["4.7.2.4"],
+		"questions": [
+			{"id": "p2-carboxylic-acids-1", "command": "State", "prompt": "State the functional group of the carboxylic acids.", "answer": "–COOH.", "status": "draft"},
+			{"id": "p2-carboxylic-acids-2", "command": "Name", "prompt": "Name the gas formed when ethanoic acid reacts with sodium carbonate.", "answer": "Carbon dioxide.", "status": "draft"},
+			{"id": "p2-carboxylic-acids-3", "command": "Name", "prompt": "Name the ester formed when ethanoic acid reacts with ethanol.", "answer": "Ethyl ethanoate (water also forms).", "status": "draft"},
+			{"id": "p2-carboxylic-acids-4", "command": "State", "prompt": "State what type of solution is formed when a carboxylic acid dissolves in water.", "answer": "An acidic solution (pH below 7).", "status": "draft"},
+			{"id": "p2-carboxylic-acids-5", "command": "Identify", "prompt": "Identify the type of compound. Liquid Z dissolves in water to give pH 3 and fizzes with sodium carbonate.", "answer": "A carboxylic acid.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-addition-polymers",
+		"title": "Addition polymerisation (chemistry only)",
+		"topic": "Organic chemistry",
+		"specRefs": ["4.7.3.1"],
+		"questions": [
+			{"id": "p2-addition-polymers-1", "command": "Name", "prompt": "Name the polymer made from propene.", "answer": "Poly(propene).", "status": "draft"},
+			{"id": "p2-addition-polymers-2", "command": "Describe", "prompt": "Describe what happens in addition polymerisation.", "answer": "Many small alkene monomers join to make one very large molecule; C=C bonds open and no other product forms.", "status": "draft"},
+			{"id": "p2-addition-polymers-3", "command": "Explain", "prompt": "Explain why the repeating unit of an addition polymer has the same atoms as its monomer.", "answer": "No other molecule is formed in the reaction, so no atoms are lost.", "status": "draft"},
+			{"id": "p2-addition-polymers-4", "command": "Identify", "prompt": "Identify the monomer used to make the polymer with repeating unit –CH₂–CHCl–.", "answer": "Chloroethene, CH₂=CHCl.", "status": "draft"},
+			{"id": "p2-addition-polymers-5", "command": "Explain", "prompt": "Explain why ethene can form a polymer but ethane cannot.", "answer": "Ethene has a C=C double bond that can open to join molecules; ethane has only single bonds.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-condensation-polymers",
+		"title": "Condensation polymerisation (chemistry only, HT only)",
+		"topic": "Organic chemistry",
+		"specRefs": ["4.7.3.2"],
+		"questions": [
+			{"id": "p2-condensation-polymers-1", "command": "Describe", "prompt": "Describe how condensation polymerisation differs from addition polymerisation in its products.", "answer": "A small molecule, usually water, is also formed each time monomers join; addition forms only the polymer.", "status": "draft"},
+			{"id": "p2-condensation-polymers-2", "command": "State", "prompt": "State the feature each monomer needs to take part in condensation polymerisation.", "answer": "Two functional groups.", "status": "draft"},
+			{"id": "p2-condensation-polymers-3", "command": "Name", "prompt": "Name the type of polymer formed from ethanediol and hexanedioic acid, and the small molecule released.", "answer": "A polyester; water.", "status": "draft"},
+			{"id": "p2-condensation-polymers-4", "command": "Explain", "prompt": "Explain why a molecule with only one –COOH group cannot form a long polyester chain with a diol.", "answer": "Each monomer needs two functional groups so the chain can keep growing at both ends.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-amino-acids",
+		"title": "Amino acids (chemistry only, HT only)",
+		"topic": "Organic chemistry",
+		"specRefs": ["4.7.3.3"],
+		"questions": [
+			{"id": "p2-amino-acids-1", "command": "Name", "prompt": "Name the two functional groups in an amino acid.", "answer": "The amino group (–NH₂) and the carboxylic acid group (–COOH).", "status": "draft"},
+			{"id": "p2-amino-acids-2", "command": "Name", "prompt": "Name the type of polymer formed when amino acids undergo condensation polymerisation.", "answer": "Polypeptide.", "status": "draft"},
+			{"id": "p2-amino-acids-3", "command": "Name", "prompt": "Name the small molecule released when glycine molecules, H₂NCH₂COOH, join together.", "answer": "Water.", "status": "draft"},
+			{"id": "p2-amino-acids-4", "command": "Explain", "prompt": "Explain how proteins can be so varied although all are made from amino acids.", "answer": "Different amino acids can be combined in different numbers and orders in the chain.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-natural-polymers",
+		"title": "DNA and other natural polymers (chemistry only)",
+		"topic": "Organic chemistry",
+		"specRefs": ["4.7.3.4"],
+		"questions": [
+			{"id": "p2-natural-polymers-1", "command": "Name", "prompt": "Name the monomers from which DNA is made.", "answer": "Nucleotides (four different types).", "status": "draft"},
+			{"id": "p2-natural-polymers-2", "command": "Describe", "prompt": "Describe the structure of most DNA molecules.", "answer": "Two polymer chains made of nucleotides, arranged in a double helix.", "status": "draft"},
+			{"id": "p2-natural-polymers-3", "command": "Name", "prompt": "Name the monomers from which proteins are made.", "answer": "Amino acids.", "status": "draft"},
+			{"id": "p2-natural-polymers-4", "command": "Name", "prompt": "Name the monomer from which both starch and cellulose are made.", "answer": "Glucose (a sugar).", "status": "draft"},
+			{"id": "p2-natural-polymers-5", "command": "State", "prompt": "State the function of DNA in living organisms.", "answer": "It encodes the genetic instructions for their development and functioning.", "status": "draft"}
+		]
+	}
+]

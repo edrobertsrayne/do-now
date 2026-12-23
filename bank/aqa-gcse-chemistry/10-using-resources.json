@@ -1,0 +1,185 @@
+[
+	{
+		"id": "p2-finite-renewable-resources",
+		"title": "Finite and renewable resources",
+		"topic": "Using resources",
+		"specRefs": ["4.10.1.1"],
+		"questions": [
+			{"id": "p2-finite-renewable-resources-1", "command": "Define", "prompt": "Define a finite resource.", "answer": "One that is used faster than it can be replaced, so it will eventually run out.", "status": "draft"},
+			{"id": "p2-finite-renewable-resources-2", "command": "Define", "prompt": "Define sustainable development.", "answer": "Development that meets the needs of current generations without stopping future generations meeting their own.", "status": "draft"},
+			{"id": "p2-finite-renewable-resources-3", "command": "Give", "prompt": "Give one natural product that has been supplemented or replaced by a synthetic product.", "answer": "E.g. rubber by synthetic rubber; wool or cotton by polyester or nylon.", "status": "draft"},
+			{"id": "p2-finite-renewable-resources-4", "command": "Identify", "prompt": "Identify the finite resources in this list: timber, crude oil, copper ore, cotton.", "answer": "Crude oil and copper ore.", "status": "draft"},
+			{"id": "p2-finite-renewable-resources-5", "command": "Calculate", "prompt": "Calculate how many times larger a reserve of 2 × 10⁹ tonnes is than one of 2 × 10⁶ tonnes, and give the orders of magnitude.", "answer": "1000 times larger (2 × 10⁹ ÷ 2 × 10⁶), which is 3 orders of magnitude.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-potable-water",
+		"title": "Potable water",
+		"topic": "Using resources",
+		"specRefs": ["4.10.1.2"],
+		"questions": [
+			{"id": "p2-potable-water-1", "command": "Define", "prompt": "Define potable water.", "answer": "Water that is safe to drink.", "status": "draft"},
+			{"id": "p2-potable-water-2", "command": "Explain", "prompt": "Explain why potable water is not pure water.", "answer": "It contains dissolved substances; pure water contains only water molecules.", "status": "draft"},
+			{"id": "p2-potable-water-3", "command": "Describe", "prompt": "Describe the two main treatment steps used on fresh water to make it potable in the UK.", "answer": "Filtering through filter beds to remove solids, then sterilising to kill microbes.", "status": "draft"},
+			{"id": "p2-potable-water-4", "command": "Name", "prompt": "Name three sterilising agents used to treat potable water.", "answer": "Chlorine, ozone and ultraviolet light.", "status": "draft"},
+			{"id": "p2-potable-water-5", "command": "Name", "prompt": "Name two methods of desalinating sea water.", "answer": "Distillation and reverse osmosis (using membranes).", "status": "draft"},
+			{"id": "p2-potable-water-6", "command": "Explain", "prompt": "Explain why desalination is only used where fresh water is scarce.", "answer": "It needs large amounts of energy, so it is expensive.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-water-purification",
+		"title": "Analysing and purifying water (required practical 8)",
+		"topic": "Using resources",
+		"specRefs": ["4.10.1.2"],
+		"questions": [
+			{"id": "p2-water-purification-1", "command": "Describe", "prompt": "Describe how to find the mass of dissolved solids in a water sample.", "answer": "Weigh an evaporating dish, evaporate a measured volume of water to dryness in it, reweigh and subtract.", "status": "draft"},
+			{"id": "p2-water-purification-2", "command": "Describe", "prompt": "Describe how to purify salty water by distillation in the laboratory.", "answer": "Boil the water and cool the steam in a condenser; collect the pure water, leaving the salt behind.", "status": "draft"},
+			{"id": "p2-water-purification-3", "command": "Calculate", "prompt": "Calculate the mass of dissolved solid per dm³ if 50 cm³ of water leaves 0.12 g of residue.", "answer": "2.4 g/dm³ (0.12 × 1000 ÷ 50).", "status": "draft"},
+			{"id": "p2-water-purification-4", "command": "Identify", "prompt": "Identify the best sample to drink after sterilising. pH and dissolved solids (g/dm³): A 2.5, 0.2; B 7.1, 0.1; C 7.0, 35.", "answer": "B: near neutral pH and low dissolved solids.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-waste-water",
+		"title": "Waste water treatment",
+		"topic": "Using resources",
+		"specRefs": ["4.10.1.3"],
+		"questions": [
+			{"id": "p2-waste-water-1", "command": "Name", "prompt": "Name the first stage of sewage treatment, and state what it removes.", "answer": "Screening and grit removal: removes large objects and grit.", "status": "draft"},
+			{"id": "p2-waste-water-2", "command": "Name", "prompt": "Name the two substances produced by sedimentation in sewage treatment.", "answer": "Sewage sludge and effluent.", "status": "draft"},
+			{"id": "p2-waste-water-3", "command": "State", "prompt": "State how sewage sludge and effluent are each treated after sedimentation.", "answer": "Sludge: anaerobic digestion. Effluent: aerobic biological treatment.", "status": "draft"},
+			{"id": "p2-waste-water-4", "command": "Explain", "prompt": "Explain why industrial waste water may need extra treatment.", "answer": "It may contain harmful chemicals that must be removed before it is released.", "status": "draft"},
+			{"id": "p2-waste-water-5", "command": "Compare", "prompt": "Compare the ease of making potable water from ground water and from waste water.", "answer": "Ground water is easier: waste water needs many stages to remove organic matter, microbes and harmful chemicals.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-biological-metal-extraction",
+		"title": "Phytomining and bioleaching (HT only)",
+		"topic": "Using resources",
+		"specRefs": ["4.10.1.4"],
+		"questions": [
+			{"id": "p2-biological-metal-extraction-1", "command": "Describe", "prompt": "Describe how phytomining extracts copper compounds from low-grade ore.", "answer": "Plants absorb copper compounds; they are harvested and burned, leaving ash containing the copper compounds.", "status": "draft"},
+			{"id": "p2-biological-metal-extraction-2", "command": "Describe", "prompt": "Describe what happens in bioleaching.", "answer": "Bacteria produce leachate solutions that contain metal compounds.", "status": "draft"},
+			{"id": "p2-biological-metal-extraction-3", "command": "Name", "prompt": "Name two ways of obtaining copper from a solution of a copper compound.", "answer": "Displacement using scrap iron, and electrolysis.", "status": "draft"},
+			{"id": "p2-biological-metal-extraction-4", "command": "Explain", "prompt": "Explain one advantage of phytomining and bioleaching over traditional mining.", "answer": "They avoid digging, moving and disposing of large amounts of rock.", "status": "draft"},
+			{"id": "p2-biological-metal-extraction-5", "command": "Evaluate", "prompt": "Evaluate bioleaching for a low-grade ore: it takes about 2 years, smelting a few days, but it uses far less energy.", "answer": "Saves energy and can use poor ores, but is very slow, so copper cannot be supplied quickly.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-life-cycle-assessment",
+		"title": "Life cycle assessment",
+		"topic": "Using resources",
+		"specRefs": ["4.10.2.1"],
+		"questions": [
+			{"id": "p2-life-cycle-assessment-1", "command": "Name", "prompt": "Name the four stages of a life cycle assessment of a product.", "answer": "Raw materials extraction and processing; manufacture and packaging; use; disposal (with transport at each stage).", "status": "draft"},
+			{"id": "p2-life-cycle-assessment-2", "command": "Explain", "prompt": "Explain why a life cycle assessment is not completely objective.", "answer": "Putting numbers on the effects of pollutants needs value judgements.", "status": "draft"},
+			{"id": "p2-life-cycle-assessment-3", "command": "Explain", "prompt": "Explain how a selective life cycle assessment can be misused.", "answer": "Leaving out stages or impacts can give a chosen conclusion, e.g. to support an advertising claim.", "status": "draft"},
+			{"id": "p2-life-cycle-assessment-4", "command": "Compare", "prompt": "Compare these bags. Water used to make one: paper 1.0 dm³, plastic 0.06 dm³. Paper is used once, plastic 5 times.", "answer": "Plastic uses far less water, especially per use; but other impacts such as disposal must also be considered.", "status": "draft"},
+			{"id": "p2-life-cycle-assessment-5", "command": "Determine", "prompt": "Determine how many times a cotton bag must be used to match a plastic one: making them releases 8.0 kg and 0.050 kg of CO₂.", "answer": "160 times (8.0 ÷ 0.050), assuming the plastic bag is used once.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-reduce-reuse-recycle",
+		"title": "Reducing the use of resources",
+		"topic": "Using resources",
+		"specRefs": ["4.10.2.2"],
+		"questions": [
+			{"id": "p2-reduce-reuse-recycle-1", "command": "Give", "prompt": "Give two benefits of reusing or recycling materials.", "answer": "Any two: saves limited resources; uses less energy; less waste; less mining or quarrying damage.", "status": "draft"},
+			{"id": "p2-reduce-reuse-recycle-2", "command": "Describe", "prompt": "Describe how glass bottles can be recycled.", "answer": "They are crushed and melted, then made into different glass products.", "status": "draft"},
+			{"id": "p2-reduce-reuse-recycle-3", "command": "Describe", "prompt": "Describe how metals are recycled.", "answer": "They are melted and recast or reformed into new products.", "status": "draft"},
+			{"id": "p2-reduce-reuse-recycle-4", "command": "Explain", "prompt": "Explain why scrap steel is added to iron from a blast furnace.", "answer": "It reduces the amount of iron that must be extracted from iron ore.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-corrosion",
+		"title": "Corrosion and its prevention (chemistry only)",
+		"topic": "Using resources",
+		"specRefs": ["4.10.3.1"],
+		"questions": [
+			{"id": "p2-corrosion-1", "command": "Define", "prompt": "Define corrosion.", "answer": "The destruction of materials by chemical reactions with substances in the environment.", "status": "draft"},
+			{"id": "p2-corrosion-2", "command": "Name", "prompt": "Name the two substances needed for iron to rust.", "answer": "Water and oxygen (air).", "status": "draft"},
+			{"id": "p2-corrosion-3", "command": "Determine", "prompt": "Determine what this shows. Nails: tap water with air rusts; boiled water under oil, no rust; dry air, no rust.", "answer": "Both water and air are needed for iron to rust.", "status": "draft"},
+			{"id": "p2-corrosion-4", "command": "Give", "prompt": "Give two ways of protecting iron by putting a barrier on it.", "answer": "Any two: greasing or oiling; painting; electroplating.", "status": "draft"},
+			{"id": "p2-corrosion-5", "command": "Explain", "prompt": "Explain why scratched galvanised iron still does not rust.", "answer": "Zinc is more reactive than iron, so it corrodes instead: sacrificial protection.", "status": "draft"},
+			{"id": "p2-corrosion-6", "command": "Explain", "prompt": "Explain why aluminium does not corrode away even though it is a reactive metal.", "answer": "It has a thin oxide coating that stops further reaction.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-alloys",
+		"title": "Alloys as useful materials (chemistry only)",
+		"topic": "Using resources",
+		"specRefs": ["4.10.3.2"],
+		"questions": [
+			{"id": "p2-alloys-1", "command": "Name", "prompt": "Name the metals in bronze.", "answer": "Copper and tin.", "status": "draft"},
+			{"id": "p2-alloys-2", "command": "Name", "prompt": "Name the metals in brass.", "answer": "Copper and zinc.", "status": "draft"},
+			{"id": "p2-alloys-3", "command": "Compare", "prompt": "Compare the properties of high carbon steel and low carbon steel.", "answer": "High carbon steel is strong but brittle; low carbon steel is softer and more easily shaped.", "status": "draft"},
+			{"id": "p2-alloys-4", "command": "Name", "prompt": "Name two metals added to steel to make stainless steel.", "answer": "Chromium and nickel.", "status": "draft"},
+			{"id": "p2-alloys-5", "command": "Give", "prompt": "Give a property of aluminium alloys that makes them useful for aircraft.", "answer": "Low density.", "status": "draft"},
+			{"id": "p2-alloys-6", "command": "Calculate", "prompt": "Calculate the mass of gold in a 12 g ring made of 18 carat gold. (24 carat is pure gold.)", "answer": "9.0 g (18 ÷ 24 × 12).", "status": "draft"},
+			{"id": "p2-alloys-7", "command": "Select", "prompt": "Select the best alloy for a kitchen sink: A is strong but rusts; B is hard and resists corrosion; C is brittle.", "answer": "B: it will not corrode in water and resists scratching.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-glass-ceramics-composites",
+		"title": "Glass, ceramics and composites (chemistry only)",
+		"topic": "Using resources",
+		"specRefs": ["4.10.3.3"],
+		"questions": [
+			{"id": "p2-glass-ceramics-composites-1", "command": "Name", "prompt": "Name the three raw materials used to make soda-lime glass.", "answer": "Sand, sodium carbonate and limestone.", "status": "draft"},
+			{"id": "p2-glass-ceramics-composites-2", "command": "Explain", "prompt": "Explain why borosilicate glass is used for ovenware instead of soda-lime glass.", "answer": "It melts at a much higher temperature.", "status": "draft"},
+			{"id": "p2-glass-ceramics-composites-3", "command": "Describe", "prompt": "Describe how clay ceramics such as bricks are made.", "answer": "Wet clay is shaped, then heated in a furnace.", "status": "draft"},
+			{"id": "p2-glass-ceramics-composites-4", "command": "Describe", "prompt": "Describe the two parts of a composite material.", "answer": "A matrix (binder) surrounding and holding together fibres or fragments of a reinforcement.", "status": "draft"},
+			{"id": "p2-glass-ceramics-composites-5", "command": "Select", "prompt": "Select a material for a light, strong bike frame: steel, density 7.8 g/cm³; carbon fibre composite, 1.6 g/cm³ with similar strength.", "answer": "Carbon fibre composite: much lower density for similar strength.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-polymer-properties",
+		"title": "Properties of polymers (chemistry only)",
+		"topic": "Using resources",
+		"specRefs": ["4.10.3.3"],
+		"questions": [
+			{"id": "p2-polymer-properties-1", "command": "Explain", "prompt": "Explain how low density and high density poly(ethene) can both be made from ethene.", "answer": "By polymerising under different conditions (temperature, pressure and catalyst).", "status": "draft"},
+			{"id": "p2-polymer-properties-2", "command": "Compare", "prompt": "Compare what happens when thermosoftening and thermosetting polymers are heated.", "answer": "Thermosoftening polymers melt; thermosetting polymers do not melt.", "status": "draft"},
+			{"id": "p2-polymer-properties-3", "command": "Explain", "prompt": "Explain, in terms of structure, why thermosetting polymers do not melt.", "answer": "Strong covalent cross-links join the polymer chains together.", "status": "draft"},
+			{"id": "p2-polymer-properties-4", "command": "Explain", "prompt": "Explain, in terms of forces, why thermosoftening polymers melt when heated.", "answer": "The forces between their separate chains are relatively weak and are overcome by heating.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-haber-process",
+		"title": "The Haber process (chemistry only)",
+		"topic": "Using resources",
+		"specRefs": ["4.10.4.1"],
+		"questions": [
+			{"id": "p2-haber-process-1", "command": "Name", "prompt": "Name the gas made in the Haber process and one major use of it.", "answer": "Ammonia; making nitrogen-based fertilisers.", "status": "draft"},
+			{"id": "p2-haber-process-2", "command": "State", "prompt": "State a source of each raw material for the Haber process.", "answer": "Nitrogen from the air; hydrogen from natural gas (reacted with steam).", "status": "draft"},
+			{"id": "p2-haber-process-3", "command": "State", "prompt": "State the temperature, pressure and catalyst used in the Haber process.", "answer": "About 450 °C, about 200 atmospheres, iron catalyst.", "status": "draft"},
+			{"id": "p2-haber-process-4", "command": "Describe", "prompt": "Describe how ammonia is separated from unreacted gases in the Haber process.", "answer": "The mixture is cooled so ammonia liquefies and is removed.", "status": "draft"},
+			{"id": "p2-haber-process-5", "command": "Explain", "prompt": "Explain what happens to the unreacted nitrogen and hydrogen in the Haber process.", "answer": "They are recycled back into the reactor, so they are not wasted.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-haber-conditions",
+		"title": "Haber process conditions (chemistry only, HT only)",
+		"topic": "Using resources",
+		"specRefs": ["4.10.4.1"],
+		"questions": [
+			{"id": "p2-haber-conditions-1", "command": "Explain", "prompt": "Explain why a temperature of 450 °C is a compromise in the Haber process.", "answer": "Lower temperature gives a higher yield (forward reaction is exothermic) but too slow a rate.", "status": "draft"},
+			{"id": "p2-haber-conditions-2", "command": "Explain", "prompt": "Explain why a pressure much higher than 200 atmospheres is not used in the Haber process.", "answer": "It would raise yield and rate, but costs more energy and stronger equipment, and is more dangerous.", "status": "draft"},
+			{"id": "p2-haber-conditions-3", "command": "State", "prompt": "State the effect of the iron catalyst on the rate and on the equilibrium yield of ammonia.", "answer": "It increases the rate but does not change the yield.", "status": "draft"},
+			{"id": "p2-haber-conditions-4", "command": "Determine", "prompt": "Determine the trend. Ammonia yield at 200 atm: 350 °C 56%, 450 °C 32%, 550 °C 14%. Suggest why 350 °C is not used.", "answer": "Yield falls as temperature rises, but at 350 °C the rate is too slow.", "status": "draft"}
+		]
+	},
+	{
+		"id": "p2-npk-fertilisers",
+		"title": "NPK fertilisers (chemistry only)",
+		"topic": "Using resources",
+		"specRefs": ["4.10.4.2"],
+		"questions": [
+			{"id": "p2-npk-fertilisers-1", "command": "Name", "prompt": "Name the three elements that NPK fertilisers supply.", "answer": "Nitrogen, phosphorus and potassium.", "status": "draft"},
+			{"id": "p2-npk-fertilisers-2", "command": "Name", "prompt": "Name the salt formed when ammonia solution reacts with nitric acid.", "answer": "Ammonium nitrate.", "status": "draft"},
+			{"id": "p2-npk-fertilisers-3", "command": "Name", "prompt": "Name two potassium compounds obtained by mining for use in fertilisers.", "answer": "Potassium chloride and potassium sulfate.", "status": "draft"},
+			{"id": "p2-npk-fertilisers-4", "command": "Name", "prompt": "Name the products when phosphate rock is treated with nitric acid.", "answer": "Phosphoric acid and calcium nitrate.", "status": "draft"},
+			{"id": "p2-npk-fertilisers-5", "command": "Name", "prompt": "Name the salts formed when phosphate rock is treated with sulfuric acid and with phosphoric acid.", "answer": "Sulfuric acid: calcium phosphate and calcium sulfate (single superphosphate). Phosphoric acid: calcium phosphate (triple superphosphate).", "status": "draft"},
+			{"id": "p2-npk-fertilisers-6", "command": "Compare", "prompt": "Compare making ammonium sulfate in industry with making it in a school laboratory.", "answer": "Industry: large scale, continuous. Lab: small scale batches, by titration then crystallisation.", "status": "draft"}
+		]
+	}
+]
