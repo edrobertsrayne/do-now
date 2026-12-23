@@ -1,7 +1,7 @@
 # Do Now
 
 Spaced-retrieval Do Nows for physics courses (AQA GCSE, OCR A-Level, ...), after Craig Barton's Ultimate
-Retrieval Tool. Design choices and open risks: [DECISIONS.md](DECISIONS.md).
+Retrieval Tool.
 
 ## Layout
 
