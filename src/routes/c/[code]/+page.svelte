@@ -127,95 +127,97 @@
 				</section>
 			{/if}
 
-			<section class="card gen" aria-labelledby="donow-heading">
-				<div class="row between">
-					<span class="eyebrow">Next Do Now · Lesson {data.lesson + 1}</span>
-					<span class="mix">{taughtCount} skill{taughtCount === 1 ? '' : 's'} in the mix</span>
-				</div>
-
-				<form id="generate" method="POST" action="?/generate" use:enhance></form>
-				<label class="title-field">
-					Lesson title
-					<input
-						form="generate"
-						type="text"
-						name="title"
-						maxlength="120"
-						placeholder="e.g. Forces and motion"
-					/>
-				</label>
-
-				<div class="row wrap-row">
-					<form class="sizes" method="POST" action="?/size" use:enhance>
-						<span class="sizes-label" id="sizes-label">Questions</span>
-						<div role="group" aria-labelledby="sizes-label" class="sizes-group">
-							{#each [4, 5, 6] as n (n)}
-								<button
-									type="submit"
-									name="size"
-									value={String(n)}
-									class="size"
-									class:on={data.size === n}
-									aria-pressed={data.size === n}>{n}</button
-								>
-							{/each}
-						</div>
-					</form>
-					<div class="grow"></div>
-					<button class="btn light" type="submit" form="generate" disabled={taughtCount === 0}
-						>Generate</button
-					>
-				</div>
-				{#if taughtCount === 0}
-					<p class="sub">Tick at least one skill you have taught to generate a Do Now.</p>
-				{/if}
-
-				<div class="rule"></div>
-
-				{#if data.doNowLesson !== null}
-					<div class="row between baseline">
-						<h2 id="donow-heading">Do Now {data.doNowLesson}</h2>
-						{#if data.doNowTitle}<span class="sub">{data.doNowTitle}</span>{/if}
+			<div class="side">
+				<section class="card gen" aria-labelledby="donow-heading">
+					<div class="row between">
+						<span class="eyebrow">Next Do Now · Lesson {data.lesson + 1}</span>
+						<span class="mix">{taughtCount} skill{taughtCount === 1 ? '' : 's'} in the mix</span>
 					</div>
-					<ol class="qs">
-						{#each data.doNowItems as q (q.n)}
-							<li>
-								<span class="chip" style:background={q.chip}>{q.n}</span>
-								<span class="prompt">{q.prompt}</span>
-								{#if data.canReplace}
-									<form method="POST" action="?/replace" use:enhance>
-										<input type="hidden" name="index" value={String(q.n - 1)} />
-										<button
-											class="swap"
-											type="submit"
-											aria-label="Replace question {q.n}"
-											title="Replace this question">Replace</button
-										>
-									</form>
-								{/if}
-							</li>
-						{/each}
-					</ol>
+
+					<form id="generate" method="POST" action="?/generate" use:enhance></form>
+					<label class="title-field">
+						Lesson title
+						<input
+							form="generate"
+							type="text"
+							name="title"
+							maxlength="120"
+							placeholder="e.g. Forces and motion"
+						/>
+					</label>
+
 					<div class="row wrap-row">
-						<a class="btn light" href={resolve('/c/[code]/project', { code: data.code })}
-							>Show on projector</a
-						>
-						<a class="btn outline" href={resolve('/c/[code]/print', { code: data.code })}
-							>Print sheet</a
-						>
-						<a class="btn outline" href={resolve('/c/[code]/key', { code: data.code })}
-							>Answer key</a
+						<form class="sizes" method="POST" action="?/size" use:enhance>
+							<span class="sizes-label" id="sizes-label">Questions</span>
+							<div role="group" aria-labelledby="sizes-label" class="sizes-group">
+								{#each [4, 5, 6] as n (n)}
+									<button
+										type="submit"
+										name="size"
+										value={String(n)}
+										class="size"
+										class:on={data.size === n}
+										aria-pressed={data.size === n}>{n}</button
+									>
+								{/each}
+							</div>
+						</form>
+						<div class="grow"></div>
+						<button class="btn light" type="submit" form="generate" disabled={taughtCount === 0}
+							>Generate</button
 						>
 					</div>
-				{:else}
-					<h2 id="donow-heading">No Do Now yet</h2>
-					<p class="sub">
-						Your first one appears here, ready for the projector, a print sheet or the answer key.
-					</p>
-				{/if}
-			</section>
+					{#if taughtCount === 0}
+						<p class="sub">Tick at least one skill you have taught to generate a Do Now.</p>
+					{/if}
 
-			<QuizCard code={data.code} topics={data.topics} skills={data.skills} />
+					<div class="rule"></div>
+
+					{#if data.doNowLesson !== null}
+						<div class="row between baseline">
+							<h2 id="donow-heading">Do Now {data.doNowLesson}</h2>
+							{#if data.doNowTitle}<span class="sub">{data.doNowTitle}</span>{/if}
+						</div>
+						<ol class="qs">
+							{#each data.doNowItems as q (q.n)}
+								<li>
+									<span class="chip" style:background={q.chip}>{q.n}</span>
+									<span class="prompt">{q.prompt}</span>
+									{#if data.canReplace}
+										<form method="POST" action="?/replace" use:enhance>
+											<input type="hidden" name="index" value={String(q.n - 1)} />
+											<button
+												class="swap"
+												type="submit"
+												aria-label="Replace question {q.n}"
+												title="Replace this question">Replace</button
+											>
+										</form>
+									{/if}
+								</li>
+							{/each}
+						</ol>
+						<div class="row wrap-row">
+							<a class="btn light" href={resolve('/c/[code]/project', { code: data.code })}
+								>Show on projector</a
+							>
+							<a class="btn outline" href={resolve('/c/[code]/print', { code: data.code })}
+								>Print sheet</a
+							>
+							<a class="btn outline" href={resolve('/c/[code]/key', { code: data.code })}
+								>Answer key</a
+							>
+						</div>
+					{:else}
+						<h2 id="donow-heading">No Do Now yet</h2>
+						<p class="sub">
+							Your first one appears here, ready for the projector, a print sheet or the answer key.
+						</p>
+					{/if}
+				</section>
+
+				<QuizCard code={data.code} topics={data.topics} skills={data.skills} />
+			</div>
 		</div>
 	</div>
 </div>
@@ -411,8 +413,14 @@
 	}
 
 	/* Generator */
-	.gen {
+	.side {
 		flex: 3 1 420px;
+		min-width: 0;
+		display: flex;
+		flex-direction: column;
+		gap: 20px;
+	}
+	.gen {
 		background: var(--accent);
 		color: #fff;
 		display: flex;
