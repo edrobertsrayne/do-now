@@ -1,0 +1,128 @@
+[
+	{
+		"id": "shells-orbitals",
+		"title": "Shells, sub-shells and atomic orbitals",
+		"topic": "Electron structure",
+		"specRefs": ["2.2.1(a)", "2.2.1(b)"],
+		"prerequisites": ["atomic-structure-isotopes"],
+		"questions": [
+			{"id": "shells-orbitals-1", "command": "State", "prompt": "State what is meant by an atomic orbital.", "answer": "A region around the nucleus that can hold up to two electrons, with opposite spins.", "status": "draft"},
+			{"id": "shells-orbitals-2", "command": "State", "prompt": "State the shape of an s-orbital and of a p-orbital.", "answer": "s: spherical. p: dumb-bell.", "status": "draft"},
+			{"id": "shells-orbitals-3", "command": "State", "prompt": "State the number of orbitals in an s, a p and a d sub-shell.", "answer": "s: 1, p: 3, d: 5.", "status": "draft"},
+			{"id": "shells-orbitals-4", "command": "State", "prompt": "State the maximum number of electrons in each of the first four shells.", "answer": "2, 8, 18, 32.", "status": "draft"},
+			{"id": "shells-orbitals-5", "command": "Name", "prompt": "Name the sub-shells in the third shell.", "answer": "3s, 3p and 3d.", "status": "draft"}
+		]
+	},
+	{
+		"id": "electron-configuration",
+		"title": "Electron configurations of atoms and ions",
+		"topic": "Electron structure",
+		"specRefs": ["2.2.1(c)", "2.2.1(d)"],
+		"prerequisites": ["shells-orbitals"],
+		"questions": [
+			{"id": "electron-configuration-1", "command": "Write", "prompt": "Write the full electron configuration of a calcium atom (Z = 20).", "answer": "1s² 2s² 2p⁶ 3s² 3p⁶ 4s²", "status": "draft"},
+			{"id": "electron-configuration-2", "command": "Write", "prompt": "Write the full electron configuration of an Fe²⁺ ion (Z = 26).", "answer": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶", "status": "draft"},
+			{"id": "electron-configuration-3", "command": "Write", "prompt": "Write the full electron configuration of a chromium atom (Z = 24).", "answer": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵ 4s¹", "status": "draft"},
+			{"id": "electron-configuration-4", "command": "Write", "prompt": "Write the full electron configuration of a copper atom (Z = 29).", "answer": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s¹", "status": "draft"},
+			{"id": "electron-configuration-5", "command": "State", "prompt": "State which sub-shell loses electrons first when a d-block atom from scandium to zinc forms a positive ion.", "answer": "The 4s sub-shell.", "status": "draft"}
+		]
+	},
+	{
+		"id": "ionic-bonding-lattices",
+		"title": "Ionic bonding and giant ionic lattices",
+		"topic": "Bonding and structure",
+		"specRefs": ["2.2.2(a)", "2.2.2(b)", "2.2.2(c)"],
+		"prerequisites": ["electron-configuration", "ionic-formulae"],
+		"questions": [
+			{"id": "ionic-bonding-lattices-1", "command": "Define", "prompt": "Define ionic bonding.", "answer": "The electrostatic attraction between positive and negative ions.", "status": "draft"},
+			{"id": "ionic-bonding-lattices-2", "command": "Describe", "prompt": "Describe the structure of solid sodium chloride.", "answer": "A giant ionic lattice of alternating Na⁺ and Cl⁻ ions, each ion attracting oppositely charged ions in all directions.", "status": "draft"},
+			{"id": "ionic-bonding-lattices-3", "command": "Explain", "prompt": "Explain why ionic compounds have high melting points.", "answer": "A large amount of energy is needed to overcome the strong electrostatic attraction between oppositely charged ions.", "status": "draft"},
+			{"id": "ionic-bonding-lattices-4", "command": "Explain", "prompt": "Explain why an ionic compound conducts electricity when molten or dissolved, but not when solid.", "answer": "When molten or dissolved the ions are free to move; in the solid they are held in fixed positions.", "status": "draft"},
+			{"id": "ionic-bonding-lattices-5", "command": "Explain", "prompt": "Explain why many ionic compounds dissolve in water.", "answer": "Polar water molecules attract the ions and surround them, breaking down the lattice.", "status": "draft"}
+		]
+	},
+	{
+		"id": "covalent-bonding",
+		"title": "Covalent and dative covalent bonding, and bond strength",
+		"topic": "Bonding and structure",
+		"specRefs": ["2.2.2(d)", "2.2.2(e)", "2.2.2(f)"],
+		"prerequisites": ["electron-configuration"],
+		"questions": [
+			{"id": "covalent-bonding-1", "command": "Define", "prompt": "Define a covalent bond.", "answer": "The strong electrostatic attraction between a shared pair of electrons and the nuclei of the bonded atoms.", "status": "draft"},
+			{"id": "covalent-bonding-2", "command": "Define", "prompt": "Define a dative covalent (coordinate) bond.", "answer": "A shared pair of electrons in which both electrons come from one of the bonded atoms.", "status": "draft"},
+			{"id": "covalent-bonding-3", "command": "Describe", "prompt": "Describe how the ammonium ion forms from NH₃ and H⁺.", "answer": "The lone pair on the nitrogen atom is donated to H⁺, forming a dative covalent bond.", "status": "draft"},
+			{"id": "covalent-bonding-4", "command": "State", "prompt": "State what average bond enthalpy indicates about a covalent bond.", "answer": "Its strength: the larger the value, the stronger the bond.", "status": "draft"},
+			{"id": "covalent-bonding-5", "command": "State", "prompt": "State the number of bonding pairs and lone pairs around the central atom in H₂O.", "answer": "2 bonding pairs and 2 lone pairs.", "status": "draft"}
+		]
+	},
+	{
+		"id": "molecular-shapes",
+		"title": "Shapes of molecules and ions",
+		"topic": "Bonding and structure",
+		"specRefs": ["2.2.2(g)", "2.2.2(h)"],
+		"prerequisites": ["covalent-bonding"],
+		"questions": [
+			{"id": "molecular-shapes-1", "command": "Explain", "prompt": "Explain, using electron-pair repulsion theory, what determines the shape of a molecule.", "answer": "Electron pairs around the central atom repel and get as far apart as possible; lone pairs repel more than bonding pairs.", "status": "draft"},
+			{"id": "molecular-shapes-2", "command": "State", "prompt": "State the shape and bond angle of CH₄.", "answer": "Tetrahedral, 109.5°.", "status": "draft"},
+			{"id": "molecular-shapes-3", "command": "State", "prompt": "State the shape and bond angle of NH₃.", "answer": "Pyramidal, 107°.", "status": "draft"},
+			{"id": "molecular-shapes-4", "command": "State", "prompt": "State the shape and bond angle of H₂O.", "answer": "Non-linear, 104.5°.", "status": "draft"},
+			{"id": "molecular-shapes-5", "command": "State", "prompt": "State the shapes and bond angles of BF₃ and SF₆.", "answer": "BF₃: trigonal planar, 120°. SF₆: octahedral, 90°.", "status": "draft"}
+		]
+	},
+	{
+		"id": "electronegativity-polarity",
+		"title": "Electronegativity, bond polarity and polar molecules",
+		"topic": "Bonding and structure",
+		"specRefs": ["2.2.2(i)", "2.2.2(j)"],
+		"prerequisites": ["molecular-shapes"],
+		"questions": [
+			{"id": "electronegativity-polarity-1", "command": "Define", "prompt": "Define electronegativity.", "answer": "The ability of an atom to attract the bonding electrons in a covalent bond.", "status": "draft"},
+			{"id": "electronegativity-polarity-2", "command": "State", "prompt": "State the trend in electronegativity across a period and down a group.", "answer": "It increases across a period and decreases down a group.", "status": "draft"},
+			{"id": "electronegativity-polarity-3", "command": "Show", "prompt": "Show the partial charges on the atoms in an H–Cl bond.", "answer": "Hδ+–Clδ−", "status": "draft"},
+			{"id": "electronegativity-polarity-4", "command": "Explain", "prompt": "Explain why CO₂ has polar bonds but is not a polar molecule.", "answer": "The molecule is linear (symmetrical), so the dipoles act in opposite directions and cancel.", "status": "draft"},
+			{"id": "electronegativity-polarity-5", "command": "Identify", "prompt": "Identify the polar molecules in this list: CCl₄, CHCl₃, NH₃, BF₃.", "answer": "CHCl₃ and NH₃.", "status": "draft"}
+		]
+	},
+	{
+		"id": "london-dipole-forces",
+		"title": "Permanent and induced dipole-dipole interactions",
+		"topic": "Bonding and structure",
+		"specRefs": ["2.2.2(k)"],
+		"prerequisites": ["electronegativity-polarity"],
+		"questions": [
+			{"id": "london-dipole-forces-1", "command": "Describe", "prompt": "Describe how induced dipole-dipole interactions (London forces) arise.", "answer": "Uneven movement of electrons creates an instantaneous dipole, which induces a dipole in a neighbouring molecule; the dipoles attract.", "status": "draft"},
+			{"id": "london-dipole-forces-2", "command": "Explain", "prompt": "Explain why London forces become stronger as the number of electrons increases.", "answer": "There are larger instantaneous and induced dipoles.", "status": "draft"},
+			{"id": "london-dipole-forces-3", "command": "Name", "prompt": "Name the type of intermolecular force present between all molecules.", "answer": "London forces (induced dipole-dipole interactions).", "status": "draft"},
+			{"id": "london-dipole-forces-4", "command": "State", "prompt": "State what causes permanent dipole-dipole interactions.", "answer": "Attraction between the permanent dipoles of polar molecules.", "status": "draft"},
+			{"id": "london-dipole-forces-5", "command": "Name", "prompt": "Name the types of intermolecular force between molecules of HCl.", "answer": "London forces and permanent dipole–dipole interactions.", "status": "draft"}
+		]
+	},
+	{
+		"id": "hydrogen-bonding",
+		"title": "Hydrogen bonding and the anomalous properties of water",
+		"topic": "Bonding and structure",
+		"specRefs": ["2.2.2(l)", "2.2.2(m)"],
+		"prerequisites": ["london-dipole-forces"],
+		"questions": [
+			{"id": "hydrogen-bonding-1", "command": "State", "prompt": "State what is needed for a hydrogen bond to form between two molecules.", "answer": "An H atom bonded to N, O or F in one molecule and a lone pair on an N, O or F atom in another.", "status": "draft"},
+			{"id": "hydrogen-bonding-2", "command": "State", "prompt": "State the bond angle around the hydrogen atom in a hydrogen bond.", "answer": "180°", "status": "draft"},
+			{"id": "hydrogen-bonding-3", "command": "Explain", "prompt": "Explain why ice is less dense than liquid water.", "answer": "Hydrogen bonds hold the molecules apart in an open lattice.", "status": "draft"},
+			{"id": "hydrogen-bonding-4", "command": "Explain", "prompt": "Explain why water has a much higher boiling point than H₂S.", "answer": "Water has hydrogen bonds between molecules, which need more energy to overcome than the intermolecular forces in H₂S.", "status": "draft"},
+			{"id": "hydrogen-bonding-5", "command": "Identify", "prompt": "Identify which of these can hydrogen bond between their own molecules: NH₃, CH₄, HF, H₂S.", "answer": "NH₃ and HF.", "status": "draft"}
+		]
+	},
+	{
+		"id": "simple-molecular-lattices",
+		"title": "Simple molecular lattices and their physical properties",
+		"topic": "Bonding and structure",
+		"specRefs": ["2.2.2(n)", "2.2.2(o)"],
+		"prerequisites": ["london-dipole-forces", "hydrogen-bonding"],
+		"questions": [
+			{"id": "simple-molecular-lattices-1", "command": "Describe", "prompt": "Describe the structure of solid iodine.", "answer": "A simple molecular lattice: I₂ molecules held in a regular arrangement by London forces.", "status": "draft"},
+			{"id": "simple-molecular-lattices-2", "command": "Explain", "prompt": "Explain why simple molecular substances have low melting points.", "answer": "Little energy is needed to overcome the weak intermolecular forces.", "status": "draft"},
+			{"id": "simple-molecular-lattices-3", "command": "State", "prompt": "State which forces or bonds are broken when iodine melts or sublimes.", "answer": "London forces; the covalent bonds within I₂ molecules do not break.", "status": "draft"},
+			{"id": "simple-molecular-lattices-4", "command": "Explain", "prompt": "Explain why simple molecular substances do not conduct electricity.", "answer": "They have no mobile charged particles.", "status": "draft"},
+			{"id": "simple-molecular-lattices-5", "command": "Explain", "prompt": "Explain why iodine is more soluble in cyclohexane than in water.", "answer": "I₂ is non-polar and forms London forces with non-polar cyclohexane; it cannot form hydrogen bonds with water.", "status": "draft"}
+		]
+	}
+]

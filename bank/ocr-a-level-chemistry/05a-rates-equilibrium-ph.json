@@ -1,0 +1,270 @@
+[
+	{
+		"id": "orders-rate-equations",
+		"title": "Orders, rate equations and initial rates",
+		"topic": "How fast?",
+		"specRefs": ["5.1.1(a)", "5.1.1(b)", "1.1.3(a)"],
+		"prerequisites": ["collision-theory-rate"],
+		"questions": [
+			{"id": "orders-rate-equations-1", "command": "State", "prompt": "State the effect on the rate of doubling the concentration of a reactant that is zero order.", "answer": "No effect.", "status": "draft"},
+			{"id": "orders-rate-equations-2", "command": "State", "prompt": "State the factor by which the rate increases when the concentration of a second-order reactant is tripled.", "answer": "9.", "status": "draft"},
+			{"id": "orders-rate-equations-3", "command": "State", "prompt": "State the overall order of a reaction with rate = k[A][B]².", "answer": "3 (third order).", "status": "draft"},
+			{"id": "orders-rate-equations-4", "command": "Deduce", "prompt": "Deduce the order with respect to A if doubling [A], with all other concentrations constant, doubles the rate.", "answer": "First order.", "status": "draft"},
+			{"id": "orders-rate-equations-5", "command": "Deduce", "prompt": "Deduce the order with respect to B if doubling [B], with all other concentrations constant, increases the rate by a factor of four.", "answer": "Second order.", "status": "draft"}
+		]
+	},
+	{
+		"id": "rate-constant-units",
+		"title": "Calculating the rate constant and its units",
+		"topic": "How fast?",
+		"specRefs": ["5.1.1(c)"],
+		"prerequisites": ["orders-rate-equations"],
+		"questions": [
+			{"id": "rate-constant-units-1", "command": "State", "prompt": "State the units of the rate constant for a first-order reaction.", "answer": "s⁻¹.", "status": "draft"},
+			{"id": "rate-constant-units-2", "command": "State", "prompt": "State the units of the rate constant for a second-order reaction.", "answer": "dm³ mol⁻¹ s⁻¹.", "status": "draft"},
+			{"id": "rate-constant-units-3", "command": "State", "prompt": "State the units of the rate constant for a third-order reaction.", "answer": "dm⁶ mol⁻² s⁻¹.", "status": "draft"},
+			{"id": "rate-constant-units-4", "command": "State", "prompt": "State the units of the rate constant for a zero-order reaction.", "answer": "mol dm⁻³ s⁻¹.", "status": "draft"},
+			{"id": "rate-constant-units-5", "command": "Calculate", "prompt": "Calculate k, with units, for rate = k[A][B]² when rate = 4.0 × 10⁻³ mol dm⁻³ s⁻¹, [A] = 0.10 mol dm⁻³ and [B] = 0.20 mol dm⁻³.", "answer": "1.0 dm⁶ mol⁻² s⁻¹.", "status": "draft"}
+		]
+	},
+	{
+		"id": "concentration-time-graphs",
+		"title": "Concentration-time graphs and half-life",
+		"topic": "How fast?",
+		"specRefs": ["5.1.1(d)", "5.1.1(e)", "5.1.1(f)", "1.1.3(d)"],
+		"prerequisites": ["rate-constant-units"],
+		"questions": [
+			{"id": "concentration-time-graphs-1", "command": "Define", "prompt": "Define half-life of a reactant.", "answer": "The time taken for the concentration of the reactant to fall to half its value.", "status": "draft"},
+			{"id": "concentration-time-graphs-2", "command": "State", "prompt": "State the shape of a concentration–time graph for a zero-order reactant.", "answer": "A straight line with a negative gradient.", "status": "draft"},
+			{"id": "concentration-time-graphs-3", "command": "State", "prompt": "State what is true of successive half-lives for a first-order reaction.", "answer": "They are constant.", "status": "draft"},
+			{"id": "concentration-time-graphs-4", "command": "Calculate", "prompt": "Calculate the rate constant of a first-order reaction with a half-life of 50 s. Give 3 significant figures and units.", "answer": "1.39 × 10⁻² s⁻¹.", "status": "draft"},
+			{"id": "concentration-time-graphs-5", "command": "Calculate", "prompt": "Calculate the half-life of a first-order reaction with a rate constant of 0.0231 s⁻¹. Give 3 significant figures.", "answer": "30.0 s.", "status": "draft"}
+		]
+	},
+	{
+		"id": "rate-concentration-graphs",
+		"title": "Rate-concentration graphs",
+		"topic": "How fast?",
+		"specRefs": ["5.1.1(g)", "1.1.3(d)"],
+		"prerequisites": ["rate-constant-units"],
+		"questions": [
+			{"id": "rate-concentration-graphs-1", "command": "Describe", "prompt": "Describe the rate–concentration graph for a zero-order reactant.", "answer": "A horizontal straight line (rate independent of concentration).", "status": "draft"},
+			{"id": "rate-concentration-graphs-2", "command": "Describe", "prompt": "Describe the rate–concentration graph for a first-order reactant.", "answer": "A straight line through the origin.", "status": "draft"},
+			{"id": "rate-concentration-graphs-3", "command": "Describe", "prompt": "Describe the rate–concentration graph for a second-order reactant.", "answer": "A curve through the origin with increasing gradient.", "status": "draft"},
+			{"id": "rate-concentration-graphs-4", "command": "State", "prompt": "State what the gradient of a rate–concentration graph represents for a first-order reaction.", "answer": "The rate constant, k.", "status": "draft"},
+			{"id": "rate-concentration-graphs-5", "command": "State", "prompt": "State the graph that should be plotted to give a straight line through the origin for a second-order reactant.", "answer": "Rate against concentration squared.", "status": "draft"}
+		]
+	},
+	{
+		"id": "initial-rates-techniques",
+		"title": "Initial rates experiments and clock reactions",
+		"topic": "How fast?",
+		"specRefs": ["5.1.1(b)", "5.1.1(h)", "1.1.1(a)", "1.1.1(b)", "1.2.2(l)(i)"],
+		"prerequisites": ["orders-rate-equations", "measuring-reaction-rates"],
+		"questions": [
+			{"id": "initial-rates-techniques-1", "command": "State", "prompt": "State what is measured in a clock reaction.", "answer": "The time taken for a visible change (e.g. a colour change) to occur.", "status": "draft"},
+			{"id": "initial-rates-techniques-2", "command": "State", "prompt": "State how the initial rate is related to the time t measured in a clock reaction.", "answer": "Initial rate is proportional to 1/t.", "status": "draft"},
+			{"id": "initial-rates-techniques-3", "command": "State", "prompt": "State the colour change at the end point of an iodine clock reaction that uses starch.", "answer": "Colourless to blue-black.", "status": "draft"},
+			{"id": "initial-rates-techniques-4", "command": "State", "prompt": "State the role of sodium thiosulfate in an iodine clock reaction.", "answer": "It reacts with the iodine as it forms, delaying the blue-black colour until all the thiosulfate is used up.", "status": "draft"},
+			{"id": "initial-rates-techniques-5", "command": "State", "prompt": "State how the concentration of one reactant is varied in an initial rates experiment while keeping the total volume constant.", "answer": "Replace some of its solution with an equal volume of water.", "status": "draft"}
+		]
+	},
+	{
+		"id": "continuous-monitoring-colorimetry",
+		"title": "Continuous monitoring, including colorimetry",
+		"topic": "How fast?",
+		"specRefs": ["5.1.1(h)", "1.2.1(g)", "1.2.2(l)(ii)"],
+		"prerequisites": ["concentration-time-graphs", "measuring-reaction-rates"],
+		"questions": [
+			{"id": "continuous-monitoring-colorimetry-1", "command": "State", "prompt": "State what a colorimeter measures.", "answer": "The absorbance (or transmission) of light by a solution.", "status": "draft"},
+			{"id": "continuous-monitoring-colorimetry-2", "command": "State", "prompt": "State how the colour of the filter in a colorimeter is chosen.", "answer": "It is the complementary colour to the solution (the colour most strongly absorbed).", "status": "draft"},
+			{"id": "continuous-monitoring-colorimetry-3", "command": "State", "prompt": "State how absorbance readings are converted into concentrations.", "answer": "Use a calibration curve made from solutions of known concentration.", "status": "draft"},
+			{"id": "continuous-monitoring-colorimetry-4", "command": "State", "prompt": "State why a colorimeter is zeroed before use.", "answer": "So that absorbance due to the cuvette and solvent is discounted.", "status": "draft"},
+			{"id": "continuous-monitoring-colorimetry-5", "command": "Describe", "prompt": "Describe how colorimeter readings taken over time are used to find the rate of a reaction.", "answer": "Convert each absorbance to a concentration using the calibration curve, plot concentration against time and find the gradient of a tangent.", "status": "draft"}
+		]
+	},
+	{
+		"id": "rate-determining-step",
+		"title": "Rate-determining step and reaction mechanisms",
+		"topic": "How fast?",
+		"specRefs": ["5.1.1(a)", "5.1.1(i)"],
+		"prerequisites": ["orders-rate-equations"],
+		"questions": [
+			{"id": "rate-determining-step-1", "command": "Define", "prompt": "Define rate-determining step.", "answer": "The slowest step in a multi-step reaction mechanism.", "status": "draft"},
+			{"id": "rate-determining-step-2", "command": "State", "prompt": "State what a zero order indicates about a reactant's part in the mechanism.", "answer": "It takes no part up to and including the rate-determining step.", "status": "draft"},
+			{"id": "rate-determining-step-3", "command": "Deduce", "prompt": "Deduce the species, and how many of each, involved up to and including the rate-determining step when rate = k[NO₂]².", "answer": "Two molecules of NO₂.", "status": "draft"},
+			{"id": "rate-determining-step-4", "command": "Deduce", "prompt": "Deduce the rate equation when the slow first step of a mechanism is (CH₃)₃CBr → (CH₃)₃C⁺ + Br⁻.", "answer": "Rate = k[(CH₃)₃CBr].", "status": "draft"},
+			{"id": "rate-determining-step-5", "command": "Deduce", "prompt": "Deduce the overall equation for the two-step mechanism: NO₂ + NO₂ → NO₃ + NO, then NO₃ + CO → NO₂ + CO₂.", "answer": "NO₂ + CO → NO + CO₂.", "status": "draft"}
+		]
+	},
+	{
+		"id": "arrhenius-equation",
+		"title": "Temperature, rate constants and the Arrhenius equation",
+		"topic": "How fast?",
+		"specRefs": ["5.1.1(j)", "5.1.1(k)"],
+		"prerequisites": ["rate-constant-units", "boltzmann-distribution"],
+		"questions": [
+			{"id": "arrhenius-equation-1", "command": "State", "prompt": "State the effect of increasing temperature on the value of a rate constant.", "answer": "It increases.", "status": "draft"},
+			{"id": "arrhenius-equation-2", "command": "State", "prompt": "State what is plotted on each axis to obtain a straight line from the Arrhenius equation.", "answer": "ln k (y-axis) against 1/T (x-axis), with T in kelvin.", "status": "draft"},
+			{"id": "arrhenius-equation-3", "command": "State", "prompt": "State what the intercept on the ln k axis of an Arrhenius plot represents.", "answer": "ln A, where A is the pre-exponential factor.", "status": "draft"},
+			{"id": "arrhenius-equation-4", "command": "Calculate", "prompt": "Calculate the activation energy, in kJ mol⁻¹ to 3 significant figures, when a graph of ln k against 1/T has a gradient of −6.00 × 10³ K (R = 8.314 J mol⁻¹ K⁻¹).", "answer": "+49.9 kJ mol⁻¹.", "status": "draft"},
+			{"id": "arrhenius-equation-5", "command": "State", "prompt": "State the units of the pre-exponential factor A for a first-order reaction.", "answer": "s⁻¹ (the same units as k).", "status": "draft"}
+		]
+	},
+	{
+		"id": "equilibrium-quantities",
+		"title": "Mole fraction, partial pressure and quantities at equilibrium",
+		"topic": "How far?",
+		"specRefs": ["5.1.2(a)", "5.1.2(b)", "5.1.2(c)"],
+		"prerequisites": ["kc-introduction", "reacting-quantities"],
+		"questions": [
+			{"id": "equilibrium-quantities-1", "command": "Calculate", "prompt": "Calculate the mole fraction of N₂ in a mixture of 2.0 mol of N₂ and 6.0 mol of H₂.", "answer": "0.25.", "status": "draft"},
+			{"id": "equilibrium-quantities-2", "command": "Calculate", "prompt": "Calculate the partial pressure of a gas with mole fraction 0.25 in a mixture at a total pressure of 200 kPa.", "answer": "50 kPa.", "status": "draft"},
+			{"id": "equilibrium-quantities-3", "command": "State", "prompt": "State what the partial pressures of all the gases in a mixture add up to.", "answer": "The total pressure.", "status": "draft"},
+			{"id": "equilibrium-quantities-4", "command": "Calculate", "prompt": "Calculate the equilibrium amount of H₂ when 1.00 mol of H₂ and 1.00 mol of I₂ react to give 1.56 mol of HI at equilibrium.", "answer": "0.22 mol.", "status": "draft"},
+			{"id": "equilibrium-quantities-5", "command": "Calculate", "prompt": "Calculate the equilibrium amount of ethanoic acid when 1.00 mol of ethanoic acid and 1.00 mol of ethanol give 0.67 mol of ethyl ethanoate at equilibrium.", "answer": "0.33 mol.", "status": "draft"}
+		]
+	},
+	{
+		"id": "kc-kp-calculations",
+		"title": "Kc and Kp expressions, calculations and units",
+		"topic": "How far?",
+		"specRefs": ["5.1.2(d)", "5.1.2(e)"],
+		"prerequisites": ["equilibrium-quantities"],
+		"questions": [
+			{"id": "kc-kp-calculations-1", "command": "State", "prompt": "State which species are left out of the Kc expression for a heterogeneous equilibrium.", "answer": "Solids and pure liquids.", "status": "draft"},
+			{"id": "kc-kp-calculations-2", "command": "State", "prompt": "State the units of Kp for N₂(g) + 3H₂(g) ⇌ 2NH₃(g) when pressures are in kPa.", "answer": "kPa⁻².", "status": "draft"},
+			{"id": "kc-kp-calculations-3", "command": "State", "prompt": "State the units of Kp for 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) when pressures are in kPa.", "answer": "kPa⁻¹.", "status": "draft"},
+			{"id": "kc-kp-calculations-4", "command": "Calculate", "prompt": "Calculate Kp, with units, for N₂O₄(g) ⇌ 2NO₂(g) when p(N₂O₄) = 40 kPa and p(NO₂) = 60 kPa.", "answer": "90 kPa.", "status": "draft"},
+			{"id": "kc-kp-calculations-5", "command": "Calculate", "prompt": "Calculate Kc, with units, for PCl₅(g) ⇌ PCl₃(g) + Cl₂(g) when [PCl₅] = 0.40, [PCl₃] = 0.20 and [Cl₂] = 0.20 mol dm⁻³.", "answer": "0.10 mol dm⁻³.", "status": "draft"}
+		]
+	},
+	{
+		"id": "equilibrium-constant-factors",
+		"title": "Effect of conditions on equilibrium constants",
+		"topic": "How far?",
+		"specRefs": ["5.1.2(f)", "5.1.2(g)", "5.1.2(h)"],
+		"prerequisites": ["kc-kp-calculations"],
+		"questions": [
+			{"id": "equilibrium-constant-factors-1", "command": "Name", "prompt": "Name the only factor that changes the value of an equilibrium constant.", "answer": "Temperature.", "status": "draft"},
+			{"id": "equilibrium-constant-factors-2", "command": "State", "prompt": "State the effect of increasing temperature on K when the forward reaction is exothermic.", "answer": "K decreases.", "status": "draft"},
+			{"id": "equilibrium-constant-factors-3", "command": "State", "prompt": "State the effect of increasing temperature on K when the forward reaction is endothermic.", "answer": "K increases.", "status": "draft"},
+			{"id": "equilibrium-constant-factors-4", "command": "State", "prompt": "State the effect of adding a catalyst on the value of Kc.", "answer": "No effect.", "status": "draft"},
+			{"id": "equilibrium-constant-factors-5", "command": "State", "prompt": "State the effect of increasing the total pressure on the value of Kp at constant temperature.", "answer": "No effect.", "status": "draft"}
+		]
+	},
+	{
+		"id": "bronsted-lowry",
+		"title": "Brønsted-Lowry acids, bases, conjugate pairs and ionic equations",
+		"topic": "Acids, bases and buffers",
+		"specRefs": ["5.1.3(a)", "5.1.3(b)"],
+		"prerequisites": ["acids-bases-neutralisation"],
+		"questions": [
+			{"id": "bronsted-lowry-1", "command": "Define", "prompt": "Define Brønsted–Lowry acid.", "answer": "A proton (H⁺) donor.", "status": "draft"},
+			{"id": "bronsted-lowry-2", "command": "Define", "prompt": "Define Brønsted–Lowry base.", "answer": "A proton (H⁺) acceptor.", "status": "draft"},
+			{"id": "bronsted-lowry-3", "command": "State", "prompt": "State the formula of the conjugate base of H₂SO₄.", "answer": "HSO₄⁻.", "status": "draft"},
+			{"id": "bronsted-lowry-4", "command": "State", "prompt": "State the formula of the conjugate acid of NH₃.", "answer": "NH₄⁺.", "status": "draft"},
+			{"id": "bronsted-lowry-5", "command": "State", "prompt": "State the ionic equation for the reaction of aqueous H⁺ ions with aqueous carbonate ions.", "answer": "2H⁺(aq) + CO₃²⁻(aq) → H₂O(l) + CO₂(g).", "status": "draft"}
+		]
+	},
+	{
+		"id": "ka-pka",
+		"title": "The acid dissociation constant Ka and pKa",
+		"topic": "Acids, bases and buffers",
+		"specRefs": ["5.1.3(c)"],
+		"prerequisites": ["bronsted-lowry", "kc-introduction"],
+		"questions": [
+			{"id": "ka-pka-1", "command": "State", "prompt": "State what a larger value of Ka indicates about an acid.", "answer": "It is a stronger acid (dissociates to a greater extent).", "status": "draft"},
+			{"id": "ka-pka-2", "command": "State", "prompt": "State what a smaller value of pKa indicates about an acid.", "answer": "It is a stronger acid.", "status": "draft"},
+			{"id": "ka-pka-3", "command": "State", "prompt": "State the units of Ka.", "answer": "mol dm⁻³.", "status": "draft"},
+			{"id": "ka-pka-4", "command": "Calculate", "prompt": "Calculate the pKa, to 2 decimal places, of an acid with Ka = 1.74 × 10⁻⁵ mol dm⁻³.", "answer": "4.76.", "status": "draft"},
+			{"id": "ka-pka-5", "command": "Calculate", "prompt": "Calculate Ka, to 2 significant figures, of an acid with pKa = 3.75.", "answer": "1.8 × 10⁻⁴ mol dm⁻³.", "status": "draft"}
+		]
+	},
+	{
+		"id": "ph-strong-acids-bases",
+		"title": "pH, Kw and strong acids and bases",
+		"topic": "Acids, bases and buffers",
+		"specRefs": ["5.1.3(d)", "5.1.3(e)", "5.1.3(f)"],
+		"prerequisites": ["bronsted-lowry", "solution-concentration"],
+		"questions": [
+			{"id": "ph-strong-acids-bases-1", "command": "Calculate", "prompt": "Calculate the pH, to 2 decimal places, of 0.0500 mol dm⁻³ HCl.", "answer": "1.30.", "status": "draft"},
+			{"id": "ph-strong-acids-bases-2", "command": "Calculate", "prompt": "Calculate [H⁺] in a solution of pH 3.00.", "answer": "1.0 × 10⁻³ mol dm⁻³.", "status": "draft"},
+			{"id": "ph-strong-acids-bases-3", "command": "State", "prompt": "State the value and units of Kw at 298 K.", "answer": "1.00 × 10⁻¹⁴ mol² dm⁻⁶.", "status": "draft"},
+			{"id": "ph-strong-acids-bases-4", "command": "Calculate", "prompt": "Calculate the pH, to 2 decimal places, of 0.100 mol dm⁻³ NaOH at 298 K.", "answer": "13.00.", "status": "draft"},
+			{"id": "ph-strong-acids-bases-5", "command": "Calculate", "prompt": "Calculate the pH, to 2 decimal places, of 0.0250 mol dm⁻³ Ba(OH)₂ at 298 K.", "answer": "12.70.", "status": "draft"}
+		]
+	},
+	{
+		"id": "ph-weak-acids",
+		"title": "pH of weak acids and limitations of approximations",
+		"topic": "Acids, bases and buffers",
+		"specRefs": ["5.1.3(g)", "5.1.3(h)"],
+		"prerequisites": ["ka-pka", "ph-strong-acids-bases"],
+		"questions": [
+			{"id": "ph-weak-acids-1", "command": "State", "prompt": "State the effect on the pH of a solution of a weak acid when it is diluted with water.", "answer": "The pH increases (towards 7).", "status": "draft"},
+			{"id": "ph-weak-acids-2", "command": "Calculate", "prompt": "Calculate the pH, to 2 decimal places, of 0.100 mol dm⁻³ ethanoic acid (Ka = 1.74 × 10⁻⁵ mol dm⁻³).", "answer": "2.88.", "status": "draft"},
+			{"id": "ph-weak-acids-3", "command": "Calculate", "prompt": "Calculate Ka of a weak acid if a 0.100 mol dm⁻³ solution has a pH of 3.00, using the usual approximations.", "answer": "1.0 × 10⁻⁵ mol dm⁻³.", "status": "draft"},
+			{"id": "ph-weak-acids-4", "command": "State", "prompt": "State the assumption made about [H⁺] and [A⁻] when calculating the pH of a weak acid HA.", "answer": "[H⁺] = [A⁻] (H⁺ from the dissociation of water is ignored).", "status": "draft"},
+			{"id": "ph-weak-acids-5", "command": "State", "prompt": "State when the approximation [HA] at equilibrium = initial [HA] breaks down.", "answer": "When the acid is relatively strong (large Ka) or very dilute, so a significant fraction dissociates.", "status": "draft"}
+		]
+	},
+	{
+		"id": "buffer-solutions",
+		"title": "Buffer action, formation and blood pH",
+		"topic": "Acids, bases and buffers",
+		"specRefs": ["5.1.3(i)", "5.1.3(j)", "5.1.3(k)", "5.1.3(m)"],
+		"prerequisites": ["ph-weak-acids", "dynamic-equilibrium-le-chatelier"],
+		"questions": [
+			{"id": "buffer-solutions-1", "command": "Define", "prompt": "Define buffer solution.", "answer": "A system that minimises pH changes when small amounts of an acid or a base are added.", "status": "draft"},
+			{"id": "buffer-solutions-2", "command": "State", "prompt": "State two substances that could be mixed to form an acidic buffer.", "answer": "A weak acid and a salt of the weak acid (e.g. CH₃COOH and CH₃COONa).", "status": "draft"},
+			{"id": "buffer-solutions-3", "command": "State", "prompt": "State the ionic equation for the reaction that occurs when a little acid is added to an ethanoic acid/ethanoate buffer.", "answer": "CH₃COO⁻ + H⁺ → CH₃COOH.", "status": "draft"},
+			{"id": "buffer-solutions-4", "command": "State", "prompt": "State how an acidic buffer can be made using a weak acid and an aqueous alkali.", "answer": "Add the alkali to an excess of the weak acid (partial neutralisation).", "status": "draft"},
+			{"id": "buffer-solutions-5", "command": "Name", "prompt": "Name the conjugate acid–base pair that is the main buffer controlling the pH of blood.", "answer": "Carbonic acid, H₂CO₃, and hydrogencarbonate, HCO₃⁻.", "status": "draft"},
+			{"id": "buffer-solutions-6", "command": "State", "prompt": "State the normal pH range of blood.", "answer": "7.35 to 7.45.", "status": "draft"}
+		]
+	},
+	{
+		"id": "buffer-calculations",
+		"title": "Buffer pH calculations",
+		"topic": "Acids, bases and buffers",
+		"specRefs": ["5.1.3(l)"],
+		"prerequisites": ["buffer-solutions"],
+		"questions": [
+			{"id": "buffer-calculations-1", "command": "Calculate", "prompt": "Calculate the pH, to 2 decimal places, of a buffer with [CH₃COOH] = [CH₃COO⁻] (Ka = 1.74 × 10⁻⁵ mol dm⁻³).", "answer": "4.76.", "status": "draft"},
+			{"id": "buffer-calculations-2", "command": "Calculate", "prompt": "Calculate the pH, to 2 decimal places, of a buffer with [HA] = 0.10 mol dm⁻³ and [A⁻] = 0.20 mol dm⁻³ (pKa = 4.76).", "answer": "5.06.", "status": "draft"},
+			{"id": "buffer-calculations-3", "command": "Calculate", "prompt": "Calculate the pH, to 2 decimal places, of a buffer with [HA] = 0.20 mol dm⁻³ and [A⁻] = 0.10 mol dm⁻³ (Ka = 1.6 × 10⁻⁴ mol dm⁻³).", "answer": "3.49.", "status": "draft"},
+			{"id": "buffer-calculations-4", "command": "Calculate", "prompt": "Calculate the amounts of HA and A⁻ present after 0.040 mol of NaOH is added to 0.100 mol of the weak acid HA.", "answer": "0.060 mol HA and 0.040 mol A⁻.", "status": "draft"},
+			{"id": "buffer-calculations-5", "command": "Calculate", "prompt": "Calculate the pH, to 2 decimal places, of a buffer containing 0.060 mol of HA and 0.040 mol of A⁻ (Ka = 1.8 × 10⁻⁵ mol dm⁻³).", "answer": "4.57.", "status": "draft"}
+		]
+	},
+	{
+		"id": "titration-curves-indicators",
+		"title": "pH titration curves and indicators",
+		"topic": "Acids, bases and buffers",
+		"specRefs": ["5.1.3(n)", "1.2.2(f)"],
+		"prerequisites": ["ph-weak-acids", "titration-technique"],
+		"questions": [
+			{"id": "titration-curves-indicators-1", "command": "Define", "prompt": "Define equivalence point of a titration.", "answer": "The point at which the acid and base have reacted in exactly the mole ratio of the equation.", "status": "draft"},
+			{"id": "titration-curves-indicators-2", "command": "Name", "prompt": "Name a suitable indicator for a strong acid–weak base titration, choosing from methyl orange and phenolphthalein.", "answer": "Methyl orange.", "status": "draft"},
+			{"id": "titration-curves-indicators-3", "command": "Name", "prompt": "Name a suitable indicator for a weak acid–strong base titration, choosing from methyl orange and phenolphthalein.", "answer": "Phenolphthalein.", "status": "draft"},
+			{"id": "titration-curves-indicators-4", "command": "State", "prompt": "State the colour change of methyl orange when alkali is added to acid.", "answer": "Red to yellow (orange at the end point).", "status": "draft"},
+			{"id": "titration-curves-indicators-5", "command": "State", "prompt": "State the condition for an indicator to be suitable for a titration.", "answer": "Its pH range lies within the vertical section of the pH titration curve.", "status": "draft"},
+			{"id": "titration-curves-indicators-6", "command": "State", "prompt": "State the pH at the equivalence point of a strong acid–strong base titration at 298 K.", "answer": "7.", "status": "draft"}
+		]
+	},
+	{
+		"id": "ph-meter-measurement",
+		"title": "Measuring pH with a pH meter",
+		"topic": "Acids, bases and buffers",
+		"specRefs": ["5.1.3(o)", "1.1.4(d)", "1.2.2(c)"],
+		"prerequisites": ["ph-strong-acids-bases"],
+		"questions": [
+			{"id": "ph-meter-measurement-1", "command": "State", "prompt": "State how a pH meter is calibrated.", "answer": "Place the probe in buffer solutions of known pH and adjust the reading to match.", "status": "draft"},
+			{"id": "ph-meter-measurement-2", "command": "State", "prompt": "State why a pH probe is rinsed with distilled water between solutions.", "answer": "To avoid contaminating the next solution.", "status": "draft"},
+			{"id": "ph-meter-measurement-3", "command": "State", "prompt": "State one advantage of a pH meter over universal indicator.", "answer": "It gives a more precise (numerical) value of pH.", "status": "draft"},
+			{"id": "ph-meter-measurement-4", "command": "Calculate", "prompt": "Calculate [H⁺], to 2 significant figures, for a solution with a measured pH of 2.60.", "answer": "2.5 × 10⁻³ mol dm⁻³.", "status": "draft"},
+			{"id": "ph-meter-measurement-5", "command": "State", "prompt": "State how measuring the pH of equal concentrations of a strong and a weak monobasic acid distinguishes them.", "answer": "The weak acid has the higher pH.", "status": "draft"}
+		]
+	}
+]

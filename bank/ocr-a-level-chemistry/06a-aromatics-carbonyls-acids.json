@@ -1,0 +1,156 @@
+[
+	{
+		"id": "benzene-structure",
+		"title": "Models of benzene and the evidence for delocalisation",
+		"topic": "Aromatic compounds",
+		"specRefs": ["6.1.1(a)", "6.1.1(b)"],
+		"prerequisites": ["alkene-bonding"],
+		"questions": [
+			{"id": "benzene-structure-1", "command": "Describe", "prompt": "Describe the bonding in the delocalised model of benzene.", "answer": "A p-orbital on each of the six carbon atoms overlaps sideways with its neighbours, forming a ring of delocalised π-electrons above and below the plane.", "status": "draft"},
+			{"id": "benzene-structure-2", "command": "State", "prompt": "State what the carbon–carbon bond lengths in benzene show about the Kekulé model.", "answer": "All six are the same length, between C–C and C=C, so there are not alternate single and double bonds.", "status": "draft"},
+			{"id": "benzene-structure-3", "command": "Explain", "prompt": "Explain how enthalpy changes of hydrogenation give evidence against the Kekulé structure.", "answer": "Benzene's value is less exothermic than three times that of cyclohexene, so benzene is more stable than the Kekulé structure predicts.", "status": "draft"},
+			{"id": "benzene-structure-4", "command": "State", "prompt": "State how the reaction of benzene with bromine water gives evidence against the Kekulé model.", "answer": "Benzene does not decolourise bromine water, so it does not behave like an alkene.", "status": "draft"},
+			{"id": "benzene-structure-5", "command": "State", "prompt": "State the shape and bond angle around each carbon atom in benzene.", "answer": "Trigonal planar, 120°.", "status": "draft"}
+		]
+	},
+	{
+		"id": "aromatic-nomenclature",
+		"title": "Naming aromatic compounds",
+		"topic": "Aromatic compounds",
+		"specRefs": ["6.1.1(c)"],
+		"prerequisites": ["organic-nomenclature", "benzene-structure"],
+		"questions": [
+			{"id": "aromatic-nomenclature-1", "command": "Name", "prompt": "Name the compound C₆H₅COOH.", "answer": "Benzoic acid (benzenecarboxylic acid).", "status": "draft"},
+			{"id": "aromatic-nomenclature-2", "command": "Name", "prompt": "Name the compound C₆H₅NH₂.", "answer": "Phenylamine.", "status": "draft"},
+			{"id": "aromatic-nomenclature-3", "command": "Name", "prompt": "Name the compound C₆H₅CHO.", "answer": "Benzaldehyde (benzenecarbaldehyde).", "status": "draft"},
+			{"id": "aromatic-nomenclature-4", "command": "Name", "prompt": "Name the compound C₆H₅COCH₃.", "answer": "Phenylethanone.", "status": "draft"},
+			{"id": "aromatic-nomenclature-5", "command": "State", "prompt": "State the molecular formula of methylbenzene.", "answer": "C₇H₈.", "status": "draft"}
+		]
+	},
+	{
+		"id": "arene-electrophilic-substitution",
+		"title": "Electrophilic substitution of benzene and its mechanism",
+		"topic": "Aromatic compounds",
+		"specRefs": ["6.1.1(d)", "6.1.1(e)"],
+		"prerequisites": ["benzene-structure", "electrophilic-addition-mechanism"],
+		"questions": [
+			{"id": "arene-electrophilic-substitution-1", "command": "State", "prompt": "State the reagents and catalyst used to nitrate benzene.", "answer": "Concentrated nitric acid, with concentrated sulfuric acid as catalyst.", "status": "draft"},
+			{"id": "arene-electrophilic-substitution-2", "command": "Name", "prompt": "Name the electrophile in the nitration of benzene.", "answer": "The nitronium ion, NO₂⁺.", "status": "draft"},
+			{"id": "arene-electrophilic-substitution-3", "command": "Name", "prompt": "Name a halogen carrier that can be used in the bromination of benzene.", "answer": "FeBr₃ (or AlBr₃, or iron).", "status": "draft"},
+			{"id": "arene-electrophilic-substitution-4", "command": "Name", "prompt": "Name the organic product when benzene reacts with ethanoyl chloride in the presence of AlCl₃.", "answer": "Phenylethanone.", "status": "draft"},
+			{"id": "arene-electrophilic-substitution-5", "command": "Name", "prompt": "Name the mechanism by which benzene reacts with nitric acid and sulfuric acid.", "answer": "Electrophilic substitution.", "status": "draft"}
+		]
+	},
+	{
+		"id": "arene-reactivity",
+		"title": "Resistance of benzene to bromination and unfamiliar substitutions",
+		"topic": "Aromatic compounds",
+		"specRefs": ["6.1.1(f)", "6.1.1(g)"],
+		"prerequisites": ["arene-electrophilic-substitution"],
+		"questions": [
+			{"id": "arene-reactivity-1", "command": "Explain", "prompt": "Explain why benzene is more resistant to bromination than an alkene.", "answer": "Its π-electrons are delocalised, so the electron density is too low to polarise the Br₂ molecule enough.", "status": "draft"},
+			{"id": "arene-reactivity-2", "command": "State", "prompt": "State why a halogen carrier is needed to brominate benzene.", "answer": "It generates a more powerful electrophile, Br⁺.", "status": "draft"},
+			{"id": "arene-reactivity-3", "command": "Write", "prompt": "Write an equation for the formation of the electrophile when Br₂ reacts with FeBr₃.", "answer": "Br₂ + FeBr₃ → Br⁺ + FeBr₄⁻", "status": "draft"},
+			{"id": "arene-reactivity-4", "command": "State", "prompt": "State the type of reaction benzene tends to undergo rather than addition, and why.", "answer": "Substitution, because it keeps the stable delocalised π-ring.", "status": "draft"},
+			{"id": "arene-reactivity-5", "command": "Name", "prompt": "Name the organic product when benzene reacts with chloroethane in the presence of AlCl₃.", "answer": "Ethylbenzene.", "status": "draft"}
+		]
+	},
+	{
+		"id": "phenols",
+		"title": "Phenol: weak acidity, substitution and reactivity",
+		"topic": "Aromatic compounds",
+		"specRefs": ["6.1.1(h)", "6.1.1(i)", "6.1.1(j)"],
+		"prerequisites": ["arene-reactivity", "bronsted-lowry"],
+		"questions": [
+			{"id": "phenols-1", "command": "State", "prompt": "State what is observed when bromine water is added to phenol.", "answer": "The bromine water is decolourised and a white precipitate forms.", "status": "draft"},
+			{"id": "phenols-2", "command": "Name", "prompt": "Name the white precipitate formed when phenol reacts with excess bromine water.", "answer": "2,4,6-Tribromophenol.", "status": "draft"},
+			{"id": "phenols-3", "command": "State", "prompt": "State how phenol differs from a carboxylic acid in its reaction with sodium carbonate.", "answer": "Phenol does not react, but a carboxylic acid fizzes, releasing carbon dioxide.", "status": "draft"},
+			{"id": "phenols-4", "command": "Explain", "prompt": "Explain why phenol reacts with bromine more readily than benzene does.", "answer": "A lone pair from the oxygen p-orbital is partially delocalised into the ring, increasing the electron density so Br₂ is polarised more.", "status": "draft"},
+			{"id": "phenols-5", "command": "Name", "prompt": "Name the salt formed when phenol reacts with aqueous sodium hydroxide.", "answer": "Sodium phenoxide.", "status": "draft"}
+		]
+	},
+	{
+		"id": "directing-effects",
+		"title": "Directing effects in aromatic substitution",
+		"topic": "Aromatic compounds",
+		"specRefs": ["6.1.1(k)", "6.1.1(l)"],
+		"prerequisites": ["phenols"],
+		"questions": [
+			{"id": "directing-effects-1", "command": "State", "prompt": "State the positions to which an –OH group on a benzene ring directs further substitution.", "answer": "Positions 2 and 4 (and 6).", "status": "draft"},
+			{"id": "directing-effects-2", "command": "State", "prompt": "State the positions to which an –NH₂ group on a benzene ring directs further substitution.", "answer": "Positions 2 and 4 (and 6).", "status": "draft"},
+			{"id": "directing-effects-3", "command": "State", "prompt": "State the position to which a –NO₂ group on a benzene ring directs further substitution.", "answer": "Position 3 (and 5).", "status": "draft"},
+			{"id": "directing-effects-4", "command": "State", "prompt": "State whether an –OH group is electron-donating or electron-withdrawing with respect to a benzene ring.", "answer": "Electron-donating.", "status": "draft"},
+			{"id": "directing-effects-5", "command": "Name", "prompt": "Name the major organic product when nitrobenzene is further nitrated once.", "answer": "1,3-Dinitrobenzene.", "status": "draft"}
+		]
+	},
+	{
+		"id": "carbonyl-reactions",
+		"title": "Oxidation and nucleophilic addition of carbonyl compounds",
+		"topic": "Carbonyl compounds",
+		"specRefs": ["6.1.2(a)", "6.1.2(b)", "6.1.2(c)"],
+		"prerequisites": ["alcohol-oxidation", "bond-fission-curly-arrows"],
+		"questions": [
+			{"id": "carbonyl-reactions-1", "command": "Name", "prompt": "Name the organic product when an aldehyde is refluxed with acidified potassium dichromate(VI).", "answer": "A carboxylic acid.", "status": "draft"},
+			{"id": "carbonyl-reactions-2", "command": "State", "prompt": "State the reagent used to reduce aldehydes and ketones to alcohols.", "answer": "NaBH₄ (sodium tetrahydridoborate(III)).", "status": "draft"},
+			{"id": "carbonyl-reactions-3", "command": "Name", "prompt": "Name the mechanism by which NaBH₄ reduces a carbonyl compound.", "answer": "Nucleophilic addition.", "status": "draft"},
+			{"id": "carbonyl-reactions-4", "command": "State", "prompt": "State the reagents used to add HCN to a carbonyl compound.", "answer": "Sodium cyanide and sulfuric acid: NaCN(aq)/H⁺(aq).", "status": "draft"},
+			{"id": "carbonyl-reactions-5", "command": "Name", "prompt": "Name the functional groups in the product when HCN adds to ethanal.", "answer": "Hydroxyl (alcohol) and nitrile.", "status": "draft"}
+		]
+	},
+	{
+		"id": "carbonyl-tests",
+		"title": "2,4-DNPH and Tollens' reagent tests",
+		"topic": "Carbonyl compounds",
+		"specRefs": ["6.1.2(d)", "6.1.2(e)", "1.2.2(h)"],
+		"prerequisites": ["carbonyl-reactions"],
+		"questions": [
+			{"id": "carbonyl-tests-1", "command": "State", "prompt": "State the observation when 2,4-dinitrophenylhydrazine is added to an aldehyde or ketone.", "answer": "A yellow or orange precipitate.", "status": "draft"},
+			{"id": "carbonyl-tests-2", "command": "State", "prompt": "State the observation when an aldehyde is warmed with Tollens' reagent.", "answer": "A silver mirror forms.", "status": "draft"},
+			{"id": "carbonyl-tests-3", "command": "State", "prompt": "State what Tollens' reagent is.", "answer": "Ammoniacal silver nitrate.", "status": "draft"},
+			{"id": "carbonyl-tests-4", "command": "Describe", "prompt": "Describe how a 2,4-DNPH derivative is used to identify a particular carbonyl compound.", "answer": "Filter and recrystallise the precipitate, measure its melting point and compare it with data book values.", "status": "draft"},
+			{"id": "carbonyl-tests-5", "command": "Explain", "prompt": "Explain why ketones do not give a silver mirror with Tollens' reagent.", "answer": "Ketones cannot be easily oxidised, so Ag⁺ ions are not reduced to silver.", "status": "draft"}
+		]
+	},
+	{
+		"id": "carboxylic-acids",
+		"title": "Carboxylic acids: solubility and acid reactions",
+		"topic": "Carboxylic acids and esters",
+		"specRefs": ["6.1.3(a)", "6.1.3(b)"],
+		"prerequisites": ["alcohol-oxidation", "hydrogen-bonding", "bronsted-lowry"],
+		"questions": [
+			{"id": "carboxylic-acids-1", "command": "Explain", "prompt": "Explain why short-chain carboxylic acids are soluble in water.", "answer": "They form hydrogen bonds with water molecules.", "status": "draft"},
+			{"id": "carboxylic-acids-2", "command": "Name", "prompt": "Name the products when ethanoic acid reacts with magnesium.", "answer": "Magnesium ethanoate and hydrogen.", "status": "draft"},
+			{"id": "carboxylic-acids-3", "command": "Name", "prompt": "Name the products when ethanoic acid reacts with sodium carbonate.", "answer": "Sodium ethanoate, water and carbon dioxide.", "status": "draft"},
+			{"id": "carboxylic-acids-4", "command": "Name", "prompt": "Name the salt formed when propanoic acid reacts with calcium oxide.", "answer": "Calcium propanoate.", "status": "draft"},
+			{"id": "carboxylic-acids-5", "command": "State", "prompt": "State the observation that distinguishes a carboxylic acid from an alcohol when solid sodium carbonate is added.", "answer": "The carboxylic acid fizzes (effervescence); the alcohol does not.", "status": "draft"}
+		]
+	},
+	{
+		"id": "esters",
+		"title": "Esterification and ester hydrolysis",
+		"topic": "Carboxylic acids and esters",
+		"specRefs": ["6.1.3(c)", "6.1.3(d)"],
+		"prerequisites": ["carboxylic-acids"],
+		"questions": [
+			{"id": "esters-1", "command": "State", "prompt": "State the reagents and conditions for making an ester from a carboxylic acid.", "answer": "An alcohol, with a concentrated sulfuric acid catalyst, and heat.", "status": "draft"},
+			{"id": "esters-2", "command": "Name", "prompt": "Name the ester formed from ethanoic acid and propan-1-ol.", "answer": "Propyl ethanoate.", "status": "draft"},
+			{"id": "esters-3", "command": "Name", "prompt": "Name the products of the acid hydrolysis of ethyl propanoate.", "answer": "Propanoic acid and ethanol.", "status": "draft"},
+			{"id": "esters-4", "command": "Name", "prompt": "Name the products of the alkaline hydrolysis of methyl ethanoate with aqueous sodium hydroxide.", "answer": "Sodium ethanoate and methanol.", "status": "draft"},
+			{"id": "esters-5", "command": "Name", "prompt": "Name the acid anhydride and the alcohol that react to form ethyl ethanoate.", "answer": "Ethanoic anhydride and ethanol.", "status": "draft"}
+		]
+	},
+	{
+		"id": "acyl-chlorides",
+		"title": "Acyl chlorides and their use in synthesis",
+		"topic": "Carboxylic acids and esters",
+		"specRefs": ["6.1.3(e)", "6.1.3(f)"],
+		"prerequisites": ["esters", "phenols"],
+		"questions": [
+			{"id": "acyl-chlorides-1", "command": "State", "prompt": "State the reagent used to convert a carboxylic acid into an acyl chloride.", "answer": "SOCl₂ (thionyl chloride).", "status": "draft"},
+			{"id": "acyl-chlorides-2", "command": "Name", "prompt": "Name the two inorganic gases formed when a carboxylic acid reacts with SOCl₂.", "answer": "Sulfur dioxide and hydrogen chloride.", "status": "draft"},
+			{"id": "acyl-chlorides-3", "command": "Name", "prompt": "Name the organic product when ethanoyl chloride reacts with ammonia.", "answer": "Ethanamide.", "status": "draft"},
+			{"id": "acyl-chlorides-4", "command": "Name", "prompt": "Name the organic product when ethanoyl chloride reacts with phenol.", "answer": "Phenyl ethanoate.", "status": "draft"},
+			{"id": "acyl-chlorides-5", "command": "Name", "prompt": "Name the organic product when ethanoyl chloride reacts with methylamine.", "answer": "N-Methylethanamide.", "status": "draft"}
+		]
+	}
+]

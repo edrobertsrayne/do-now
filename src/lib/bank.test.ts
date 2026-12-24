@@ -77,6 +77,25 @@ test('aqa-gcse-chemistry has the ten topics in order, with numbered question ids
 	}
 });
 
+test('ocr-a-level-chemistry covers modules 2 to 6, with numbered question ids', () => {
+	const course = loadLibrary(BANK_DIR).courses.find((c) => c.id === 'ocr-a-level-chemistry');
+	assert.ok(course, 'ocr-a-level-chemistry is in the bank library');
+	assert.equal(course.name, 'OCR A Level Chemistry (H432)');
+	const modules = course.bank.skills.flatMap((s) => s.specRefs.map((r) => r.split('.')[0]));
+	assert.deepEqual([...new Set(modules)].filter((m) => m !== '1').sort(), [
+		'2',
+		'3',
+		'4',
+		'5',
+		'6'
+	]);
+	for (const skill of course.bank.skills) {
+		assert.ok(skill.questions.length > 0, skill.id);
+		for (const q of skill.questions)
+			assert.match(q.id, new RegExp(`^${skill.id}-[1-9]\\d*$`), `question id under ${skill.id}`);
+	}
+});
+
 test('ocr-a-level-biology has the 25 topics in order, with numbered question ids', () => {
 	const course = loadLibrary(BANK_DIR).courses.find((c) => c.id === 'ocr-a-level-biology');
 	assert.ok(course, 'ocr-a-level-biology is in the bank library');

@@ -1,0 +1,150 @@
+[
+	{
+		"id": "amine-basicity",
+		"title": "Basicity of amines and salt formation",
+		"topic": "Amines",
+		"specRefs": ["6.2.1(a)"],
+		"prerequisites": ["bronsted-lowry", "haloalkane-hydrolysis"],
+		"questions": [
+			{"id": "amine-basicity-1", "command": "State", "prompt": "State why amines can act as bases.", "answer": "The lone pair of electrons on the nitrogen atom can accept a proton (H⁺).", "status": "draft"},
+			{"id": "amine-basicity-2", "command": "Name", "prompt": "Name the type of bond formed when the nitrogen atom of an amine accepts a proton.", "answer": "A dative covalent (coordinate) bond.", "status": "draft"},
+			{"id": "amine-basicity-3", "command": "Name", "prompt": "Name the salt formed when ethylamine reacts with dilute hydrochloric acid.", "answer": "Ethylammonium chloride.", "status": "draft"},
+			{"id": "amine-basicity-4", "command": "Give", "prompt": "Give the formula of the salt formed when methylamine, CH₃NH₂, reacts with dilute nitric acid.", "answer": "CH₃NH₃⁺NO₃⁻ (methylammonium nitrate).", "status": "draft"},
+			{"id": "amine-basicity-5", "command": "Give", "prompt": "Give the formula of the organic ion formed when phenylamine, C₆H₅NH₂, reacts with dilute acid.", "answer": "C₆H₅NH₃⁺ (the phenylammonium ion).", "status": "draft"}
+		]
+	},
+	{
+		"id": "amine-preparation",
+		"title": "Preparation of aliphatic and aromatic amines",
+		"topic": "Amines",
+		"specRefs": ["6.2.1(b)"],
+		"prerequisites": ["amine-basicity", "arene-electrophilic-substitution"],
+		"questions": [
+			{"id": "amine-preparation-1", "command": "State", "prompt": "State the reagent and solvent used to make an aliphatic primary amine from a haloalkane.", "answer": "Excess ammonia in ethanol.", "status": "draft"},
+			{"id": "amine-preparation-2", "command": "Explain", "prompt": "Explain why excess ammonia is used when making a primary amine from a haloalkane.", "answer": "It reduces further substitution of the amine product by the haloalkane (which would give secondary and tertiary amines).", "status": "draft"},
+			{"id": "amine-preparation-3", "command": "Name", "prompt": "Name the class of amine formed when a haloalkane reacts with a primary amine in a single substitution.", "answer": "A secondary amine.", "status": "draft"},
+			{"id": "amine-preparation-4", "command": "State", "prompt": "State the reagents used to reduce nitrobenzene to phenylamine.", "answer": "Tin and concentrated hydrochloric acid (then excess NaOH(aq) to release the amine).", "status": "draft"},
+			{"id": "amine-preparation-5", "command": "Explain", "prompt": "Explain why sodium hydroxide is added after reducing nitrobenzene with tin and concentrated hydrochloric acid.", "answer": "The product is present as the phenylammonium salt; NaOH removes a proton to release phenylamine.", "status": "draft"}
+		]
+	},
+	{
+		"id": "amino-acids-amides",
+		"title": "Amino acid reactions and amide structures",
+		"topic": "Amino acids, amides and chirality",
+		"specRefs": ["6.2.2(a)", "6.2.2(b)"],
+		"prerequisites": ["amine-basicity", "carboxylic-acids"],
+		"questions": [
+			{"id": "amino-acids-amides-1", "command": "Give", "prompt": "Give the general formula of an α-amino acid.", "answer": "RCH(NH₂)COOH.", "status": "draft"},
+			{"id": "amino-acids-amides-2", "command": "Give", "prompt": "Give the formula of the organic product when glycine, H₂NCH₂COOH, reacts with NaOH(aq).", "answer": "H₂NCH₂COO⁻Na⁺.", "status": "draft"},
+			{"id": "amino-acids-amides-3", "command": "Give", "prompt": "Give the formula of the organic product when glycine, H₂NCH₂COOH, reacts with excess HCl(aq).", "answer": "Cl⁻H₃N⁺CH₂COOH.", "status": "draft"},
+			{"id": "amino-acids-amides-4", "command": "State", "prompt": "State the reagents and conditions needed to convert the carboxylic acid group of an amino acid into an ethyl ester.", "answer": "Ethanol, concentrated sulfuric acid catalyst and heat.", "status": "draft"},
+			{"id": "amino-acids-amides-5", "command": "Identify", "prompt": "Identify whether CH₃CONHCH₃ is a primary or a secondary amide.", "answer": "A secondary amide.", "status": "draft"},
+			{"id": "amino-acids-amides-6", "command": "Give", "prompt": "Give the structural formula of the primary amide with three carbon atoms.", "answer": "CH₃CH₂CONH₂ (propanamide).", "status": "draft"}
+		]
+	},
+	{
+		"id": "optical-isomerism",
+		"title": "Optical isomerism and chiral centres",
+		"topic": "Amino acids, amides and chirality",
+		"specRefs": ["6.2.2(c)", "6.2.2(d)"],
+		"prerequisites": ["e-z-isomerism"],
+		"questions": [
+			{"id": "optical-isomerism-1", "command": "Define", "prompt": "Define a chiral centre.", "answer": "A carbon atom bonded to four different atoms or groups.", "status": "draft"},
+			{"id": "optical-isomerism-2", "command": "State", "prompt": "State the number of optical isomers of a compound that has one chiral centre.", "answer": "Two.", "status": "draft"},
+			{"id": "optical-isomerism-3", "command": "Identify", "prompt": "Identify which of butan-1-ol and butan-2-ol has optical isomers.", "answer": "Butan-2-ol.", "status": "draft"},
+			{"id": "optical-isomerism-4", "command": "Explain", "prompt": "Explain why the amino acid glycine, H₂NCH₂COOH, does not show optical isomerism.", "answer": "No carbon atom is bonded to four different groups (the CH₂ carbon has two H atoms).", "status": "draft"},
+			{"id": "optical-isomerism-5", "command": "State", "prompt": "State the number of chiral centres in CH₃CH(OH)CH(NH₂)COOH.", "answer": "Two.", "status": "draft"}
+		]
+	},
+	{
+		"id": "condensation-polymers",
+		"title": "Forming polyesters and polyamides",
+		"topic": "Polyesters and polyamides",
+		"specRefs": ["6.2.3(a)"],
+		"prerequisites": ["esters", "acyl-chlorides", "amino-acids-amides"],
+		"questions": [
+			{"id": "condensation-polymers-1", "command": "Name", "prompt": "Name the small molecule released when a dicarboxylic acid and a diol form a polyester.", "answer": "Water.", "status": "draft"},
+			{"id": "condensation-polymers-2", "command": "Name", "prompt": "Name the small molecule released when a diacyl chloride and a diamine form a polyamide.", "answer": "Hydrogen chloride.", "status": "draft"},
+			{"id": "condensation-polymers-3", "command": "Name", "prompt": "A polyamide is made from two monomers, each with two identical functional groups. Name the functional group on each monomer.", "answer": "Amine on one; carboxylic acid (or acyl chloride) on the other.", "status": "draft"},
+			{"id": "condensation-polymers-4", "command": "Give", "prompt": "Give the repeat unit of the polymer formed from 2-hydroxypropanoic acid, HOCH(CH₃)COOH.", "answer": "–OCH(CH₃)CO–", "status": "draft"},
+			{"id": "condensation-polymers-5", "command": "Give", "prompt": "Give the repeat unit of the polyester formed from HOCH₂CH₂OH and HOOCC₆H₄COOH.", "answer": "–OCH₂CH₂OOCC₆H₄CO–", "status": "draft"},
+			{"id": "condensation-polymers-6", "command": "Give", "prompt": "Give the repeat unit of the polyamide formed from H₂N(CH₂)₆NH₂ and HOOC(CH₂)₄COOH.", "answer": "–NH(CH₂)₆NHCO(CH₂)₄CO–", "status": "draft"}
+		]
+	},
+	{
+		"id": "polymer-hydrolysis-prediction",
+		"title": "Hydrolysis of condensation polymers and predicting polymer type",
+		"topic": "Polyesters and polyamides",
+		"specRefs": ["6.2.3(b)", "6.2.3(c)"],
+		"prerequisites": ["condensation-polymers", "addition-polymers"],
+		"questions": [
+			{"id": "polymer-hydrolysis-prediction-1", "command": "State", "prompt": "State the organic products formed when a polyester made from a diol and a dicarboxylic acid is hydrolysed with hot aqueous sodium hydroxide.", "answer": "The diol and the sodium salt of the dicarboxylic acid.", "status": "draft"},
+			{"id": "polymer-hydrolysis-prediction-2", "command": "Give", "prompt": "Give the formulae of the organic products of the complete acid hydrolysis of the polymer with repeat unit –NH(CH₂)₆NHCO(CH₂)₄CO–.", "answer": "⁺H₃N(CH₂)₆NH₃⁺ and HOOC(CH₂)₄COOH.", "status": "draft"},
+			{"id": "polymer-hydrolysis-prediction-3", "command": "Give", "prompt": "Give the structural formula of the monomer that forms the polymer with repeat unit –NHCH₂CO–.", "answer": "H₂NCH₂COOH.", "status": "draft"},
+			{"id": "polymer-hydrolysis-prediction-4", "command": "Name", "prompt": "Name the monomer that forms the polymer with repeat unit –CH₂CHCl–.", "answer": "Chloroethene.", "status": "draft"},
+			{"id": "polymer-hydrolysis-prediction-5", "command": "Predict", "prompt": "Predict the type of polymerisation used to make a polymer with ester links in its main chain.", "answer": "Condensation polymerisation.", "status": "draft"},
+			{"id": "polymer-hydrolysis-prediction-6", "command": "Explain", "prompt": "Explain why polyesters can be broken down by hydrolysis but poly(ethene) cannot.", "answer": "Polyesters have polar ester links that can be attacked by water, acid or alkali; poly(ethene) has only non-polar C–C and C–H bonds.", "status": "draft"}
+		]
+	},
+	{
+		"id": "nitriles-carbon-chain",
+		"title": "Extending carbon chains with cyanide and reactions of nitriles",
+		"topic": "Carbon-carbon bond formation",
+		"specRefs": ["6.2.4(a)", "6.2.4(b)", "6.2.4(c)"],
+		"prerequisites": ["haloalkane-hydrolysis", "carbonyl-reactions"],
+		"questions": [
+			{"id": "nitriles-carbon-chain-1", "command": "State", "prompt": "State the reagent and solvent used to convert a haloalkane into a nitrile.", "answer": "Potassium (or sodium) cyanide in ethanol.", "status": "draft"},
+			{"id": "nitriles-carbon-chain-2", "command": "Name", "prompt": "Name the mechanism for the reaction of a haloalkane with cyanide ions.", "answer": "Nucleophilic substitution.", "status": "draft"},
+			{"id": "nitriles-carbon-chain-3", "command": "Name", "prompt": "Name the organic product formed when bromoethane reacts with KCN in ethanol.", "answer": "Propanenitrile.", "status": "draft"},
+			{"id": "nitriles-carbon-chain-4", "command": "Name", "prompt": "Name the mechanism for the reaction of an aldehyde or ketone with HCN.", "answer": "Nucleophilic addition.", "status": "draft"},
+			{"id": "nitriles-carbon-chain-5", "command": "Give", "prompt": "Give the structural formula of the organic product formed when propanone reacts with HCN.", "answer": "(CH₃)₂C(OH)CN.", "status": "draft"},
+			{"id": "nitriles-carbon-chain-6", "command": "State", "prompt": "State the reagent and catalyst used to reduce a nitrile to an amine.", "answer": "Hydrogen with a nickel catalyst.", "status": "draft"},
+			{"id": "nitriles-carbon-chain-7", "command": "Name", "prompt": "Name the organic product formed when propanenitrile is heated with dilute hydrochloric acid.", "answer": "Propanoic acid.", "status": "draft"}
+		]
+	},
+	{
+		"id": "friedel-crafts",
+		"title": "Friedel-Crafts alkylation and acylation",
+		"topic": "Carbon-carbon bond formation",
+		"specRefs": ["6.2.4(d)", "6.2.4(a)"],
+		"prerequisites": ["arene-electrophilic-substitution", "acyl-chlorides"],
+		"questions": [
+			{"id": "friedel-crafts-1", "command": "Name", "prompt": "Name a halogen carrier used as a catalyst in Friedel-Crafts reactions.", "answer": "Aluminium chloride, AlCl₃ (accept FeCl₃).", "status": "draft"},
+			{"id": "friedel-crafts-2", "command": "Name", "prompt": "Name the organic product formed when benzene reacts with chloromethane in the presence of AlCl₃.", "answer": "Methylbenzene.", "status": "draft"},
+			{"id": "friedel-crafts-3", "command": "Name", "prompt": "Name the organic product formed when benzene reacts with propanoyl chloride in the presence of AlCl₃.", "answer": "1-Phenylpropan-1-one.", "status": "draft"},
+			{"id": "friedel-crafts-4", "command": "Name", "prompt": "Name the inorganic product formed when benzene is acylated using an acyl chloride.", "answer": "Hydrogen chloride.", "status": "draft"},
+			{"id": "friedel-crafts-5", "command": "Give", "prompt": "Give the formula of the electrophile when benzene reacts with ethanoyl chloride and AlCl₃.", "answer": "CH₃CO⁺.", "status": "draft"},
+			{"id": "friedel-crafts-6", "command": "State", "prompt": "State why Friedel-Crafts reactions are useful in organic synthesis.", "answer": "They form a new carbon–carbon bond to a benzene ring, adding a carbon side chain.", "status": "draft"}
+		]
+	},
+	{
+		"id": "organic-solid-preparation",
+		"title": "Preparing an organic solid: reflux, filtration, recrystallisation and melting point",
+		"topic": "Organic synthesis",
+		"specRefs": ["6.2.5(a)(i)", "6.2.5(a)(ii)", "1.2.2(b)", "1.2.2(d)(ii)", "1.2.2(d)(iv)", "1.2.2(g)(i)", "1.2.2(h)"],
+		"prerequisites": ["organic-liquid-preparation"],
+		"questions": [
+			{"id": "organic-solid-preparation-1", "command": "State", "prompt": "State why a solid must be dry before its melting point is measured.", "answer": "Any solvent left acts as an impurity, which lowers the melting point.", "status": "draft"},
+			{"id": "organic-solid-preparation-2", "command": "Name", "prompt": "Name the technique used to separate a solid product from a liquid using a Büchner funnel.", "answer": "Filtration under reduced pressure.", "status": "draft"},
+			{"id": "organic-solid-preparation-3", "command": "Explain", "prompt": "Explain why the minimum volume of hot solvent is used to dissolve a solid during recrystallisation.", "answer": "So that as much of the product as possible crystallises on cooling, maximising the yield.", "status": "draft"},
+			{"id": "organic-solid-preparation-4", "command": "Explain", "prompt": "Explain why a hot solution may be filtered during recrystallisation before it is cooled.", "answer": "To remove insoluble impurities.", "status": "draft"},
+			{"id": "organic-solid-preparation-5", "command": "Explain", "prompt": "Explain why soluble impurities stay in solution when a recrystallisation mixture is cooled.", "answer": "They are present only in small amounts, so the solution does not become saturated with them.", "status": "draft"},
+			{"id": "organic-solid-preparation-6", "command": "Explain", "prompt": "Explain why recrystallised crystals are washed with a small volume of cold solvent.", "answer": "To remove soluble impurities from the surface while dissolving very little of the product.", "status": "draft"},
+			{"id": "organic-solid-preparation-7", "command": "Describe", "prompt": "Describe how the melting point of an impure solid differs from that of the pure solid.", "answer": "It is lower and the solid melts over a wider temperature range.", "status": "draft"}
+		]
+	},
+	{
+		"id": "multi-stage-synthesis",
+		"title": "Multi-stage synthetic routes",
+		"topic": "Organic synthesis",
+		"specRefs": ["6.2.5(b)", "6.2.5(c)"],
+		"prerequisites": ["two-stage-synthesis", "nitriles-carbon-chain", "amine-preparation", "friedel-crafts"],
+		"questions": [
+			{"id": "multi-stage-synthesis-1", "command": "State", "prompt": "State the reagents needed, in order, to convert benzene into phenylamine.", "answer": "Concentrated HNO₃ with concentrated H₂SO₄, then tin with concentrated HCl (followed by NaOH).", "status": "draft"},
+			{"id": "multi-stage-synthesis-2", "command": "Identify", "prompt": "Identify the intermediate when bromoethane is converted into propylamine in two steps.", "answer": "Propanenitrile, CH₃CH₂CN.", "status": "draft"},
+			{"id": "multi-stage-synthesis-3", "command": "State", "prompt": "State the reagents needed, in order, to convert ethanal into 2-hydroxypropanoic acid.", "answer": "NaCN with H⁺(aq), then heat with dilute hydrochloric acid.", "status": "draft"},
+			{"id": "multi-stage-synthesis-4", "command": "Identify", "prompt": "Propan-1-ol is converted into propylamine in two steps. Identify a suitable intermediate.", "answer": "A 1-halopropane, such as 1-bromopropane.", "status": "draft"},
+			{"id": "multi-stage-synthesis-5", "command": "Identify", "prompt": "Identify the functional groups in HOC₆H₄CH₂CH(NH₂)COOH.", "answer": "Phenol, amine and carboxylic acid.", "status": "draft"}
+		]
+	}
+]
