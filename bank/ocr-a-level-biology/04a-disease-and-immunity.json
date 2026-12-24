@@ -201,7 +201,7 @@
 		"specRefs": ["4.1.1(m)"],
 		"questions": [
 			{"id": "sources-of-medicines-1", "command": "Name", "prompt": "Name the type of organism from which penicillin was first obtained.", "answer": "A fungus (Penicillium mould).", "status": "draft"},
-			{"id": "sources-of-medicines-2", "command": "Name", "prompt": "Name a medicine obtained from a plant.", "answer": "Any one: aspirin (willow); digoxin (foxglove); paclitaxel (yew); artemisinin (sweet wormwood).", "status": "draft"},
+			{"id": "sources-of-medicines-2", "command": "Name", "prompt": "Name a medicine obtained from a plant.", "answer": "Any one: aspirin (willow); digoxin (foxglove); paclitaxel (yew); artemisinin (sweet wormwood); quinine (cinchona).", "status": "draft"},
 			{"id": "sources-of-medicines-3", "command": "Explain", "prompt": "Explain why maintaining biodiversity matters for developing new medicines.", "answer": "Undiscovered or unstudied organisms may contain useful compounds that would be lost if they became extinct.", "status": "draft"},
 			{"id": "sources-of-medicines-4", "command": "Define", "prompt": "Define personalised medicine.", "answer": "Treatment tailored to an individual's genetic make-up.", "status": "draft"},
 			{"id": "sources-of-medicines-5", "command": "Give", "prompt": "Give one benefit of personalised medicine.", "answer": "Any one: more effective drug or dose; fewer side effects; less wasted treatment.", "status": "draft"}
@@ -216,7 +216,7 @@
 			{"id": "antibiotic-benefits-risks-1", "command": "Name", "prompt": "Name the first antibiotic to be discovered and widely used.", "answer": "Penicillin.", "status": "draft"},
 			{"id": "antibiotic-benefits-risks-2", "command": "State", "prompt": "State the type of pathogen that antibiotics are used to treat.", "answer": "Bacteria.", "status": "draft"},
 			{"id": "antibiotic-benefits-risks-3", "command": "Give", "prompt": "Give one risk of the widespread use of antibiotics.", "answer": "It selects for antibiotic-resistant bacteria.", "status": "draft"},
-			{"id": "antibiotic-benefits-risks-4", "command": "Name", "prompt": "Name one antibiotic-resistant bacterium that causes problems in hospitals.", "answer": "MRSA (or Clostridium difficile).", "status": "draft"},
+			{"id": "antibiotic-benefits-risks-4", "command": "Name", "prompt": "Name two antibiotic-resistant bacteria associated with hospital infections.", "answer": "MRSA (meticillin-resistant Staphylococcus aureus) and Clostridium difficile.", "status": "draft"},
 			{"id": "antibiotic-benefits-risks-5", "command": "Give", "prompt": "Give two ways to slow the spread of antibiotic resistance.", "answer": "Any two: prescribe only when needed; not for viral infections; complete the course; good hygiene; less use in farming.", "status": "draft"}
 		]
 	}

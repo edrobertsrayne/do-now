@@ -35,7 +35,7 @@
 			{"id": "field-sampling-techniques-2", "command": "Name", "prompt": "Name the equipment used to suck up small insects for identification.", "answer": "A pooter.", "status": "draft"},
 			{"id": "field-sampling-techniques-3", "command": "Describe", "prompt": "Describe how to set up a pitfall trap.", "answer": "Sink a container into the ground with its rim level with the surface, and cover it with a raised lid.", "status": "draft"},
 			{"id": "field-sampling-techniques-4", "command": "Explain", "prompt": "Explain why pitfall traps should be checked frequently.", "answer": "So trapped animals do not die or eat one another.", "status": "draft"},
-			{"id": "field-sampling-techniques-5", "command": "State", "prompt": "State what a quadrat is used for.", "answer": "Sampling plants or slow-moving organisms within a known area.", "status": "draft"}
+			{"id": "field-sampling-techniques-5", "command": "Give", "prompt": "Give one safety precaution when sampling invertebrates in the field.", "answer": "Any one: wash hands after handling organisms; avoid touching your face; be aware of hazards such as water, traffic and stings.", "status": "draft"}
 		]
 	},
 	{
@@ -48,7 +48,7 @@
 			{"id": "species-richness-evenness-2", "command": "Define", "prompt": "Define species evenness.", "answer": "A measure of how similar the numbers of individuals of each species are.", "status": "draft"},
 			{"id": "species-richness-evenness-3", "command": "State", "prompt": "State how species richness is measured in a habitat.", "answer": "Sample the habitat and count the number of different species found.", "status": "draft"},
 			{"id": "species-richness-evenness-4", "command": "State", "prompt": "State what must be recorded for each species to assess evenness.", "answer": "The number of individuals (abundance).", "status": "draft"},
-			{"id": "species-richness-evenness-5", "command": "State", "prompt": "Habitat A has 50 daisies and 50 clover plants; habitat B has 95 and 5. State which has the greater species evenness.", "answer": "Habitat A.", "status": "draft"}
+			{"id": "species-richness-evenness-5", "command": "State", "prompt": "State which habitat has greater species evenness: A has 50 daisies and 50 clover plants; B has 95 daisies and 5 clover plants.", "answer": "Habitat A.", "status": "draft"}
 		]
 	},
 	{
@@ -71,7 +71,7 @@
 		"specRefs": ["4.2.1(e)"],
 		"questions": [
 			{"id": "genetic-biodiversity-assessment-1", "command": "Define", "prompt": "Define a polymorphic gene locus.", "answer": "A locus that has two or more alleles.", "status": "draft"},
-			{"id": "genetic-biodiversity-assessment-2", "command": "Calculate", "prompt": "A population has 30 polymorphic loci out of 200. Calculate the proportion, using polymorphic loci ÷ total loci.", "answer": "30 ÷ 200 = 0.15.", "status": "draft"},
+			{"id": "genetic-biodiversity-assessment-2", "command": "Calculate", "prompt": "Calculate the proportion of polymorphic loci in a population with 30 polymorphic loci out of 200. Proportion = polymorphic loci ÷ total loci.", "answer": "30 ÷ 200 = 0.15.", "status": "draft"},
 			{"id": "genetic-biodiversity-assessment-3", "command": "State", "prompt": "State what a higher proportion of polymorphic loci shows.", "answer": "Greater genetic biodiversity.", "status": "draft"},
 			{"id": "genetic-biodiversity-assessment-4", "command": "Explain", "prompt": "Explain why small, isolated populations often have low genetic diversity.", "answer": "Few individuals and no gene flow, so inbreeding occurs and alleles are lost.", "status": "draft"},
 			{"id": "genetic-biodiversity-assessment-5", "command": "Explain", "prompt": "Explain why zoos assess genetic diversity in captive breeding programmes.", "answer": "To choose unrelated mates and so reduce inbreeding.", "status": "draft"}

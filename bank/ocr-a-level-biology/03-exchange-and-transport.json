@@ -110,7 +110,7 @@
 		"specRefs": ["3.1.1(h)"],
 		"questions": [
 			{"id": "exchange-surface-histology-1", "command": "Name", "prompt": "Name the lung structures seen as many small, thin-walled air spaces in a section.", "answer": "Alveoli.", "status": "draft"},
-			{"id": "exchange-surface-histology-2", "command": "Name", "prompt": "Name the tissue seen as a smooth, pale-staining C-shaped band in a transverse section of the trachea.", "answer": "Cartilage.", "status": "draft"},
+			{"id": "exchange-surface-histology-2", "command": "State", "prompt": "State one safety precaution when using a light microscope.", "answer": "Any one: carry it with two hands; handle glass slides carefully; keep liquids away from the electrical lamp.", "status": "draft"},
 			{"id": "exchange-surface-histology-3", "command": "Name", "prompt": "Name the cells seen as pale, cup-shaped cells among the ciliated epithelial cells of an airway.", "answer": "Goblet cells.", "status": "draft"},
 			{"id": "exchange-surface-histology-4", "command": "State", "prompt": "State how you could tell a section of bronchus from a section of bronchiole.", "answer": "The bronchus has cartilage and a wider lumen; the bronchiole has no cartilage.", "status": "draft"},
 			{"id": "exchange-surface-histology-5", "command": "Describe", "prompt": "Describe how to avoid damaging a slide when focusing with a high-power objective.", "answer": "Focus on low power first, then use only the fine focus so the lens does not hit the slide.", "status": "draft"}
@@ -125,7 +125,7 @@
 			{"id": "need-for-animal-transport-1", "command": "Give", "prompt": "Give three factors that determine whether an animal needs a transport system.", "answer": "Size, surface area to volume ratio and metabolic rate (level of activity).", "status": "draft"},
 			{"id": "need-for-animal-transport-2", "command": "Explain", "prompt": "Explain why diffusion alone cannot supply the inner cells of a large animal.", "answer": "The diffusion distance is too long, so diffusion is too slow to meet demand.", "status": "draft"},
 			{"id": "need-for-animal-transport-3", "command": "Name", "prompt": "Name two substances that an animal's transport system delivers to respiring cells.", "answer": "Oxygen and glucose (accept other nutrients).", "status": "draft"},
-			{"id": "need-for-animal-transport-4", "command": "Name", "prompt": "Name one waste product that an animal's transport system removes from respiring cells.", "answer": "Carbon dioxide (or urea).", "status": "draft"},
+			{"id": "need-for-animal-transport-4", "command": "Name", "prompt": "Name one waste product of metabolism that an animal's transport system removes.", "answer": "Carbon dioxide (or urea).", "status": "draft"},
 			{"id": "need-for-animal-transport-5", "command": "Explain", "prompt": "Explain why an active animal needs a more efficient transport system than an inactive one of similar size.", "answer": "It has a higher metabolic rate, so it needs oxygen and glucose faster and makes more waste.", "status": "draft"}
 		]
 	},
@@ -228,7 +228,7 @@
 		"questions": [
 			{"id": "electrocardiograms-1", "command": "State", "prompt": "State what the P wave of an ECG represents.", "answer": "Atrial depolarisation (excitation of the atria).", "status": "draft"},
 			{"id": "electrocardiograms-2", "command": "State", "prompt": "State what the T wave of an ECG represents.", "answer": "Ventricular repolarisation.", "status": "draft"},
-			{"id": "electrocardiograms-3", "command": "Define", "prompt": "Define tachycardia.", "answer": "A fast resting heart rate, above 100 beats per minute.", "status": "draft"},
+			{"id": "electrocardiograms-3", "command": "Define", "prompt": "Define tachycardia.", "answer": "A resting heart rate above 100 beats per minute in an adult.", "status": "draft"},
 			{"id": "electrocardiograms-4", "command": "Name", "prompt": "Name the abnormality in which the heart muscle contracts irregularly and in an uncoordinated way.", "answer": "Fibrillation.", "status": "draft"},
 			{"id": "electrocardiograms-5", "command": "Define", "prompt": "Define an ectopic heartbeat.", "answer": "An extra or early beat, outside the normal rhythm.", "status": "draft"}
 		]
@@ -291,7 +291,7 @@
 		"topic": "Transport in plants",
 		"specRefs": ["3.1.3(b)(i)"],
 		"questions": [
-			{"id": "plant-vascular-tissue-1", "command": "State", "prompt": "State two substances transported by xylem.", "answer": "Water and mineral ions.", "status": "draft"},
+			{"id": "plant-vascular-tissue-1", "command": "State", "prompt": "State two substances transported by phloem.", "answer": "Sucrose and amino acids.", "status": "draft"},
 			{"id": "plant-vascular-tissue-2", "command": "Give", "prompt": "Give two features of a mature xylem vessel that allow water to flow easily.", "answer": "Any two: no cytoplasm or organelles; no end walls; continuous hollow tube.", "status": "draft"},
 			{"id": "plant-vascular-tissue-3", "command": "State", "prompt": "State the function of the lignin in xylem vessel walls.", "answer": "It strengthens the walls and prevents collapse under tension (also waterproofs).", "status": "draft"},
 			{"id": "plant-vascular-tissue-4", "command": "Name", "prompt": "Name the cells closely linked to sieve tube elements that carry out their metabolism.", "answer": "Companion cells.", "status": "draft"},
@@ -308,7 +308,7 @@
 			{"id": "vascular-tissue-practical-2", "command": "Describe", "prompt": "Describe how you could show which tissue carries water up a celery stalk.", "answer": "Stand it in water containing a dye, then cut sections and see which tissue (xylem) is stained.", "status": "draft"},
 			{"id": "vascular-tissue-practical-3", "command": "Name", "prompt": "Name the direction of cut that shows xylem vessels as long continuous tubes.", "answer": "Longitudinal.", "status": "draft"},
 			{"id": "vascular-tissue-practical-4", "command": "Describe", "prompt": "Describe where the vascular bundles lie in a transverse section of a dicotyledonous stem.", "answer": "In a ring near the outer edge.", "status": "draft"},
-			{"id": "vascular-tissue-practical-5", "command": "Name", "prompt": "Name the tissue that lies towards the outside of each vascular bundle in a stem.", "answer": "Phloem.", "status": "draft"}
+			{"id": "vascular-tissue-practical-5", "command": "Give", "prompt": "Give one safety precaution when cutting thin sections of a plant stem.", "answer": "Any one: cut on a tile with the blade pointing away from your fingers; use a sharp blade; handle glass slides carefully.", "status": "draft"}
 		]
 	},
 	{
@@ -330,7 +330,7 @@
 		"topic": "Transport in plants",
 		"specRefs": ["3.1.3(c)(ii)"],
 		"questions": [
-			{"id": "potometer-practical-1", "command": "State", "prompt": "State what a potometer measures directly.", "answer": "The rate of water uptake by a shoot.", "status": "draft"},
+			{"id": "potometer-practical-1", "command": "Give", "prompt": "Give one safety precaution when using a potometer.", "answer": "Any one: cut the shoot on a tile away from your fingers; keep water away from electrical equipment; handle glassware carefully.", "status": "draft"},
 			{"id": "potometer-practical-2", "command": "Explain", "prompt": "Explain why the shoot is cut and fitted into the potometer under water.", "answer": "To stop air entering the xylem and breaking the water column.", "status": "draft"},
 			{"id": "potometer-practical-3", "command": "Explain", "prompt": "Explain why water uptake is not exactly equal to water lost by transpiration.", "answer": "Some water is used in photosynthesis or to keep cells turgid (some is made in respiration).", "status": "draft"},
 			{"id": "potometer-practical-4", "command": "Give", "prompt": "Give two variables to control when investigating the effect of wind speed with a potometer.", "answer": "Any two: temperature; light intensity; humidity; same shoot or leaf area.", "status": "draft"},

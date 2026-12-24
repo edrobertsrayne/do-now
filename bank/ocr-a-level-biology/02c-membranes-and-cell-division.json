@@ -48,7 +48,7 @@
 			{"id": "membrane-permeability-2", "command": "Explain", "prompt": "Explain why very high temperatures greatly increase membrane permeability.", "answer": "Membrane proteins denature and the bilayer is disrupted.", "status": "draft"},
 			{"id": "membrane-permeability-3", "command": "Explain", "prompt": "Explain why ethanol increases membrane permeability.", "answer": "It dissolves lipids, disrupting the phospholipid bilayer.", "status": "draft"},
 			{"id": "membrane-permeability-4", "command": "State", "prompt": "State what can happen to a cell membrane at temperatures below 0 °C.", "answer": "Ice crystals can pierce it, so it becomes more permeable after thawing.", "status": "draft"},
-			{"id": "membrane-permeability-5", "command": "State", "prompt": "State the effect of increasing solvent concentration on membrane permeability.", "answer": "Permeability increases.", "status": "draft"}
+			{"id": "membrane-permeability-5", "command": "State", "prompt": "State the effect of increasing ethanol concentration on membrane permeability.", "answer": "Permeability increases.", "status": "draft"}
 		]
 	},
 	{
@@ -188,7 +188,7 @@
 		"specRefs": ["2.1.6(d)"],
 		"questions": [
 			{"id": "mitosis-root-tip-practical-1", "command": "Explain", "prompt": "Explain why root tips are used to observe mitosis.", "answer": "They contain meristem tissue, where cells are actively dividing.", "status": "draft"},
-			{"id": "mitosis-root-tip-practical-2", "command": "Explain", "prompt": "Explain why a root tip is warmed in hydrochloric acid, and give one safety precaution.", "answer": "To break the links between cell walls so cells separate; wear eye protection (or gloves).", "status": "draft"},
+			{"id": "mitosis-root-tip-practical-2", "command": "Explain", "prompt": "Explain why a root tip is warmed in hydrochloric acid, and give one safety precaution.", "answer": "To break down the middle lamella so cells separate; wear eye protection (or gloves).", "status": "draft"},
 			{"id": "mitosis-root-tip-practical-3", "command": "Explain", "prompt": "Explain why the stained root tip is squashed under the coverslip.", "answer": "To spread it into a single layer of cells so light passes through and cells can be seen.", "status": "draft"},
 			{"id": "mitosis-root-tip-practical-4", "command": "Name", "prompt": "Name a stain that can be used to make chromosomes visible in a root tip squash.", "answer": "Any one: acetic orcein; toluidine blue; Feulgen (Schiff's) stain.", "status": "draft"},
 			{"id": "mitosis-root-tip-practical-5", "command": "Calculate", "prompt": "Mitotic index = cells in mitosis ÷ total cells. 15 of 120 cells are in mitosis. Calculate the mitotic index.", "answer": "15 ÷ 120 = 0.125 (accept 12.5%).", "status": "draft"}

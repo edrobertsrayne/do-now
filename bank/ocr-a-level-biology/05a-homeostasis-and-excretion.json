@@ -18,11 +18,11 @@
 		"topic": "Communication and homeostasis",
 		"specRefs": ["5.1.1(b)"],
 		"questions": [
-			{"id": "cell-signalling-1", "command": "State", "prompt": "State what is meant by cell signalling.", "answer": "The process by which one cell releases a signal that is detected by another cell, which then responds.", "status": "draft"},
+			{"id": "cell-signalling-1", "command": "State", "prompt": "State one way in which a cell can signal directly to an adjacent cell.", "answer": "Any one: contact between surface molecules; molecules passing through gap junctions or plasmodesmata.", "status": "draft"},
 			{"id": "cell-signalling-2", "command": "Name", "prompt": "Name the type of cell signalling used between cells that are far apart in an animal.", "answer": "Endocrine (hormonal) signalling.", "status": "draft"},
 			{"id": "cell-signalling-3", "command": "Name", "prompt": "Name the type of signalling in which a released chemical acts on cells close to the one releasing it.", "answer": "Paracrine signalling (accept local signalling).", "status": "draft"},
 			{"id": "cell-signalling-4", "command": "State", "prompt": "State what a target cell must have in order to respond to a signal molecule.", "answer": "A receptor with a shape complementary to the signal molecule.", "status": "draft"},
-			{"id": "cell-signalling-5", "command": "Explain", "prompt": "Explain why a hormone affects only some of the cells it reaches.", "answer": "Only target cells have receptors with a shape complementary to the hormone.", "status": "draft"}
+			{"id": "cell-signalling-5", "command": "Give", "prompt": "Give one example of signalling between distant cells in an animal.", "answer": "E.g. insulin acting on liver cells (any hormone and its target).", "status": "draft"}
 		]
 	},
 	{
@@ -99,7 +99,7 @@
 			{"id": "liver-structure-histology-1", "command": "Name", "prompt": "Name the two blood vessels that carry blood into the liver.", "answer": "Hepatic artery and hepatic portal vein.", "status": "draft"},
 			{"id": "liver-structure-histology-2", "command": "Name", "prompt": "Name the channels that carry blood from the edge of a liver lobule to the central vein.", "answer": "Sinusoids.", "status": "draft"},
 			{"id": "liver-structure-histology-3", "command": "Name", "prompt": "Name the specialised macrophages found in the sinusoids of the liver.", "answer": "Kupffer cells.", "status": "draft"},
-			{"id": "liver-structure-histology-4", "command": "State", "prompt": "State the name of the small channels that carry bile away from hepatocytes.", "answer": "Bile canaliculi.", "status": "draft"},
+			{"id": "liver-structure-histology-4", "command": "Name", "prompt": "Name the small channels that carry bile away from hepatocytes.", "answer": "Bile canaliculi.", "status": "draft"},
 			{"id": "liver-structure-histology-5", "command": "State", "prompt": "State what is found at the centre of a liver lobule in a stained section.", "answer": "A central vein (intralobular vessel, a branch of the hepatic vein).", "status": "draft"}
 		]
 	},
@@ -110,7 +110,7 @@
 		"specRefs": ["5.1.2(b)(i)"],
 		"questions": [
 			{"id": "liver-functions-1", "command": "Name", "prompt": "Name the storage carbohydrate made from glucose in liver cells.", "answer": "Glycogen.", "status": "draft"},
-			{"id": "liver-functions-2", "command": "Name", "prompt": "Name the two substances that react in the ornithine cycle to form urea.", "answer": "Ammonia and carbon dioxide.", "status": "draft"},
+			{"id": "liver-functions-2", "command": "Name", "prompt": "Name the two substances used by liver cells to make urea.", "answer": "Ammonia and carbon dioxide.", "status": "draft"},
 			{"id": "liver-functions-3", "command": "Name", "prompt": "Name the enzyme in liver cells that breaks down hydrogen peroxide.", "answer": "Catalase.", "status": "draft"},
 			{"id": "liver-functions-4", "command": "Name", "prompt": "Name the enzyme that begins the breakdown of ethanol in liver cells.", "answer": "Alcohol (ethanol) dehydrogenase.", "status": "draft"},
 			{"id": "liver-functions-5", "command": "Name", "prompt": "Name the process that removes the amino group from an amino acid.", "answer": "Deamination.", "status": "draft"}
@@ -122,7 +122,7 @@
 		"topic": "Excretion as an example of homeostatic control",
 		"specRefs": ["5.1.2(c)(i)", "5.1.2(c)(ii)"],
 		"questions": [
-			{"id": "kidney-structure-dissection-1", "command": "Name", "prompt": "Name the outer region and the middle region of a mammalian kidney.", "answer": "Outer: cortex. Middle: medulla.", "status": "draft"},
+			{"id": "kidney-structure-dissection-1", "command": "Name", "prompt": "Name the outer region and the inner region of a mammalian kidney.", "answer": "Outer: cortex. Inner: medulla.", "status": "draft"},
 			{"id": "kidney-structure-dissection-2", "command": "Name", "prompt": "Name the tube that carries urine from the kidney to the bladder.", "answer": "Ureter.", "status": "draft"},
 			{"id": "kidney-structure-dissection-3", "command": "Name", "prompt": "Name the region of the kidney where urine collects before entering the ureter.", "answer": "Renal pelvis.", "status": "draft"},
 			{"id": "kidney-structure-dissection-4", "command": "Name", "prompt": "Name the blood vessel that carries blood into the kidney.", "answer": "Renal artery.", "status": "draft"},
@@ -191,7 +191,7 @@
 			{"id": "adh-osmoregulation-2", "command": "Name", "prompt": "Name the gland that releases ADH into the blood.", "answer": "Posterior pituitary gland.", "status": "draft"},
 			{"id": "adh-osmoregulation-3", "command": "Describe", "prompt": "Describe the effect of ADH on the walls of the collecting duct.", "answer": "It makes them more permeable to water, as vesicles containing aquaporins fuse with the cell surface membrane.", "status": "draft"},
 			{"id": "adh-osmoregulation-4", "command": "Describe", "prompt": "Describe the volume and concentration of urine produced when blood water potential is low.", "answer": "A small volume of concentrated urine.", "status": "draft"},
-			{"id": "adh-osmoregulation-5", "command": "Explain", "prompt": "Explain how ADH release changes when blood water potential rises, and why this is negative feedback.", "answer": "Less ADH is released, so less water is reabsorbed, returning the water potential towards normal.", "status": "draft"}
+			{"id": "adh-osmoregulation-5", "command": "Explain", "prompt": "Explain how ADH release changes when blood water potential rises, and why this is negative feedback.", "answer": "Less ADH is released, so the collecting duct is less permeable, less water is reabsorbed and more is lost in dilute urine; this lowers the blood water potential back towards normal, reversing the change.", "status": "draft"}
 		]
 	},
 	{

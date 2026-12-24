@@ -76,3 +76,44 @@ test('aqa-gcse-chemistry has the ten topics in order, with numbered question ids
 			assert.match(q.id, new RegExp(`^${skill.id}-[1-9]\\d*$`), `question id under ${skill.id}`);
 	}
 });
+
+test('ocr-a-level-biology has the 25 topics in order, with numbered question ids', () => {
+	const course = loadLibrary(BANK_DIR).courses.find((c) => c.id === 'ocr-a-level-biology');
+	assert.ok(course, 'ocr-a-level-biology is in the bank library');
+	assert.equal(course.name, 'OCR A Level Biology (H420)');
+	assert.deepEqual(
+		[...new Set(course.bank.skills.map((s) => s.topic))],
+		[
+			'Cell structure',
+			'Biological molecules',
+			'Nucleotides and nucleic acids',
+			'Enzymes',
+			'Biological membranes',
+			'Cell division, cell diversity and cellular organisation',
+			'Exchange surfaces',
+			'Transport in animals',
+			'Transport in plants',
+			'Communicable diseases, disease prevention and the immune system',
+			'Biodiversity',
+			'Classification and evolution',
+			'Communication and homeostasis',
+			'Excretion as an example of homeostatic control',
+			'Neuronal communication',
+			'Hormonal communication',
+			'Plant and animal responses',
+			'Photosynthesis',
+			'Respiration',
+			'Cellular control',
+			'Patterns of inheritance',
+			'Manipulating genomes',
+			'Cloning and biotechnology',
+			'Ecosystems',
+			'Populations and sustainability'
+		]
+	);
+	for (const skill of course.bank.skills) {
+		assert.ok(skill.questions.length > 0, skill.id);
+		for (const q of skill.questions)
+			assert.match(q.id, new RegExp(`^${skill.id}-[1-9]\\d*$`), `question id under ${skill.id}`);
+	}
+});

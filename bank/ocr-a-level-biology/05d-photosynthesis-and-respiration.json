@@ -44,8 +44,8 @@
 		"topic": "Photosynthesis",
 		"specRefs": ["5.2.1(c)(ii)"],
 		"questions": [
-			{"id": "pigment-chromatography-practical-1", "command": "State", "prompt": "State why the origin line on a TLC plate is drawn in pencil rather than ink.", "answer": "Pencil does not dissolve in the solvent; ink would separate and contaminate the results.", "status": "draft"},
-			{"id": "pigment-chromatography-practical-2", "command": "State", "prompt": "State why the solvent level must be below the origin line.", "answer": "So the pigments do not dissolve into the solvent in the container.", "status": "draft"},
+			{"id": "pigment-chromatography-practical-1", "command": "Describe", "prompt": "Describe how a small, concentrated pigment spot is made on a TLC plate.", "answer": "Add a small drop to the origin, let it dry, and repeat several times on the same spot.", "status": "draft"},
+			{"id": "pigment-chromatography-practical-2", "command": "Describe", "prompt": "Describe how pigments are extracted from leaves before chromatography.", "answer": "Grind the leaves with a solvent such as propanone (acetone).", "status": "draft"},
 			{"id": "pigment-chromatography-practical-3", "command": "Calculate", "prompt": "On a chromatogram the solvent front moves 8.0 cm and a pigment moves 6.0 cm. Calculate the pigment's Rf value.", "answer": "6.0 ÷ 8.0 = 0.75 (no unit).", "status": "draft"},
 			{"id": "pigment-chromatography-practical-4", "command": "Explain", "prompt": "Explain why different pigments travel different distances on a TLC plate.", "answer": "They differ in solubility in the solvent and in attraction to (adsorption on) the stationary phase.", "status": "draft"},
 			{"id": "pigment-chromatography-practical-5", "command": "State", "prompt": "State one safety precaution needed because chromatography solvents are volatile and flammable.", "answer": "Any one: no naked flames; use in a fume cupboard or well-ventilated room; keep the container covered.", "status": "draft"}
@@ -86,7 +86,7 @@
 			{"id": "calvin-cycle-1", "command": "Name", "prompt": "Name the five-carbon compound that accepts carbon dioxide in the Calvin cycle.", "answer": "Ribulose bisphosphate (RuBP).", "status": "draft"},
 			{"id": "calvin-cycle-2", "command": "Name", "prompt": "Name the enzyme that catalyses the fixation of carbon dioxide.", "answer": "RuBisCO (ribulose bisphosphate carboxylase).", "status": "draft"},
 			{"id": "calvin-cycle-3", "command": "State", "prompt": "State how many molecules of GP are formed when one molecule of carbon dioxide is fixed.", "answer": "Two.", "status": "draft"},
-			{"id": "calvin-cycle-4", "command": "Name", "prompt": "Name the two products of the light-dependent stage used to convert GP to TP.", "answer": "ATP and reduced NADP.", "status": "draft"},
+			{"id": "calvin-cycle-4", "command": "State", "prompt": "State what happens to ATP and reduced NADP when GP is converted to TP.", "answer": "ATP is hydrolysed to ADP and inorganic phosphate; reduced NADP is oxidised to NADP.", "status": "draft"},
 			{"id": "calvin-cycle-5", "command": "State", "prompt": "State how many turns of the Calvin cycle are needed to gain the carbon for one glucose molecule.", "answer": "Six.", "status": "draft"}
 		]
 	},
@@ -109,7 +109,7 @@
 		"topic": "Photosynthesis",
 		"specRefs": ["5.2.1(g)(i)"],
 		"questions": [
-			{"id": "photosynthesis-limiting-factors-1", "command": "State", "prompt": "State what is meant by a limiting factor.", "answer": "The factor in shortest supply, which restricts the rate of a process; increasing it increases the rate.", "status": "draft"},
+			{"id": "photosynthesis-limiting-factors-1", "command": "Name", "prompt": "Name the factor most likely to limit the rate of photosynthesis at dawn on a warm summer day.", "answer": "Light intensity.", "status": "draft"},
 			{"id": "photosynthesis-limiting-factors-2", "command": "Name", "prompt": "Name three factors that can limit the rate of photosynthesis.", "answer": "Light intensity, carbon dioxide concentration and temperature.", "status": "draft"},
 			{"id": "photosynthesis-limiting-factors-3", "command": "Explain", "prompt": "Explain why water stress reduces the rate of photosynthesis.", "answer": "Stomata close, so less carbon dioxide enters the leaf.", "status": "draft"},
 			{"id": "photosynthesis-limiting-factors-4", "command": "Explain", "prompt": "Explain why a temperature well above the optimum reduces the rate of photosynthesis.", "answer": "Enzymes such as RuBisCO denature.", "status": "draft"},
@@ -137,7 +137,7 @@
 		"questions": [
 			{"id": "photosynthesis-rate-investigations-1", "command": "Name", "prompt": "Name the substance added to water to supply carbon dioxide to an aquatic plant.", "answer": "Sodium (or potassium) hydrogencarbonate.", "status": "draft"},
 			{"id": "photosynthesis-rate-investigations-2", "command": "Describe", "prompt": "Describe how light intensity is usually varied when investigating photosynthesis in pondweed.", "answer": "Change the distance between the lamp and the plant.", "status": "draft"},
-			{"id": "photosynthesis-rate-investigations-3", "command": "Calculate", "prompt": "A gas volume of 40 mm³ is read with an uncertainty of ±1 mm³. Calculate the percentage error.", "answer": "(1 ÷ 40) × 100 = 2.5%.", "status": "draft"},
+			{"id": "photosynthesis-rate-investigations-3", "command": "State", "prompt": "State one safety precaution when investigating photosynthesis with a lamp and pondweed.", "answer": "Any one: keep electrical equipment away from water; do not touch a hot lamp; use a heat shield; handle glassware carefully; wash hands after handling pondweed.", "status": "draft"},
 			{"id": "photosynthesis-rate-investigations-4", "command": "Give", "prompt": "Give one reason why measuring gas volume with a photosynthometer is better than counting bubbles.", "answer": "Bubbles vary in size, so measuring volume is more accurate.", "status": "draft"},
 			{"id": "photosynthesis-rate-investigations-5", "command": "Suggest", "prompt": "Suggest one improvement to stop the lamp changing the temperature in a pondweed investigation.", "answer": "Any one: stand the tube in a water bath; place a water-filled heat shield between lamp and plant; use an LED lamp.", "status": "draft"}
 		]
@@ -269,7 +269,7 @@
 			{"id": "yeast-respiration-practical-2", "command": "State", "prompt": "State why the glucose solution is boiled and cooled before adding yeast in an anaerobic investigation.", "answer": "Boiling removes dissolved oxygen; cooling avoids killing the yeast.", "status": "draft"},
 			{"id": "yeast-respiration-practical-3", "command": "Give", "prompt": "Give one way to measure the rate of carbon dioxide production by yeast.", "answer": "Any one: volume of gas collected per unit time; bubbles per minute; gas pressure or CO₂ sensor with a data logger.", "status": "draft"},
 			{"id": "yeast-respiration-practical-4", "command": "Give", "prompt": "Give two variables to control when comparing aerobic and anaerobic respiration in yeast.", "answer": "Any two: temperature; mass or concentration of yeast; concentration and volume of glucose; pH.", "status": "draft"},
-			{"id": "yeast-respiration-practical-5", "command": "Calculate", "prompt": "Yeast releases 12 cm³ of carbon dioxide in 8 minutes. Calculate the mean rate in cm³ min⁻¹.", "answer": "12 ÷ 8 = 1.5 cm³ min⁻¹.", "status": "draft"}
+			{"id": "yeast-respiration-practical-5", "command": "State", "prompt": "State one safety precaution when investigating respiration in yeast.", "answer": "Any one: take care with hot water baths; keep electrical equipment away from water; handle glassware carefully; wash hands after handling yeast.", "status": "draft"}
 		]
 	},
 	{
@@ -278,7 +278,7 @@
 		"topic": "Respiration",
 		"specRefs": ["5.2.2(j)"],
 		"questions": [
-			{"id": "respiratory-substrates-1", "command": "Put", "prompt": "Put carbohydrates, lipids and proteins in order of energy released per gram, highest first.", "answer": "Lipids, proteins, carbohydrates.", "status": "draft"},
+			{"id": "respiratory-substrates-1", "command": "State", "prompt": "State how the energy released per gram by lipids compares with that released by carbohydrates and proteins.", "answer": "Lipids release roughly twice as much energy per gram as carbohydrates or proteins, which have similar energy values.", "status": "draft"},
 			{"id": "respiratory-substrates-2", "command": "Explain", "prompt": "Explain why lipids release more energy per gram than carbohydrates.", "answer": "They have more hydrogen atoms per gram, giving more reduced NAD and so more ATP by oxidative phosphorylation.", "status": "draft"},
 			{"id": "respiratory-substrates-3", "command": "State", "prompt": "State what must happen to amino acids before they can be used as a respiratory substrate.", "answer": "They must be deaminated.", "status": "draft"},
 			{"id": "respiratory-substrates-4", "command": "Name", "prompt": "Name the two molecules produced when a triglyceride is hydrolysed, both of which can be respired.", "answer": "Glycerol and fatty acids.", "status": "draft"},
@@ -291,7 +291,7 @@
 		"topic": "Respiration",
 		"specRefs": ["5.2.2(k)"],
 		"questions": [
-			{"id": "respiratory-quotient-1", "command": "Calculate", "prompt": "A seed respiring one fatty acid uses 23 molecules of O₂ and makes 16 of CO₂. Calculate the RQ to 2 decimal places.", "answer": "16 ÷ 23 = 0.70.", "status": "draft"},
+			{"id": "respiratory-quotient-1", "command": "Calculate", "prompt": "A seed respiring one fatty acid uses 23 molecules of O₂ and makes 16 of CO₂. RQ = CO₂ produced ÷ O₂ used. Calculate the RQ to 2 decimal places.", "answer": "16 ÷ 23 = 0.70.", "status": "draft"},
 			{"id": "respiratory-quotient-2", "command": "Name", "prompt": "Name the substrate being respired aerobically when the RQ is 1.0.", "answer": "Carbohydrate.", "status": "draft"},
 			{"id": "respiratory-quotient-3", "command": "Name", "prompt": "Name the substrate suggested by an RQ of about 0.7.", "answer": "Lipid.", "status": "draft"},
 			{"id": "respiratory-quotient-4", "command": "Name", "prompt": "Name the substrate suggested by an RQ of about 0.9.", "answer": "Protein.", "status": "draft"},
@@ -304,7 +304,7 @@
 		"topic": "Respiration",
 		"specRefs": ["5.2.2(l)"],
 		"questions": [
-			{"id": "respirometer-practical-1", "command": "State", "prompt": "State the purpose of potassium hydroxide or soda lime in a respirometer.", "answer": "To absorb carbon dioxide, so that changes in gas volume are due to oxygen uptake.", "status": "draft"},
+			{"id": "respirometer-practical-1", "command": "State", "prompt": "State the purpose of potassium hydroxide in a respirometer and one safety precaution for using it.", "answer": "Absorbs carbon dioxide, so volume changes are due to oxygen uptake; it is corrosive, so wear eye protection (or gloves).", "status": "draft"},
 			{"id": "respirometer-practical-2", "command": "State", "prompt": "State the purpose of a control tube containing glass beads in place of the organisms.", "answer": "To correct for volume changes caused by changes in temperature or pressure.", "status": "draft"},
 			{"id": "respirometer-practical-3", "command": "State", "prompt": "State why a respirometer is left in a water bath for several minutes before readings are taken.", "answer": "To let the temperature (and pressure) inside equilibrate.", "status": "draft"},
 			{"id": "respirometer-practical-4", "command": "State", "prompt": "One repeat gives an oxygen uptake far from the other results. State what should be done with it.", "answer": "Identify it as an anomaly, check or repeat it, and leave it out of the mean.", "status": "draft"},

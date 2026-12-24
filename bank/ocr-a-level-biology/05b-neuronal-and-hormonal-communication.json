@@ -35,7 +35,7 @@
 			{"id": "myelinated-neurones-2", "command": "Name", "prompt": "Name the gaps in the myelin sheath.", "answer": "Nodes of Ranvier.", "status": "draft"},
 			{"id": "myelinated-neurones-3", "command": "Name", "prompt": "Name the type of conduction in which an impulse appears to jump from node to node.", "answer": "Saltatory conduction.", "status": "draft"},
 			{"id": "myelinated-neurones-4", "command": "Explain", "prompt": "Explain why myelinated neurones conduct impulses faster than non-myelinated neurones.", "answer": "Myelin insulates the axon, so depolarisation occurs only at the nodes and local currents travel further.", "status": "draft"},
-			{"id": "myelinated-neurones-5", "command": "Calculate", "prompt": "An impulse travels 1.2 m along a motor neurone in 0.015 s. Calculate its speed in m s⁻¹.", "answer": "1.2 ÷ 0.015 = 80 m s⁻¹.", "status": "draft"}
+			{"id": "myelinated-neurones-5", "command": "Calculate", "prompt": "An impulse travels 1.2 m along a motor neurone in 0.015 s. Speed = distance ÷ time. Calculate its speed in m s⁻¹.", "answer": "1.2 ÷ 0.015 = 80 m s⁻¹.", "status": "draft"}
 		]
 	},
 	{
@@ -85,7 +85,7 @@
 		"questions": [
 			{"id": "cholinergic-synapse-1", "command": "Name", "prompt": "Name the ion that enters the presynaptic knob when an action potential arrives.", "answer": "Calcium ions (Ca²⁺).", "status": "draft"},
 			{"id": "cholinergic-synapse-2", "command": "Name", "prompt": "Name the neurotransmitter at a cholinergic synapse.", "answer": "Acetylcholine.", "status": "draft"},
-			{"id": "cholinergic-synapse-3", "command": "Describe", "prompt": "Describe how neurotransmitter is released into the synaptic cleft.", "answer": "Synaptic vesicles fuse with the presynaptic membrane and release it by exocytosis.", "status": "draft"},
+			{"id": "cholinergic-synapse-3", "command": "Describe", "prompt": "Describe how neurotransmitter is released into the synaptic cleft.", "answer": "Synaptic vesicles fuse with the presynaptic membrane and release the neurotransmitter by exocytosis.", "status": "draft"},
 			{"id": "cholinergic-synapse-4", "command": "State", "prompt": "State what happens at the postsynaptic membrane when acetylcholine binds to its receptors.", "answer": "Sodium ion channels open and sodium ions diffuse in, depolarising the membrane.", "status": "draft"},
 			{"id": "cholinergic-synapse-5", "command": "Name", "prompt": "Name the enzyme that breaks down acetylcholine and state its two products.", "answer": "Acetylcholinesterase; choline and ethanoic acid (acetate).", "status": "draft"}
 		]
@@ -149,7 +149,7 @@
 		"specRefs": ["5.1.4(d)"],
 		"questions": [
 			{"id": "blood-glucose-regulation-1", "command": "Define", "prompt": "Define glycogenesis.", "answer": "The conversion of glucose into glycogen.", "status": "draft"},
-			{"id": "blood-glucose-regulation-2", "command": "Define", "prompt": "Define glycogenolysis.", "answer": "The breakdown (hydrolysis) of glycogen into glucose.", "status": "draft"},
+			{"id": "blood-glucose-regulation-2", "command": "Define", "prompt": "Define glycogenolysis.", "answer": "The breakdown of glycogen into glucose.", "status": "draft"},
 			{"id": "blood-glucose-regulation-3", "command": "Define", "prompt": "Define gluconeogenesis.", "answer": "The production of glucose from non-carbohydrate sources, such as amino acids or glycerol.", "status": "draft"},
 			{"id": "blood-glucose-regulation-4", "command": "Give", "prompt": "Give two effects of insulin that lower blood glucose concentration.", "answer": "Any two: more glucose uptake by cells; more glycogenesis; more glucose used in respiration; more conversion to fat.", "status": "draft"},
 			{"id": "blood-glucose-regulation-5", "command": "Name", "prompt": "Name the hormone released when blood glucose concentration falls too low, and its main target organ.", "answer": "Glucagon; the liver.", "status": "draft"}
@@ -177,7 +177,7 @@
 			{"id": "type-1-type-2-diabetes-1", "command": "State", "prompt": "State the usual cause of Type 1 diabetes.", "answer": "An autoimmune attack destroys the beta cells, so little or no insulin is made.", "status": "draft"},
 			{"id": "type-1-type-2-diabetes-2", "command": "State", "prompt": "State the cause of high blood glucose in Type 2 diabetes.", "answer": "Cells respond poorly to insulin (receptors less responsive), or too little insulin is produced.", "status": "draft"},
 			{"id": "type-1-type-2-diabetes-3", "command": "State", "prompt": "State the usual treatment for Type 1 diabetes.", "answer": "Insulin injections (or pump), with blood glucose monitoring and a controlled diet.", "status": "draft"},
-			{"id": "type-1-type-2-diabetes-4", "command": "Give", "prompt": "Give two first treatments for Type 2 diabetes.", "answer": "A controlled (low-sugar) diet and regular exercise; accept weight loss.", "status": "draft"},
+			{"id": "type-1-type-2-diabetes-4", "command": "Give", "prompt": "Give two first-line treatments for Type 2 diabetes.", "answer": "A controlled (low-sugar) diet and regular exercise; accept weight loss.", "status": "draft"},
 			{"id": "type-1-type-2-diabetes-5", "command": "Give", "prompt": "Give two factors that increase the risk of Type 2 diabetes.", "answer": "Any two: obesity; lack of exercise; high-sugar diet; increasing age; family history; ethnic background.", "status": "draft"}
 		]
 	},

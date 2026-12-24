@@ -9,7 +9,7 @@
 			{"id": "nucleotide-structure-2", "command": "Name", "prompt": "Name the two purine bases.", "answer": "Adenine and guanine.", "status": "draft"},
 			{"id": "nucleotide-structure-3", "command": "Name", "prompt": "Name the pyrimidine base found in RNA but not in DNA.", "answer": "Uracil.", "status": "draft"},
 			{"id": "nucleotide-structure-4", "command": "State", "prompt": "State two ways in which an RNA nucleotide can differ from a DNA nucleotide.", "answer": "It contains ribose instead of deoxyribose, and can contain uracil instead of thymine.", "status": "draft"},
-			{"id": "nucleotide-structure-5", "command": "State", "prompt": "State one thing that molecular modelling software allows you to do when studying nucleotides.", "answer": "Any one: view them in 3D; rotate them; compare structures; see how bases pair and hydrogen bond.", "status": "draft"}
+			{"id": "nucleotide-structure-5", "command": "Name", "prompt": "Name the two pyrimidine bases found in DNA.", "answer": "Cytosine and thymine.", "status": "draft"}
 		]
 	},
 	{
@@ -124,7 +124,7 @@
 		"questions": [
 			{"id": "enzyme-roles-1", "command": "Define", "prompt": "Define enzyme.", "answer": "A biological catalyst (a protein that speeds up a reaction without being used up).", "status": "draft"},
 			{"id": "enzyme-roles-2", "command": "Define", "prompt": "Define metabolism.", "answer": "All the chemical reactions that take place in an organism.", "status": "draft"},
-			{"id": "enzyme-roles-3", "command": "Name", "prompt": "Name an enzyme that catalyses an intracellular reaction and state its substrate.", "answer": "Catalase; hydrogen peroxide.", "status": "draft"},
+			{"id": "enzyme-roles-3", "command": "Name", "prompt": "Name an enzyme that catalyses an intracellular reaction and state its substrate.", "answer": "E.g. catalase; hydrogen peroxide.", "status": "draft"},
 			{"id": "enzyme-roles-4", "command": "Name", "prompt": "Name an enzyme that catalyses an extracellular reaction in the mouth and state its substrate.", "answer": "Amylase; starch.", "status": "draft"},
 			{"id": "enzyme-roles-5", "command": "State", "prompt": "State what is meant by an extracellular enzyme.", "answer": "One that is secreted and works outside the cell.", "status": "draft"}
 		]

@@ -35,7 +35,7 @@
 			{"id": "graticule-calibration-2", "command": "State", "prompt": "State what a stage micrometer is.", "answer": "A slide carrying an accurate scale of known length, used to calibrate the eyepiece graticule.", "status": "draft"},
 			{"id": "graticule-calibration-3", "command": "Explain", "prompt": "Explain why the eyepiece graticule must be recalibrated for each objective lens.", "answer": "The magnification changes, so each graticule division represents a different length.", "status": "draft"},
 			{"id": "graticule-calibration-4", "command": "Calculate", "prompt": "40 eyepiece units line up with 0.10 mm on a stage micrometer. Calculate the length of one eyepiece unit in µm.", "answer": "0.10 mm = 100 µm; 100 ÷ 40 = 2.5 µm.", "status": "draft"},
-			{"id": "graticule-calibration-5", "command": "Describe", "prompt": "Describe how the two scales are positioned when calibrating an eyepiece graticule.", "answer": "Lay them parallel with their zero marks aligned, then find another point where two lines coincide.", "status": "draft"}
+			{"id": "graticule-calibration-5", "command": "Describe", "prompt": "Describe how the two scales are positioned when calibrating an eyepiece graticule.", "answer": "Focus the stage micrometer so its scale lies parallel to the graticule in the field of view, with the zero marks aligned; then find another point where two lines coincide.", "status": "draft"}
 		]
 	},
 	{
@@ -126,7 +126,7 @@
 			{"id": "cytoskeleton-2", "command": "Give", "prompt": "Give three roles of the cytoskeleton.", "answer": "Mechanical strength (support), transport within cells and cell movement.", "status": "draft"},
 			{"id": "cytoskeleton-3", "command": "Name", "prompt": "Name the type of cytoskeleton fibre along which motor proteins move vesicles and which forms the spindle.", "answer": "Microtubules.", "status": "draft"},
 			{"id": "cytoskeleton-4", "command": "State", "prompt": "State the energy source used by motor proteins to move organelles along the cytoskeleton.", "answer": "ATP.", "status": "draft"},
-			{"id": "cytoskeleton-5", "command": "Give", "prompt": "Give one example of cell movement that depends on the cytoskeleton.", "answer": "Any one: phagocytosis (e.g. by neutrophils); beating of cilia or flagella; muscle contraction; cytokinesis.", "status": "draft"}
+			{"id": "cytoskeleton-5", "command": "Give", "prompt": "Give one example of cell movement that depends on the cytoskeleton.", "answer": "Any one: phagocytosis (e.g. by neutrophils); beating of cilia or flagella; muscle contraction.", "status": "draft"}
 		]
 	},
 	{
@@ -178,7 +178,7 @@
 			{"id": "monosaccharides-2", "command": "Describe", "prompt": "Describe the structural difference between α-glucose and β-glucose.", "answer": "On carbon 1 the OH group is below the ring in α-glucose and above it in β-glucose.", "status": "draft"},
 			{"id": "monosaccharides-3", "command": "Name", "prompt": "Name the pentose sugar found in RNA.", "answer": "Ribose.", "status": "draft"},
 			{"id": "monosaccharides-4", "command": "Explain", "prompt": "Explain why glucose is soluble in water.", "answer": "It has many polar OH groups that form hydrogen bonds with water.", "status": "draft"},
-			{"id": "monosaccharides-5", "command": "Give", "prompt": "Give the molecular formula of glucose.", "answer": "C₆H₁₂O₆.", "status": "draft"}
+			{"id": "monosaccharides-5", "command": "Name", "prompt": "Name the pentose sugar found in DNA.", "answer": "Deoxyribose.", "status": "draft"}
 		]
 	},
 	{
@@ -347,7 +347,7 @@
 			{"id": "colorimetry-2", "command": "Explain", "prompt": "A red filter is used with blue Benedict's solution. Explain why.", "answer": "Blue solution absorbs red light most strongly, giving the greatest sensitivity.", "status": "draft"},
 			{"id": "colorimetry-3", "command": "Describe", "prompt": "Describe how a calibration curve is used to find an unknown concentration.", "answer": "Plot absorbance of known concentrations, then read off the concentration matching the unknown's absorbance.", "status": "draft"},
 			{"id": "colorimetry-4", "command": "Calculate", "prompt": "Calculate the volumes of 10% glucose stock and water needed to make 10 cm³ of 2% glucose solution.", "answer": "2 cm³ of stock and 8 cm³ of water.", "status": "draft"},
-			{"id": "colorimetry-5", "command": "State", "prompt": "A calibration graph shows absorbance against glucose concentration. State which variable goes on the x-axis and what its units could be.", "answer": "Glucose concentration, in mol dm⁻³ (accept g dm⁻³ or %).", "status": "draft"}
+			{"id": "colorimetry-5", "command": "State", "prompt": "State one safety precaution when using Benedict's reagent and a hot water bath in a colorimetry investigation.", "answer": "Wear eye protection (Benedict's reagent is an irritant); handle hot water bath with care.", "status": "draft"}
 		]
 	},
 	{

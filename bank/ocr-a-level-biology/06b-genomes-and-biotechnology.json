@@ -60,7 +60,7 @@
 			{"id": "polymerase-chain-reaction-1", "command": "State", "prompt": "State why DNA is heated to about 95 °C in PCR.", "answer": "To break the hydrogen bonds and separate the two strands.", "status": "draft"},
 			{"id": "polymerase-chain-reaction-2", "command": "Explain", "prompt": "Explain why the mixture is cooled to about 55 °C in PCR.", "answer": "So that primers can anneal (bind) to the single strands.", "status": "draft"},
 			{"id": "polymerase-chain-reaction-3", "command": "Name", "prompt": "Name the heat-stable DNA polymerase used in PCR.", "answer": "Taq polymerase.", "status": "draft"},
-			{"id": "polymerase-chain-reaction-4", "command": "State", "prompt": "State why primers are needed in PCR.", "answer": "DNA polymerase can only add nucleotides to an existing double-stranded section.", "status": "draft"},
+			{"id": "polymerase-chain-reaction-4", "command": "State", "prompt": "State why primers are needed in PCR.", "answer": "DNA polymerase can only add nucleotides to the 3′ end of an existing strand, so primers provide the starting sequence.", "status": "draft"},
 			{"id": "polymerase-chain-reaction-5", "command": "Calculate", "prompt": "Calculate the number of DNA molecules produced from one molecule after 5 cycles of PCR, assuming every cycle doubles the number.", "answer": "32 (2⁵).", "status": "draft"}
 		]
 	},
@@ -178,7 +178,7 @@
 			{"id": "plant-cloning-evaluation-2", "command": "Explain", "prompt": "Explain why a field of cloned crops is at high risk from disease.", "answer": "They are genetically identical, so if one is susceptible they all are.", "status": "draft"},
 			{"id": "plant-cloning-evaluation-3", "command": "State", "prompt": "State one disadvantage of micropropagation compared with taking cuttings.", "answer": "One of: more expensive; needs skilled workers; needs sterile conditions.", "status": "draft"},
 			{"id": "plant-cloning-evaluation-4", "command": "State", "prompt": "State why micropropagation is useful for conserving rare plants.", "answer": "Many new plants can be produced from a small amount of tissue.", "status": "draft"},
-			{"id": "plant-cloning-evaluation-5", "command": "Explain", "prompt": "Explain why cloning is useful for producing seedless fruit plants.", "answer": "They cannot easily reproduce from seed.", "status": "draft"}
+			{"id": "plant-cloning-evaluation-5", "command": "Explain", "prompt": "Explain why cloning is useful for producing seedless fruit plants.", "answer": "Seedless varieties produce no viable seeds, so they must be propagated vegetatively (cloned) to keep the variety.", "status": "draft"}
 		]
 	},
 	{
@@ -291,7 +291,7 @@
 		"topic": "Cloning and biotechnology",
 		"specRefs": ["6.2.1(h)(ii)"],
 		"questions": [
-			{"id": "microbial-growth-practical-1", "command": "Explain", "prompt": "Explain why a culture is serially diluted before plating for a colony count.", "answer": "So that the colonies are separate enough to be counted.", "status": "draft"},
+			{"id": "microbial-growth-practical-1", "command": "Explain", "prompt": "Explain why a culture is serially diluted before plating for a colony count, and give one safety precaution for the practical.", "answer": "So that the colonies are separate enough to be counted; e.g. keep lids on plates, wash hands or autoclave plates before disposal.", "status": "draft"},
 			{"id": "microbial-growth-practical-2", "command": "State", "prompt": "State what each colony on an agar plate is assumed to have grown from.", "answer": "A single viable cell.", "status": "draft"},
 			{"id": "microbial-growth-practical-3", "command": "State", "prompt": "State how a colorimeter can be used to follow the growth of a broth culture.", "answer": "Measure absorbance: the more cells, the more turbid the broth and the higher the absorbance.", "status": "draft"},
 			{"id": "microbial-growth-practical-4", "command": "State", "prompt": "State two variables to control when investigating the effect of temperature on bacterial growth.", "answer": "Any two: species; initial cell number; nutrient type and volume; pH; incubation time; oxygen supply.", "status": "draft"},
@@ -321,7 +321,7 @@
 			{"id": "immobilised-enzyme-uses-2", "command": "State", "prompt": "State one disadvantage of using immobilised enzymes.", "answer": "E.g. higher set-up cost, or lower rate because active sites are less accessible.", "status": "draft"},
 			{"id": "immobilised-enzyme-uses-3", "command": "State", "prompt": "State how alginate beads containing lactase are made.", "answer": "Drip a mixture of lactase and sodium alginate into calcium chloride solution.", "status": "draft"},
 			{"id": "immobilised-enzyme-uses-4", "command": "State", "prompt": "State how you could test for glucose after milk has passed through a column of immobilised lactase.", "answer": "Use a glucose test strip (a colour change shows glucose is present).", "status": "draft"},
-			{"id": "immobilised-enzyme-uses-5", "command": "Explain", "prompt": "Explain the effect of slowing the flow of milk through a column of lactase beads on the glucose yield.", "answer": "It increases, as lactose has more time to enter the beads and bind to active sites.", "status": "draft"}
+			{"id": "immobilised-enzyme-uses-5", "command": "Explain", "prompt": "Explain the effect of slowing the flow of milk through a column of lactase beads on the glucose concentration in the product.", "answer": "It increases, as lactose has more time to enter the beads and bind to active sites, so more lactose is hydrolysed.", "status": "draft"}
 		]
 	}
 ]

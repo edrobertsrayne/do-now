@@ -60,7 +60,7 @@
 			{"id": "nitrogen-cycle-microorganisms-1", "command": "Name", "prompt": "Name the bacterium that converts ammonium ions into nitrite ions.", "answer": "Nitrosomonas.", "status": "draft"},
 			{"id": "nitrogen-cycle-microorganisms-2", "command": "Name", "prompt": "Name the bacterium that converts nitrite ions into nitrate ions.", "answer": "Nitrobacter.", "status": "draft"},
 			{"id": "nitrogen-cycle-microorganisms-3", "command": "Name", "prompt": "Name the nitrogen-fixing bacterium that lives in the root nodules of legumes.", "answer": "Rhizobium.", "status": "draft"},
-			{"id": "nitrogen-cycle-microorganisms-4", "command": "Name", "prompt": "Name one free-living nitrogen-fixing bacterium in the soil.", "answer": "Azotobacter.", "status": "draft"},
+			{"id": "nitrogen-cycle-microorganisms-4", "command": "Name", "prompt": "Name one free-living nitrogen-fixing bacterium in the soil.", "answer": "Azotobacter (also accept Clostridium).", "status": "draft"},
 			{"id": "nitrogen-cycle-microorganisms-5", "command": "Define", "prompt": "Define denitrification.", "answer": "The conversion of nitrates into nitrogen gas by bacteria in anaerobic conditions.", "status": "draft"}
 		]
 	},
@@ -110,7 +110,7 @@
 		"specRefs": ["6.3.1(e)(i)", "6.3.1(e)(ii)"],
 		"questions": [
 			{"id": "distribution-abundance-sampling-1", "command": "Name", "prompt": "Name the sampling method used to study how species change across an environmental gradient.", "answer": "A transect (line or belt).", "status": "draft"},
-			{"id": "distribution-abundance-sampling-2", "command": "Describe", "prompt": "Describe how quadrats are placed for random sampling.", "answer": "Lay out a grid and use random number coordinates.", "status": "draft"},
+			{"id": "distribution-abundance-sampling-2", "command": "Describe", "prompt": "Describe how the percentage cover of a plant species is estimated using a quadrat.", "answer": "Estimate the percentage of the quadrat area it covers (e.g. count the grid squares it fills at least half of).", "status": "draft"},
 			{"id": "distribution-abundance-sampling-3", "command": "State", "prompt": "State how a suitable number of quadrats can be found using a running mean.", "answer": "Sample until the running mean (or cumulative species count) levels off.", "status": "draft"},
 			{"id": "distribution-abundance-sampling-4", "command": "Name", "prompt": "Name the statistical test for a correlation between species abundance and an abiotic factor, using ranked data.", "answer": "Spearman's rank correlation coefficient.", "status": "draft"},
 			{"id": "distribution-abundance-sampling-5", "command": "Calculate", "prompt": "Calculate the number of daisies per m² if the mean count in 0.25 m² quadrats is 3.", "answer": "12 per m².", "status": "draft"}
@@ -200,10 +200,10 @@
 		"topic": "Populations and sustainability",
 		"specRefs": ["6.3.2(e)"],
 		"questions": [
-			{"id": "balancing-conservation-human-needs-1", "command": "Suggest", "prompt": "Suggest one way to protect elephants while stopping them damaging villagers' crops.", "answer": "E.g. fences or deterrents such as chilli or beehives, or compensating farmers.", "status": "draft"},
+			{"id": "balancing-conservation-human-needs-1", "command": "Suggest", "prompt": "Suggest one way to protect elephants while stopping them damaging villagers' crops.", "answer": "Fences around crops, or deterrents such as chilli or beehives.", "status": "draft"},
 			{"id": "balancing-conservation-human-needs-2", "command": "Suggest", "prompt": "Suggest how local people near a protected rainforest could earn income without clearing it.", "answer": "E.g. ecotourism, work as rangers, or sustainable harvesting of forest products.", "status": "draft"},
-			{"id": "balancing-conservation-human-needs-3", "command": "Suggest", "prompt": "A peat bog is wanted for compost. Suggest one way to meet gardeners' needs and conserve the bog.", "answer": "Use peat-free composts, such as composted bark or green waste.", "status": "draft"},
-			{"id": "balancing-conservation-human-needs-4", "command": "Suggest", "prompt": "A park's trampled paths are damaging rare plants. Suggest one way to keep visitors and protect the plants.", "answer": "E.g. surfaced paths or boardwalks, fencing off sensitive areas, or rotating routes.", "status": "draft"},
+			{"id": "balancing-conservation-human-needs-3", "command": "Suggest", "prompt": "Suggest one way to meet gardeners' need for compost while conserving a peat bog.", "answer": "Use peat-free composts, such as composted bark or green waste.", "status": "draft"},
+			{"id": "balancing-conservation-human-needs-4", "command": "Suggest", "prompt": "Suggest one way to allow visitors to a park while protecting rare plants damaged by trampled paths.", "answer": "E.g. surfaced paths or boardwalks, fencing off sensitive areas, or rotating routes.", "status": "draft"},
 			{"id": "balancing-conservation-human-needs-5", "command": "Explain", "prompt": "Explain why involving local people helps a conservation scheme to succeed.", "answer": "If they benefit from it and are consulted, they are more likely to support and protect it.", "status": "draft"}
 		]
 	},

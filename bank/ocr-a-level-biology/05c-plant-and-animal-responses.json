@@ -35,7 +35,7 @@
 			{"id": "tropism-practical-2", "command": "Describe", "prompt": "Describe a suitable control when investigating phototropism using one-sided light.", "answer": "Identical seedlings given light from all sides (or rotated on a clinostat), or kept in the dark.", "status": "draft"},
 			{"id": "tropism-practical-3", "command": "Give", "prompt": "Give two variables to control when investigating phototropism in seedlings.", "answer": "Any two: species; age or starting height; temperature; water; light intensity; time.", "status": "draft"},
 			{"id": "tropism-practical-4", "command": "Give", "prompt": "Give one quantitative measurement that can record the response of a shoot to one-sided light.", "answer": "The angle of bending (with a protractor); accept length of growth.", "status": "draft"},
-			{"id": "tropism-practical-5", "command": "State", "prompt": "State why several seedlings should be used in each treatment of a tropism investigation.", "answer": "To allow a mean to be calculated and anomalies to be identified, as seedlings vary.", "status": "draft"}
+			{"id": "tropism-practical-5", "command": "State", "prompt": "State one safety precaution when investigating phototropism in seedlings with a lamp.", "answer": "Any one: keep electrical equipment away from water; do not touch a hot lamp; use an LED lamp or a heat shield; wash hands after handling seedlings.", "status": "draft"}
 		]
 	},
 	{
@@ -47,7 +47,7 @@
 			{"id": "plant-hormone-roles-1", "command": "Name", "prompt": "Name the plant hormone that causes stomata to close during water stress.", "answer": "Abscisic acid (ABA).", "status": "draft"},
 			{"id": "plant-hormone-roles-2", "command": "Name", "prompt": "Name the gaseous plant hormone that promotes leaf abscission.", "answer": "Ethene.", "status": "draft"},
 			{"id": "plant-hormone-roles-3", "command": "Name", "prompt": "Name the plant hormone that stimulates seed germination.", "answer": "Gibberellin.", "status": "draft"},
-			{"id": "plant-hormone-roles-4", "command": "State", "prompt": "State what happens to auxin production in a deciduous leaf shortly before leaf fall.", "answer": "It decreases, so the abscission zone becomes more sensitive to ethene.", "status": "draft"},
+			{"id": "plant-hormone-roles-4", "command": "State", "prompt": "State what happens to the auxin concentration in a deciduous leaf shortly before leaf fall.", "answer": "It decreases, so the abscission zone becomes more sensitive to ethene.", "status": "draft"},
 			{"id": "plant-hormone-roles-5", "command": "Describe", "prompt": "Describe how guard cells close a stoma after abscisic acid binds to them.", "answer": "Ions leave the guard cells, raising their water potential, so water leaves by osmosis and they become flaccid.", "status": "draft"}
 		]
 	},
@@ -87,7 +87,7 @@
 			{"id": "plant-hormone-practical-2", "command": "State", "prompt": "State the dependent variable if the effect of auxin concentration on root growth is investigated.", "answer": "Change in root length (or root growth).", "status": "draft"},
 			{"id": "plant-hormone-practical-3", "command": "Give", "prompt": "Give two variables to control when investigating the effect of a hormone on seedling growth.", "answer": "Any two: species; age or starting length; volume of solution; temperature; light; time.", "status": "draft"},
 			{"id": "plant-hormone-practical-4", "command": "Name", "prompt": "Name a statistical test to compare the mean stem lengths of treated and untreated plants.", "answer": "Student's t-test (unpaired).", "status": "draft"},
-			{"id": "plant-hormone-practical-5", "command": "Calculate", "prompt": "A 1.0 mol dm⁻³ hormone solution is diluted 10-fold three times in series. Calculate the final concentration.", "answer": "1.0 ÷ 10 ÷ 10 ÷ 10 = 0.001 mol dm⁻³.", "status": "draft"}
+			{"id": "plant-hormone-practical-5", "command": "State", "prompt": "State one safety precaution when handling plant hormone solutions.", "answer": "Any one: wear gloves and eye protection; avoid skin contact; do not ingest; wash hands after use; dispose of solutions safely.", "status": "draft"}
 		]
 	},
 	{
@@ -123,7 +123,7 @@
 		"specRefs": ["5.1.5(h)"],
 		"questions": [
 			{"id": "human-brain-functions-1", "command": "State", "prompt": "State two functions of the cerebrum.", "answer": "Any two: conscious thought; memory; language; voluntary movement; interpreting sensory information; reasoning.", "status": "draft"},
-			{"id": "human-brain-functions-2", "command": "State", "prompt": "State the function of the cerebellum.", "answer": "Coordinates balance, posture and fine (non-voluntary control of) movement.", "status": "draft"},
+			{"id": "human-brain-functions-2", "command": "State", "prompt": "State the function of the cerebellum.", "answer": "Coordinates balance, posture and fine control of movement.", "status": "draft"},
 			{"id": "human-brain-functions-3", "command": "Name", "prompt": "Name the part of the brain that controls heart rate and breathing rate.", "answer": "Medulla oblongata.", "status": "draft"},
 			{"id": "human-brain-functions-4", "command": "State", "prompt": "State two processes regulated by the hypothalamus.", "answer": "Any two: body temperature; blood water potential (osmoregulation); hunger; thirst; sleep.", "status": "draft"},
 			{"id": "human-brain-functions-5", "command": "Name", "prompt": "Name the gland at the base of the brain that releases hormones controlling many other glands.", "answer": "Pituitary gland.", "status": "draft"}
@@ -203,7 +203,7 @@
 			{"id": "muscle-types-1", "command": "Name", "prompt": "Name the type of muscle that is under voluntary control.", "answer": "Skeletal muscle.", "status": "draft"},
 			{"id": "muscle-types-2", "command": "Name", "prompt": "Name the type of muscle found in the walls of the intestines.", "answer": "Involuntary (smooth) muscle.", "status": "draft"},
 			{"id": "muscle-types-3", "command": "Give", "prompt": "Give one structural feature of cardiac muscle that is not found in skeletal muscle.", "answer": "Any one: branched fibres; intercalated discs; one central nucleus per cell.", "status": "draft"},
-			{"id": "muscle-types-4", "command": "State", "prompt": "State what is meant by cardiac muscle being myogenic.", "answer": "It contracts without needing nerve impulses; it starts its own contraction.", "status": "draft"},
+			{"id": "muscle-types-4", "command": "State", "prompt": "State where cardiac muscle is found.", "answer": "In the walls of the heart.", "status": "draft"},
 			{"id": "muscle-types-5", "command": "Describe", "prompt": "Describe the appearance of involuntary muscle cells under a light microscope.", "answer": "Spindle-shaped, with one nucleus and no striations.", "status": "draft"}
 		]
 	},
