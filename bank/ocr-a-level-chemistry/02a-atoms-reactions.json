@@ -5,7 +5,13 @@
 		"topic": "Atomic structure and isotopes",
 		"specRefs": ["2.1.1(a)", "2.1.1(b)"],
 		"prerequisites": [],
-		"questions": []
+		"questions": [
+			{"id": "atomic-structure-isotopes-1", "command": "Define", "prompt": "Define the term isotopes.", "answer": "Atoms of the same element with different numbers of neutrons and different masses.", "status": "draft"},
+			{"id": "atomic-structure-isotopes-2", "command": "State", "prompt": "State the number of protons, neutrons and electrons in an atom of ³⁷₁₇Cl.", "answer": "17 protons, 20 neutrons, 17 electrons.", "status": "draft"},
+			{"id": "atomic-structure-isotopes-3", "command": "State", "prompt": "State the number of protons, neutrons and electrons in a ⁵⁶₂₆Fe³⁺ ion.", "answer": "26 protons, 30 neutrons, 23 electrons.", "status": "draft"},
+			{"id": "atomic-structure-isotopes-4", "command": "State", "prompt": "State the relative mass and relative charge of a proton, a neutron and an electron.", "answer": "Proton: 1, +1. Neutron: 1, 0. Electron: about 1/1836, −1.", "status": "draft"},
+			{"id": "atomic-structure-isotopes-5", "command": "Explain", "prompt": "Explain why isotopes of the same element react in the same way.", "answer": "They have the same number and arrangement of electrons.", "status": "draft"}
+		]
 	},
 	{
 		"id": "relative-masses",
@@ -13,7 +19,13 @@
 		"topic": "Atomic structure and isotopes",
 		"specRefs": ["2.1.1(c)", "2.1.1(e)"],
 		"prerequisites": ["atomic-structure-isotopes"],
-		"questions": []
+		"questions": [
+			{"id": "relative-masses-1", "command": "Define", "prompt": "Define relative isotopic mass.", "answer": "The mass of an isotope relative to 1/12th of the mass of an atom of carbon-12.", "status": "draft"},
+			{"id": "relative-masses-2", "command": "Define", "prompt": "Define relative atomic mass.", "answer": "The weighted mean mass of an atom of an element relative to 1/12th of the mass of an atom of carbon-12.", "status": "draft"},
+			{"id": "relative-masses-3", "command": "Calculate", "prompt": "Calculate the relative molecular mass of C₂H₅OH. (Aᵣ: H = 1.0, C = 12.0, O = 16.0)", "answer": "46.0", "status": "draft"},
+			{"id": "relative-masses-4", "command": "Calculate", "prompt": "Calculate the relative formula mass of Ca(NO₃)₂. (Aᵣ: N = 14.0, O = 16.0, Ca = 40.1)", "answer": "164.1", "status": "draft"},
+			{"id": "relative-masses-5", "command": "State", "prompt": "State why the term relative formula mass, not relative molecular mass, is used for sodium chloride.", "answer": "Sodium chloride is a giant ionic lattice and does not contain molecules.", "status": "draft"}
+		]
 	},
 	{
 		"id": "mass-spectrometry-isotopes",
@@ -21,7 +33,13 @@
 		"topic": "Atomic structure and isotopes",
 		"specRefs": ["2.1.1(d)"],
 		"prerequisites": ["relative-masses"],
-		"questions": []
+		"questions": [
+			{"id": "mass-spectrometry-isotopes-1", "command": "State", "prompt": "State two pieces of information about an element's isotopes that can be found from its mass spectrum.", "answer": "The relative isotopic mass of each isotope (from m/z) and its relative abundance (from peak height).", "status": "draft"},
+			{"id": "mass-spectrometry-isotopes-2", "command": "Calculate", "prompt": "Calculate the relative atomic mass of chlorine containing 75.0% ³⁵Cl and 25.0% ³⁷Cl. Give your answer to 3 significant figures.", "answer": "35.5", "status": "draft"},
+			{"id": "mass-spectrometry-isotopes-3", "command": "Calculate", "prompt": "Calculate the relative atomic mass of copper containing 69.2% ⁶³Cu and 30.8% ⁶⁵Cu. Give your answer to 3 significant figures.", "answer": "63.6", "status": "draft"},
+			{"id": "mass-spectrometry-isotopes-4", "command": "Calculate", "prompt": "Calculate the relative atomic mass of gallium containing 60.1% ⁶⁹Ga and 39.9% ⁷¹Ga. Give your answer to 3 significant figures.", "answer": "69.8", "status": "draft"},
+			{"id": "mass-spectrometry-isotopes-5", "command": "Calculate", "prompt": "Calculate the percentage abundance of ¹⁰B in boron, which has Aᵣ = 10.8 and contains only ¹⁰B and ¹¹B.", "answer": "20%", "status": "draft"}
+		]
 	},
 	{
 		"id": "ionic-formulae",
@@ -29,7 +47,13 @@
 		"topic": "Compounds, formulae and equations",
 		"specRefs": ["2.1.2(a)"],
 		"prerequisites": ["atomic-structure-isotopes"],
-		"questions": []
+		"questions": [
+			{"id": "ionic-formulae-1", "command": "Write", "prompt": "Write the formulae, including charges, of the nitrate, carbonate, sulfate and hydroxide ions.", "answer": "NO₃⁻, CO₃²⁻, SO₄²⁻, OH⁻.", "status": "draft"},
+			{"id": "ionic-formulae-2", "command": "Write", "prompt": "Write the formulae, including charges, of the ammonium, zinc and silver ions.", "answer": "NH₄⁺, Zn²⁺, Ag⁺.", "status": "draft"},
+			{"id": "ionic-formulae-3", "command": "Write", "prompt": "Write the formula of aluminium sulfate.", "answer": "Al₂(SO₄)₃", "status": "draft"},
+			{"id": "ionic-formulae-4", "command": "Write", "prompt": "Write the formula of ammonium carbonate.", "answer": "(NH₄)₂CO₃", "status": "draft"},
+			{"id": "ionic-formulae-5", "command": "State", "prompt": "State the charge on the ion usually formed by an element in Group 2 and by an element in Group 16.", "answer": "Group 2: 2+. Group 16: 2−.", "status": "draft"}
+		]
 	},
 	{
 		"id": "balanced-ionic-equations",
@@ -37,7 +61,13 @@
 		"topic": "Compounds, formulae and equations",
 		"specRefs": ["2.1.2(b)"],
 		"prerequisites": ["ionic-formulae"],
-		"questions": []
+		"questions": [
+			{"id": "balanced-ionic-equations-1", "command": "Balance", "prompt": "Balance the equation: Al + O₂ → Al₂O₃", "answer": "4Al + 3O₂ → 2Al₂O₃", "status": "draft"},
+			{"id": "balanced-ionic-equations-2", "command": "Write", "prompt": "Write the ionic equation, with state symbols, for the neutralisation of an aqueous strong acid by an aqueous alkali.", "answer": "H⁺(aq) + OH⁻(aq) → H₂O(l)", "status": "draft"},
+			{"id": "balanced-ionic-equations-3", "command": "Write", "prompt": "Write the ionic equation, with state symbols, for the precipitation of barium sulfate.", "answer": "Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)", "status": "draft"},
+			{"id": "balanced-ionic-equations-4", "command": "Write", "prompt": "Write the balanced equation, with state symbols, for the reaction of solid calcium carbonate with dilute hydrochloric acid.", "answer": "CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g)", "status": "draft"},
+			{"id": "balanced-ionic-equations-5", "command": "State", "prompt": "State what is meant by a spectator ion.", "answer": "An ion that is present but does not change during the reaction.", "status": "draft"}
+		]
 	},
 	{
 		"id": "mole-molar-mass",
@@ -45,7 +75,13 @@
 		"topic": "Amount of substance",
 		"specRefs": ["2.1.3(a)", "2.1.3(e)"],
 		"prerequisites": ["relative-masses"],
-		"questions": []
+		"questions": [
+			{"id": "mole-molar-mass-1", "command": "State", "prompt": "State what is meant by the Avogadro constant.", "answer": "The number of particles per mole of substance (6.02 × 10²³ mol⁻¹).", "status": "draft"},
+			{"id": "mole-molar-mass-2", "command": "Define", "prompt": "Define molar mass and give its units.", "answer": "The mass per mole of a substance, in g mol⁻¹.", "status": "draft"},
+			{"id": "mole-molar-mass-3", "command": "Calculate", "prompt": "Calculate the amount, in mol, of CaCO₃ in 25.0 g. (M = 100.1 g mol⁻¹) Give your answer to 3 significant figures.", "answer": "0.250 mol", "status": "draft"},
+			{"id": "mole-molar-mass-4", "command": "Calculate", "prompt": "Calculate the mass of 0.150 mol of H₂O. (M = 18.0 g mol⁻¹)", "answer": "2.70 g", "status": "draft"},
+			{"id": "mole-molar-mass-5", "command": "Calculate", "prompt": "Calculate the number of molecules in 0.500 mol of CO₂. (N_A = 6.02 × 10²³ mol⁻¹)", "answer": "3.01 × 10²³", "status": "draft"}
+		]
 	},
 	{
 		"id": "empirical-molecular-formulae",
@@ -53,7 +89,13 @@
 		"topic": "Amount of substance",
 		"specRefs": ["2.1.3(b)", "2.1.3(c)"],
 		"prerequisites": ["mole-molar-mass"],
-		"questions": []
+		"questions": [
+			{"id": "empirical-molecular-formulae-1", "command": "Define", "prompt": "Define empirical formula.", "answer": "The simplest whole-number ratio of atoms of each element present in a compound.", "status": "draft"},
+			{"id": "empirical-molecular-formulae-2", "command": "Define", "prompt": "Define molecular formula.", "answer": "The number and type of atoms of each element in a molecule.", "status": "draft"},
+			{"id": "empirical-molecular-formulae-3", "command": "Deduce", "prompt": "Deduce the empirical formula of glucose, C₆H₁₂O₆.", "answer": "CH₂O", "status": "draft"},
+			{"id": "empirical-molecular-formulae-4", "command": "Calculate", "prompt": "Calculate the empirical formula of a compound containing 40.0% C, 6.7% H and 53.3% O by mass. (Aᵣ: H = 1.0, C = 12.0, O = 16.0)", "answer": "CH₂O", "status": "draft"},
+			{"id": "empirical-molecular-formulae-5", "command": "Deduce", "prompt": "Deduce the molecular formula of a compound with empirical formula CH₂ and relative molecular mass 56.0.", "answer": "C₄H₈", "status": "draft"}
+		]
 	},
 	{
 		"id": "water-of-crystallisation",
@@ -61,7 +103,13 @@
 		"topic": "Amount of substance",
 		"specRefs": ["2.1.3(d)", "2.1.3(i)", "1.1.3(a)"],
 		"prerequisites": ["mole-molar-mass"],
-		"questions": []
+		"questions": [
+			{"id": "water-of-crystallisation-1", "command": "State", "prompt": "State what is meant by water of crystallisation.", "answer": "Water molecules that form part of the crystalline structure of a compound.", "status": "draft"},
+			{"id": "water-of-crystallisation-2", "command": "Define", "prompt": "Define the term anhydrous.", "answer": "Containing no water of crystallisation.", "status": "draft"},
+			{"id": "water-of-crystallisation-3", "command": "Calculate", "prompt": "Calculate x in MgSO₄·xH₂O if 4.92 g of the hydrated salt leaves 2.40 g of anhydrous MgSO₄ on heating. (M: MgSO₄ = 120.4, H₂O = 18.0 g mol⁻¹)", "answer": "x = 7", "status": "draft"},
+			{"id": "water-of-crystallisation-4", "command": "Describe", "prompt": "Describe how to check that all the water of crystallisation has been removed by heating.", "answer": "Reheat and reweigh until the mass is constant.", "status": "draft"},
+			{"id": "water-of-crystallisation-5", "command": "Explain", "prompt": "Explain the effect on the calculated value of x if a hydrated salt is not heated for long enough.", "answer": "x is too low, because some water remains, so the mass of water lost appears too small.", "status": "draft"}
+		]
 	},
 	{
 		"id": "solution-concentration",
@@ -69,7 +117,13 @@
 		"topic": "Amount of substance",
 		"specRefs": ["2.1.3(a)", "2.1.3(e)"],
 		"prerequisites": ["mole-molar-mass"],
-		"questions": []
+		"questions": [
+			{"id": "solution-concentration-1", "command": "Calculate", "prompt": "Calculate the amount, in mol, of NaOH in 25.0 cm³ of 0.200 mol dm⁻³ solution.", "answer": "5.00 × 10⁻³ mol", "status": "draft"},
+			{"id": "solution-concentration-2", "command": "Calculate", "prompt": "Calculate the concentration, in mol dm⁻³, of a solution containing 0.0500 mol of solute in 250 cm³.", "answer": "0.200 mol dm⁻³", "status": "draft"},
+			{"id": "solution-concentration-3", "command": "Calculate", "prompt": "Calculate the concentration, in g dm⁻³, of 0.100 mol dm⁻³ NaOH. (M = 40.0 g mol⁻¹)", "answer": "4.00 g dm⁻³", "status": "draft"},
+			{"id": "solution-concentration-4", "command": "Calculate", "prompt": "Calculate the concentration of the solution formed when 25.0 cm³ of 2.00 mol dm⁻³ HCl is diluted to a total volume of 250 cm³.", "answer": "0.200 mol dm⁻³", "status": "draft"},
+			{"id": "solution-concentration-5", "command": "Calculate", "prompt": "Calculate the volume, in cm³, of 0.500 mol dm⁻³ solution that contains 0.0200 mol of solute.", "answer": "40.0 cm³", "status": "draft"}
+		]
 	},
 	{
 		"id": "gas-volumes-ideal-gas",
@@ -77,7 +131,13 @@
 		"topic": "Amount of substance",
 		"specRefs": ["2.1.3(a)", "2.1.3(e)", "2.1.3(f)"],
 		"prerequisites": ["mole-molar-mass"],
-		"questions": []
+		"questions": [
+			{"id": "gas-volumes-ideal-gas-1", "command": "Calculate", "prompt": "Calculate the volume, in dm³, of 0.250 mol of gas at RTP. (Molar gas volume = 24.0 dm³ mol⁻¹)", "answer": "6.00 dm³", "status": "draft"},
+			{"id": "gas-volumes-ideal-gas-2", "command": "Calculate", "prompt": "Calculate the amount, in mol, of gas in 120 cm³ at RTP. (Molar gas volume = 24.0 dm³ mol⁻¹)", "answer": "5.00 × 10⁻³ mol", "status": "draft"},
+			{"id": "gas-volumes-ideal-gas-3", "command": "State", "prompt": "State the units of p, V and T needed when using R = 8.314 J mol⁻¹ K⁻¹ in the ideal gas equation.", "answer": "p in Pa, V in m³, T in K.", "status": "draft"},
+			{"id": "gas-volumes-ideal-gas-4", "command": "Convert", "prompt": "Convert 150 cm³ to m³ and 27 °C to K.", "answer": "1.50 × 10⁻⁴ m³ and 300 K.", "status": "draft"},
+			{"id": "gas-volumes-ideal-gas-5", "command": "Calculate", "prompt": "Calculate the amount, in mol, of gas occupying 2.00 × 10⁻³ m³ at 1.00 × 10⁵ Pa and 300 K. (R = 8.314 J mol⁻¹ K⁻¹) Give your answer to 3 significant figures.", "answer": "0.0802 mol", "status": "draft"}
+		]
 	},
 	{
 		"id": "reacting-quantities",
@@ -85,7 +145,13 @@
 		"topic": "Amount of substance",
 		"specRefs": ["2.1.3(e)", "2.1.3(g)"],
 		"prerequisites": ["balanced-ionic-equations", "solution-concentration", "gas-volumes-ideal-gas"],
-		"questions": []
+		"questions": [
+			{"id": "reacting-quantities-1", "command": "Calculate", "prompt": "Calculate the mass of MgO formed when 4.86 g of Mg burns completely: 2Mg + O₂ → 2MgO. (Aᵣ: Mg = 24.3, O = 16.0)", "answer": "8.06 g", "status": "draft"},
+			{"id": "reacting-quantities-2", "command": "Calculate", "prompt": "Calculate the volume of CO₂ at RTP formed by the complete thermal decomposition of 0.100 mol of CaCO₃: CaCO₃ → CaO + CO₂. (Molar gas volume = 24.0 dm³ mol⁻¹)", "answer": "2.40 dm³", "status": "draft"},
+			{"id": "reacting-quantities-3", "command": "Calculate", "prompt": "Calculate the amount, in mol, of HCl needed to react with 0.0200 mol of Na₂CO₃: Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂", "answer": "0.0400 mol", "status": "draft"},
+			{"id": "reacting-quantities-4", "command": "Calculate", "prompt": "Calculate the volume of O₂ needed to burn 10 cm³ of propane completely, with all gas volumes measured at the same temperature and pressure: C₃H₈ + 5O₂ → 3CO₂ + 4H₂O", "answer": "50 cm³", "status": "draft"},
+			{"id": "reacting-quantities-5", "command": "Identify", "prompt": "Identify the limiting reagent when 0.30 mol of H₂ reacts with 0.20 mol of O₂: 2H₂ + O₂ → 2H₂O", "answer": "H₂ (0.30 mol needs only 0.15 mol of O₂).", "status": "draft"}
+		]
 	},
 	{
 		"id": "yield-atom-economy",
@@ -93,7 +159,13 @@
 		"topic": "Amount of substance",
 		"specRefs": ["2.1.3(h)", "2.1.3(j)"],
 		"prerequisites": ["reacting-quantities"],
-		"questions": []
+		"questions": [
+			{"id": "yield-atom-economy-1", "command": "Calculate", "prompt": "Calculate the percentage yield when 3.6 g of product is obtained and the theoretical yield is 4.8 g.", "answer": "75%", "status": "draft"},
+			{"id": "yield-atom-economy-2", "command": "Calculate", "prompt": "Calculate the atom economy for making H₂ in the reaction Zn + 2HCl → ZnCl₂ + H₂. (M: ZnCl₂ = 136.4, H₂ = 2.0 g mol⁻¹) Give your answer to 2 significant figures.", "answer": "1.4%", "status": "draft"},
+			{"id": "yield-atom-economy-3", "command": "State", "prompt": "State the atom economy of an addition reaction that forms only one product.", "answer": "100%", "status": "draft"},
+			{"id": "yield-atom-economy-4", "command": "Give", "prompt": "Give two reasons why the percentage yield of a reaction may be less than 100%.", "answer": "Any two from: incomplete reaction (including equilibrium), side reactions, loss of product during transfer or purification.", "status": "draft"},
+			{"id": "yield-atom-economy-5", "command": "Give", "prompt": "Give one benefit for sustainability of using a process with a high atom economy.", "answer": "It produces less waste (or uses raw materials more efficiently).", "status": "draft"}
+		]
 	},
 	{
 		"id": "measuring-mass-volume",
@@ -101,7 +173,13 @@
 		"topic": "Amount of substance",
 		"specRefs": ["2.1.3(i)", "1.1.3(c)", "1.1.4(d)", "1.2.2(a)"],
 		"prerequisites": ["reacting-quantities"],
-		"questions": []
+		"questions": [
+			{"id": "measuring-mass-volume-1", "command": "Calculate", "prompt": "Calculate the percentage uncertainty in a mass of 2.50 g found by difference on a balance with an uncertainty of ±0.005 g in each reading.", "answer": "0.40%", "status": "draft"},
+			{"id": "measuring-mass-volume-2", "command": "Calculate", "prompt": "Calculate the percentage uncertainty in a burette titre of 20.00 cm³ if the uncertainty in each reading is ±0.05 cm³.", "answer": "0.50%", "status": "draft"},
+			{"id": "measuring-mass-volume-3", "command": "Name", "prompt": "Name two pieces of apparatus that can be used to collect and measure the volume of a gas.", "answer": "A gas syringe, and an inverted measuring cylinder (or burette) over water.", "status": "draft"},
+			{"id": "measuring-mass-volume-4", "command": "Explain", "prompt": "Explain why collecting carbon dioxide over water can give a volume that is too low.", "answer": "Carbon dioxide is slightly soluble in water, so some dissolves.", "status": "draft"},
+			{"id": "measuring-mass-volume-5", "command": "State", "prompt": "State one way to reduce the percentage uncertainty in a mass measurement without changing the balance.", "answer": "Use a larger mass.", "status": "draft"}
+		]
 	},
 	{
 		"id": "acids-bases-neutralisation",
@@ -109,7 +187,13 @@
 		"topic": "Acids",
 		"specRefs": ["2.1.4(a)", "2.1.4(b)", "2.1.4(c)"],
 		"prerequisites": ["balanced-ionic-equations"],
-		"questions": []
+		"questions": [
+			{"id": "acids-bases-neutralisation-1", "command": "Name", "prompt": "Name and give the formulae of two common strong acids and one common weak acid.", "answer": "Strong: any two of hydrochloric HCl, sulfuric H₂SO₄, nitric HNO₃. Weak: ethanoic CH₃COOH.", "status": "draft"},
+			{"id": "acids-bases-neutralisation-2", "command": "Explain", "prompt": "Explain the difference between a strong acid and a weak acid.", "answer": "A strong acid fully dissociates in aqueous solution to release H⁺ ions; a weak acid only partially dissociates.", "status": "draft"},
+			{"id": "acids-bases-neutralisation-3", "command": "Define", "prompt": "Define an alkali.", "answer": "A base that dissolves in water, releasing OH⁻ ions into the solution.", "status": "draft"},
+			{"id": "acids-bases-neutralisation-4", "command": "State", "prompt": "State the formulae of the common alkalis sodium hydroxide, potassium hydroxide and ammonia.", "answer": "NaOH, KOH, NH₃.", "status": "draft"},
+			{"id": "acids-bases-neutralisation-5", "command": "Write", "prompt": "Write the equation for the reaction of copper(II) oxide with dilute sulfuric acid.", "answer": "CuO + H₂SO₄ → CuSO₄ + H₂O", "status": "draft"}
+		]
 	},
 	{
 		"id": "standard-solutions",
@@ -117,7 +201,13 @@
 		"topic": "Acids",
 		"specRefs": ["2.1.4(d)", "1.2.2(e)"],
 		"prerequisites": ["solution-concentration"],
-		"questions": []
+		"questions": [
+			{"id": "standard-solutions-1", "command": "Define", "prompt": "Define a standard solution.", "answer": "A solution of known concentration.", "status": "draft"},
+			{"id": "standard-solutions-2", "command": "Calculate", "prompt": "Calculate the mass of anhydrous Na₂CO₃ needed to make 250 cm³ of a 0.100 mol dm⁻³ solution. (M = 106.0 g mol⁻¹)", "answer": "2.65 g", "status": "draft"},
+			{"id": "standard-solutions-3", "command": "Name", "prompt": "Name the piece of glassware used to make up a standard solution to an accurate volume.", "answer": "A volumetric flask.", "status": "draft"},
+			{"id": "standard-solutions-4", "command": "Explain", "prompt": "Explain why the beaker, stirring rod and funnel are rinsed with distilled water into the volumetric flask.", "answer": "So that all of the weighed solute is transferred to the flask.", "status": "draft"},
+			{"id": "standard-solutions-5", "command": "State", "prompt": "State the two final steps after the solution in a volumetric flask is close to the graduation line.", "answer": "Add distilled water dropwise until the bottom of the meniscus is on the line, then stopper and invert repeatedly to mix.", "status": "draft"}
+		]
 	},
 	{
 		"id": "titration-technique",
@@ -125,7 +215,13 @@
 		"topic": "Acids",
 		"specRefs": ["2.1.4(d)", "1.1.4(b)", "1.1.4(d)", "1.2.2(d)(i)"],
 		"prerequisites": ["acids-bases-neutralisation", "standard-solutions"],
-		"questions": []
+		"questions": [
+			{"id": "titration-technique-1", "command": "Name", "prompt": "Name the apparatus used to measure out exactly 25.0 cm³ of solution into a conical flask.", "answer": "A volumetric pipette (with a pipette filler).", "status": "draft"},
+			{"id": "titration-technique-2", "command": "State", "prompt": "State what the burette should be rinsed with immediately before it is filled.", "answer": "The solution that it is going to contain.", "status": "draft"},
+			{"id": "titration-technique-3", "command": "State", "prompt": "State what is meant by concordant titres.", "answer": "Titres that agree to within 0.10 cm³ of each other.", "status": "draft"},
+			{"id": "titration-technique-4", "command": "State", "prompt": "State the colour change at the end point when acid is added from a burette to alkali containing methyl orange.", "answer": "Yellow to orange.", "status": "draft"},
+			{"id": "titration-technique-5", "command": "State", "prompt": "State the colour change at the end point when alkali is added from a burette to acid containing phenolphthalein.", "answer": "Colourless to (pale) pink.", "status": "draft"}
+		]
 	},
 	{
 		"id": "titration-calculations",
@@ -133,7 +229,13 @@
 		"topic": "Acids",
 		"specRefs": ["2.1.4(e)", "1.1.3(b)"],
 		"prerequisites": ["titration-technique", "reacting-quantities"],
-		"questions": []
+		"questions": [
+			{"id": "titration-calculations-1", "command": "Calculate", "prompt": "Calculate the mean titre from these titres: 23.90, 23.45, 23.60, 23.50 cm³. Use only concordant results.", "answer": "23.48 cm³ (mean of 23.45 and 23.50).", "status": "draft"},
+			{"id": "titration-calculations-2", "command": "Calculate", "prompt": "Calculate the concentration of HCl if 25.0 cm³ of it is neutralised by 20.00 cm³ of 0.100 mol dm⁻³ NaOH.", "answer": "0.0800 mol dm⁻³", "status": "draft"},
+			{"id": "titration-calculations-3", "command": "Calculate", "prompt": "Calculate the concentration of H₂SO₄ if 25.0 cm³ of it is completely neutralised by 30.00 cm³ of 0.100 mol dm⁻³ NaOH.", "answer": "0.0600 mol dm⁻³", "status": "draft"},
+			{"id": "titration-calculations-4", "command": "Calculate", "prompt": "Calculate the volume of 0.200 mol dm⁻³ HCl needed to neutralise 25.0 cm³ of 0.100 mol dm⁻³ Na₂CO₃: Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂", "answer": "25.0 cm³", "status": "draft"},
+			{"id": "titration-calculations-5", "command": "Calculate", "prompt": "Calculate the molar mass of a monobasic acid, HA, if 0.300 g of it is neutralised by 25.00 cm³ of 0.200 mol dm⁻³ NaOH.", "answer": "60.0 g mol⁻¹", "status": "draft"}
+		]
 	},
 	{
 		"id": "oxidation-number",
@@ -141,7 +243,13 @@
 		"topic": "Redox",
 		"specRefs": ["2.1.5(a)", "2.1.5(b)", "2.1.5(c)"],
 		"prerequisites": ["ionic-formulae"],
-		"questions": []
+		"questions": [
+			{"id": "oxidation-number-1", "command": "State", "prompt": "State the oxidation number of sulfur in SO₄²⁻.", "answer": "+6", "status": "draft"},
+			{"id": "oxidation-number-2", "command": "State", "prompt": "State the oxidation number of nitrogen in NH₄⁺ and in NO₃⁻.", "answer": "−3 in NH₄⁺ and +5 in NO₃⁻.", "status": "draft"},
+			{"id": "oxidation-number-3", "command": "State", "prompt": "State the oxidation number of oxygen in H₂O₂.", "answer": "−1", "status": "draft"},
+			{"id": "oxidation-number-4", "command": "Write", "prompt": "Write the formula of iron(III) oxide.", "answer": "Fe₂O₃", "status": "draft"},
+			{"id": "oxidation-number-5", "command": "Name", "prompt": "Name the compound KClO₃ using a Roman numeral.", "answer": "Potassium chlorate(V).", "status": "draft"}
+		]
 	},
 	{
 		"id": "redox-reactions",
@@ -149,6 +257,12 @@
 		"topic": "Redox",
 		"specRefs": ["2.1.5(d)", "2.1.5(e)", "2.1.5(f)"],
 		"prerequisites": ["oxidation-number", "acids-bases-neutralisation"],
-		"questions": []
+		"questions": [
+			{"id": "redox-reactions-1", "command": "Define", "prompt": "Define oxidation in terms of electrons and in terms of oxidation number.", "answer": "Loss of electrons; an increase in oxidation number.", "status": "draft"},
+			{"id": "redox-reactions-2", "command": "Define", "prompt": "Define reduction in terms of electrons and in terms of oxidation number.", "answer": "Gain of electrons; a decrease in oxidation number.", "status": "draft"},
+			{"id": "redox-reactions-3", "command": "Write", "prompt": "Write the equation for the reaction of magnesium with dilute hydrochloric acid.", "answer": "Mg + 2HCl → MgCl₂ + H₂", "status": "draft"},
+			{"id": "redox-reactions-4", "command": "Identify", "prompt": "Identify the species oxidised and the species reduced in: Zn + Cu²⁺ → Zn²⁺ + Cu", "answer": "Zn is oxidised; Cu²⁺ is reduced.", "status": "draft"},
+			{"id": "redox-reactions-5", "command": "Deduce", "prompt": "Deduce the change in oxidation number of iron in: Fe₂O₃ + 3CO → 2Fe + 3CO₂", "answer": "From +3 to 0 (reduced).", "status": "draft"}
+		]
 	}
 ]
