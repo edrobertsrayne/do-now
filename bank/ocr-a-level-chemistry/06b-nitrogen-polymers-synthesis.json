@@ -50,7 +50,7 @@
 		"prerequisites": ["e-z-isomerism"],
 		"questions": [
 			{"id": "optical-isomerism-1", "command": "Define", "prompt": "Define a chiral centre.", "answer": "A carbon atom bonded to four different atoms or groups.", "status": "draft"},
-			{"id": "optical-isomerism-2", "command": "Describe", "prompt": "Describe the relationship between a pair of optical isomers.", "answer": "They are non-superimposable mirror images of each other.", "status": "draft"},
+			{"id": "optical-isomerism-2", "command": "State", "prompt": "State the number of optical isomers of a compound that has one chiral centre.", "answer": "Two.", "status": "draft"},
 			{"id": "optical-isomerism-3", "command": "Identify", "prompt": "Identify which of butan-1-ol and butan-2-ol has optical isomers.", "answer": "Butan-2-ol.", "status": "draft"},
 			{"id": "optical-isomerism-4", "command": "Explain", "prompt": "Explain why the amino acid glycine, H₂NCH₂COOH, does not show optical isomerism.", "answer": "No carbon atom is bonded to four different groups (the CH₂ carbon has two H atoms).", "status": "draft"},
 			{"id": "optical-isomerism-5", "command": "State", "prompt": "State the number of chiral centres in CH₃CH(OH)CH(NH₂)COOH.", "answer": "Two.", "status": "draft"}
@@ -111,7 +111,7 @@
 		"questions": [
 			{"id": "friedel-crafts-1", "command": "Name", "prompt": "Name a halogen carrier used as a catalyst in Friedel-Crafts reactions.", "answer": "Aluminium chloride, AlCl₃ (accept FeCl₃).", "status": "draft"},
 			{"id": "friedel-crafts-2", "command": "Name", "prompt": "Name the organic product formed when benzene reacts with chloromethane in the presence of AlCl₃.", "answer": "Methylbenzene.", "status": "draft"},
-			{"id": "friedel-crafts-3", "command": "Name", "prompt": "Name the organic product formed when benzene reacts with ethanoyl chloride in the presence of AlCl₃.", "answer": "Phenylethanone.", "status": "draft"},
+			{"id": "friedel-crafts-3", "command": "Name", "prompt": "Name the organic product formed when benzene reacts with propanoyl chloride in the presence of AlCl₃.", "answer": "1-Phenylpropan-1-one.", "status": "draft"},
 			{"id": "friedel-crafts-4", "command": "Name", "prompt": "Name the inorganic product formed when benzene is acylated using an acyl chloride.", "answer": "Hydrogen chloride.", "status": "draft"},
 			{"id": "friedel-crafts-5", "command": "Give", "prompt": "Give the formula of the electrophile when benzene reacts with ethanoyl chloride and AlCl₃.", "answer": "CH₃CO⁺.", "status": "draft"},
 			{"id": "friedel-crafts-6", "command": "State", "prompt": "State why Friedel-Crafts reactions are useful in organic synthesis.", "answer": "They form a new carbon–carbon bond to a benzene ring, adding a carbon side chain.", "status": "draft"}
@@ -124,7 +124,7 @@
 		"specRefs": ["6.2.5(a)(i)", "6.2.5(a)(ii)", "1.2.2(b)", "1.2.2(d)(ii)", "1.2.2(d)(iv)", "1.2.2(g)(i)", "1.2.2(h)"],
 		"prerequisites": ["organic-liquid-preparation"],
 		"questions": [
-			{"id": "organic-solid-preparation-1", "command": "State", "prompt": "State the purpose of heating a reaction mixture under reflux.", "answer": "To heat it for a long time without losing volatile reactants, products or solvent.", "status": "draft"},
+			{"id": "organic-solid-preparation-1", "command": "State", "prompt": "State why a solid must be dry before its melting point is measured.", "answer": "Any solvent left acts as an impurity, which lowers the melting point.", "status": "draft"},
 			{"id": "organic-solid-preparation-2", "command": "Name", "prompt": "Name the technique used to separate a solid product from a liquid using a Büchner funnel.", "answer": "Filtration under reduced pressure.", "status": "draft"},
 			{"id": "organic-solid-preparation-3", "command": "Explain", "prompt": "Explain why the minimum volume of hot solvent is used to dissolve a solid during recrystallisation.", "answer": "So that as much of the product as possible crystallises on cooling, maximising the yield.", "status": "draft"},
 			{"id": "organic-solid-preparation-4", "command": "Explain", "prompt": "Explain why a hot solution may be filtered during recrystallisation before it is cooled.", "answer": "To remove insoluble impurities.", "status": "draft"},

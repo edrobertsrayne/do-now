@@ -80,7 +80,7 @@
 			{"id": "continuous-monitoring-colorimetry-2", "command": "State", "prompt": "State how the colour of the filter in a colorimeter is chosen.", "answer": "It is the complementary colour to the solution (the colour most strongly absorbed).", "status": "draft"},
 			{"id": "continuous-monitoring-colorimetry-3", "command": "State", "prompt": "State how absorbance readings are converted into concentrations.", "answer": "Use a calibration curve made from solutions of known concentration.", "status": "draft"},
 			{"id": "continuous-monitoring-colorimetry-4", "command": "State", "prompt": "State why a colorimeter is zeroed before use.", "answer": "So that absorbance due to the cuvette and solvent is discounted.", "status": "draft"},
-			{"id": "continuous-monitoring-colorimetry-5", "command": "Name", "prompt": "Name a method of continuously monitoring a reaction that produces a gas.", "answer": "Collecting the gas and measuring its volume at intervals (accept measuring mass loss).", "status": "draft"}
+			{"id": "continuous-monitoring-colorimetry-5", "command": "Describe", "prompt": "Describe how colorimeter readings taken over time are used to find the rate of a reaction.", "answer": "Convert each absorbance to a concentration using the calibration curve, plot concentration against time and find the gradient of a tangent.", "status": "draft"}
 		]
 	},
 	{
@@ -164,7 +164,7 @@
 			{"id": "bronsted-lowry-2", "command": "Define", "prompt": "Define Brønsted–Lowry base.", "answer": "A proton (H⁺) acceptor.", "status": "draft"},
 			{"id": "bronsted-lowry-3", "command": "State", "prompt": "State the formula of the conjugate base of H₂SO₄.", "answer": "HSO₄⁻.", "status": "draft"},
 			{"id": "bronsted-lowry-4", "command": "State", "prompt": "State the formula of the conjugate acid of NH₃.", "answer": "NH₄⁺.", "status": "draft"},
-			{"id": "bronsted-lowry-5", "command": "State", "prompt": "State the ionic equation for the neutralisation of a strong acid by a strong alkali.", "answer": "H⁺(aq) + OH⁻(aq) → H₂O(l).", "status": "draft"}
+			{"id": "bronsted-lowry-5", "command": "State", "prompt": "State the ionic equation for the reaction of aqueous H⁺ ions with aqueous carbonate ions.", "answer": "2H⁺(aq) + CO₃²⁻(aq) → H₂O(l) + CO₂(g).", "status": "draft"}
 		]
 	},
 	{
@@ -202,7 +202,7 @@
 		"specRefs": ["5.1.3(g)", "5.1.3(h)"],
 		"prerequisites": ["ka-pka", "ph-strong-acids-bases"],
 		"questions": [
-			{"id": "ph-weak-acids-1", "command": "Define", "prompt": "Define weak acid.", "answer": "An acid that partially dissociates in aqueous solution.", "status": "draft"},
+			{"id": "ph-weak-acids-1", "command": "State", "prompt": "State the effect on the pH of a solution of a weak acid when it is diluted with water.", "answer": "The pH increases (towards 7).", "status": "draft"},
 			{"id": "ph-weak-acids-2", "command": "Calculate", "prompt": "Calculate the pH, to 2 decimal places, of 0.100 mol dm⁻³ ethanoic acid (Ka = 1.74 × 10⁻⁵ mol dm⁻³).", "answer": "2.88.", "status": "draft"},
 			{"id": "ph-weak-acids-3", "command": "Calculate", "prompt": "Calculate Ka of a weak acid if a 0.100 mol dm⁻³ solution has a pH of 3.00, using the usual approximations.", "answer": "1.0 × 10⁻⁵ mol dm⁻³.", "status": "draft"},
 			{"id": "ph-weak-acids-4", "command": "State", "prompt": "State the assumption made about [H⁺] and [A⁻] when calculating the pH of a weak acid HA.", "answer": "[H⁺] = [A⁻] (H⁺ from the dissociation of water is ignored).", "status": "draft"},
@@ -250,7 +250,7 @@
 			{"id": "titration-curves-indicators-3", "command": "Name", "prompt": "Name a suitable indicator for a weak acid–strong base titration, choosing from methyl orange and phenolphthalein.", "answer": "Phenolphthalein.", "status": "draft"},
 			{"id": "titration-curves-indicators-4", "command": "State", "prompt": "State the colour change of methyl orange when alkali is added to acid.", "answer": "Red to yellow (orange at the end point).", "status": "draft"},
 			{"id": "titration-curves-indicators-5", "command": "State", "prompt": "State the condition for an indicator to be suitable for a titration.", "answer": "Its pH range lies within the vertical section of the pH titration curve.", "status": "draft"},
-			{"id": "titration-curves-indicators-6", "command": "State", "prompt": "State the colour change of phenolphthalein when alkali is added to acid.", "answer": "Colourless to pink.", "status": "draft"}
+			{"id": "titration-curves-indicators-6", "command": "State", "prompt": "State the pH at the equivalence point of a strong acid–strong base titration at 298 K.", "answer": "7.", "status": "draft"}
 		]
 	},
 	{

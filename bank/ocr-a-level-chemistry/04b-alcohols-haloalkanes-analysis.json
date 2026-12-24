@@ -65,7 +65,7 @@
 			{"id": "haloalkane-hydrolysis-rates-1", "command": "State", "prompt": "State the reagents used to compare the rates of hydrolysis of haloalkanes.", "answer": "Aqueous silver nitrate in ethanol (water is the nucleophile).", "status": "draft"},
 			{"id": "haloalkane-hydrolysis-rates-2", "command": "State", "prompt": "State the order of rate of hydrolysis of 1-chlorobutane, 1-bromobutane and 1-iodobutane, fastest first.", "answer": "1-Iodobutane, 1-bromobutane, 1-chlorobutane.", "status": "draft"},
 			{"id": "haloalkane-hydrolysis-rates-3", "command": "Explain", "prompt": "Explain why iodoalkanes hydrolyse faster than chloroalkanes.", "answer": "The C–I bond has a lower bond enthalpy than the C–Cl bond, so it breaks more easily.", "status": "draft"},
-			{"id": "haloalkane-hydrolysis-rates-4", "command": "State", "prompt": "State the colours of the precipitates formed with silver nitrate by chloride, bromide and iodide ions.", "answer": "Chloride: white. Bromide: cream. Iodide: yellow.", "status": "draft"},
+			{"id": "haloalkane-hydrolysis-rates-4", "command": "State", "prompt": "State how precipitates with silver nitrate are used to compare the rates of hydrolysis of haloalkanes.", "answer": "Time how long each precipitate takes to appear: the shorter the time, the faster the hydrolysis.", "status": "draft"},
 			{"id": "haloalkane-hydrolysis-rates-5", "command": "State", "prompt": "State two variables to control when comparing rates of hydrolysis of different haloalkanes.", "answer": "Any two of: temperature, amount of haloalkane, concentration of silver nitrate, volume of ethanol.", "status": "draft"}
 		]
 	},
@@ -162,7 +162,7 @@
 		"specRefs": ["4.2.4(h)"],
 		"prerequisites": ["infrared-spectroscopy", "mass-spectrometry-organic", "empirical-molecular-formulae"],
 		"questions": [
-			{"id": "combined-analysis-ir-ms-1", "command": "Deduce", "prompt": "Deduce the empirical formula of a compound containing 40.0% C, 6.7% H and 53.3% O by mass.", "answer": "CH₂O.", "status": "draft"},
+			{"id": "combined-analysis-ir-ms-1", "command": "Deduce", "prompt": "Deduce the empirical formula of a compound containing 52.2% C, 13.0% H and 34.8% O by mass. (Aᵣ: H = 1.0, C = 12.0, O = 16.0)", "answer": "C₂H₆O.", "status": "draft"},
 			{"id": "combined-analysis-ir-ms-2", "command": "Deduce", "prompt": "Deduce the molecular formula of a compound with empirical formula CH₂O and a molecular ion peak at m/z 60.", "answer": "C₂H₄O₂.", "status": "draft"},
 			{"id": "combined-analysis-ir-ms-3", "command": "Deduce", "prompt": "A compound C₂H₄O₂ has infrared absorptions at 2500–3300 cm⁻¹ (broad) and near 1700 cm⁻¹. Identify it.", "answer": "Ethanoic acid.", "status": "draft"},
 			{"id": "combined-analysis-ir-ms-4", "command": "Deduce", "prompt": "A compound has a molecular ion at m/z 46 and a broad infrared absorption at 3200–3600 cm⁻¹. It contains only C, H and O. Identify it.", "answer": "Ethanol.", "status": "draft"},

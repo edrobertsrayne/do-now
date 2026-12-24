@@ -21,8 +21,8 @@
 		"prerequisites": ["organic-nomenclature", "empirical-molecular-formulae"],
 		"questions": [
 			{"id": "organic-formulae-1", "command": "State", "prompt": "State the general formula of the alkanes.", "answer": "CₙH₂ₙ₊₂.", "status": "draft"},
-			{"id": "organic-formulae-2", "command": "Define", "prompt": "Define the term empirical formula.", "answer": "The simplest whole number ratio of atoms of each element present in a compound.", "status": "draft"},
-			{"id": "organic-formulae-3", "command": "Define", "prompt": "Define the term molecular formula.", "answer": "The actual number of atoms of each element in a molecule.", "status": "draft"},
+			{"id": "organic-formulae-2", "command": "State", "prompt": "State what a skeletal formula shows.", "answer": "The carbon skeleton and functional groups, with the hydrogen atoms removed from alkyl chains.", "status": "draft"},
+			{"id": "organic-formulae-3", "command": "State", "prompt": "State what a structural formula shows.", "answer": "The minimum detail needed to show the arrangement of the atoms in a molecule.", "status": "draft"},
 			{"id": "organic-formulae-4", "command": "State", "prompt": "State what a displayed formula shows.", "answer": "The relative positioning of all the atoms and all the bonds between them.", "status": "draft"},
 			{"id": "organic-formulae-5", "command": "State", "prompt": "State the molecular and empirical formulae of cyclohexane.", "answer": "Molecular: C₆H₁₂. Empirical: CH₂.", "status": "draft"}
 		]
@@ -93,7 +93,7 @@
 			{"id": "alkane-combustion-1", "command": "Explain", "prompt": "Explain why alkanes have low reactivity.", "answer": "The C–C and C–H σ-bonds have high bond enthalpies and have very low polarity.", "status": "draft"},
 			{"id": "alkane-combustion-2", "command": "State", "prompt": "State the products of the complete combustion of an alkane.", "answer": "Carbon dioxide and water.", "status": "draft"},
 			{"id": "alkane-combustion-3", "command": "State", "prompt": "State the condition that leads to incomplete combustion of an alkane.", "answer": "A limited supply of oxygen.", "status": "draft"},
-			{"id": "alkane-combustion-4", "command": "Explain", "prompt": "Explain why carbon monoxide is toxic.", "answer": "It binds to haemoglobin more strongly than oxygen does, so less oxygen is carried in the blood.", "status": "draft"},
+			{"id": "alkane-combustion-4", "command": "Name", "prompt": "Name two products, other than water, that can form in the incomplete combustion of an alkane.", "answer": "Carbon monoxide and carbon (soot).", "status": "draft"},
 			{"id": "alkane-combustion-5", "command": "Balance", "prompt": "Balance this equation for complete combustion: C₃H₈ + O₂ → CO₂ + H₂O", "answer": "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O", "status": "draft"}
 		]
 	},
@@ -136,7 +136,7 @@
 			{"id": "e-z-isomerism-2", "command": "State", "prompt": "State the two features a molecule needs to show E/Z isomerism.", "answer": "A C=C double bond and two different groups attached to each carbon atom of the double bond.", "status": "draft"},
 			{"id": "e-z-isomerism-3", "command": "State", "prompt": "State how priority is assigned to the groups on a C=C carbon atom in the Cahn–Ingold–Prelog rules.", "answer": "The atom with the higher atomic number, at the first point of difference, has the higher priority.", "status": "draft"},
 			{"id": "e-z-isomerism-4", "command": "State", "prompt": "State the arrangement of the higher priority groups in a Z isomer.", "answer": "They are on the same side of the double bond.", "status": "draft"},
-			{"id": "e-z-isomerism-5", "command": "State", "prompt": "State the condition for E/Z isomers to be described as cis and trans isomers.", "answer": "One of the groups on each carbon atom of the C=C bond is the same (for example, hydrogen).", "status": "draft"}
+			{"id": "e-z-isomerism-5", "command": "State", "prompt": "State the condition for E/Z isomers to be described as cis and trans isomers.", "answer": "One group on one carbon atom of the C=C bond is the same as one group on the other carbon atom (for example, each has an H atom).", "status": "draft"}
 		]
 	},
 	{

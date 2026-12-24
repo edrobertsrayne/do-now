@@ -147,9 +147,9 @@
 		"prerequisites": ["cell-potential-feasibility"],
 		"questions": [
 			{"id": "storage-fuel-cells-1", "command": "State", "prompt": "State what a fuel cell uses to create a voltage.", "answer": "The energy from the reaction of a fuel with oxygen.", "status": "draft"},
-			{"id": "storage-fuel-cells-2", "command": "State", "prompt": "State the overall equation for the reaction in a hydrogen–oxygen fuel cell.", "answer": "2H₂ + O₂ → 2H₂O.", "status": "draft"},
-			{"id": "storage-fuel-cells-3", "command": "State", "prompt": "State the half-equation at the negative electrode of an alkaline hydrogen fuel cell.", "answer": "H₂ + 2OH⁻ → 2H₂O + 2e⁻.", "status": "draft"},
-			{"id": "storage-fuel-cells-4", "command": "State", "prompt": "State the half-equation at the positive electrode of an alkaline hydrogen fuel cell.", "answer": "O₂ + 2H₂O + 4e⁻ → 4OH⁻.", "status": "draft"},
+			{"id": "storage-fuel-cells-2", "command": "State", "prompt": "State what is supplied to each of the two electrodes of a hydrogen fuel cell.", "answer": "Hydrogen (the fuel) to one electrode and oxygen to the other.", "status": "draft"},
+			{"id": "storage-fuel-cells-3", "command": "State", "prompt": "State whether oxidation or reduction occurs at the electrode of a fuel cell that is supplied with the fuel.", "answer": "Oxidation (electrons are released).", "status": "draft"},
+			{"id": "storage-fuel-cells-4", "command": "Calculate", "prompt": "Calculate the cell potential of an alkaline hydrogen fuel cell from these electrode potentials: fuel half-cell −0.83 V, oxygen half-cell +0.40 V.", "answer": "1.23 V.", "status": "draft"},
 			{"id": "storage-fuel-cells-5", "command": "State", "prompt": "State how a rechargeable storage cell differs from a non-rechargeable cell.", "answer": "Its cell reactions can be reversed by applying an external voltage.", "status": "draft"}
 		]
 	}

@@ -7,8 +7,8 @@
 		"prerequisites": ["electron-configuration", "oxidation-number", "catalysts"],
 		"questions": [
 			{"id": "transition-element-properties-1", "command": "Define", "prompt": "Define transition element.", "answer": "A d-block element that forms at least one ion with an incomplete d sub-shell.", "status": "draft"},
-			{"id": "transition-element-properties-2", "command": "State", "prompt": "State the electron configuration of a chromium atom.", "answer": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵ 4s¹.", "status": "draft"},
-			{"id": "transition-element-properties-3", "command": "State", "prompt": "State the electron configuration of an Fe²⁺ ion.", "answer": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶.", "status": "draft"},
+			{"id": "transition-element-properties-2", "command": "State", "prompt": "State the electron configuration of an Mn²⁺ ion.", "answer": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵.", "status": "draft"},
+			{"id": "transition-element-properties-3", "command": "State", "prompt": "State the electron configuration of a Cu²⁺ ion.", "answer": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁹.", "status": "draft"},
 			{"id": "transition-element-properties-4", "command": "Name", "prompt": "Name the two d-block elements from Sc to Zn that are not transition elements.", "answer": "Scandium and zinc.", "status": "draft"},
 			{"id": "transition-element-properties-5", "command": "State", "prompt": "State three typical chemical properties of transition elements and their compounds.", "answer": "Variable oxidation states, formation of coloured ions and catalytic behaviour.", "status": "draft"}
 		]
@@ -91,12 +91,12 @@
 		"specRefs": ["5.3.2(a)(i)", "5.3.2(a)(ii)", "5.3.1(l)", "1.2.2(d)(iii)"],
 		"prerequisites": ["transition-precipitation", "anion-cation-tests"],
 		"questions": [
-			{"id": "transition-qualitative-analysis-1", "command": "State", "prompt": "State the test and positive result for the NH₄⁺ ion.", "answer": "Warm with aqueous NaOH; the gas released (ammonia) turns damp red litmus paper blue.", "status": "draft"},
+			{"id": "transition-qualitative-analysis-1", "command": "Identify", "prompt": "Identify the cation in a solid that, when warmed with aqueous NaOH, releases a gas that turns damp red litmus paper blue.", "answer": "NH₄⁺.", "status": "draft"},
 			{"id": "transition-qualitative-analysis-2", "command": "Identify", "prompt": "Identify the cation that gives a green precipitate with aqueous NaOH, insoluble in excess, which turns brown in air.", "answer": "Fe²⁺.", "status": "draft"},
 			{"id": "transition-qualitative-analysis-3", "command": "Identify", "prompt": "Identify the cation that gives a blue precipitate with aqueous ammonia, dissolving in excess to form a deep blue solution.", "answer": "Cu²⁺.", "status": "draft"},
-			{"id": "transition-qualitative-analysis-4", "command": "State", "prompt": "State the test and positive result for carbonate ions.", "answer": "Add dilute acid; effervescence, and the gas turns limewater cloudy.", "status": "draft"},
-			{"id": "transition-qualitative-analysis-5", "command": "State", "prompt": "State why the carbonate test is carried out before the sulfate test on an unknown.", "answer": "Carbonate ions also form a white precipitate with Ba²⁺ (BaCO₃), giving a false positive.", "status": "draft"},
-			{"id": "transition-qualitative-analysis-6", "command": "State", "prompt": "State the test and positive result for sulfate ions.", "answer": "Add aqueous barium nitrate (or barium chloride); a white precipitate forms.", "status": "draft"}
+			{"id": "transition-qualitative-analysis-4", "command": "Identify", "prompt": "Identify the anion in a solid that fizzes with dilute nitric acid, giving a gas that turns limewater cloudy.", "answer": "CO₃²⁻ (accept HCO₃⁻).", "status": "draft"},
+			{"id": "transition-qualitative-analysis-5", "command": "Identify", "prompt": "Identify the cation that gives a grey-green precipitate with aqueous NaOH, which dissolves in excess.", "answer": "Cr³⁺.", "status": "draft"},
+			{"id": "transition-qualitative-analysis-6", "command": "Identify", "prompt": "Identify the anion that gives a cream precipitate with aqueous silver nitrate, soluble in concentrated but not dilute ammonia.", "answer": "Br⁻.", "status": "draft"}
 		]
 	}
 ]

@@ -37,12 +37,12 @@
 		"specRefs": ["6.3.1(c)", "1.2.2(d)(iii)"],
 		"prerequisites": ["alcohol-oxidation", "haloalkane-hydrolysis-rates", "carbonyl-tests", "carboxylic-acids", "phenols"],
 		"questions": [
-			{"id": "organic-functional-group-tests-1", "command": "Describe", "prompt": "Describe the positive result when an alkene is shaken with bromine water.", "answer": "The orange bromine water is decolourised.", "status": "draft"},
-			{"id": "organic-functional-group-tests-2", "command": "State", "prompt": "State the observation when 2,4-dinitrophenylhydrazine is added to an aldehyde or ketone.", "answer": "An orange (or yellow) precipitate forms.", "status": "draft"},
+			{"id": "organic-functional-group-tests-1", "command": "Identify", "prompt": "Identify the functional group in a compound that decolourises bromine water without forming a precipitate.", "answer": "An alkene (C=C).", "status": "draft"},
+			{"id": "organic-functional-group-tests-2", "command": "Identify", "prompt": "Identify the functional group in a compound that gives an orange precipitate with 2,4-DNPH but no silver mirror with Tollens' reagent.", "answer": "A ketone.", "status": "draft"},
 			{"id": "organic-functional-group-tests-3", "command": "Name", "prompt": "Name the reagent that gives a silver mirror when warmed with an aldehyde but not with a ketone.", "answer": "Tollens' reagent.", "status": "draft"},
-			{"id": "organic-functional-group-tests-4", "command": "State", "prompt": "State how adding aqueous sodium carbonate distinguishes a carboxylic acid from a phenol.", "answer": "The carboxylic acid effervesces (CO₂ is given off); the phenol does not.", "status": "draft"},
-			{"id": "organic-functional-group-tests-5", "command": "State", "prompt": "State the colour change when a primary alcohol is heated with acidified potassium dichromate(VI).", "answer": "Orange to green.", "status": "draft"},
-			{"id": "organic-functional-group-tests-6", "command": "State", "prompt": "State the reagent and solvent used to test for a haloalkane by forming a precipitate.", "answer": "Aqueous silver nitrate with ethanol (warmed in a water bath).", "status": "draft"}
+			{"id": "organic-functional-group-tests-4", "command": "Identify", "prompt": "Identify the functional group in a compound that fizzes with aqueous sodium carbonate.", "answer": "A carboxylic acid.", "status": "draft"},
+			{"id": "organic-functional-group-tests-5", "command": "Identify", "prompt": "Identify the functional group in a compound that decolourises bromine water and forms a white precipitate.", "answer": "A phenol.", "status": "draft"},
+			{"id": "organic-functional-group-tests-6", "command": "Identify", "prompt": "Identify the type of haloalkane that gives a yellow precipitate when warmed with aqueous silver nitrate in ethanol.", "answer": "An iodoalkane.", "status": "draft"}
 		]
 	},
 	{

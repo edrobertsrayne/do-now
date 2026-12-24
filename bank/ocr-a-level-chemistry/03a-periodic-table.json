@@ -94,7 +94,7 @@
 			{"id": "group-2-compounds-2", "command": "State", "prompt": "State the trend in solubility of the Group 2 hydroxides down the group and its effect on the pH of their saturated solutions.", "answer": "Solubility increases, so pH increases.", "status": "draft"},
 			{"id": "group-2-compounds-3", "command": "Give", "prompt": "Give one use of calcium hydroxide in agriculture.", "answer": "To neutralise acidic soils.", "status": "draft"},
 			{"id": "group-2-compounds-4", "command": "Write", "prompt": "Write the equation for the reaction of magnesium hydroxide with hydrochloric acid, as occurs when it is used as an antacid.", "answer": "Mg(OH)₂ + 2HCl → MgCl₂ + 2H₂O", "status": "draft"},
-			{"id": "group-2-compounds-5", "command": "Write", "prompt": "Write the equation for the reaction of calcium carbonate with hydrochloric acid.", "answer": "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂", "status": "draft"}
+			{"id": "group-2-compounds-5", "command": "State", "prompt": "State what is seen when aqueous sodium hydroxide is added to aqueous magnesium chloride.", "answer": "A white precipitate (of magnesium hydroxide) forms.", "status": "draft"}
 		]
 	},
 	{

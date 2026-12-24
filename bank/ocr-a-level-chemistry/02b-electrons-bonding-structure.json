@@ -94,7 +94,7 @@
 			{"id": "london-dipole-forces-2", "command": "Explain", "prompt": "Explain why London forces become stronger as the number of electrons increases.", "answer": "There are larger instantaneous and induced dipoles.", "status": "draft"},
 			{"id": "london-dipole-forces-3", "command": "Name", "prompt": "Name the type of intermolecular force present between all molecules.", "answer": "London forces (induced dipole-dipole interactions).", "status": "draft"},
 			{"id": "london-dipole-forces-4", "command": "State", "prompt": "State what causes permanent dipole-dipole interactions.", "answer": "Attraction between the permanent dipoles of polar molecules.", "status": "draft"},
-			{"id": "london-dipole-forces-5", "command": "Explain", "prompt": "Explain why straight-chain butane has a higher boiling point than its branched isomer, methylpropane.", "answer": "Butane molecules have more surface contact, so there are more London forces between them.", "status": "draft"}
+			{"id": "london-dipole-forces-5", "command": "Name", "prompt": "Name the types of intermolecular force between molecules of HCl.", "answer": "London forces and permanent dipole–dipole interactions.", "status": "draft"}
 		]
 	},
 	{

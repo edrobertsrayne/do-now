@@ -230,7 +230,7 @@
 		"specRefs": ["2.1.4(e)", "1.1.3(b)"],
 		"prerequisites": ["titration-technique", "reacting-quantities"],
 		"questions": [
-			{"id": "titration-calculations-1", "command": "Calculate", "prompt": "Calculate the mean titre from these titres: 23.90, 23.45, 23.60, 23.50 cm³. Use only concordant results.", "answer": "23.48 cm³ (mean of 23.45 and 23.50).", "status": "draft"},
+			{"id": "titration-calculations-1", "command": "Calculate", "prompt": "Calculate the mean titre from these titres: 23.90, 23.45, 23.75, 23.50 cm³. Use only concordant results.", "answer": "23.48 cm³ (mean of 23.45 and 23.50).", "status": "draft"},
 			{"id": "titration-calculations-2", "command": "Calculate", "prompt": "Calculate the concentration of HCl if 25.0 cm³ of it is neutralised by 20.00 cm³ of 0.100 mol dm⁻³ NaOH.", "answer": "0.0800 mol dm⁻³", "status": "draft"},
 			{"id": "titration-calculations-3", "command": "Calculate", "prompt": "Calculate the concentration of H₂SO₄ if 25.0 cm³ of it is completely neutralised by 30.00 cm³ of 0.100 mol dm⁻³ NaOH.", "answer": "0.0600 mol dm⁻³", "status": "draft"},
 			{"id": "titration-calculations-4", "command": "Calculate", "prompt": "Calculate the volume of 0.200 mol dm⁻³ HCl needed to neutralise 25.0 cm³ of 0.100 mol dm⁻³ Na₂CO₃: Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂", "answer": "25.0 cm³", "status": "draft"},
