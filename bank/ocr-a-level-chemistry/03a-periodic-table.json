@@ -1,0 +1,170 @@
+[
+	{
+		"id": "periodic-table-structure",
+		"title": "Periodic table structure, blocks and electron configuration",
+		"topic": "Periodicity",
+		"specRefs": ["3.1.1(a)", "3.1.1(b)"],
+		"prerequisites": ["electron-configuration"],
+		"questions": [
+			{"id": "periodic-table-structure-1", "command": "State", "prompt": "State how the elements are ordered in the periodic table.", "answer": "By increasing atomic (proton) number.", "status": "draft"},
+			{"id": "periodic-table-structure-2", "command": "State", "prompt": "State what elements in the same group have in common.", "answer": "The same number of electrons in the outer shell and similar chemical properties.", "status": "draft"},
+			{"id": "periodic-table-structure-3", "command": "State", "prompt": "State what is meant by periodicity.", "answer": "A repeating pattern of trends in properties across the periods.", "status": "draft"},
+			{"id": "periodic-table-structure-4", "command": "Identify", "prompt": "Identify the block of the periodic table that contains an element with the configuration [Ar] 3d³ 4s².", "answer": "d-block.", "status": "draft"},
+			{"id": "periodic-table-structure-5", "command": "Identify", "prompt": "Identify the group and period of an element with the configuration 1s² 2s² 2p⁶ 3s² 3p³.", "answer": "Group 15 (5), Period 3.", "status": "draft"}
+		]
+	},
+	{
+		"id": "ionisation-energy",
+		"title": "First ionisation energy trends",
+		"topic": "Periodicity",
+		"specRefs": ["3.1.1(c)(i)"],
+		"prerequisites": ["periodic-table-structure"],
+		"questions": [
+			{"id": "ionisation-energy-1", "command": "Define", "prompt": "Define first ionisation energy.", "answer": "The energy required to remove one electron from each atom in one mole of gaseous atoms to form one mole of gaseous 1+ ions.", "status": "draft"},
+			{"id": "ionisation-energy-2", "command": "Write", "prompt": "Write the equation, with state symbols, for the first ionisation energy of sodium.", "answer": "Na(g) → Na⁺(g) + e⁻", "status": "draft"},
+			{"id": "ionisation-energy-3", "command": "Explain", "prompt": "Explain why first ionisation energy generally increases across Period 3.", "answer": "Nuclear charge increases, shielding is similar and atomic radius decreases, so the outer electron is more strongly attracted.", "status": "draft"},
+			{"id": "ionisation-energy-4", "command": "Explain", "prompt": "Explain why the first ionisation energy of boron is lower than that of beryllium.", "answer": "The outer electron of boron is in a 2p sub-shell, which is higher in energy than 2s.", "status": "draft"},
+			{"id": "ionisation-energy-5", "command": "Explain", "prompt": "Explain why the first ionisation energy of oxygen is lower than that of nitrogen.", "answer": "Oxygen has a pair of electrons in one 2p orbital; repulsion between them makes one easier to remove.", "status": "draft"}
+		]
+	},
+	{
+		"id": "successive-ionisation-energies",
+		"title": "Successive ionisation energies",
+		"topic": "Periodicity",
+		"specRefs": ["3.1.1(c)(ii)"],
+		"prerequisites": ["ionisation-energy"],
+		"questions": [
+			{"id": "successive-ionisation-energies-1", "command": "Write", "prompt": "Write the equation, with state symbols, for the second ionisation energy of magnesium.", "answer": "Mg⁺(g) → Mg²⁺(g) + e⁻", "status": "draft"},
+			{"id": "successive-ionisation-energies-2", "command": "Explain", "prompt": "Explain why successive ionisation energies of an element increase.", "answer": "The ion becomes more positive and smaller, so the remaining electrons are more strongly attracted.", "status": "draft"},
+			{"id": "successive-ionisation-energies-3", "command": "Deduce", "prompt": "Deduce the group of an element with successive ionisation energies of 578, 1817, 2745, 11 577 and 14 842 kJ mol⁻¹.", "answer": "Group 13 (3).", "status": "draft"},
+			{"id": "successive-ionisation-energies-4", "command": "State", "prompt": "State what a large jump between two successive ionisation energies shows.", "answer": "The next electron is removed from a shell closer to the nucleus.", "status": "draft"},
+			{"id": "successive-ionisation-energies-5", "command": "State", "prompt": "State how many large jumps occur in the successive ionisation energies of sodium (Z = 11).", "answer": "Two (after the 1st and after the 9th).", "status": "draft"}
+		]
+	},
+	{
+		"id": "metallic-giant-covalent",
+		"title": "Metallic bonding, giant metallic and giant covalent lattices",
+		"topic": "Periodicity",
+		"specRefs": ["3.1.1(d)", "3.1.1(e)", "3.1.1(f)"],
+		"prerequisites": ["covalent-bonding", "periodic-table-structure"],
+		"questions": [
+			{"id": "metallic-giant-covalent-1", "command": "Define", "prompt": "Define metallic bonding.", "answer": "The strong electrostatic attraction between cations (positive ions) and delocalised electrons.", "status": "draft"},
+			{"id": "metallic-giant-covalent-2", "command": "Explain", "prompt": "Explain why metals conduct electricity.", "answer": "Delocalised electrons are free to move through the structure.", "status": "draft"},
+			{"id": "metallic-giant-covalent-3", "command": "Explain", "prompt": "Explain why diamond has a very high melting point.", "answer": "Many strong covalent bonds in a giant lattice must be broken, needing a large amount of energy.", "status": "draft"},
+			{"id": "metallic-giant-covalent-4", "command": "Explain", "prompt": "Explain why graphite conducts electricity.", "answer": "Each carbon forms three covalent bonds, leaving one electron per atom delocalised and free to move between the layers.", "status": "draft"},
+			{"id": "metallic-giant-covalent-5", "command": "Describe", "prompt": "Describe the structure of graphene.", "answer": "A single layer of graphite: carbon atoms in hexagonal rings, each bonded to three others, with delocalised electrons.", "status": "draft"}
+		]
+	},
+	{
+		"id": "periodic-melting-points",
+		"title": "Melting point trends across Periods 2 and 3",
+		"topic": "Periodicity",
+		"specRefs": ["3.1.1(g)"],
+		"prerequisites": ["metallic-giant-covalent", "simple-molecular-lattices"],
+		"questions": [
+			{"id": "periodic-melting-points-1", "command": "Name", "prompt": "Name the Period 3 element with the highest melting point.", "answer": "Silicon.", "status": "draft"},
+			{"id": "periodic-melting-points-2", "command": "Explain", "prompt": "Explain why melting point increases from Na to Al.", "answer": "Cation charge and number of delocalised electrons increase, so metallic bonding is stronger.", "status": "draft"},
+			{"id": "periodic-melting-points-3", "command": "Explain", "prompt": "Explain why there is a sharp fall in melting point from silicon to phosphorus.", "answer": "Silicon is giant covalent, with strong covalent bonds to break; phosphorus is simple molecular, with only weak London forces to overcome.", "status": "draft"},
+			{"id": "periodic-melting-points-4", "command": "Explain", "prompt": "Explain why sulfur, S₈, has a higher melting point than phosphorus, P₄.", "answer": "S₈ molecules have more electrons, so London forces are stronger.", "status": "draft"},
+			{"id": "periodic-melting-points-5", "command": "Name", "prompt": "Name the two Period 2 elements that have giant covalent structures.", "answer": "Boron and carbon.", "status": "draft"}
+		]
+	},
+	{
+		"id": "group-2-redox",
+		"title": "Group 2 metals: redox reactions and reactivity trend",
+		"topic": "Group 2",
+		"specRefs": ["3.1.2(a)", "3.1.2(b)", "3.1.2(c)"],
+		"prerequisites": ["redox-reactions", "ionisation-energy"],
+		"questions": [
+			{"id": "group-2-redox-1", "command": "Write", "prompt": "Write the equation for the reaction of calcium with water.", "answer": "Ca + 2H₂O → Ca(OH)₂ + H₂", "status": "draft"},
+			{"id": "group-2-redox-2", "command": "Write", "prompt": "Write the equation for the reaction of magnesium with oxygen.", "answer": "2Mg + O₂ → 2MgO", "status": "draft"},
+			{"id": "group-2-redox-3", "command": "State", "prompt": "State the change in oxidation number of a Group 2 metal when it reacts, and whether it is oxidised or reduced.", "answer": "0 to +2; it is oxidised.", "status": "draft"},
+			{"id": "group-2-redox-4", "command": "State", "prompt": "State the trend in reactivity of the elements down Group 2.", "answer": "Reactivity increases.", "status": "draft"},
+			{"id": "group-2-redox-5", "command": "Explain", "prompt": "Explain the trend in reactivity down Group 2.", "answer": "Atomic radius and shielding increase, outweighing the greater nuclear charge, so first and second ionisation energies decrease and electrons are lost more easily.", "status": "draft"}
+		]
+	},
+	{
+		"id": "group-2-compounds",
+		"title": "Group 2 oxides, hydroxides, carbonates and their uses",
+		"topic": "Group 2",
+		"specRefs": ["3.1.2(d)", "3.1.2(e)"],
+		"prerequisites": ["group-2-redox", "acids-bases-neutralisation"],
+		"questions": [
+			{"id": "group-2-compounds-1", "command": "Write", "prompt": "Write the equation for the reaction of calcium oxide with water.", "answer": "CaO + H₂O → Ca(OH)₂", "status": "draft"},
+			{"id": "group-2-compounds-2", "command": "State", "prompt": "State the trend in solubility of the Group 2 hydroxides down the group and its effect on the pH of their saturated solutions.", "answer": "Solubility increases, so pH increases.", "status": "draft"},
+			{"id": "group-2-compounds-3", "command": "Give", "prompt": "Give one use of calcium hydroxide in agriculture.", "answer": "To neutralise acidic soils.", "status": "draft"},
+			{"id": "group-2-compounds-4", "command": "Write", "prompt": "Write the equation for the reaction of magnesium hydroxide with hydrochloric acid, as occurs when it is used as an antacid.", "answer": "Mg(OH)₂ + 2HCl → MgCl₂ + 2H₂O", "status": "draft"},
+			{"id": "group-2-compounds-5", "command": "State", "prompt": "State what is seen when aqueous sodium hydroxide is added to aqueous magnesium chloride.", "answer": "A white precipitate (of magnesium hydroxide) forms.", "status": "draft"}
+		]
+	},
+	{
+		"id": "halogen-properties",
+		"title": "Halogens: physical properties and electron configuration",
+		"topic": "The halogens",
+		"specRefs": ["3.1.3(a)", "3.1.3(b)"],
+		"prerequisites": ["london-dipole-forces", "electron-configuration"],
+		"questions": [
+			{"id": "halogen-properties-1", "command": "State", "prompt": "State the outer sub-shell electron configuration of a halogen atom.", "answer": "s²p⁵", "status": "draft"},
+			{"id": "halogen-properties-2", "command": "State", "prompt": "State the physical states of chlorine, bromine and iodine at room temperature.", "answer": "Chlorine: gas. Bromine: liquid. Iodine: solid.", "status": "draft"},
+			{"id": "halogen-properties-3", "command": "Explain", "prompt": "Explain the trend in boiling points down the halogens.", "answer": "Boiling point increases: there are more electrons, so London forces are stronger.", "status": "draft"},
+			{"id": "halogen-properties-4", "command": "State", "prompt": "State the formula of the molecules in which the halogens exist and the type of bond within them.", "answer": "X₂ (diatomic), joined by a single covalent bond.", "status": "draft"},
+			{"id": "halogen-properties-5", "command": "State", "prompt": "State the charge on the ion a halogen atom forms when it gains an electron.", "answer": "1−", "status": "draft"}
+		]
+	},
+	{
+		"id": "halogen-displacement",
+		"title": "Halogen reactivity and displacement reactions",
+		"topic": "The halogens",
+		"specRefs": ["3.1.3(c)", "3.1.3(d)"],
+		"prerequisites": ["halogen-properties", "redox-reactions"],
+		"questions": [
+			{"id": "halogen-displacement-1", "command": "State", "prompt": "State the trend in reactivity down the halogens.", "answer": "Reactivity decreases.", "status": "draft"},
+			{"id": "halogen-displacement-2", "command": "Explain", "prompt": "Explain the trend in reactivity down the halogens.", "answer": "Atomic radius and shielding increase, outweighing the greater nuclear charge, so it is harder to gain an electron.", "status": "draft"},
+			{"id": "halogen-displacement-3", "command": "Write", "prompt": "Write the ionic equation for the reaction of chlorine with aqueous bromide ions.", "answer": "Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂", "status": "draft"},
+			{"id": "halogen-displacement-4", "command": "State", "prompt": "State the colour of the cyclohexane layer after chlorine water is shaken with aqueous potassium iodide and cyclohexane.", "answer": "Violet (purple), due to iodine.", "status": "draft"},
+			{"id": "halogen-displacement-5", "command": "State", "prompt": "State the colour of the cyclohexane layer after chlorine water is shaken with aqueous potassium bromide and cyclohexane.", "answer": "Orange, due to bromine.", "status": "draft"}
+		]
+	},
+	{
+		"id": "disproportionation-chlorine",
+		"title": "Disproportionation and the use of chlorine",
+		"topic": "The halogens",
+		"specRefs": ["3.1.3(e)", "3.1.3(f)"],
+		"prerequisites": ["halogen-displacement"],
+		"questions": [
+			{"id": "disproportionation-chlorine-1", "command": "Define", "prompt": "Define disproportionation.", "answer": "The oxidation and reduction of the same element in the same reaction.", "status": "draft"},
+			{"id": "disproportionation-chlorine-2", "command": "Write", "prompt": "Write the equation for the reaction of chlorine with water.", "answer": "Cl₂ + H₂O ⇌ HCl + HClO", "status": "draft"},
+			{"id": "disproportionation-chlorine-3", "command": "Write", "prompt": "Write the equation for the reaction of chlorine with cold, dilute aqueous sodium hydroxide.", "answer": "Cl₂ + 2NaOH → NaCl + NaClO + H₂O", "status": "draft"},
+			{"id": "disproportionation-chlorine-4", "command": "State", "prompt": "State the oxidation numbers of chlorine in Cl₂, NaCl and NaClO.", "answer": "Cl₂: 0. NaCl: −1. NaClO: +1.", "status": "draft"},
+			{"id": "disproportionation-chlorine-5", "command": "Give", "prompt": "Give one benefit and one risk of using chlorine to treat drinking water.", "answer": "Benefit: kills bacteria. Risk: chlorine is toxic, or it can react with organic matter to form possibly carcinogenic chlorinated hydrocarbons.", "status": "draft"}
+		]
+	},
+	{
+		"id": "halide-ion-tests",
+		"title": "Halide ions with silver nitrate and ammonia",
+		"topic": "The halogens",
+		"specRefs": ["3.1.3(g)", "3.1.4(a)(i)", "1.2.2(d)(iii)"],
+		"prerequisites": ["balanced-ionic-equations", "halogen-properties"],
+		"questions": [
+			{"id": "halide-ion-tests-1", "command": "Name", "prompt": "Name the reagent used to test for aqueous halide ions.", "answer": "Aqueous silver nitrate.", "status": "draft"},
+			{"id": "halide-ion-tests-2", "command": "State", "prompt": "State the colours of the precipitates formed by Cl⁻, Br⁻ and I⁻ with aqueous silver nitrate.", "answer": "Cl⁻: white. Br⁻: cream. I⁻: yellow.", "status": "draft"},
+			{"id": "halide-ion-tests-3", "command": "State", "prompt": "State the solubility of AgCl, AgBr and AgI in aqueous ammonia.", "answer": "AgCl dissolves in dilute NH₃; AgBr dissolves only in concentrated NH₃; AgI is insoluble even in concentrated NH₃.", "status": "draft"},
+			{"id": "halide-ion-tests-4", "command": "Write", "prompt": "Write the ionic equation, with state symbols, for the reaction of silver ions with iodide ions.", "answer": "Ag⁺(aq) + I⁻(aq) → AgI(s)", "status": "draft"},
+			{"id": "halide-ion-tests-5", "command": "Explain", "prompt": "Explain why aqueous ammonia is added after the silver nitrate test.", "answer": "The precipitate colours are similar; solubility in ammonia tells them apart.", "status": "draft"}
+		]
+	},
+	{
+		"id": "anion-cation-tests",
+		"title": "Tests for carbonate, sulfate, halide and ammonium ions, and their sequence",
+		"topic": "Qualitative analysis",
+		"specRefs": ["3.1.4(a)(i)", "3.1.4(a)(ii)", "1.1.3(a)", "1.2.2(d)(iii)", "1.2.2(k)"],
+		"prerequisites": ["halide-ion-tests", "acids-bases-neutralisation"],
+		"questions": [
+			{"id": "anion-cation-tests-1", "command": "Describe", "prompt": "Describe a test for carbonate ions and its positive result.", "answer": "Add dilute nitric acid; bubbles form and the gas turns limewater cloudy.", "status": "draft"},
+			{"id": "anion-cation-tests-2", "command": "Describe", "prompt": "Describe a test for sulfate ions and its positive result.", "answer": "Add aqueous barium nitrate (or barium chloride); a white precipitate forms.", "status": "draft"},
+			{"id": "anion-cation-tests-3", "command": "Describe", "prompt": "Describe a test for ammonium ions and its positive result.", "answer": "Add aqueous sodium hydroxide and warm; the gas (ammonia) turns damp red litmus paper blue.", "status": "draft"},
+			{"id": "anion-cation-tests-4", "command": "State", "prompt": "State the order in which to test a single sample for sulfate, halide and carbonate ions.", "answer": "Carbonate, then sulfate, then halide.", "status": "draft"},
+			{"id": "anion-cation-tests-5", "command": "Explain", "prompt": "Explain why the test for carbonate ions is carried out before adding barium ions.", "answer": "Barium carbonate is also a white precipitate, so carbonate would give a false positive for sulfate.", "status": "draft"}
+		]
+	}
+]

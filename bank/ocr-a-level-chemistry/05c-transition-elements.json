@@ -1,0 +1,102 @@
+[
+	{
+		"id": "transition-element-properties",
+		"title": "Electron configurations and properties of transition elements",
+		"topic": "Transition elements",
+		"specRefs": ["5.3.1(a)", "5.3.1(b)", "5.3.1(c)"],
+		"prerequisites": ["electron-configuration", "oxidation-number", "catalysts"],
+		"questions": [
+			{"id": "transition-element-properties-1", "command": "Define", "prompt": "Define transition element.", "answer": "A d-block element that forms at least one ion with an incomplete d sub-shell.", "status": "draft"},
+			{"id": "transition-element-properties-2", "command": "State", "prompt": "State the electron configuration of an Mn²⁺ ion.", "answer": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵.", "status": "draft"},
+			{"id": "transition-element-properties-3", "command": "State", "prompt": "State the electron configuration of a Cu²⁺ ion.", "answer": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁹.", "status": "draft"},
+			{"id": "transition-element-properties-4", "command": "Name", "prompt": "Name the two d-block elements from Sc to Zn that are not transition elements.", "answer": "Scandium and zinc.", "status": "draft"},
+			{"id": "transition-element-properties-5", "command": "State", "prompt": "State three typical chemical properties of transition elements and their compounds.", "answer": "Variable oxidation states, formation of coloured ions and catalytic behaviour.", "status": "draft"}
+		]
+	},
+	{
+		"id": "ligands-complex-shapes",
+		"title": "Ligands, complex ions, coordination number and shapes",
+		"topic": "Transition elements",
+		"specRefs": ["5.3.1(d)", "5.3.1(e)"],
+		"prerequisites": ["transition-element-properties", "molecular-shapes"],
+		"questions": [
+			{"id": "ligands-complex-shapes-1", "command": "Define", "prompt": "Define ligand.", "answer": "A molecule or ion that donates a pair of electrons to a central metal ion to form a coordinate (dative covalent) bond.", "status": "draft"},
+			{"id": "ligands-complex-shapes-2", "command": "Define", "prompt": "Define coordination number.", "answer": "The number of coordinate bonds to the central metal ion.", "status": "draft"},
+			{"id": "ligands-complex-shapes-3", "command": "State", "prompt": "State the shape and bond angle of [Cu(H₂O)₆]²⁺.", "answer": "Octahedral, 90°.", "status": "draft"},
+			{"id": "ligands-complex-shapes-4", "command": "State", "prompt": "State the shape and bond angle of [CuCl₄]²⁻.", "answer": "Tetrahedral, 109.5°.", "status": "draft"},
+			{"id": "ligands-complex-shapes-5", "command": "Name", "prompt": "Name a bidentate ligand.", "answer": "1,2-diaminoethane, H₂NCH₂CH₂NH₂ (accept ethanedioate, C₂O₄²⁻).", "status": "draft"}
+		]
+	},
+	{
+		"id": "complex-stereoisomerism",
+		"title": "Stereoisomerism in complexes and cis-platin",
+		"topic": "Transition elements",
+		"specRefs": ["5.3.1(f)", "5.3.1(g)"],
+		"prerequisites": ["ligands-complex-shapes", "e-z-isomerism"],
+		"questions": [
+			{"id": "complex-stereoisomerism-1", "command": "State", "prompt": "State the shape of the cis-platin molecule, Pt(NH₃)₂Cl₂.", "answer": "Square planar.", "status": "draft"},
+			{"id": "complex-stereoisomerism-2", "command": "State", "prompt": "State how cis-platin acts as an anti-cancer drug.", "answer": "It binds to DNA, preventing replication of the cancer cells.", "status": "draft"},
+			{"id": "complex-stereoisomerism-3", "command": "State", "prompt": "State the two types of stereoisomerism shown by transition metal complexes.", "answer": "Cis–trans isomerism and optical isomerism.", "status": "draft"},
+			{"id": "complex-stereoisomerism-4", "command": "State", "prompt": "State how many optical isomers [Ni(H₂NCH₂CH₂NH₂)₃]²⁺ has.", "answer": "Two.", "status": "draft"},
+			{"id": "complex-stereoisomerism-5", "command": "State", "prompt": "State the relationship between a pair of optical isomers.", "answer": "They are non-superimposable mirror images.", "status": "draft"}
+		]
+	},
+	{
+		"id": "ligand-substitution",
+		"title": "Ligand substitution and haemoglobin",
+		"topic": "Transition elements",
+		"specRefs": ["5.3.1(h)", "5.3.1(i)"],
+		"prerequisites": ["ligands-complex-shapes", "dynamic-equilibrium-le-chatelier"],
+		"questions": [
+			{"id": "ligand-substitution-1", "command": "State", "prompt": "State the colour change when excess concentrated HCl is added to [Cu(H₂O)₆]²⁺(aq).", "answer": "Pale blue to yellow (may appear green).", "status": "draft"},
+			{"id": "ligand-substitution-2", "command": "State", "prompt": "State the formula of the complex ion formed when excess aqueous ammonia is added to Cu²⁺(aq).", "answer": "[Cu(NH₃)₄(H₂O)₂]²⁺.", "status": "draft"},
+			{"id": "ligand-substitution-3", "command": "State", "prompt": "State the colour of the complex ion formed when excess aqueous ammonia is added to Cu²⁺(aq).", "answer": "Deep blue.", "status": "draft"},
+			{"id": "ligand-substitution-4", "command": "State", "prompt": "State the formula and colour of the complex ion formed when excess ammonia is added to Cr³⁺(aq).", "answer": "[Cr(NH₃)₆]³⁺, purple.", "status": "draft"},
+			{"id": "ligand-substitution-5", "command": "Explain", "prompt": "Explain why carbon monoxide is toxic, in terms of haemoglobin.", "answer": "CO binds more strongly than O₂ to Fe²⁺ in haemoglobin (ligand substitution), so less oxygen is transported.", "status": "draft"}
+		]
+	},
+	{
+		"id": "transition-precipitation",
+		"title": "Precipitation reactions with sodium hydroxide and ammonia",
+		"topic": "Transition elements",
+		"specRefs": ["5.3.1(j)"],
+		"prerequisites": ["ligand-substitution"],
+		"questions": [
+			{"id": "transition-precipitation-1", "command": "State", "prompt": "State the colour of the precipitate formed when aqueous NaOH is added to Cu²⁺(aq).", "answer": "Blue.", "status": "draft"},
+			{"id": "transition-precipitation-2", "command": "State", "prompt": "State the colour of the precipitate formed when aqueous NaOH is added to Fe²⁺(aq), and how it changes on standing in air.", "answer": "Green, turning brown.", "status": "draft"},
+			{"id": "transition-precipitation-3", "command": "State", "prompt": "State the colour of the precipitate formed when aqueous NaOH is added to Fe³⁺(aq).", "answer": "Orange-brown.", "status": "draft"},
+			{"id": "transition-precipitation-4", "command": "State", "prompt": "State the observations when aqueous NaOH is added to Cr³⁺(aq) until in excess.", "answer": "A grey-green precipitate forms, which dissolves to give a dark green solution.", "status": "draft"},
+			{"id": "transition-precipitation-5", "command": "State", "prompt": "State the colour of the precipitate formed when aqueous NaOH is added to Mn²⁺(aq), and how it changes on standing in air.", "answer": "Pale (light) brown, darkening.", "status": "draft"}
+		]
+	},
+	{
+		"id": "transition-redox",
+		"title": "Redox reactions of iron, chromium and copper",
+		"topic": "Transition elements",
+		"specRefs": ["5.3.1(k)", "5.3.1(l)"],
+		"prerequisites": ["redox-half-equations", "transition-element-properties"],
+		"questions": [
+			{"id": "transition-redox-1", "command": "State", "prompt": "State the colour change when acidified MnO₄⁻ oxidises Fe²⁺.", "answer": "Purple to colourless (pale yellow from Fe³⁺).", "status": "draft"},
+			{"id": "transition-redox-2", "command": "State", "prompt": "State the colours of aqueous Fe²⁺ and Fe³⁺ ions.", "answer": "Fe²⁺ is pale green; Fe³⁺ is yellow (accept orange).", "status": "draft"},
+			{"id": "transition-redox-3", "command": "State", "prompt": "State the colour change when Cr₂O₇²⁻ is reduced to Cr³⁺ by zinc in acid.", "answer": "Orange to green.", "status": "draft"},
+			{"id": "transition-redox-4", "command": "State", "prompt": "State the reagents used to oxidise Cr³⁺ to CrO₄²⁻.", "answer": "Hydrogen peroxide, H₂O₂, in alkaline conditions.", "status": "draft"},
+			{"id": "transition-redox-5", "command": "State", "prompt": "State the two copper-containing products when Cu₂O reacts with dilute sulfuric acid.", "answer": "Cu and CuSO₄ (disproportionation of copper(I)).", "status": "draft"},
+			{"id": "transition-redox-6", "command": "State", "prompt": "State the observations when aqueous KI is added to Cu²⁺(aq).", "answer": "A white (off-white) precipitate of CuI in a brown solution of iodine.", "status": "draft"}
+		]
+	},
+	{
+		"id": "transition-qualitative-analysis",
+		"title": "Identifying anions and cations in unknown compounds",
+		"topic": "Qualitative analysis",
+		"specRefs": ["5.3.2(a)(i)", "5.3.2(a)(ii)", "5.3.1(l)", "1.2.2(d)(iii)"],
+		"prerequisites": ["transition-precipitation", "anion-cation-tests"],
+		"questions": [
+			{"id": "transition-qualitative-analysis-1", "command": "Identify", "prompt": "Identify the cation in a solid that, when warmed with aqueous NaOH, releases a gas that turns damp red litmus paper blue.", "answer": "NH₄⁺.", "status": "draft"},
+			{"id": "transition-qualitative-analysis-2", "command": "Identify", "prompt": "Identify the cation that gives a green precipitate with aqueous NaOH, insoluble in excess, which turns brown in air.", "answer": "Fe²⁺.", "status": "draft"},
+			{"id": "transition-qualitative-analysis-3", "command": "Identify", "prompt": "Identify the cation that gives a blue precipitate with aqueous ammonia, dissolving in excess to form a deep blue solution.", "answer": "Cu²⁺.", "status": "draft"},
+			{"id": "transition-qualitative-analysis-4", "command": "Identify", "prompt": "Identify the anion in a solid that fizzes with dilute nitric acid, giving a gas that turns limewater cloudy.", "answer": "CO₃²⁻ (accept HCO₃⁻).", "status": "draft"},
+			{"id": "transition-qualitative-analysis-5", "command": "Identify", "prompt": "Identify the cation that gives a grey-green precipitate with aqueous NaOH, which dissolves in excess.", "answer": "Cr³⁺.", "status": "draft"},
+			{"id": "transition-qualitative-analysis-6", "command": "Identify", "prompt": "Identify the anion that gives a cream precipitate with aqueous silver nitrate, soluble in concentrated but not dilute ammonia.", "answer": "Br⁻.", "status": "draft"}
+		]
+	}
+]

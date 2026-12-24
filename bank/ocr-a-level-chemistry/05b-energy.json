@@ -1,0 +1,156 @@
+[
+	{
+		"id": "lattice-enthalpy-born-haber",
+		"title": "Lattice enthalpy and Born-Haber cycles",
+		"topic": "Lattice enthalpy",
+		"specRefs": ["5.2.1(a)", "5.2.1(b)"],
+		"prerequisites": ["hess-law-cycles", "ionic-bonding-lattices", "ionisation-energy"],
+		"questions": [
+			{"id": "lattice-enthalpy-born-haber-1", "command": "Define", "prompt": "Define lattice enthalpy.", "answer": "The enthalpy change when 1 mol of an ionic lattice is formed from its gaseous ions.", "status": "draft"},
+			{"id": "lattice-enthalpy-born-haber-2", "command": "Define", "prompt": "Define enthalpy change of atomisation.", "answer": "The enthalpy change when 1 mol of gaseous atoms is formed from an element in its standard state.", "status": "draft"},
+			{"id": "lattice-enthalpy-born-haber-3", "command": "Define", "prompt": "Define first electron affinity.", "answer": "The enthalpy change when 1 mol of gaseous atoms each gain one electron to form 1 mol of gaseous 1− ions.", "status": "draft"},
+			{"id": "lattice-enthalpy-born-haber-4", "command": "Explain", "prompt": "Explain why the second electron affinity of oxygen is endothermic.", "answer": "Energy is needed to overcome the repulsion between the O⁻ ion and the electron being added.", "status": "draft"},
+			{"id": "lattice-enthalpy-born-haber-5", "command": "Calculate", "prompt": "Calculate the lattice enthalpy of NaCl. Values / kJ mol⁻¹: ΔfH(NaCl) −411, atomisation of Na +107, atomisation of Cl +122, first ionisation energy of Na +496, electron affinity of Cl −349.", "answer": "−787 kJ mol⁻¹.", "status": "draft"}
+		]
+	},
+	{
+		"id": "solution-hydration-enthalpy",
+		"title": "Enthalpy changes of solution and hydration",
+		"topic": "Lattice enthalpy",
+		"specRefs": ["5.2.1(c)", "5.2.1(d)", "3.2.1(h)"],
+		"prerequisites": ["lattice-enthalpy-born-haber", "calorimetry"],
+		"questions": [
+			{"id": "solution-hydration-enthalpy-1", "command": "Define", "prompt": "Define enthalpy change of solution.", "answer": "The enthalpy change when 1 mol of a solute dissolves in a solvent.", "status": "draft"},
+			{"id": "solution-hydration-enthalpy-2", "command": "Define", "prompt": "Define enthalpy change of hydration.", "answer": "The enthalpy change when 1 mol of gaseous ions dissolves in water to form aqueous ions.", "status": "draft"},
+			{"id": "solution-hydration-enthalpy-3", "command": "State", "prompt": "State the sign of an enthalpy change of hydration.", "answer": "Negative (exothermic).", "status": "draft"},
+			{"id": "solution-hydration-enthalpy-4", "command": "Calculate", "prompt": "Calculate the enthalpy change of solution of NaCl. Values / kJ mol⁻¹: lattice enthalpy −787, hydration of Na⁺ −406, hydration of Cl⁻ −378.", "answer": "+3 kJ mol⁻¹.", "status": "draft"},
+			{"id": "solution-hydration-enthalpy-5", "command": "Calculate", "prompt": "Calculate ΔH of solution, in kJ mol⁻¹, when 0.100 mol of a salt dissolves in 100 g of water and the temperature falls by 5.0 K (c = 4.18 J g⁻¹ K⁻¹). Give 2 significant figures.", "answer": "+21 kJ mol⁻¹.", "status": "draft"}
+		]
+	},
+	{
+		"id": "lattice-hydration-factors",
+		"title": "Effect of ionic charge and radius on lattice and hydration enthalpies",
+		"topic": "Lattice enthalpy",
+		"specRefs": ["5.2.1(e)"],
+		"prerequisites": ["solution-hydration-enthalpy"],
+		"questions": [
+			{"id": "lattice-hydration-factors-1", "command": "State", "prompt": "State the effect of increasing ionic charge on the magnitude of lattice enthalpy.", "answer": "It becomes more exothermic (greater in magnitude).", "status": "draft"},
+			{"id": "lattice-hydration-factors-2", "command": "State", "prompt": "State the effect of increasing ionic radius on the magnitude of hydration enthalpy.", "answer": "It becomes less exothermic (smaller in magnitude).", "status": "draft"},
+			{"id": "lattice-hydration-factors-3", "command": "State", "prompt": "State which has the more exothermic lattice enthalpy, NaCl or MgO.", "answer": "MgO.", "status": "draft"},
+			{"id": "lattice-hydration-factors-4", "command": "Explain", "prompt": "Explain why the hydration enthalpy of Mg²⁺ is more exothermic than that of Na⁺.", "answer": "Mg²⁺ has a greater charge and smaller radius, so it attracts water molecules more strongly.", "status": "draft"},
+			{"id": "lattice-hydration-factors-5", "command": "Explain", "prompt": "Explain why the lattice enthalpy of NaF is more exothermic than that of NaI.", "answer": "F⁻ is smaller than I⁻, so there is stronger attraction between the ions.", "status": "draft"}
+		]
+	},
+	{
+		"id": "entropy",
+		"title": "Entropy and entropy changes",
+		"topic": "Enthalpy and entropy",
+		"specRefs": ["5.2.2(a)", "5.2.2(b)", "5.2.2(c)"],
+		"prerequisites": ["standard-enthalpy-changes"],
+		"questions": [
+			{"id": "entropy-1", "command": "State", "prompt": "State what entropy is a measure of.", "answer": "The dispersal of energy in a system (the greater the disorder, the greater the entropy).", "status": "draft"},
+			{"id": "entropy-2", "command": "State", "prompt": "State the units of standard entropy.", "answer": "J K⁻¹ mol⁻¹.", "status": "draft"},
+			{"id": "entropy-3", "command": "State", "prompt": "State the sign of ΔS for CaCO₃(s) → CaO(s) + CO₂(g).", "answer": "Positive.", "status": "draft"},
+			{"id": "entropy-4", "command": "State", "prompt": "State which state of a substance has the greatest entropy.", "answer": "Gas.", "status": "draft"},
+			{"id": "entropy-5", "command": "Calculate", "prompt": "Calculate ΔS for N₂(g) + 3H₂(g) → 2NH₃(g). S / J K⁻¹ mol⁻¹: N₂ 192, H₂ 131, NH₃ 193.", "answer": "−199 J K⁻¹ mol⁻¹.", "status": "draft"}
+		]
+	},
+	{
+		"id": "gibbs-free-energy",
+		"title": "Free energy and feasibility",
+		"topic": "Enthalpy and entropy",
+		"specRefs": ["5.2.2(d)", "5.2.2(e)", "5.2.2(f)"],
+		"prerequisites": ["entropy"],
+		"questions": [
+			{"id": "gibbs-free-energy-1", "command": "State", "prompt": "State the condition on ΔG for a reaction to be feasible.", "answer": "ΔG ≤ 0 (zero or negative).", "status": "draft"},
+			{"id": "gibbs-free-energy-2", "command": "Calculate", "prompt": "Calculate ΔG at 298 K, to 2 significant figures, when ΔH = −92 kJ mol⁻¹ and ΔS = −199 J K⁻¹ mol⁻¹.", "answer": "−33 kJ mol⁻¹.", "status": "draft"},
+			{"id": "gibbs-free-energy-3", "command": "Calculate", "prompt": "Calculate the minimum temperature, to 3 significant figures, at which a reaction with ΔH = +178 kJ mol⁻¹ and ΔS = +161 J K⁻¹ mol⁻¹ is feasible.", "answer": "1.11 × 10³ K.", "status": "draft"},
+			{"id": "gibbs-free-energy-4", "command": "State", "prompt": "State the signs of ΔH and ΔS for a reaction that is feasible at all temperatures.", "answer": "ΔH negative and ΔS positive.", "status": "draft"},
+			{"id": "gibbs-free-energy-5", "command": "State", "prompt": "State one reason why a reaction with a negative ΔG may not be observed to happen.", "answer": "The activation energy is high, so the rate is very slow.", "status": "draft"}
+		]
+	},
+	{
+		"id": "redox-half-equations",
+		"title": "Oxidising and reducing agents and constructing redox equations",
+		"topic": "Redox and electrode potentials",
+		"specRefs": ["5.2.3(a)", "5.2.3(b)", "5.2.3(c)"],
+		"prerequisites": ["redox-reactions"],
+		"questions": [
+			{"id": "redox-half-equations-1", "command": "Define", "prompt": "Define oxidising agent.", "answer": "A species that accepts electrons (and is itself reduced).", "status": "draft"},
+			{"id": "redox-half-equations-2", "command": "Define", "prompt": "Define reducing agent.", "answer": "A species that donates electrons (and is itself oxidised).", "status": "draft"},
+			{"id": "redox-half-equations-3", "command": "State", "prompt": "State the half-equation for the reduction of MnO₄⁻ to Mn²⁺ in acid.", "answer": "MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O.", "status": "draft"},
+			{"id": "redox-half-equations-4", "command": "State", "prompt": "State the half-equation for the reduction of Cr₂O₇²⁻ to Cr³⁺ in acid.", "answer": "Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O.", "status": "draft"},
+			{"id": "redox-half-equations-5", "command": "State", "prompt": "State the overall ionic equation for the oxidation of Fe²⁺ by MnO₄⁻ in acid.", "answer": "MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O.", "status": "draft"}
+		]
+	},
+	{
+		"id": "redox-titrations-manganate",
+		"title": "Iron(II)-manganate(VII) titrations",
+		"topic": "Redox and electrode potentials",
+		"specRefs": ["5.2.3(d)", "5.2.3(e)(i)", "5.2.3(e)(ii)", "1.2.1(h)", "1.2.1(i)"],
+		"prerequisites": ["redox-half-equations", "titration-calculations"],
+		"questions": [
+			{"id": "redox-titrations-manganate-1", "command": "State", "prompt": "State the colour change at the end point when KMnO₄ is added from a burette to acidified Fe²⁺.", "answer": "Colourless (very pale green) to the first permanent pale pink.", "status": "draft"},
+			{"id": "redox-titrations-manganate-2", "command": "Name", "prompt": "Name the acid used to acidify a manganate(VII) titration.", "answer": "Dilute sulfuric acid.", "status": "draft"},
+			{"id": "redox-titrations-manganate-3", "command": "State", "prompt": "State why hydrochloric acid is not used to acidify a manganate(VII) titration.", "answer": "MnO₄⁻ would oxidise Cl⁻ to Cl₂, giving a titre that is too large.", "status": "draft"},
+			{"id": "redox-titrations-manganate-4", "command": "State", "prompt": "State why the top of the meniscus is read for potassium manganate(VII) in a burette.", "answer": "The solution is so dark that the bottom of the meniscus cannot be seen.", "status": "draft"},
+			{"id": "redox-titrations-manganate-5", "command": "Calculate", "prompt": "Calculate the concentration of Fe²⁺ if 25.0 cm³ reacts with 20.00 cm³ of 0.0200 mol dm⁻³ MnO₄⁻.", "answer": "0.0800 mol dm⁻³.", "status": "draft"}
+		]
+	},
+	{
+		"id": "redox-titrations-thiosulfate",
+		"title": "Iodine-thiosulfate titrations",
+		"topic": "Redox and electrode potentials",
+		"specRefs": ["5.2.3(d)", "5.2.3(e)(i)", "5.2.3(e)(ii)", "1.1.4(a)"],
+		"prerequisites": ["redox-half-equations", "titration-calculations"],
+		"questions": [
+			{"id": "redox-titrations-thiosulfate-1", "command": "State", "prompt": "State the ionic equation for the reaction between iodine and thiosulfate ions.", "answer": "2S₂O₃²⁻ + I₂ → 2I⁻ + S₄O₆²⁻.", "status": "draft"},
+			{"id": "redox-titrations-thiosulfate-2", "command": "State", "prompt": "State the indicator used in an iodine–thiosulfate titration and the colour change at the end point.", "answer": "Starch; blue-black to colourless.", "status": "draft"},
+			{"id": "redox-titrations-thiosulfate-3", "command": "State", "prompt": "State why starch is added only when the iodine colour has become pale straw.", "answer": "If added earlier, iodine binds strongly to the starch and the end point is not sharp.", "status": "draft"},
+			{"id": "redox-titrations-thiosulfate-4", "command": "State", "prompt": "State the ionic equation for the reaction of Cu²⁺ with excess I⁻.", "answer": "2Cu²⁺ + 4I⁻ → 2CuI + I₂.", "status": "draft"},
+			{"id": "redox-titrations-thiosulfate-5", "command": "Calculate", "prompt": "Calculate the amount of Cu²⁺ in a sample whose liberated iodine needs 22.00 cm³ of 0.100 mol dm⁻³ thiosulfate.", "answer": "2.20 × 10⁻³ mol.", "status": "draft"}
+		]
+	},
+	{
+		"id": "standard-electrode-potentials",
+		"title": "Standard electrode potentials and measuring cell potentials",
+		"topic": "Redox and electrode potentials",
+		"specRefs": ["5.2.3(f)", "5.2.3(g)", "1.2.2(j)"],
+		"prerequisites": ["redox-half-equations", "dynamic-equilibrium-le-chatelier"],
+		"questions": [
+			{"id": "standard-electrode-potentials-1", "command": "Define", "prompt": "Define standard electrode potential.", "answer": "The e.m.f. of a half-cell compared with a standard hydrogen half-cell, at 298 K, solution concentrations of 1 mol dm⁻³ and gas pressures of 100 kPa.", "status": "draft"},
+			{"id": "standard-electrode-potentials-2", "command": "State", "prompt": "State the standard electrode potential of the standard hydrogen electrode.", "answer": "0 V.", "status": "draft"},
+			{"id": "standard-electrode-potentials-3", "command": "State", "prompt": "State the purpose of a salt bridge in an electrochemical cell.", "answer": "It completes the circuit by allowing ions to move between the half-cells.", "status": "draft"},
+			{"id": "standard-electrode-potentials-4", "command": "Name", "prompt": "Name the electrode used in an Fe³⁺/Fe²⁺ half-cell.", "answer": "Platinum.", "status": "draft"},
+			{"id": "standard-electrode-potentials-5", "command": "State", "prompt": "State why a high-resistance voltmeter is used to measure a cell potential.", "answer": "So that (almost) no current flows.", "status": "draft"}
+		]
+	},
+	{
+		"id": "cell-potential-feasibility",
+		"title": "Cell potentials and predicting feasibility",
+		"topic": "Redox and electrode potentials",
+		"specRefs": ["5.2.3(h)", "5.2.3(i)"],
+		"prerequisites": ["standard-electrode-potentials"],
+		"questions": [
+			{"id": "cell-potential-feasibility-1", "command": "Calculate", "prompt": "Calculate the standard cell potential of a cell made from Zn²⁺/Zn (E⦵ = −0.76 V) and Cu²⁺/Cu (E⦵ = +0.34 V) half-cells.", "answer": "1.10 V.", "status": "draft"},
+			{"id": "cell-potential-feasibility-2", "command": "State", "prompt": "State the direction of electron flow in the wire of a Zn/Cu cell (E⦵: Zn²⁺/Zn −0.76 V, Cu²⁺/Cu +0.34 V).", "answer": "From zinc to copper.", "status": "draft"},
+			{"id": "cell-potential-feasibility-3", "command": "Deduce", "prompt": "Deduce whether Fe³⁺ can oxidise I⁻ under standard conditions (E⦵: Fe³⁺/Fe²⁺ +0.77 V, I₂/I⁻ +0.54 V).", "answer": "Yes, because the Fe³⁺/Fe²⁺ system has the more positive E⦵.", "status": "draft"},
+			{"id": "cell-potential-feasibility-4", "command": "State", "prompt": "State the strongest reducing agent among Mg, Zn and Cu (E⦵ of M²⁺/M: Mg −2.37 V, Zn −0.76 V, Cu +0.34 V).", "answer": "Mg.", "status": "draft"},
+			{"id": "cell-potential-feasibility-5", "command": "State", "prompt": "State one reason why a reaction predicted to be feasible from E⦵ values may not occur.", "answer": "The activation energy is high (slow rate), or the concentrations or conditions are not standard.", "status": "draft"}
+		]
+	},
+	{
+		"id": "storage-fuel-cells",
+		"title": "Storage cells and fuel cells",
+		"topic": "Redox and electrode potentials",
+		"specRefs": ["5.2.3(j)", "5.2.3(k)"],
+		"prerequisites": ["cell-potential-feasibility"],
+		"questions": [
+			{"id": "storage-fuel-cells-1", "command": "State", "prompt": "State what a fuel cell uses to create a voltage.", "answer": "The energy from the reaction of a fuel with oxygen.", "status": "draft"},
+			{"id": "storage-fuel-cells-2", "command": "State", "prompt": "State what is supplied to each of the two electrodes of a hydrogen fuel cell.", "answer": "Hydrogen (the fuel) to one electrode and oxygen to the other.", "status": "draft"},
+			{"id": "storage-fuel-cells-3", "command": "State", "prompt": "State whether oxidation or reduction occurs at the electrode of a fuel cell that is supplied with the fuel.", "answer": "Oxidation (electrons are released).", "status": "draft"},
+			{"id": "storage-fuel-cells-4", "command": "Calculate", "prompt": "Calculate the cell potential of an alkaline hydrogen fuel cell from these electrode potentials: fuel half-cell −0.83 V, oxygen half-cell +0.40 V.", "answer": "1.23 V.", "status": "draft"},
+			{"id": "storage-fuel-cells-5", "command": "State", "prompt": "State how a rechargeable storage cell differs from a non-rechargeable cell.", "answer": "Its cell reactions can be reversed by applying an external voltage.", "status": "draft"}
+		]
+	}
+]

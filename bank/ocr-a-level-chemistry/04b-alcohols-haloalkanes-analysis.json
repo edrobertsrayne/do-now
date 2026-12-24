@@ -1,0 +1,172 @@
+[
+	{
+		"id": "alcohol-properties",
+		"title": "Alcohols: hydrogen bonding and classification",
+		"topic": "Alcohols",
+		"specRefs": ["4.2.1(a)"],
+		"prerequisites": ["functional-groups-homologous-series", "hydrogen-bonding"],
+		"questions": [
+			{"id": "alcohol-properties-1", "command": "Explain", "prompt": "Explain why alcohols are less volatile than alkanes of similar molecular mass.", "answer": "Alcohol molecules form hydrogen bonds with each other, which are stronger than the London forces between alkane molecules.", "status": "draft"},
+			{"id": "alcohol-properties-2", "command": "Explain", "prompt": "Explain why ethanol is soluble in water.", "answer": "Its O–H group forms hydrogen bonds with water molecules.", "status": "draft"},
+			{"id": "alcohol-properties-3", "command": "State", "prompt": "State how to recognise a secondary alcohol.", "answer": "The carbon atom bonded to the –OH group is attached to two other carbon atoms (and one hydrogen atom).", "status": "draft"},
+			{"id": "alcohol-properties-4", "command": "State", "prompt": "State the class of alcohol to which 2-methylpropan-2-ol belongs.", "answer": "Tertiary.", "status": "draft"},
+			{"id": "alcohol-properties-5", "command": "State", "prompt": "State the class of alcohol to which 2-methylpropan-1-ol belongs.", "answer": "Primary.", "status": "draft"}
+		]
+	},
+	{
+		"id": "alcohol-oxidation",
+		"title": "Combustion and oxidation of alcohols",
+		"topic": "Alcohols",
+		"specRefs": ["4.2.1(b)", "4.2.1(c)", "1.2.2(d)(iii)"],
+		"prerequisites": ["alcohol-properties", "redox-reactions"],
+		"questions": [
+			{"id": "alcohol-oxidation-1", "command": "State", "prompt": "State the reagents used to oxidise an alcohol and the colour change seen.", "answer": "Potassium dichromate(VI) and dilute sulfuric acid: orange to green.", "status": "draft"},
+			{"id": "alcohol-oxidation-2", "command": "State", "prompt": "State the organic product and the technique used when a primary alcohol is partially oxidised.", "answer": "An aldehyde, distilled off as it forms.", "status": "draft"},
+			{"id": "alcohol-oxidation-3", "command": "State", "prompt": "State the organic product and the conditions for complete oxidation of a primary alcohol.", "answer": "A carboxylic acid: excess oxidising agent, heated under reflux.", "status": "draft"},
+			{"id": "alcohol-oxidation-4", "command": "State", "prompt": "State the organic product formed when a secondary alcohol is oxidised.", "answer": "A ketone.", "status": "draft"},
+			{"id": "alcohol-oxidation-5", "command": "State", "prompt": "State what is observed when a tertiary alcohol is warmed with acidified potassium dichromate(VI).", "answer": "No change: the solution stays orange.", "status": "draft"}
+		]
+	},
+	{
+		"id": "alcohol-elimination-substitution",
+		"title": "Elimination and halide substitution reactions of alcohols",
+		"topic": "Alcohols",
+		"specRefs": ["4.2.1(d)", "4.2.1(e)"],
+		"prerequisites": ["alcohol-properties", "alkene-addition-reactions"],
+		"questions": [
+			{"id": "alcohol-elimination-substitution-1", "command": "State", "prompt": "State the reagent type and condition needed to dehydrate an alcohol.", "answer": "An acid catalyst (such as concentrated H₃PO₄ or H₂SO₄) and heat.", "status": "draft"},
+			{"id": "alcohol-elimination-substitution-2", "command": "Name", "prompt": "Name the type of reaction when an alcohol loses water to form an alkene.", "answer": "Elimination.", "status": "draft"},
+			{"id": "alcohol-elimination-substitution-3", "command": "Name", "prompt": "Name the alkenes that can form when butan-2-ol is dehydrated.", "answer": "But-1-ene, E-but-2-ene and Z-but-2-ene.", "status": "draft"},
+			{"id": "alcohol-elimination-substitution-4", "command": "State", "prompt": "State the reagents used to convert an alcohol into a bromoalkane.", "answer": "Sodium bromide and sulfuric acid (to form HBr).", "status": "draft"},
+			{"id": "alcohol-elimination-substitution-5", "command": "Name", "prompt": "Name the organic product when propan-2-ol is heated with sodium chloride and sulfuric acid.", "answer": "2-Chloropropane.", "status": "draft"}
+		]
+	},
+	{
+		"id": "haloalkane-hydrolysis",
+		"title": "Hydrolysis of haloalkanes and nucleophilic substitution",
+		"topic": "Haloalkanes",
+		"specRefs": ["4.2.2(a)(i)", "4.2.2(b)", "4.2.2(c)"],
+		"prerequisites": ["alcohol-properties", "bond-fission-curly-arrows"],
+		"questions": [
+			{"id": "haloalkane-hydrolysis-1", "command": "Define", "prompt": "Define the term nucleophile.", "answer": "An electron pair donor.", "status": "draft"},
+			{"id": "haloalkane-hydrolysis-2", "command": "State", "prompt": "State the reagent and conditions used to hydrolyse a haloalkane to an alcohol.", "answer": "Aqueous sodium hydroxide, heated under reflux.", "status": "draft"},
+			{"id": "haloalkane-hydrolysis-3", "command": "Name", "prompt": "Name the mechanism for the hydrolysis of a primary haloalkane by hydroxide ions.", "answer": "Nucleophilic substitution.", "status": "draft"},
+			{"id": "haloalkane-hydrolysis-4", "command": "State", "prompt": "State the type of fission of the carbon–halogen bond during hydrolysis by hydroxide ions.", "answer": "Heterolytic fission.", "status": "draft"},
+			{"id": "haloalkane-hydrolysis-5", "command": "Explain", "prompt": "Explain why the carbon atom bonded to a halogen is attacked by nucleophiles.", "answer": "The C–halogen bond is polar, so the carbon atom is δ+ and attracts the lone pair of the nucleophile.", "status": "draft"}
+		]
+	},
+	{
+		"id": "haloalkane-hydrolysis-rates",
+		"title": "Comparing rates of hydrolysis of haloalkanes",
+		"topic": "Haloalkanes",
+		"specRefs": ["4.2.2(a)(ii)", "4.2.2(d)", "1.1.1(b)"],
+		"prerequisites": ["haloalkane-hydrolysis", "halide-ion-tests"],
+		"questions": [
+			{"id": "haloalkane-hydrolysis-rates-1", "command": "State", "prompt": "State the reagents used to compare the rates of hydrolysis of haloalkanes.", "answer": "Aqueous silver nitrate in ethanol (water is the nucleophile).", "status": "draft"},
+			{"id": "haloalkane-hydrolysis-rates-2", "command": "State", "prompt": "State the order of rate of hydrolysis of 1-chlorobutane, 1-bromobutane and 1-iodobutane, fastest first.", "answer": "1-Iodobutane, 1-bromobutane, 1-chlorobutane.", "status": "draft"},
+			{"id": "haloalkane-hydrolysis-rates-3", "command": "Explain", "prompt": "Explain why iodoalkanes hydrolyse faster than chloroalkanes.", "answer": "The C–I bond has a lower bond enthalpy than the C–Cl bond, so it breaks more easily.", "status": "draft"},
+			{"id": "haloalkane-hydrolysis-rates-4", "command": "State", "prompt": "State how precipitates with silver nitrate are used to compare the rates of hydrolysis of haloalkanes.", "answer": "Time how long each precipitate takes to appear: the shorter the time, the faster the hydrolysis.", "status": "draft"},
+			{"id": "haloalkane-hydrolysis-rates-5", "command": "State", "prompt": "State two variables to control when comparing rates of hydrolysis of different haloalkanes.", "answer": "Any two of: temperature, amount of haloalkane, concentration of silver nitrate, volume of ethanol.", "status": "draft"}
+		]
+	},
+	{
+		"id": "cfcs-ozone",
+		"title": "CFCs, radicals and ozone depletion",
+		"topic": "Haloalkanes",
+		"specRefs": ["4.2.2(e)"],
+		"prerequisites": ["radical-substitution"],
+		"questions": [
+			{"id": "cfcs-ozone-1", "command": "State", "prompt": "State the benefit of the ozone layer to life on Earth.", "answer": "It absorbs much of the harmful ultraviolet radiation from the Sun.", "status": "draft"},
+			{"id": "cfcs-ozone-2", "command": "Name", "prompt": "Name the radical produced from CFCs that catalyses the breakdown of ozone.", "answer": "The chlorine radical, Cl•.", "status": "draft"},
+			{"id": "cfcs-ozone-3", "command": "State", "prompt": "State what breaks the C–Cl bond in a CFC in the upper atmosphere.", "answer": "Ultraviolet radiation (homolytic fission).", "status": "draft"},
+			{"id": "cfcs-ozone-4", "command": "Write", "prompt": "Write the two propagation steps for the breakdown of ozone catalysed by Cl•.", "answer": "Cl• + O₃ → ClO• + O₂, then ClO• + O → Cl• + O₂.", "status": "draft"},
+			{"id": "cfcs-ozone-5", "command": "Write", "prompt": "Write the overall equation for the breakdown of ozone catalysed by NO radicals.", "answer": "O₃ + O → 2O₂", "status": "draft"}
+		]
+	},
+	{
+		"id": "organic-liquid-preparation",
+		"title": "Quickfit apparatus, distillation, reflux and purifying an organic liquid",
+		"topic": "Organic synthesis",
+		"specRefs": ["4.2.3(a)(i)", "4.2.3(a)(ii)", "1.2.2(b)", "1.2.2(d)(ii)", "1.2.2(g)(ii)", "1.2.2(k)"],
+		"prerequisites": ["alcohol-oxidation", "alcohol-elimination-substitution"],
+		"questions": [
+			{"id": "organic-liquid-preparation-1", "command": "Explain", "prompt": "Explain why a reaction mixture is heated under reflux.", "answer": "It can be heated for a long time without volatile reactants or products escaping, as vapour condenses and returns to the flask.", "status": "draft"},
+			{"id": "organic-liquid-preparation-2", "command": "State", "prompt": "State why anti-bumping granules are added to a flask before heating.", "answer": "To give smooth boiling.", "status": "draft"},
+			{"id": "organic-liquid-preparation-3", "command": "Describe", "prompt": "Describe how to separate an organic liquid from an aqueous layer.", "answer": "Put the mixture in a separating funnel, let the layers settle, then run off the lower (denser) layer.", "status": "draft"},
+			{"id": "organic-liquid-preparation-4", "command": "State", "prompt": "State why an impure organic liquid may be washed with aqueous sodium carbonate.", "answer": "To remove acid impurities.", "status": "draft"},
+			{"id": "organic-liquid-preparation-5", "command": "Name", "prompt": "Name a suitable drying agent for an organic liquid.", "answer": "Anhydrous magnesium sulfate (or anhydrous calcium chloride).", "status": "draft"},
+			{"id": "organic-liquid-preparation-6", "command": "State", "prompt": "State where the thermometer bulb is placed during distillation.", "answer": "Level with the side arm leading to the condenser.", "status": "draft"},
+			{"id": "organic-liquid-preparation-7", "command": "State", "prompt": "State where water enters a Liebig condenser.", "answer": "At the lower end (and leaves at the top).", "status": "draft"}
+		]
+	},
+	{
+		"id": "two-stage-synthesis",
+		"title": "Identifying functional groups and two-stage synthetic routes",
+		"topic": "Organic synthesis",
+		"specRefs": ["4.2.3(b)", "4.2.3(c)"],
+		"prerequisites": ["alcohol-oxidation", "alcohol-elimination-substitution", "haloalkane-hydrolysis"],
+		"questions": [
+			{"id": "two-stage-synthesis-1", "command": "State", "prompt": "State the reagents and conditions for each stage in converting 1-bromopropane to propanoic acid via propan-1-ol.", "answer": "Stage 1: aqueous NaOH, reflux. Stage 2: K₂Cr₂O₇ and H₂SO₄ in excess, reflux.", "status": "draft"},
+			{"id": "two-stage-synthesis-2", "command": "Name", "prompt": "Name the intermediate when ethene is converted into ethanal in two stages by hydration then oxidation.", "answer": "Ethanol.", "status": "draft"},
+			{"id": "two-stage-synthesis-3", "command": "Name", "prompt": "Name the intermediate when propan-2-ol is converted into 1,2-dibromopropane in two stages.", "answer": "Propene.", "status": "draft"},
+			{"id": "two-stage-synthesis-4", "command": "State", "prompt": "State the reagents for each stage in converting but-2-ene into butanone.", "answer": "Stage 1: steam with an acid catalyst. Stage 2: K₂Cr₂O₇ and H₂SO₄.", "status": "draft"},
+			{"id": "two-stage-synthesis-5", "command": "Name", "prompt": "Name the functional groups in CH₂=CHCH₂OH.", "answer": "Alkene and (primary) alcohol.", "status": "draft"}
+		]
+	},
+	{
+		"id": "infrared-spectroscopy",
+		"title": "Infrared spectroscopy of organic compounds",
+		"topic": "Analytical techniques",
+		"specRefs": ["4.2.4(a)", "4.2.4(c)", "4.2.4(d)"],
+		"prerequisites": ["functional-groups-homologous-series"],
+		"questions": [
+			{"id": "infrared-spectroscopy-1", "command": "State", "prompt": "State what happens to covalent bonds when they absorb infrared radiation.", "answer": "They vibrate more (stretch and bend).", "status": "draft"},
+			{"id": "infrared-spectroscopy-2", "command": "State", "prompt": "State the wavenumber range of the C=O absorption.", "answer": "1630–1820 cm⁻¹.", "status": "draft"},
+			{"id": "infrared-spectroscopy-3", "command": "State", "prompt": "State the wavenumber range of the O–H absorption in alcohols.", "answer": "3200–3600 cm⁻¹.", "status": "draft"},
+			{"id": "infrared-spectroscopy-4", "command": "State", "prompt": "State the wavenumber range of the broad O–H absorption in carboxylic acids.", "answer": "2500–3300 cm⁻¹.", "status": "draft"},
+			{"id": "infrared-spectroscopy-5", "command": "Name", "prompt": "Name the region of an infrared spectrum, below about 1500 cm⁻¹, used to identify a compound by comparison with a database.", "answer": "The fingerprint region.", "status": "draft"}
+		]
+	},
+	{
+		"id": "infrared-applications",
+		"title": "Infrared absorption, global warming, pollution monitoring and breathalysers",
+		"topic": "Analytical techniques",
+		"specRefs": ["4.2.4(b)", "4.2.4(e)"],
+		"prerequisites": ["infrared-spectroscopy"],
+		"questions": [
+			{"id": "infrared-applications-1", "command": "Name", "prompt": "Name three atmospheric gases whose bonds absorb infrared radiation and contribute to global warming.", "answer": "Carbon dioxide, water vapour and methane.", "status": "draft"},
+			{"id": "infrared-applications-2", "command": "Explain", "prompt": "Explain how greenhouse gases contribute to global warming.", "answer": "Their bonds absorb infrared radiation emitted by the Earth, which stops some of this energy escaping to space.", "status": "draft"},
+			{"id": "infrared-applications-3", "command": "State", "prompt": "State one use of infrared spectroscopy in monitoring air quality.", "answer": "Measuring the concentrations of polluting gases, such as CO or NO.", "status": "draft"},
+			{"id": "infrared-applications-4", "command": "State", "prompt": "State one use of infrared spectroscopy in road traffic law enforcement.", "answer": "Measuring the concentration of ethanol in breath with a breathalyser.", "status": "draft"},
+			{"id": "infrared-applications-5", "command": "State", "prompt": "State one change in energy use encouraged by evidence linking infrared absorption to global warming.", "answer": "A move towards renewable energy resources (less burning of fossil fuels).", "status": "draft"}
+		]
+	},
+	{
+		"id": "mass-spectrometry-organic",
+		"title": "Mass spectra: molecular ion and fragmentation peaks",
+		"topic": "Analytical techniques",
+		"specRefs": ["4.2.4(f)", "4.2.4(g)"],
+		"prerequisites": ["mass-spectrometry-isotopes", "functional-groups-homologous-series"],
+		"questions": [
+			{"id": "mass-spectrometry-organic-1", "command": "State", "prompt": "State how the molecular mass of a compound is found from its mass spectrum.", "answer": "It equals the m/z value of the molecular ion (M⁺) peak.", "status": "draft"},
+			{"id": "mass-spectrometry-organic-2", "command": "Explain", "prompt": "Explain why a mass spectrum may have a small M+1 peak.", "answer": "Some molecules contain a ¹³C atom.", "status": "draft"},
+			{"id": "mass-spectrometry-organic-3", "command": "Name", "prompt": "Name the ion likely to cause a peak at m/z 15.", "answer": "CH₃⁺.", "status": "draft"},
+			{"id": "mass-spectrometry-organic-4", "command": "Name", "prompt": "Name the ion likely to cause a peak at m/z 31 in the spectrum of a primary alcohol.", "answer": "CH₂OH⁺.", "status": "draft"},
+			{"id": "mass-spectrometry-organic-5", "command": "State", "prompt": "State the m/z value of the molecular ion of butane.", "answer": "58.", "status": "draft"}
+		]
+	},
+	{
+		"id": "combined-analysis-ir-ms",
+		"title": "Deducing structures from elemental analysis, mass and IR spectra",
+		"topic": "Analytical techniques",
+		"specRefs": ["4.2.4(h)"],
+		"prerequisites": ["infrared-spectroscopy", "mass-spectrometry-organic", "empirical-molecular-formulae"],
+		"questions": [
+			{"id": "combined-analysis-ir-ms-1", "command": "Deduce", "prompt": "Deduce the empirical formula of a compound containing 52.2% C, 13.0% H and 34.8% O by mass. (Aᵣ: H = 1.0, C = 12.0, O = 16.0)", "answer": "C₂H₆O.", "status": "draft"},
+			{"id": "combined-analysis-ir-ms-2", "command": "Deduce", "prompt": "Deduce the molecular formula of a compound with empirical formula CH₂O and a molecular ion peak at m/z 60.", "answer": "C₂H₄O₂.", "status": "draft"},
+			{"id": "combined-analysis-ir-ms-3", "command": "Deduce", "prompt": "A compound C₂H₄O₂ has infrared absorptions at 2500–3300 cm⁻¹ (broad) and near 1700 cm⁻¹. Identify it.", "answer": "Ethanoic acid.", "status": "draft"},
+			{"id": "combined-analysis-ir-ms-4", "command": "Deduce", "prompt": "A compound has a molecular ion at m/z 46 and a broad infrared absorption at 3200–3600 cm⁻¹. It contains only C, H and O. Identify it.", "answer": "Ethanol.", "status": "draft"},
+			{"id": "combined-analysis-ir-ms-5", "command": "Deduce", "prompt": "A compound C₃H₆O absorbs near 1700 cm⁻¹ and gives no silver mirror with Tollens' reagent. Identify it.", "answer": "Propanone.", "status": "draft"}
+		]
+	}
+]
