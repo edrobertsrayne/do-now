@@ -1,0 +1,314 @@
+[
+	{
+		"id": "photosynthesis-respiration-link",
+		"title": "How photosynthesis and respiration are linked",
+		"topic": "Photosynthesis",
+		"specRefs": ["5.2.1(a)"],
+		"questions": [
+			{"id": "photosynthesis-respiration-link-1", "command": "Name", "prompt": "Name the two products of photosynthesis that are used as raw materials in aerobic respiration.", "answer": "Glucose (organic molecules) and oxygen.", "status": "draft"},
+			{"id": "photosynthesis-respiration-link-2", "command": "Name", "prompt": "Name the two products of aerobic respiration that are used as raw materials in photosynthesis.", "answer": "Carbon dioxide and water.", "status": "draft"},
+			{"id": "photosynthesis-respiration-link-3", "command": "State", "prompt": "State what is meant by the compensation point.", "answer": "The light intensity at which the rate of photosynthesis equals the rate of respiration (no net gas exchange).", "status": "draft"},
+			{"id": "photosynthesis-respiration-link-4", "command": "State", "prompt": "State whether a leaf takes in or gives out carbon dioxide overall when light is below the compensation point.", "answer": "Gives out carbon dioxide.", "status": "draft"},
+			{"id": "photosynthesis-respiration-link-5", "command": "State", "prompt": "State which of photosynthesis and respiration takes place in plant cells in the dark.", "answer": "Respiration only.", "status": "draft"}
+		]
+	},
+	{
+		"id": "chloroplast-structure",
+		"title": "Structure of a chloroplast",
+		"topic": "Photosynthesis",
+		"specRefs": ["5.2.1(b)"],
+		"questions": [
+			{"id": "chloroplast-structure-1", "command": "Name", "prompt": "Name the site of the light-dependent stage of photosynthesis.", "answer": "Thylakoid membranes (of grana and lamellae).", "status": "draft"},
+			{"id": "chloroplast-structure-2", "command": "Name", "prompt": "Name the site of the light-independent stage of photosynthesis.", "answer": "Stroma.", "status": "draft"},
+			{"id": "chloroplast-structure-3", "command": "State", "prompt": "State what a granum is.", "answer": "A stack of thylakoids.", "status": "draft"},
+			{"id": "chloroplast-structure-4", "command": "Name", "prompt": "Name the structures that link one granum to another.", "answer": "Lamellae (intergranal lamellae).", "status": "draft"},
+			{"id": "chloroplast-structure-5", "command": "Explain", "prompt": "Explain why it is useful for a chloroplast to contain its own DNA and ribosomes.", "answer": "It can make some of its own proteins, such as enzymes needed for photosynthesis.", "status": "draft"}
+		]
+	},
+	{
+		"id": "photosynthetic-pigments",
+		"title": "Photosynthetic pigments",
+		"topic": "Photosynthesis",
+		"specRefs": ["5.2.1(c)(i)"],
+		"questions": [
+			{"id": "photosynthetic-pigments-1", "command": "Name", "prompt": "Name the primary pigment at the reaction centre of a photosystem.", "answer": "Chlorophyll a.", "status": "draft"},
+			{"id": "photosynthetic-pigments-2", "command": "State", "prompt": "State the role of the accessory pigments in a light harvesting system.", "answer": "To absorb light energy and pass it to the reaction centre.", "status": "draft"},
+			{"id": "photosynthetic-pigments-3", "command": "Explain", "prompt": "Explain the advantage of having several different photosynthetic pigments.", "answer": "They absorb a wider range of wavelengths of light, so more light energy is used.", "status": "draft"},
+			{"id": "photosynthetic-pigments-4", "command": "Name", "prompt": "Name two accessory pigments found in plants.", "answer": "Any two: chlorophyll b; carotene; xanthophyll (accept carotenoids).", "status": "draft"},
+			{"id": "photosynthetic-pigments-5", "command": "Name", "prompt": "Name the membrane in a chloroplast where photosystems are located.", "answer": "Thylakoid membrane.", "status": "draft"}
+		]
+	},
+	{
+		"id": "pigment-chromatography-practical",
+		"title": "Separating pigments by TLC",
+		"topic": "Photosynthesis",
+		"specRefs": ["5.2.1(c)(ii)"],
+		"questions": [
+			{"id": "pigment-chromatography-practical-1", "command": "State", "prompt": "State why the origin line on a TLC plate is drawn in pencil rather than ink.", "answer": "Pencil does not dissolve in the solvent; ink would separate and contaminate the results.", "status": "draft"},
+			{"id": "pigment-chromatography-practical-2", "command": "State", "prompt": "State why the solvent level must be below the origin line.", "answer": "So the pigments do not dissolve into the solvent in the container.", "status": "draft"},
+			{"id": "pigment-chromatography-practical-3", "command": "Calculate", "prompt": "On a chromatogram the solvent front moves 8.0 cm and a pigment moves 6.0 cm. Calculate the pigment's Rf value.", "answer": "6.0 ÷ 8.0 = 0.75 (no unit).", "status": "draft"},
+			{"id": "pigment-chromatography-practical-4", "command": "Explain", "prompt": "Explain why different pigments travel different distances on a TLC plate.", "answer": "They differ in solubility in the solvent and in attraction to (adsorption on) the stationary phase.", "status": "draft"},
+			{"id": "pigment-chromatography-practical-5", "command": "State", "prompt": "State one safety precaution needed because chromatography solvents are volatile and flammable.", "answer": "Any one: no naked flames; use in a fume cupboard or well-ventilated room; keep the container covered.", "status": "draft"}
+		]
+	},
+	{
+		"id": "light-dependent-stage",
+		"title": "The light-dependent stage",
+		"topic": "Photosynthesis",
+		"specRefs": ["5.2.1(d)"],
+		"questions": [
+			{"id": "light-dependent-stage-1", "command": "State", "prompt": "State what happens to electrons in chlorophyll when light is absorbed.", "answer": "They are excited to a higher energy level and leave the chlorophyll.", "status": "draft"},
+			{"id": "light-dependent-stage-2", "command": "Define", "prompt": "Define photolysis.", "answer": "The splitting of water using light energy.", "status": "draft"},
+			{"id": "light-dependent-stage-3", "command": "Name", "prompt": "Name the three products of the photolysis of water.", "answer": "Hydrogen ions (protons), electrons and oxygen.", "status": "draft"},
+			{"id": "light-dependent-stage-4", "command": "Name", "prompt": "Name the two products of the light-dependent stage that are used in the Calvin cycle.", "answer": "ATP and reduced NADP.", "status": "draft"},
+			{"id": "light-dependent-stage-5", "command": "Name", "prompt": "Name the final acceptor of electrons and hydrogen ions in non-cyclic photophosphorylation.", "answer": "NADP (forming reduced NADP).", "status": "draft"}
+		]
+	},
+	{
+		"id": "cyclic-non-cyclic-photophosphorylation",
+		"title": "Cyclic and non-cyclic photophosphorylation",
+		"topic": "Photosynthesis",
+		"specRefs": ["5.2.1(d)"],
+		"questions": [
+			{"id": "cyclic-non-cyclic-photophosphorylation-1", "command": "Name", "prompt": "Name the photosystem or photosystems used in cyclic photophosphorylation.", "answer": "Photosystem I only.", "status": "draft"},
+			{"id": "cyclic-non-cyclic-photophosphorylation-2", "command": "Name", "prompt": "Name the photosystems used in non-cyclic photophosphorylation.", "answer": "Photosystems I and II.", "status": "draft"},
+			{"id": "cyclic-non-cyclic-photophosphorylation-3", "command": "Name", "prompt": "Name the only useful product of cyclic photophosphorylation.", "answer": "ATP.", "status": "draft"},
+			{"id": "cyclic-non-cyclic-photophosphorylation-4", "command": "Name", "prompt": "Name the three products of non-cyclic photophosphorylation.", "answer": "ATP, reduced NADP and oxygen.", "status": "draft"},
+			{"id": "cyclic-non-cyclic-photophosphorylation-5", "command": "State", "prompt": "State where the electrons lost by photosystem II are replaced from.", "answer": "From water (by photolysis).", "status": "draft"}
+		]
+	},
+	{
+		"id": "calvin-cycle",
+		"title": "The Calvin cycle",
+		"topic": "Photosynthesis",
+		"specRefs": ["5.2.1(e)"],
+		"questions": [
+			{"id": "calvin-cycle-1", "command": "Name", "prompt": "Name the five-carbon compound that accepts carbon dioxide in the Calvin cycle.", "answer": "Ribulose bisphosphate (RuBP).", "status": "draft"},
+			{"id": "calvin-cycle-2", "command": "Name", "prompt": "Name the enzyme that catalyses the fixation of carbon dioxide.", "answer": "RuBisCO (ribulose bisphosphate carboxylase).", "status": "draft"},
+			{"id": "calvin-cycle-3", "command": "State", "prompt": "State how many molecules of GP are formed when one molecule of carbon dioxide is fixed.", "answer": "Two.", "status": "draft"},
+			{"id": "calvin-cycle-4", "command": "Name", "prompt": "Name the two products of the light-dependent stage used to convert GP to TP.", "answer": "ATP and reduced NADP.", "status": "draft"},
+			{"id": "calvin-cycle-5", "command": "State", "prompt": "State how many turns of the Calvin cycle are needed to gain the carbon for one glucose molecule.", "answer": "Six.", "status": "draft"}
+		]
+	},
+	{
+		"id": "triose-phosphate-uses",
+		"title": "Uses of triose phosphate",
+		"topic": "Photosynthesis",
+		"specRefs": ["5.2.1(f)"],
+		"questions": [
+			{"id": "triose-phosphate-uses-1", "command": "Name", "prompt": "Name the compound that most triose phosphate is used to regenerate in the Calvin cycle.", "answer": "Ribulose bisphosphate (RuBP).", "status": "draft"},
+			{"id": "triose-phosphate-uses-2", "command": "State", "prompt": "State the fraction of triose phosphate molecules used to regenerate RuBP when there is no change in RuBP level.", "answer": "Five sixths.", "status": "draft"},
+			{"id": "triose-phosphate-uses-3", "command": "Name", "prompt": "Name two types of biological molecule, other than carbohydrates, that plants can make starting from TP.", "answer": "Lipids and amino acids.", "status": "draft"},
+			{"id": "triose-phosphate-uses-4", "command": "Name", "prompt": "Name the molecule hydrolysed to supply energy for regenerating RuBP from TP.", "answer": "ATP.", "status": "draft"},
+			{"id": "triose-phosphate-uses-5", "command": "Name", "prompt": "Name two carbohydrates that a plant can make from triose phosphate.", "answer": "Any two: glucose; fructose; sucrose; starch; cellulose.", "status": "draft"}
+		]
+	},
+	{
+		"id": "photosynthesis-limiting-factors",
+		"title": "Limiting factors in photosynthesis",
+		"topic": "Photosynthesis",
+		"specRefs": ["5.2.1(g)(i)"],
+		"questions": [
+			{"id": "photosynthesis-limiting-factors-1", "command": "State", "prompt": "State what is meant by a limiting factor.", "answer": "The factor in shortest supply, which restricts the rate of a process; increasing it increases the rate.", "status": "draft"},
+			{"id": "photosynthesis-limiting-factors-2", "command": "Name", "prompt": "Name three factors that can limit the rate of photosynthesis.", "answer": "Light intensity, carbon dioxide concentration and temperature.", "status": "draft"},
+			{"id": "photosynthesis-limiting-factors-3", "command": "Explain", "prompt": "Explain why water stress reduces the rate of photosynthesis.", "answer": "Stomata close, so less carbon dioxide enters the leaf.", "status": "draft"},
+			{"id": "photosynthesis-limiting-factors-4", "command": "Explain", "prompt": "Explain why a temperature well above the optimum reduces the rate of photosynthesis.", "answer": "Enzymes such as RuBisCO denature.", "status": "draft"},
+			{"id": "photosynthesis-limiting-factors-5", "command": "State", "prompt": "As light intensity rises the rate of photosynthesis levels off. State what this shows about light.", "answer": "Light is no longer the limiting factor; something else is limiting.", "status": "draft"}
+		]
+	},
+	{
+		"id": "gp-tp-rubp-levels",
+		"title": "Changing levels of GP, TP and RuBP",
+		"topic": "Photosynthesis",
+		"specRefs": ["5.2.1(g)(i)"],
+		"questions": [
+			{"id": "gp-tp-rubp-levels-1", "command": "State", "prompt": "State what happens to the levels of GP and TP soon after light intensity is greatly reduced.", "answer": "GP rises and TP falls.", "status": "draft"},
+			{"id": "gp-tp-rubp-levels-2", "command": "Explain", "prompt": "Explain why GP builds up when a plant is put in the dark.", "answer": "There is less ATP and reduced NADP to convert GP to TP, while carbon dioxide is still fixed for a short time.", "status": "draft"},
+			{"id": "gp-tp-rubp-levels-3", "command": "State", "prompt": "State what happens to the levels of RuBP and GP soon after carbon dioxide concentration is greatly reduced.", "answer": "RuBP rises and GP falls.", "status": "draft"},
+			{"id": "gp-tp-rubp-levels-4", "command": "Explain", "prompt": "Explain why the TP level falls when carbon dioxide concentration is greatly reduced.", "answer": "Less GP is formed to be reduced to TP, while TP is still used to make RuBP.", "status": "draft"},
+			{"id": "gp-tp-rubp-levels-5", "command": "State", "prompt": "State what happens to GP and TP levels when temperature rises far enough to denature RuBisCO.", "answer": "Both fall.", "status": "draft"}
+		]
+	},
+	{
+		"id": "photosynthesis-rate-investigations",
+		"title": "Investigating the rate of photosynthesis",
+		"topic": "Photosynthesis",
+		"specRefs": ["5.2.1(g)(ii)"],
+		"questions": [
+			{"id": "photosynthesis-rate-investigations-1", "command": "Name", "prompt": "Name the substance added to water to supply carbon dioxide to an aquatic plant.", "answer": "Sodium (or potassium) hydrogencarbonate.", "status": "draft"},
+			{"id": "photosynthesis-rate-investigations-2", "command": "Describe", "prompt": "Describe how light intensity is usually varied when investigating photosynthesis in pondweed.", "answer": "Change the distance between the lamp and the plant.", "status": "draft"},
+			{"id": "photosynthesis-rate-investigations-3", "command": "Calculate", "prompt": "A gas volume of 40 mm³ is read with an uncertainty of ±1 mm³. Calculate the percentage error.", "answer": "(1 ÷ 40) × 100 = 2.5%.", "status": "draft"},
+			{"id": "photosynthesis-rate-investigations-4", "command": "Give", "prompt": "Give one reason why measuring gas volume with a photosynthometer is better than counting bubbles.", "answer": "Bubbles vary in size, so measuring volume is more accurate.", "status": "draft"},
+			{"id": "photosynthesis-rate-investigations-5", "command": "Suggest", "prompt": "Suggest one improvement to stop the lamp changing the temperature in a pondweed investigation.", "answer": "Any one: stand the tube in a water bath; place a water-filled heat shield between lamp and plant; use an LED lamp.", "status": "draft"}
+		]
+	},
+	{
+		"id": "need-for-cellular-respiration",
+		"title": "Why cells respire",
+		"topic": "Respiration",
+		"specRefs": ["5.2.2(a)"],
+		"questions": [
+			{"id": "need-for-cellular-respiration-1", "command": "State", "prompt": "State the purpose of cellular respiration.", "answer": "To transfer energy from organic molecules to ATP, for use by the cell.", "status": "draft"},
+			{"id": "need-for-cellular-respiration-2", "command": "Give", "prompt": "Give one use of ATP in plant root cells.", "answer": "Any one: active transport of mineral ions; synthesis of molecules such as proteins; cell division.", "status": "draft"},
+			{"id": "need-for-cellular-respiration-3", "command": "Give", "prompt": "Give two uses of ATP in animals.", "answer": "Any two: muscle contraction; active transport; protein or other synthesis; nerve impulses (ion pumps); exocytosis.", "status": "draft"},
+			{"id": "need-for-cellular-respiration-4", "command": "Name", "prompt": "Name a type of metabolic reaction, needing ATP, that builds large molecules from small ones.", "answer": "Anabolic reactions (anabolism).", "status": "draft"},
+			{"id": "need-for-cellular-respiration-5", "command": "Name", "prompt": "Name the products formed when ATP is hydrolysed.", "answer": "ADP and inorganic phosphate.", "status": "draft"}
+		]
+	},
+	{
+		"id": "mitochondrion-structure",
+		"title": "Structure of a mitochondrion",
+		"topic": "Respiration",
+		"specRefs": ["5.2.2(b)"],
+		"questions": [
+			{"id": "mitochondrion-structure-1", "command": "Name", "prompt": "Name the folds of the inner mitochondrial membrane.", "answer": "Cristae.", "status": "draft"},
+			{"id": "mitochondrion-structure-2", "command": "Name", "prompt": "Name the fluid-filled region of a mitochondrion where the Krebs cycle takes place.", "answer": "Matrix.", "status": "draft"},
+			{"id": "mitochondrion-structure-3", "command": "Explain", "prompt": "Explain the advantage of the inner mitochondrial membrane being highly folded.", "answer": "A larger surface area for electron carriers and ATP synthase.", "status": "draft"},
+			{"id": "mitochondrion-structure-4", "command": "Name", "prompt": "Name the space between the two mitochondrial membranes.", "answer": "Intermembrane space.", "status": "draft"},
+			{"id": "mitochondrion-structure-5", "command": "State", "prompt": "State why mitochondria contain their own DNA and ribosomes.", "answer": "To make some of their own proteins, such as enzymes and electron carrier proteins.", "status": "draft"}
+		]
+	},
+	{
+		"id": "glycolysis",
+		"title": "Glycolysis",
+		"topic": "Respiration",
+		"specRefs": ["5.2.2(c)"],
+		"questions": [
+			{"id": "glycolysis-1", "command": "State", "prompt": "State where in a cell glycolysis takes place.", "answer": "Cytoplasm (cytosol).", "status": "draft"},
+			{"id": "glycolysis-2", "command": "Name", "prompt": "Name the six-carbon compound formed when glucose is phosphorylated using two ATP.", "answer": "Hexose bisphosphate.", "status": "draft"},
+			{"id": "glycolysis-3", "command": "Name", "prompt": "Name the two three-carbon molecules formed when hexose bisphosphate splits.", "answer": "Two molecules of triose phosphate.", "status": "draft"},
+			{"id": "glycolysis-4", "command": "State", "prompt": "State the net yield of ATP and of reduced NAD from glycolysis of one glucose molecule.", "answer": "2 ATP (net) and 2 reduced NAD.", "status": "draft"},
+			{"id": "glycolysis-5", "command": "Name", "prompt": "Name the final product of glycolysis and the number of molecules formed per glucose.", "answer": "Pyruvate; two.", "status": "draft"}
+		]
+	},
+	{
+		"id": "link-reaction",
+		"title": "The link reaction",
+		"topic": "Respiration",
+		"specRefs": ["5.2.2(d)"],
+		"questions": [
+			{"id": "link-reaction-1", "command": "State", "prompt": "State where the link reaction takes place in a eukaryotic cell.", "answer": "Mitochondrial matrix.", "status": "draft"},
+			{"id": "link-reaction-2", "command": "Name", "prompt": "Name the two types of reaction that pyruvate undergoes in the link reaction.", "answer": "Decarboxylation and dehydrogenation (oxidation).", "status": "draft"},
+			{"id": "link-reaction-3", "command": "State", "prompt": "State the number of carbon atoms in the acetyl group formed from pyruvate.", "answer": "Two.", "status": "draft"},
+			{"id": "link-reaction-4", "command": "State", "prompt": "State the number of molecules of carbon dioxide and reduced NAD made in the link reaction per glucose.", "answer": "2 carbon dioxide and 2 reduced NAD.", "status": "draft"},
+			{"id": "link-reaction-5", "command": "Name", "prompt": "Name the compound that carries the acetyl group into the Krebs cycle.", "answer": "Acetyl coenzyme A (acetyl CoA).", "status": "draft"}
+		]
+	},
+	{
+		"id": "krebs-cycle",
+		"title": "The Krebs cycle",
+		"topic": "Respiration",
+		"specRefs": ["5.2.2(e)"],
+		"questions": [
+			{"id": "krebs-cycle-1", "command": "Name", "prompt": "Name the compound that combines with the acetyl group of acetyl CoA to form citrate.", "answer": "Oxaloacetate.", "status": "draft"},
+			{"id": "krebs-cycle-2", "command": "State", "prompt": "State the number of molecules of carbon dioxide released in one turn of the Krebs cycle.", "answer": "Two.", "status": "draft"},
+			{"id": "krebs-cycle-3", "command": "State", "prompt": "State the number of reduced NAD and reduced FAD molecules made in one turn of the Krebs cycle.", "answer": "3 reduced NAD and 1 reduced FAD.", "status": "draft"},
+			{"id": "krebs-cycle-4", "command": "Name", "prompt": "Name the way in which ATP is made directly in the Krebs cycle.", "answer": "Substrate level phosphorylation.", "status": "draft"},
+			{"id": "krebs-cycle-5", "command": "State", "prompt": "State how many times the Krebs cycle turns for each molecule of glucose respired aerobically.", "answer": "Twice.", "status": "draft"}
+		]
+	},
+	{
+		"id": "respiratory-coenzymes",
+		"title": "Coenzymes in respiration",
+		"topic": "Respiration",
+		"specRefs": ["5.2.2(f)"],
+		"questions": [
+			{"id": "respiratory-coenzymes-1", "command": "State", "prompt": "State the role of NAD in respiration.", "answer": "It accepts hydrogen (is reduced) and carries it to the electron transport chain or other reactions.", "status": "draft"},
+			{"id": "respiratory-coenzymes-2", "command": "Name", "prompt": "Name the coenzyme that accepts hydrogen only in the Krebs cycle, not in glycolysis or the link reaction.", "answer": "FAD.", "status": "draft"},
+			{"id": "respiratory-coenzymes-3", "command": "State", "prompt": "State the role of coenzyme A.", "answer": "It carries acetyl groups from the link reaction to the Krebs cycle.", "status": "draft"},
+			{"id": "respiratory-coenzymes-4", "command": "State", "prompt": "State what happens to reduced NAD at the electron transport chain.", "answer": "It is oxidised to NAD, releasing hydrogen atoms (protons and electrons).", "status": "draft"},
+			{"id": "respiratory-coenzymes-5", "command": "Explain", "prompt": "Explain why NAD must be regenerated for respiration to continue.", "answer": "Cells have a limited amount, and NAD is needed to accept hydrogen in glycolysis and later stages.", "status": "draft"}
+		]
+	},
+	{
+		"id": "oxidative-phosphorylation",
+		"title": "Oxidative phosphorylation",
+		"topic": "Respiration",
+		"specRefs": ["5.2.2(g)"],
+		"questions": [
+			{"id": "oxidative-phosphorylation-1", "command": "State", "prompt": "State where the electron transport chain of oxidative phosphorylation is located.", "answer": "Inner mitochondrial membrane (cristae).", "status": "draft"},
+			{"id": "oxidative-phosphorylation-2", "command": "Name", "prompt": "Name the final electron acceptor in aerobic respiration.", "answer": "Oxygen.", "status": "draft"},
+			{"id": "oxidative-phosphorylation-3", "command": "Name", "prompt": "Name the substance formed when oxygen accepts electrons and hydrogen ions at the end of the chain.", "answer": "Water.", "status": "draft"},
+			{"id": "oxidative-phosphorylation-4", "command": "Name", "prompt": "Name the two reduced coenzymes that supply electrons to the electron transport chain.", "answer": "Reduced NAD and reduced FAD.", "status": "draft"},
+			{"id": "oxidative-phosphorylation-5", "command": "State", "prompt": "State what happens to the energy level of electrons as they pass along the electron carriers.", "answer": "It falls, releasing energy (used to pump hydrogen ions).", "status": "draft"}
+		]
+	},
+	{
+		"id": "chemiosmotic-theory",
+		"title": "Chemiosmosis",
+		"topic": "Respiration",
+		"specRefs": ["5.2.2(h)"],
+		"questions": [
+			{"id": "chemiosmotic-theory-1", "command": "State", "prompt": "State where hydrogen ions accumulate during chemiosmosis in a mitochondrion.", "answer": "Intermembrane space.", "status": "draft"},
+			{"id": "chemiosmotic-theory-2", "command": "Name", "prompt": "Name the enzyme through which hydrogen ions diffuse to make ATP.", "answer": "ATP synthase.", "status": "draft"},
+			{"id": "chemiosmotic-theory-3", "command": "State", "prompt": "State the direction in which hydrogen ions are pumped by electron carriers in a chloroplast.", "answer": "From the stroma into the thylakoid space.", "status": "draft"},
+			{"id": "chemiosmotic-theory-4", "command": "Explain", "prompt": "Explain why hydrogen ions can pass back across the membrane only through ATP synthase.", "answer": "The phospholipid bilayer is impermeable to them, as they are charged.", "status": "draft"},
+			{"id": "chemiosmotic-theory-5", "command": "State", "prompt": "State the source of the energy used to pump hydrogen ions across the membrane.", "answer": "Energy released as electrons pass along the electron transport chain.", "status": "draft"}
+		]
+	},
+	{
+		"id": "anaerobic-respiration-eukaryotes",
+		"title": "Anaerobic respiration in mammals and yeast",
+		"topic": "Respiration",
+		"specRefs": ["5.2.2(i)(i)"],
+		"questions": [
+			{"id": "anaerobic-respiration-eukaryotes-1", "command": "Name", "prompt": "Name the substance that accepts hydrogen from reduced NAD in anaerobic respiration in mammals.", "answer": "Pyruvate.", "status": "draft"},
+			{"id": "anaerobic-respiration-eukaryotes-2", "command": "Name", "prompt": "Name the two end products of anaerobic respiration in yeast.", "answer": "Ethanol and carbon dioxide.", "status": "draft"},
+			{"id": "anaerobic-respiration-eukaryotes-3", "command": "Name", "prompt": "Name the compound that is reduced to ethanol in yeast.", "answer": "Ethanal.", "status": "draft"},
+			{"id": "anaerobic-respiration-eukaryotes-4", "command": "Explain", "prompt": "Explain why it is important that reduced NAD is reoxidised during anaerobic respiration.", "answer": "It regenerates NAD, so glycolysis can continue and make some ATP.", "status": "draft"},
+			{"id": "anaerobic-respiration-eukaryotes-5", "command": "Explain", "prompt": "Explain why anaerobic respiration yields much less ATP than aerobic respiration.", "answer": "Only glycolysis makes ATP; glucose is not fully oxidised and there is no oxidative phosphorylation.", "status": "draft"}
+		]
+	},
+	{
+		"id": "yeast-respiration-practical",
+		"title": "Investigating respiration in yeast",
+		"topic": "Respiration",
+		"specRefs": ["5.2.2(i)(ii)"],
+		"questions": [
+			{"id": "yeast-respiration-practical-1", "command": "State", "prompt": "State why a layer of oil is added to a yeast suspension when studying anaerobic respiration.", "answer": "To stop oxygen dissolving into the suspension.", "status": "draft"},
+			{"id": "yeast-respiration-practical-2", "command": "State", "prompt": "State why the glucose solution is boiled and cooled before adding yeast in an anaerobic investigation.", "answer": "Boiling removes dissolved oxygen; cooling avoids killing the yeast.", "status": "draft"},
+			{"id": "yeast-respiration-practical-3", "command": "Give", "prompt": "Give one way to measure the rate of carbon dioxide production by yeast.", "answer": "Any one: volume of gas collected per unit time; bubbles per minute; gas pressure or CO₂ sensor with a data logger.", "status": "draft"},
+			{"id": "yeast-respiration-practical-4", "command": "Give", "prompt": "Give two variables to control when comparing aerobic and anaerobic respiration in yeast.", "answer": "Any two: temperature; mass or concentration of yeast; concentration and volume of glucose; pH.", "status": "draft"},
+			{"id": "yeast-respiration-practical-5", "command": "Calculate", "prompt": "Yeast releases 12 cm³ of carbon dioxide in 8 minutes. Calculate the mean rate in cm³ min⁻¹.", "answer": "12 ÷ 8 = 1.5 cm³ min⁻¹.", "status": "draft"}
+		]
+	},
+	{
+		"id": "respiratory-substrates",
+		"title": "Energy values of respiratory substrates",
+		"topic": "Respiration",
+		"specRefs": ["5.2.2(j)"],
+		"questions": [
+			{"id": "respiratory-substrates-1", "command": "Put", "prompt": "Put carbohydrates, lipids and proteins in order of energy released per gram, highest first.", "answer": "Lipids, proteins, carbohydrates.", "status": "draft"},
+			{"id": "respiratory-substrates-2", "command": "Explain", "prompt": "Explain why lipids release more energy per gram than carbohydrates.", "answer": "They have more hydrogen atoms per gram, giving more reduced NAD and so more ATP by oxidative phosphorylation.", "status": "draft"},
+			{"id": "respiratory-substrates-3", "command": "State", "prompt": "State what must happen to amino acids before they can be used as a respiratory substrate.", "answer": "They must be deaminated.", "status": "draft"},
+			{"id": "respiratory-substrates-4", "command": "Name", "prompt": "Name the two molecules produced when a triglyceride is hydrolysed, both of which can be respired.", "answer": "Glycerol and fatty acids.", "status": "draft"},
+			{"id": "respiratory-substrates-5", "command": "Name", "prompt": "Name the usual main respiratory substrate of human brain cells.", "answer": "Glucose.", "status": "draft"}
+		]
+	},
+	{
+		"id": "respiratory-quotient",
+		"title": "Respiratory quotient",
+		"topic": "Respiration",
+		"specRefs": ["5.2.2(k)"],
+		"questions": [
+			{"id": "respiratory-quotient-1", "command": "Calculate", "prompt": "A seed respiring one fatty acid uses 23 molecules of O₂ and makes 16 of CO₂. Calculate the RQ to 2 decimal places.", "answer": "16 ÷ 23 = 0.70.", "status": "draft"},
+			{"id": "respiratory-quotient-2", "command": "Name", "prompt": "Name the substrate being respired aerobically when the RQ is 1.0.", "answer": "Carbohydrate.", "status": "draft"},
+			{"id": "respiratory-quotient-3", "command": "Name", "prompt": "Name the substrate suggested by an RQ of about 0.7.", "answer": "Lipid.", "status": "draft"},
+			{"id": "respiratory-quotient-4", "command": "Name", "prompt": "Name the substrate suggested by an RQ of about 0.9.", "answer": "Protein.", "status": "draft"},
+			{"id": "respiratory-quotient-5", "command": "State", "prompt": "State what an RQ well above 1.0 suggests about an organism's respiration.", "answer": "Some anaerobic respiration is taking place.", "status": "draft"}
+		]
+	},
+	{
+		"id": "respirometer-practical",
+		"title": "Using a respirometer",
+		"topic": "Respiration",
+		"specRefs": ["5.2.2(l)"],
+		"questions": [
+			{"id": "respirometer-practical-1", "command": "State", "prompt": "State the purpose of potassium hydroxide or soda lime in a respirometer.", "answer": "To absorb carbon dioxide, so that changes in gas volume are due to oxygen uptake.", "status": "draft"},
+			{"id": "respirometer-practical-2", "command": "State", "prompt": "State the purpose of a control tube containing glass beads in place of the organisms.", "answer": "To correct for volume changes caused by changes in temperature or pressure.", "status": "draft"},
+			{"id": "respirometer-practical-3", "command": "State", "prompt": "State why a respirometer is left in a water bath for several minutes before readings are taken.", "answer": "To let the temperature (and pressure) inside equilibrate.", "status": "draft"},
+			{"id": "respirometer-practical-4", "command": "State", "prompt": "One repeat gives an oxygen uptake far from the other results. State what should be done with it.", "answer": "Identify it as an anomaly, check or repeat it, and leave it out of the mean.", "status": "draft"},
+			{"id": "respirometer-practical-5", "command": "State", "prompt": "Germinating seeds take up oxygen faster at 25 °C than at 15 °C in a respirometer. State a valid conclusion.", "answer": "The rate of respiration of these seeds is higher at 25 °C than at 15 °C.", "status": "draft"}
+		]
+	}
+]

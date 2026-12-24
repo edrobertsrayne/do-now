@@ -1,0 +1,262 @@
+[
+	{
+		"id": "plant-stress-herbivory-responses",
+		"title": "Plant responses to stress and herbivory",
+		"topic": "Plant and animal responses",
+		"specRefs": ["5.1.5(a)(i)"],
+		"questions": [
+			{"id": "plant-stress-herbivory-responses-1", "command": "State", "prompt": "State what is meant by herbivory.", "answer": "The eating of plants by animals.", "status": "draft"},
+			{"id": "plant-stress-herbivory-responses-2", "command": "Name", "prompt": "Name the group of bitter-tasting nitrogen compounds, including nicotine and caffeine, that deter herbivores.", "answer": "Alkaloids.", "status": "draft"},
+			{"id": "plant-stress-herbivory-responses-3", "command": "State", "prompt": "State what is meant by a pheromone.", "answer": "A chemical released by one organism that affects the behaviour or physiology of another of the same species.", "status": "draft"},
+			{"id": "plant-stress-herbivory-responses-4", "command": "Explain", "prompt": "Explain how folding its leaves when touched can protect Mimosa pudica.", "answer": "It may dislodge or startle insects, or make the plant look less appealing to herbivores.", "status": "draft"},
+			{"id": "plant-stress-herbivory-responses-5", "command": "Give", "prompt": "Give one way a plant may respond to the abiotic stress of drought.", "answer": "Any one: closing stomata; losing leaves; growing longer or deeper roots.", "status": "draft"}
+		]
+	},
+	{
+		"id": "tropisms-in-plants",
+		"title": "Tropisms",
+		"topic": "Plant and animal responses",
+		"specRefs": ["5.1.5(a)(i)"],
+		"questions": [
+			{"id": "tropisms-in-plants-1", "command": "Define", "prompt": "Define tropism.", "answer": "A directional growth response of a plant to a directional stimulus.", "status": "draft"},
+			{"id": "tropisms-in-plants-2", "command": "State", "prompt": "State the stimulus for geotropism.", "answer": "Gravity.", "status": "draft"},
+			{"id": "tropisms-in-plants-3", "command": "Name", "prompt": "Name the tropism shown by a pollen tube growing towards chemicals in the ovule.", "answer": "Chemotropism.", "status": "draft"},
+			{"id": "tropisms-in-plants-4", "command": "Name", "prompt": "Name the tropism shown when a climbing plant's tendril coils around a support.", "answer": "Thigmotropism.", "status": "draft"},
+			{"id": "tropisms-in-plants-5", "command": "State", "prompt": "State whether shoots and roots are each positively or negatively geotropic.", "answer": "Shoots are negatively geotropic; roots are positively geotropic.", "status": "draft"}
+		]
+	},
+	{
+		"id": "tropism-practical",
+		"title": "Investigating phototropism and geotropism",
+		"topic": "Plant and animal responses",
+		"specRefs": ["5.1.5(a)(ii)"],
+		"questions": [
+			{"id": "tropism-practical-1", "command": "Name", "prompt": "Name the apparatus that slowly rotates seedlings to cancel the one-sided effect of gravity.", "answer": "Clinostat.", "status": "draft"},
+			{"id": "tropism-practical-2", "command": "Describe", "prompt": "Describe a suitable control when investigating phototropism using one-sided light.", "answer": "Identical seedlings given light from all sides (or rotated on a clinostat), or kept in the dark.", "status": "draft"},
+			{"id": "tropism-practical-3", "command": "Give", "prompt": "Give two variables to control when investigating phototropism in seedlings.", "answer": "Any two: species; age or starting height; temperature; water; light intensity; time.", "status": "draft"},
+			{"id": "tropism-practical-4", "command": "Give", "prompt": "Give one quantitative measurement that can record the response of a shoot to one-sided light.", "answer": "The angle of bending (with a protractor); accept length of growth.", "status": "draft"},
+			{"id": "tropism-practical-5", "command": "State", "prompt": "State why several seedlings should be used in each treatment of a tropism investigation.", "answer": "To allow a mean to be calculated and anomalies to be identified, as seedlings vary.", "status": "draft"}
+		]
+	},
+	{
+		"id": "plant-hormone-roles",
+		"title": "Roles of plant hormones",
+		"topic": "Plant and animal responses",
+		"specRefs": ["5.1.5(b)"],
+		"questions": [
+			{"id": "plant-hormone-roles-1", "command": "Name", "prompt": "Name the plant hormone that causes stomata to close during water stress.", "answer": "Abscisic acid (ABA).", "status": "draft"},
+			{"id": "plant-hormone-roles-2", "command": "Name", "prompt": "Name the gaseous plant hormone that promotes leaf abscission.", "answer": "Ethene.", "status": "draft"},
+			{"id": "plant-hormone-roles-3", "command": "Name", "prompt": "Name the plant hormone that stimulates seed germination.", "answer": "Gibberellin.", "status": "draft"},
+			{"id": "plant-hormone-roles-4", "command": "State", "prompt": "State what happens to auxin production in a deciduous leaf shortly before leaf fall.", "answer": "It decreases, so the abscission zone becomes more sensitive to ethene.", "status": "draft"},
+			{"id": "plant-hormone-roles-5", "command": "Describe", "prompt": "Describe how guard cells close a stoma after abscisic acid binds to them.", "answer": "Ions leave the guard cells, raising their water potential, so water leaves by osmosis and they become flaccid.", "status": "draft"}
+		]
+	},
+	{
+		"id": "auxin-apical-dominance",
+		"title": "Auxin and apical dominance",
+		"topic": "Plant and animal responses",
+		"specRefs": ["5.1.5(c)"],
+		"questions": [
+			{"id": "auxin-apical-dominance-1", "command": "State", "prompt": "State what is meant by apical dominance.", "answer": "The growing shoot tip inhibits the growth of lateral (side) buds.", "status": "draft"},
+			{"id": "auxin-apical-dominance-2", "command": "State", "prompt": "State what happens to the lateral buds when the tip of a shoot is removed.", "answer": "They start to grow, forming side shoots.", "status": "draft"},
+			{"id": "auxin-apical-dominance-3", "command": "State", "prompt": "In a study, auxin paste is put on a cut shoot tip and side buds stay dormant. State what this suggests.", "answer": "Auxin from the tip inhibits lateral bud growth (maintains apical dominance).", "status": "draft"},
+			{"id": "auxin-apical-dominance-4", "command": "State", "prompt": "State the purpose of adding paste without auxin to some cut shoot tips.", "answer": "As a control, to show the effect is due to auxin, not to the paste or covering the cut.", "status": "draft"},
+			{"id": "auxin-apical-dominance-5", "command": "Describe", "prompt": "Cut shoots are treated with a range of auxin concentrations. Describe the expected effect of higher concentrations on side buds.", "answer": "Higher concentrations inhibit side bud growth more.", "status": "draft"}
+		]
+	},
+	{
+		"id": "gibberellin-evidence",
+		"title": "Gibberellin, stem elongation and germination",
+		"topic": "Plant and animal responses",
+		"specRefs": ["5.1.5(d)"],
+		"questions": [
+			{"id": "gibberellin-evidence-1", "command": "State", "prompt": "State what happens to a genetically dwarf plant that lacks gibberellin when gibberellin is applied.", "answer": "Its stem elongates, growing towards normal height.", "status": "draft"},
+			{"id": "gibberellin-evidence-2", "command": "Name", "prompt": "Name the enzyme whose production gibberellin stimulates in a germinating cereal seed.", "answer": "Amylase.", "status": "draft"},
+			{"id": "gibberellin-evidence-3", "command": "State", "prompt": "Seeds treated with a gibberellin synthesis inhibitor do not germinate. State what would confirm gibberellin is the cause.", "answer": "Adding gibberellin to the treated seeds restores germination.", "status": "draft"},
+			{"id": "gibberellin-evidence-4", "command": "Describe", "prompt": "Describe the usual effect of increasing gibberellin concentration on stem length in dwarf plants.", "answer": "Stem length increases, until a limit is reached.", "status": "draft"},
+			{"id": "gibberellin-evidence-5", "command": "State", "prompt": "State why the amylase produced during germination is important to the seedling.", "answer": "It hydrolyses stored starch to sugars used in respiration and growth.", "status": "draft"}
+		]
+	},
+	{
+		"id": "plant-hormone-practical",
+		"title": "Investigating plant hormones and growth",
+		"topic": "Plant and animal responses",
+		"specRefs": ["5.1.5(e)"],
+		"questions": [
+			{"id": "plant-hormone-practical-1", "command": "Describe", "prompt": "Describe how to make a 10-fold serial dilution of a plant hormone solution.", "answer": "Mix 1 part of the previous solution with 9 parts distilled water, and repeat using each new solution.", "status": "draft"},
+			{"id": "plant-hormone-practical-2", "command": "State", "prompt": "State the dependent variable if the effect of auxin concentration on root growth is investigated.", "answer": "Change in root length (or root growth).", "status": "draft"},
+			{"id": "plant-hormone-practical-3", "command": "Give", "prompt": "Give two variables to control when investigating the effect of a hormone on seedling growth.", "answer": "Any two: species; age or starting length; volume of solution; temperature; light; time.", "status": "draft"},
+			{"id": "plant-hormone-practical-4", "command": "Name", "prompt": "Name a statistical test to compare the mean stem lengths of treated and untreated plants.", "answer": "Student's t-test (unpaired).", "status": "draft"},
+			{"id": "plant-hormone-practical-5", "command": "Calculate", "prompt": "A 1.0 mol dm⁻³ hormone solution is diluted 10-fold three times in series. Calculate the final concentration.", "answer": "1.0 ÷ 10 ÷ 10 ÷ 10 = 0.001 mol dm⁻³.", "status": "draft"}
+		]
+	},
+	{
+		"id": "commercial-plant-hormones",
+		"title": "Commercial uses of plant hormones",
+		"topic": "Plant and animal responses",
+		"specRefs": ["5.1.5(f)"],
+		"questions": [
+			{"id": "commercial-plant-hormones-1", "command": "Name", "prompt": "Name the hormone used to ripen bananas after transport.", "answer": "Ethene.", "status": "draft"},
+			{"id": "commercial-plant-hormones-2", "command": "Name", "prompt": "Name the type of plant hormone used in rooting powder.", "answer": "Auxin.", "status": "draft"},
+			{"id": "commercial-plant-hormones-3", "command": "Explain", "prompt": "Explain how synthetic auxins act as selective weed killers on lawns.", "answer": "Broad-leaved weeds take up more and grow uncontrollably and die; narrow-leaved grasses are little affected.", "status": "draft"},
+			{"id": "commercial-plant-hormones-4", "command": "State", "prompt": "State why fruit growers may want to delay ripening.", "answer": "So fruit can be transported and stored without damage or spoiling.", "status": "draft"},
+			{"id": "commercial-plant-hormones-5", "command": "Name", "prompt": "Name the hormone sprayed on seedless grapes to make the fruits larger.", "answer": "Gibberellin.", "status": "draft"}
+		]
+	},
+	{
+		"id": "nervous-system-organisation",
+		"title": "Organisation of the nervous system",
+		"topic": "Plant and animal responses",
+		"specRefs": ["5.1.5(g)"],
+		"questions": [
+			{"id": "nervous-system-organisation-1", "command": "Name", "prompt": "Name the two parts of the central nervous system.", "answer": "Brain and spinal cord.", "status": "draft"},
+			{"id": "nervous-system-organisation-2", "command": "State", "prompt": "State what makes up the peripheral nervous system.", "answer": "The neurones (nerves) outside the brain and spinal cord.", "status": "draft"},
+			{"id": "nervous-system-organisation-3", "command": "State", "prompt": "State the difference between the somatic and autonomic nervous systems.", "answer": "Somatic is under conscious (voluntary) control; autonomic is involuntary.", "status": "draft"},
+			{"id": "nervous-system-organisation-4", "command": "Name", "prompt": "Name the two divisions of the autonomic nervous system.", "answer": "Sympathetic and parasympathetic.", "status": "draft"},
+			{"id": "nervous-system-organisation-5", "command": "State", "prompt": "State which division of the autonomic nervous system dominates at rest.", "answer": "Parasympathetic.", "status": "draft"}
+		]
+	},
+	{
+		"id": "human-brain-functions",
+		"title": "The human brain",
+		"topic": "Plant and animal responses",
+		"specRefs": ["5.1.5(h)"],
+		"questions": [
+			{"id": "human-brain-functions-1", "command": "State", "prompt": "State two functions of the cerebrum.", "answer": "Any two: conscious thought; memory; language; voluntary movement; interpreting sensory information; reasoning.", "status": "draft"},
+			{"id": "human-brain-functions-2", "command": "State", "prompt": "State the function of the cerebellum.", "answer": "Coordinates balance, posture and fine (non-voluntary control of) movement.", "status": "draft"},
+			{"id": "human-brain-functions-3", "command": "Name", "prompt": "Name the part of the brain that controls heart rate and breathing rate.", "answer": "Medulla oblongata.", "status": "draft"},
+			{"id": "human-brain-functions-4", "command": "State", "prompt": "State two processes regulated by the hypothalamus.", "answer": "Any two: body temperature; blood water potential (osmoregulation); hunger; thirst; sleep.", "status": "draft"},
+			{"id": "human-brain-functions-5", "command": "Name", "prompt": "Name the gland at the base of the brain that releases hormones controlling many other glands.", "answer": "Pituitary gland.", "status": "draft"}
+		]
+	},
+	{
+		"id": "knee-jerk-reflex",
+		"title": "Reflex actions",
+		"topic": "Plant and animal responses",
+		"specRefs": ["5.1.5(i)"],
+		"questions": [
+			{"id": "knee-jerk-reflex-1", "command": "State", "prompt": "State what is meant by a reflex action.", "answer": "A rapid, automatic response to a stimulus, without conscious thought.", "status": "draft"},
+			{"id": "knee-jerk-reflex-2", "command": "State", "prompt": "State the order of neurones in the knee jerk reflex.", "answer": "Sensory neurone then motor neurone (no relay neurone).", "status": "draft"},
+			{"id": "knee-jerk-reflex-3", "command": "Name", "prompt": "Name the receptors in the thigh muscle that detect the stretch in the knee jerk reflex.", "answer": "Stretch receptors (muscle spindles).", "status": "draft"},
+			{"id": "knee-jerk-reflex-4", "command": "Give", "prompt": "Give one reason why reflex actions have survival value.", "answer": "Any one: fast, so limit damage; need no learning; help maintain posture and balance; help escape danger.", "status": "draft"},
+			{"id": "knee-jerk-reflex-5", "command": "State", "prompt": "In a ruler-drop test of reaction time, state one variable that should be controlled.", "answer": "Any one: same hand; same starting position of fingers; same ruler; no warning given; caffeine intake.", "status": "draft"}
+		]
+	},
+	{
+		"id": "fight-or-flight-response",
+		"title": "The fight or flight response",
+		"topic": "Plant and animal responses",
+		"specRefs": ["5.1.5(j)"],
+		"questions": [
+			{"id": "fight-or-flight-response-1", "command": "Name", "prompt": "Name the part of the brain that begins the fight or flight response after a threat is perceived.", "answer": "Hypothalamus.", "status": "draft"},
+			{"id": "fight-or-flight-response-2", "command": "Name", "prompt": "Name the branch of the autonomic nervous system activated in the fight or flight response.", "answer": "Sympathetic nervous system.", "status": "draft"},
+			{"id": "fight-or-flight-response-3", "command": "Name", "prompt": "Name the hormone released by the adrenal medulla during the fight or flight response.", "answer": "Adrenaline.", "status": "draft"},
+			{"id": "fight-or-flight-response-4", "command": "Give", "prompt": "Give two physiological changes in the fight or flight response.", "answer": "Any two: heart rate rises; breathing rate rises; pupils dilate; glycogen broken down; more blood to muscles; digestion slows.", "status": "draft"},
+			{"id": "fight-or-flight-response-5", "command": "Name", "prompt": "Name the hormone released by the anterior pituitary that stimulates the adrenal cortex in response to stress.", "answer": "ACTH (adrenocorticotrophic hormone).", "status": "draft"}
+		]
+	},
+	{
+		"id": "adrenaline-second-messenger",
+		"title": "Adrenaline and cyclic AMP",
+		"topic": "Plant and animal responses",
+		"specRefs": ["5.1.5(j)"],
+		"questions": [
+			{"id": "adrenaline-second-messenger-1", "command": "State", "prompt": "State why adrenaline is described as a first messenger.", "answer": "It is the signal that binds to a receptor on the outside of the cell; it does not enter the cell.", "status": "draft"},
+			{"id": "adrenaline-second-messenger-2", "command": "Name", "prompt": "Name the enzyme activated when adrenaline binds to its receptor on a liver cell.", "answer": "Adenylyl cyclase.", "status": "draft"},
+			{"id": "adrenaline-second-messenger-3", "command": "Name", "prompt": "Name the molecule that adenylyl cyclase converts into cyclic AMP.", "answer": "ATP.", "status": "draft"},
+			{"id": "adrenaline-second-messenger-4", "command": "Name", "prompt": "Name the second messenger in the action of adrenaline.", "answer": "Cyclic AMP (cAMP).", "status": "draft"},
+			{"id": "adrenaline-second-messenger-5", "command": "State", "prompt": "State what cyclic AMP does inside a liver cell exposed to adrenaline.", "answer": "Activates enzymes (protein kinase) that lead to glycogen being broken down to glucose.", "status": "draft"}
+		]
+	},
+	{
+		"id": "heart-rate-control",
+		"title": "Controlling heart rate",
+		"topic": "Plant and animal responses",
+		"specRefs": ["5.1.5(k)"],
+		"questions": [
+			{"id": "heart-rate-control-1", "command": "Name", "prompt": "Name the part of the heart whose rate of firing is altered to change heart rate.", "answer": "Sinoatrial node (SAN).", "status": "draft"},
+			{"id": "heart-rate-control-2", "command": "State", "prompt": "State the effect on heart rate of impulses along the accelerator (sympathetic) nerve and along the vagus nerve.", "answer": "Accelerator nerve increases heart rate; vagus nerve decreases it.", "status": "draft"},
+			{"id": "heart-rate-control-3", "command": "Name", "prompt": "Name the receptors that detect changes in blood pH caused by carbon dioxide.", "answer": "Chemoreceptors.", "status": "draft"},
+			{"id": "heart-rate-control-4", "command": "Describe", "prompt": "Describe the response when pressure receptors in the carotid sinus detect high blood pressure.", "answer": "The medulla sends more impulses along the vagus nerve, so heart rate falls.", "status": "draft"},
+			{"id": "heart-rate-control-5", "command": "State", "prompt": "State the effect of adrenaline on the heart.", "answer": "It increases heart rate (and the force of contraction).", "status": "draft"}
+		]
+	},
+	{
+		"id": "heart-rate-practical",
+		"title": "Investigating heart rate",
+		"topic": "Plant and animal responses",
+		"specRefs": ["5.1.5(k)"],
+		"questions": [
+			{"id": "heart-rate-practical-1", "command": "Give", "prompt": "Give one safety precaution when measuring heart rate before and after exercise.", "answer": "Any one: use healthy, consenting volunteers; stop if unwell or in pain; clear the exercise area; wear suitable footwear.", "status": "draft"},
+			{"id": "heart-rate-practical-2", "command": "Calculate", "prompt": "A pulse of 18 beats is counted in 15 seconds. Calculate the heart rate in beats per minute.", "answer": "18 × 4 = 72 beats per minute.", "status": "draft"},
+			{"id": "heart-rate-practical-3", "command": "State", "prompt": "State why resting pulse should be measured before exercise in this investigation.", "answer": "To give a baseline to compare with values during and after exercise.", "status": "draft"},
+			{"id": "heart-rate-practical-4", "command": "Name", "prompt": "Name a suitable graph to show how one person's heart rate changes over time during recovery from exercise.", "answer": "A line graph, with time on the x-axis and heart rate on the y-axis.", "status": "draft"},
+			{"id": "heart-rate-practical-5", "command": "State", "prompt": "State what a larger standard deviation in the resting heart rates of a group shows.", "answer": "The values are more spread out about the mean.", "status": "draft"}
+		]
+	},
+	{
+		"id": "muscle-types",
+		"title": "Skeletal, involuntary and cardiac muscle",
+		"topic": "Plant and animal responses",
+		"specRefs": ["5.1.5(l)(i)"],
+		"questions": [
+			{"id": "muscle-types-1", "command": "Name", "prompt": "Name the type of muscle that is under voluntary control.", "answer": "Skeletal muscle.", "status": "draft"},
+			{"id": "muscle-types-2", "command": "Name", "prompt": "Name the type of muscle found in the walls of the intestines.", "answer": "Involuntary (smooth) muscle.", "status": "draft"},
+			{"id": "muscle-types-3", "command": "Give", "prompt": "Give one structural feature of cardiac muscle that is not found in skeletal muscle.", "answer": "Any one: branched fibres; intercalated discs; one central nucleus per cell.", "status": "draft"},
+			{"id": "muscle-types-4", "command": "State", "prompt": "State what is meant by cardiac muscle being myogenic.", "answer": "It contracts without needing nerve impulses; it starts its own contraction.", "status": "draft"},
+			{"id": "muscle-types-5", "command": "Describe", "prompt": "Describe the appearance of involuntary muscle cells under a light microscope.", "answer": "Spindle-shaped, with one nucleus and no striations.", "status": "draft"}
+		]
+	},
+	{
+		"id": "skeletal-muscle-structure",
+		"title": "Structure of skeletal muscle",
+		"topic": "Plant and animal responses",
+		"specRefs": ["5.1.5(l)(i)", "5.1.5(l)(ii)"],
+		"questions": [
+			{"id": "skeletal-muscle-structure-1", "command": "State", "prompt": "State what a sarcomere is.", "answer": "The contractile unit of a myofibril, between two Z lines.", "status": "draft"},
+			{"id": "skeletal-muscle-structure-2", "command": "Name", "prompt": "Name the cell surface membrane and the cytoplasm of a muscle fibre.", "answer": "Sarcolemma and sarcoplasm.", "status": "draft"},
+			{"id": "skeletal-muscle-structure-3", "command": "State", "prompt": "State which filament or filaments are present in the I band.", "answer": "Actin (thin filaments) only.", "status": "draft"},
+			{"id": "skeletal-muscle-structure-4", "command": "State", "prompt": "State which band appears dark in an electron micrograph and contains the whole length of the myosin filaments.", "answer": "A band.", "status": "draft"},
+			{"id": "skeletal-muscle-structure-5", "command": "State", "prompt": "State what causes the striped appearance of skeletal muscle seen with a microscope.", "answer": "The regular, overlapping arrangement of actin and myosin filaments, giving light and dark bands.", "status": "draft"}
+		]
+	},
+	{
+		"id": "sliding-filament-model",
+		"title": "The sliding filament model",
+		"topic": "Plant and animal responses",
+		"specRefs": ["5.1.5(l)(i)"],
+		"questions": [
+			{"id": "sliding-filament-model-1", "command": "Name", "prompt": "Name the protein that calcium ions bind to, causing tropomyosin to move.", "answer": "Troponin.", "status": "draft"},
+			{"id": "sliding-filament-model-2", "command": "Describe", "prompt": "Describe the role of tropomyosin in a relaxed muscle.", "answer": "It covers the myosin binding sites on actin, preventing cross-bridges forming.", "status": "draft"},
+			{"id": "sliding-filament-model-3", "command": "Describe", "prompt": "Describe what happens in the power stroke.", "answer": "The myosin head bends (tilts), pulling the actin filament along; ADP and phosphate are released.", "status": "draft"},
+			{"id": "sliding-filament-model-4", "command": "State", "prompt": "State the role of ATP in detaching myosin from actin.", "answer": "ATP binds to the myosin head, causing it to release from actin.", "status": "draft"},
+			{"id": "sliding-filament-model-5", "command": "State", "prompt": "State what happens to the lengths of the I band, H zone and A band when a sarcomere contracts.", "answer": "I band and H zone shorten; A band stays the same length.", "status": "draft"}
+		]
+	},
+	{
+		"id": "neuromuscular-junctions",
+		"title": "Neuromuscular junctions",
+		"topic": "Plant and animal responses",
+		"specRefs": ["5.1.5(l)(i)"],
+		"questions": [
+			{"id": "neuromuscular-junctions-1", "command": "State", "prompt": "State what is meant by a neuromuscular junction.", "answer": "The synapse between a motor neurone and a muscle fibre.", "status": "draft"},
+			{"id": "neuromuscular-junctions-2", "command": "Name", "prompt": "Name the structures that carry depolarisation from the sarcolemma deep into a muscle fibre.", "answer": "T-tubules (transverse tubules).", "status": "draft"},
+			{"id": "neuromuscular-junctions-3", "command": "Name", "prompt": "Name the organelle in a muscle fibre that releases calcium ions when stimulated.", "answer": "Sarcoplasmic reticulum.", "status": "draft"},
+			{"id": "neuromuscular-junctions-4", "command": "Give", "prompt": "Give one difference between a neuromuscular junction and a cholinergic synapse between two neurones.", "answer": "Any one: the postsynaptic cell is a muscle fibre; it is always excitatory; an impulse there causes contraction.", "status": "draft"},
+			{"id": "neuromuscular-junctions-5", "command": "State", "prompt": "State what is meant by a motor unit.", "answer": "One motor neurone and all the muscle fibres it supplies.", "status": "draft"}
+		]
+	},
+	{
+		"id": "muscle-atp-supply",
+		"title": "Supplying ATP to muscles",
+		"topic": "Plant and animal responses",
+		"specRefs": ["5.1.5(l)(i)"],
+		"questions": [
+			{"id": "muscle-atp-supply-1", "command": "Name", "prompt": "Name the molecule in muscle that donates a phosphate group to ADP to remake ATP very quickly.", "answer": "Creatine phosphate.", "status": "draft"},
+			{"id": "muscle-atp-supply-2", "command": "State", "prompt": "State the process that supplies most ATP to muscles during long, gentle exercise.", "answer": "Aerobic respiration (oxidative phosphorylation).", "status": "draft"},
+			{"id": "muscle-atp-supply-3", "command": "Name", "prompt": "Name the product that builds up when muscles respire anaerobically.", "answer": "Lactate (lactic acid).", "status": "draft"},
+			{"id": "muscle-atp-supply-4", "command": "Name", "prompt": "Name a sensor that can record electrical activity in a muscle to follow fatigue.", "answer": "Electromyograph (EMG) sensor.", "status": "draft"},
+			{"id": "muscle-atp-supply-5", "command": "State", "prompt": "State one safety precaution when investigating muscle fatigue with repeated hand-grip exercise.", "answer": "Any one: stop if painful; use healthy, consenting volunteers; rest between trials; exclude those with injuries.", "status": "draft"}
+		]
+	}
+]
