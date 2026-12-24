@@ -1,0 +1,327 @@
+[
+	{
+		"id": "dna-sequencing",
+		"title": "DNA sequencing",
+		"topic": "Manipulating genomes",
+		"specRefs": ["6.1.3(a)"],
+		"questions": [
+			{"id": "dna-sequencing-1", "command": "Define", "prompt": "Define DNA sequencing.", "answer": "Finding the order of bases (nucleotides) in DNA.", "status": "draft"},
+			{"id": "dna-sequencing-2", "command": "Name", "prompt": "Name the modified nucleotides that stop DNA synthesis in Sanger sequencing.", "answer": "Dideoxynucleotides (chain terminators).", "status": "draft"},
+			{"id": "dna-sequencing-3", "command": "Explain", "prompt": "Explain why a terminator nucleotide stops the growing DNA strand.", "answer": "It has no 3′ hydroxyl group, so the next nucleotide cannot be joined.", "status": "draft"},
+			{"id": "dna-sequencing-4", "command": "Describe", "prompt": "Describe how the fragments made in Sanger sequencing are used to find the base sequence.", "answer": "They are separated by length using electrophoresis, and the terminal base of each is read in order of size.", "status": "draft"},
+			{"id": "dna-sequencing-5", "command": "State", "prompt": "State one advantage of high-throughput sequencing over Sanger sequencing.", "answer": "One of: much faster; many sequences read at once; cheaper per base.", "status": "draft"}
+		]
+	},
+	{
+		"id": "genome-comparisons",
+		"title": "Comparing genomes",
+		"topic": "Manipulating genomes",
+		"specRefs": ["6.1.3(b)(i)"],
+		"questions": [
+			{"id": "genome-comparisons-1", "command": "Define", "prompt": "Define bioinformatics.", "answer": "The use of computer software and databases to store, organise and analyse biological data.", "status": "draft"},
+			{"id": "genome-comparisons-2", "command": "Define", "prompt": "Define computational biology.", "answer": "Using computers to study biology, for example by building models from biological data.", "status": "draft"},
+			{"id": "genome-comparisons-3", "command": "Give", "prompt": "Give one way genome comparisons help in epidemiology.", "answer": "E.g. tracing the source and spread of an outbreak, or identifying antibiotic-resistant strains.", "status": "draft"},
+			{"id": "genome-comparisons-4", "command": "Describe", "prompt": "Describe how software can be used to judge how closely two species are related from the base sequences of a gene.", "answer": "Align the sequences and compare them: the fewer the differences, the more closely related the species.", "status": "draft"},
+			{"id": "genome-comparisons-5", "command": "Suggest", "prompt": "Suggest why comparing genomes of many people helps to study genotype–phenotype relationships.", "answer": "DNA differences can be linked to particular characteristics or diseases.", "status": "draft"}
+		]
+	},
+	{
+		"id": "sequence-prediction-synthetic-biology",
+		"title": "Predicting proteins and synthetic biology",
+		"topic": "Manipulating genomes",
+		"specRefs": ["6.1.3(b)(ii)", "6.1.3(b)(iii)"],
+		"questions": [
+			{"id": "sequence-prediction-synthetic-biology-1", "command": "State", "prompt": "State what is needed, with a gene's base sequence, to predict the amino acid sequence it codes for.", "answer": "The genetic code (which triplets code for which amino acids).", "status": "draft"},
+			{"id": "sequence-prediction-synthetic-biology-2", "command": "Give", "prompt": "Give one reason why a protein's amino acid sequence may not be predicted correctly from genomic DNA.", "answer": "E.g. introns are removed, or it is unclear which sequences are exons.", "status": "draft"},
+			{"id": "sequence-prediction-synthetic-biology-3", "command": "Define", "prompt": "Define synthetic biology.", "answer": "The design and construction of new biological parts or systems, or the redesign of existing ones.", "status": "draft"},
+			{"id": "sequence-prediction-synthetic-biology-4", "command": "Give", "prompt": "Give one use of synthetic biology.", "answer": "E.g. making drugs, biosensors, novel proteins or artificial genes.", "status": "draft"},
+			{"id": "sequence-prediction-synthetic-biology-5", "command": "Calculate", "prompt": "Calculate the number of amino acids coded for by 300 bases of coding DNA with no stop triplet.", "answer": "100 (300 ÷ 3).", "status": "draft"}
+		]
+	},
+	{
+		"id": "dna-profiling",
+		"title": "DNA profiling",
+		"topic": "Manipulating genomes",
+		"specRefs": ["6.1.3(c)"],
+		"questions": [
+			{"id": "dna-profiling-1", "command": "Name", "prompt": "Name the repeated non-coding sequences compared in DNA profiling.", "answer": "Short tandem repeats (STRs); accept satellites or VNTRs.", "status": "draft"},
+			{"id": "dna-profiling-2", "command": "Explain", "prompt": "Explain why DNA profiles differ between people.", "answer": "The number of repeats at each locus varies between individuals.", "status": "draft"},
+			{"id": "dna-profiling-3", "command": "State", "prompt": "State the four main stages of producing a DNA profile after a sample is collected.", "answer": "Extract DNA; cut with restriction enzymes or amplify by PCR; separate by electrophoresis; visualise and compare.", "status": "draft"},
+			{"id": "dna-profiling-4", "command": "Give", "prompt": "Give one use of DNA profiling in forensic science.", "answer": "E.g. matching DNA from a crime scene to a suspect, or identifying remains.", "status": "draft"},
+			{"id": "dna-profiling-5", "command": "Explain", "prompt": "Explain how DNA profiling can be used to assess disease risk.", "answer": "Particular sequences or repeat patterns are associated with an increased risk of certain diseases.", "status": "draft"}
+		]
+	},
+	{
+		"id": "polymerase-chain-reaction",
+		"title": "The polymerase chain reaction",
+		"topic": "Manipulating genomes",
+		"specRefs": ["6.1.3(d)"],
+		"questions": [
+			{"id": "polymerase-chain-reaction-1", "command": "State", "prompt": "State why DNA is heated to about 95 °C in PCR.", "answer": "To break the hydrogen bonds and separate the two strands.", "status": "draft"},
+			{"id": "polymerase-chain-reaction-2", "command": "Explain", "prompt": "Explain why the mixture is cooled to about 55 °C in PCR.", "answer": "So that primers can anneal (bind) to the single strands.", "status": "draft"},
+			{"id": "polymerase-chain-reaction-3", "command": "Name", "prompt": "Name the heat-stable DNA polymerase used in PCR.", "answer": "Taq polymerase.", "status": "draft"},
+			{"id": "polymerase-chain-reaction-4", "command": "State", "prompt": "State why primers are needed in PCR.", "answer": "DNA polymerase can only add nucleotides to the 3′ end of an existing strand, so primers provide the starting sequence.", "status": "draft"},
+			{"id": "polymerase-chain-reaction-5", "command": "Calculate", "prompt": "Calculate the number of DNA molecules produced from one molecule after 5 cycles of PCR, assuming every cycle doubles the number.", "answer": "32 (2⁵).", "status": "draft"}
+		]
+	},
+	{
+		"id": "gel-electrophoresis",
+		"title": "Gel electrophoresis",
+		"topic": "Manipulating genomes",
+		"specRefs": ["6.1.3(e)"],
+		"questions": [
+			{"id": "gel-electrophoresis-1", "command": "Explain", "prompt": "Explain why DNA fragments move towards the positive electrode.", "answer": "DNA is negatively charged because of its phosphate groups.", "status": "draft"},
+			{"id": "gel-electrophoresis-2", "command": "State", "prompt": "State how fragment length affects the distance moved through the gel.", "answer": "Shorter fragments move further in the same time.", "status": "draft"},
+			{"id": "gel-electrophoresis-3", "command": "State", "prompt": "State why a buffer solution is used in electrophoresis.", "answer": "To conduct the current and keep the pH constant.", "status": "draft"},
+			{"id": "gel-electrophoresis-4", "command": "State", "prompt": "State why the gel is stained after DNA electrophoresis.", "answer": "DNA is colourless, so staining makes the bands visible.", "status": "draft"},
+			{"id": "gel-electrophoresis-5", "command": "State", "prompt": "State why proteins are often treated with a detergent such as SDS before electrophoresis.", "answer": "To denature them and give them a negative charge, so they separate by size.", "status": "draft"}
+		]
+	},
+	{
+		"id": "recombinant-dna-tools",
+		"title": "Making recombinant DNA",
+		"topic": "Manipulating genomes",
+		"specRefs": ["6.1.3(f)(i)", "6.1.3(f)(ii)"],
+		"questions": [
+			{"id": "recombinant-dna-tools-1", "command": "Name", "prompt": "Name the enzyme that cuts DNA at specific base sequences.", "answer": "Restriction endonuclease (restriction enzyme).", "status": "draft"},
+			{"id": "recombinant-dna-tools-2", "command": "Name", "prompt": "Name the enzyme that joins the sugar-phosphate backbones of DNA fragments.", "answer": "DNA ligase.", "status": "draft"},
+			{"id": "recombinant-dna-tools-3", "command": "Define", "prompt": "Define sticky end.", "answer": "A short, single-stranded length of unpaired bases at the end of a cut DNA molecule.", "status": "draft"},
+			{"id": "recombinant-dna-tools-4", "command": "Explain", "prompt": "Explain why the same restriction enzyme is used to cut the gene and the plasmid.", "answer": "It gives complementary sticky ends, which can base pair.", "status": "draft"},
+			{"id": "recombinant-dna-tools-5", "command": "Define", "prompt": "Define vector, as used in genetic engineering.", "answer": "Something that carries DNA into a host cell, such as a plasmid or virus.", "status": "draft"}
+		]
+	},
+	{
+		"id": "transformation-electroporation",
+		"title": "Getting DNA into host cells",
+		"topic": "Manipulating genomes",
+		"specRefs": ["6.1.3(f)(ii)"],
+		"questions": [
+			{"id": "transformation-electroporation-1", "command": "Describe", "prompt": "Describe how electroporation helps DNA to enter a bacterium.", "answer": "A brief electric pulse makes the membrane temporarily more permeable (forms pores).", "status": "draft"},
+			{"id": "transformation-electroporation-2", "command": "State", "prompt": "State one risk of using too high a voltage in electroporation.", "answer": "The membrane is permanently damaged and the cell dies.", "status": "draft"},
+			{"id": "transformation-electroporation-3", "command": "Define", "prompt": "Define transformed bacterium.", "answer": "A bacterium that has taken up foreign DNA.", "status": "draft"},
+			{"id": "transformation-electroporation-4", "command": "State", "prompt": "State why marker genes are used in genetic engineering.", "answer": "To identify which cells have taken up the vector or new gene.", "status": "draft"},
+			{"id": "transformation-electroporation-5", "command": "Give", "prompt": "Give one example of a marker gene used to identify transformed bacteria.", "answer": "One of: an antibiotic resistance gene; a gene for a fluorescent protein (GFP).", "status": "draft"}
+		]
+	},
+	{
+		"id": "genetic-manipulation-ethics",
+		"title": "Ethics of genetic manipulation",
+		"topic": "Manipulating genomes",
+		"specRefs": ["6.1.3(g)"],
+		"questions": [
+			{"id": "genetic-manipulation-ethics-1", "command": "State", "prompt": "State one benefit of growing insect-resistant genetically modified soya.", "answer": "One of: less insecticide needed; higher yield.", "status": "draft"},
+			{"id": "genetic-manipulation-ethics-2", "command": "Give", "prompt": "Give one concern about growing insect-resistant genetically modified soya.", "answer": "E.g. insects evolving resistance, harm to non-target insects, or genes spreading to wild plants.", "status": "draft"},
+			{"id": "genetic-manipulation-ethics-3", "command": "Define", "prompt": "Define pharming.", "answer": "Using genetically modified animals to produce pharmaceuticals.", "status": "draft"},
+			{"id": "genetic-manipulation-ethics-4", "command": "Explain", "prompt": "Explain how patents on genetically modified seed can disadvantage poor farmers.", "answer": "The seed is expensive and farmers may have to buy it again each year instead of saving seed.", "status": "draft"},
+			{"id": "genetic-manipulation-ethics-5", "command": "Give", "prompt": "Give one reason for genetically modifying pathogens.", "answer": "For research, such as studying disease or developing vaccines or treatments.", "status": "draft"}
+		]
+	},
+	{
+		"id": "gene-therapy",
+		"title": "Gene therapy",
+		"topic": "Manipulating genomes",
+		"specRefs": ["6.1.3(h)"],
+		"questions": [
+			{"id": "gene-therapy-1", "command": "State", "prompt": "State the principle of gene therapy for a recessive genetic disorder.", "answer": "A functional (normal, dominant) allele is inserted into the affected cells.", "status": "draft"},
+			{"id": "gene-therapy-2", "command": "Name", "prompt": "Name the type of gene therapy that alters body cells only.", "answer": "Somatic cell gene therapy.", "status": "draft"},
+			{"id": "gene-therapy-3", "command": "State", "prompt": "State whether changes made by germ line gene therapy can be inherited, and explain why.", "answer": "Yes: gametes, zygotes or early embryos are altered, so every cell, including sex cells, carries the change.", "status": "draft"},
+			{"id": "gene-therapy-4", "command": "Explain", "prompt": "Explain why somatic cell gene therapy may need to be repeated.", "answer": "Treated cells are short-lived, and their replacements lack the new allele.", "status": "draft"},
+			{"id": "gene-therapy-5", "command": "Name", "prompt": "Name two types of vector used to deliver genes in gene therapy.", "answer": "Any two: viruses; liposomes; plasmids.", "status": "draft"}
+		]
+	},
+	{
+		"id": "natural-plant-clones",
+		"title": "Natural clones in plants",
+		"topic": "Cloning and biotechnology",
+		"specRefs": ["6.2.1(a)(i)"],
+		"questions": [
+			{"id": "natural-plant-clones-1", "command": "Define", "prompt": "Define clone.", "answer": "A genetically identical organism or cell derived from one parent.", "status": "draft"},
+			{"id": "natural-plant-clones-2", "command": "Define", "prompt": "Define vegetative propagation.", "answer": "Asexual reproduction in which new plants grow from a vegetative part of the parent.", "status": "draft"},
+			{"id": "natural-plant-clones-3", "command": "Name", "prompt": "Name the horizontal stems by which strawberry plants reproduce.", "answer": "Runners (stolons).", "status": "draft"},
+			{"id": "natural-plant-clones-4", "command": "Give", "prompt": "Give one example of a natural method of vegetative propagation other than runners.", "answer": "E.g. tubers, bulbs, rhizomes or suckers.", "status": "draft"},
+			{"id": "natural-plant-clones-5", "command": "State", "prompt": "State one advantage to a grower of using natural clones.", "answer": "E.g. all plants share the parent's desirable characteristics, or they are produced quickly and cheaply.", "status": "draft"}
+		]
+	},
+	{
+		"id": "plant-cuttings-practical",
+		"title": "Taking plant cuttings",
+		"topic": "Cloning and biotechnology",
+		"specRefs": ["6.2.1(a)(ii)"],
+		"questions": [
+			{"id": "plant-cuttings-practical-1", "command": "Explain", "prompt": "Explain why the stem of a cutting is cut at an angle.", "answer": "It gives a larger surface area for water uptake and root growth.", "status": "draft"},
+			{"id": "plant-cuttings-practical-2", "command": "Explain", "prompt": "Explain why most leaves are removed from a cutting.", "answer": "To reduce water loss by transpiration.", "status": "draft"},
+			{"id": "plant-cuttings-practical-3", "command": "State", "prompt": "State the purpose of dipping the cut end of a cutting in rooting powder.", "answer": "It contains auxin, which stimulates root growth.", "status": "draft"},
+			{"id": "plant-cuttings-practical-4", "command": "Explain", "prompt": "Explain why a cutting is covered with a clear plastic bag.", "answer": "To keep humidity high and reduce transpiration, while letting light in.", "status": "draft"},
+			{"id": "plant-cuttings-practical-5", "command": "State", "prompt": "State one safety precaution when using a scalpel to take cuttings.", "answer": "E.g. cut away from your body and fingers, on a tile or board.", "status": "draft"}
+		]
+	},
+	{
+		"id": "micropropagation-tissue-culture",
+		"title": "Micropropagation and tissue culture",
+		"topic": "Cloning and biotechnology",
+		"specRefs": ["6.2.1(b)(i)"],
+		"questions": [
+			{"id": "micropropagation-tissue-culture-1", "command": "Define", "prompt": "Define explant.", "answer": "A small piece of tissue taken from a plant to be cultured.", "status": "draft"},
+			{"id": "micropropagation-tissue-culture-2", "command": "Explain", "prompt": "Explain why explants are often taken from meristem tissue.", "answer": "Its cells can divide and differentiate, and it is usually free of viruses.", "status": "draft"},
+			{"id": "micropropagation-tissue-culture-3", "command": "State", "prompt": "State why explants are sterilised before culture.", "answer": "To kill microorganisms that would compete with or infect the plant tissue.", "status": "draft"},
+			{"id": "micropropagation-tissue-culture-4", "command": "Define", "prompt": "Define callus.", "answer": "A mass of undifferentiated plant cells.", "status": "draft"},
+			{"id": "micropropagation-tissue-culture-5", "command": "State", "prompt": "State how a callus is stimulated to form roots and shoots.", "answer": "By changing the ratio of plant hormones (auxin and cytokinin) in the growth medium.", "status": "draft"}
+		]
+	},
+	{
+		"id": "plant-cloning-evaluation",
+		"title": "Arguments for and against cloning plants",
+		"topic": "Cloning and biotechnology",
+		"specRefs": ["6.2.1(b)(ii)"],
+		"questions": [
+			{"id": "plant-cloning-evaluation-1", "command": "State", "prompt": "State one advantage of micropropagation over growing plants from seed.", "answer": "One of: all plants keep the desired characteristics; large numbers produced quickly; any time of year.", "status": "draft"},
+			{"id": "plant-cloning-evaluation-2", "command": "Explain", "prompt": "Explain why a field of cloned crops is at high risk from disease.", "answer": "They are genetically identical, so if one is susceptible they all are.", "status": "draft"},
+			{"id": "plant-cloning-evaluation-3", "command": "State", "prompt": "State one disadvantage of micropropagation compared with taking cuttings.", "answer": "One of: more expensive; needs skilled workers; needs sterile conditions.", "status": "draft"},
+			{"id": "plant-cloning-evaluation-4", "command": "State", "prompt": "State why micropropagation is useful for conserving rare plants.", "answer": "Many new plants can be produced from a small amount of tissue.", "status": "draft"},
+			{"id": "plant-cloning-evaluation-5", "command": "Explain", "prompt": "Explain why cloning is useful for producing seedless fruit plants.", "answer": "Seedless varieties produce no viable seeds, so they must be propagated vegetatively (cloned) to keep the variety.", "status": "draft"}
+		]
+	},
+	{
+		"id": "animal-embryo-splitting",
+		"title": "Twins and artificial embryo twinning",
+		"topic": "Cloning and biotechnology",
+		"specRefs": ["6.2.1(c)", "6.2.1(d)(i)"],
+		"questions": [
+			{"id": "animal-embryo-splitting-1", "command": "State", "prompt": "State how identical twins are formed naturally.", "answer": "An early embryo splits into two, and each part develops into an individual.", "status": "draft"},
+			{"id": "animal-embryo-splitting-2", "command": "Describe", "prompt": "Describe how an embryo is treated in artificial embryo twinning.", "answer": "An early embryo is split into separate cells or groups of cells, which each develop into an embryo.", "status": "draft"},
+			{"id": "animal-embryo-splitting-3", "command": "State", "prompt": "State the role of a surrogate mother in animal cloning.", "answer": "To carry the implanted embryo until birth.", "status": "draft"},
+			{"id": "animal-embryo-splitting-4", "command": "Explain", "prompt": "Explain why the embryo is split at a very early stage.", "answer": "The cells are still totipotent, so each can form a complete organism.", "status": "draft"},
+			{"id": "animal-embryo-splitting-5", "command": "State", "prompt": "State whether clones made by embryo twinning are genetically identical to their parents, and explain why.", "answer": "No: the embryo came from fertilisation, combining DNA from two parents; the clones are identical to each other.", "status": "draft"}
+		]
+	},
+	{
+		"id": "somatic-cell-nuclear-transfer",
+		"title": "Somatic cell nuclear transfer",
+		"topic": "Cloning and biotechnology",
+		"specRefs": ["6.2.1(d)(i)"],
+		"questions": [
+			{"id": "somatic-cell-nuclear-transfer-1", "command": "Define", "prompt": "Define enucleation.", "answer": "Removal of the nucleus from a cell.", "status": "draft"},
+			{"id": "somatic-cell-nuclear-transfer-2", "command": "Name", "prompt": "Name the type of cell that is enucleated in somatic cell nuclear transfer.", "answer": "An egg cell (ovum, oocyte).", "status": "draft"},
+			{"id": "somatic-cell-nuclear-transfer-3", "command": "Name", "prompt": "Name one method used to fuse a somatic cell or nucleus with an enucleated egg.", "answer": "Electric shock (electrofusion).", "status": "draft"},
+			{"id": "somatic-cell-nuclear-transfer-4", "command": "State", "prompt": "State which animal supplies the nuclear DNA of a clone made by somatic cell nuclear transfer.", "answer": "The donor of the somatic (body) cell.", "status": "draft"},
+			{"id": "somatic-cell-nuclear-transfer-5", "command": "Explain", "prompt": "Explain why a clone made by SCNT is not completely genetically identical to the nucleus donor.", "answer": "Its mitochondrial DNA comes from the egg cell donor.", "status": "draft"}
+		]
+	},
+	{
+		"id": "animal-cloning-evaluation",
+		"title": "Arguments for and against cloning animals",
+		"topic": "Cloning and biotechnology",
+		"specRefs": ["6.2.1(d)(ii)"],
+		"questions": [
+			{"id": "animal-cloning-evaluation-1", "command": "Give", "prompt": "Give one use of animal cloning in agriculture.", "answer": "E.g. producing many copies of high-yielding or high-quality livestock.", "status": "draft"},
+			{"id": "animal-cloning-evaluation-2", "command": "Give", "prompt": "Give one use of animal cloning in medicine.", "answer": "E.g. cloning genetically modified animals that make drugs, or producing tissues for treatment.", "status": "draft"},
+			{"id": "animal-cloning-evaluation-3", "command": "State", "prompt": "State one welfare concern about animals produced by SCNT.", "answer": "E.g. more miscarriages, birth defects, health problems or shorter lives.", "status": "draft"},
+			{"id": "animal-cloning-evaluation-4", "command": "Give", "prompt": "Give one reason why SCNT is inefficient.", "answer": "Very few of the embryos produced develop into healthy live young.", "status": "draft"},
+			{"id": "animal-cloning-evaluation-5", "command": "Explain", "prompt": "Explain why widespread animal cloning could make a herd vulnerable.", "answer": "Genetic variation is reduced, so one disease could affect all of them.", "status": "draft"}
+		]
+	},
+	{
+		"id": "microorganisms-in-biotechnology",
+		"title": "Why biotechnology uses microorganisms",
+		"topic": "Cloning and biotechnology",
+		"specRefs": ["6.2.1(e)"],
+		"questions": [
+			{"id": "microorganisms-in-biotechnology-1", "command": "Define", "prompt": "Define biotechnology.", "answer": "The industrial use of living organisms, or parts of them, to make food, drugs or other products.", "status": "draft"},
+			{"id": "microorganisms-in-biotechnology-2", "command": "Explain", "prompt": "Explain why the short life cycle of microorganisms is useful in biotechnology.", "answer": "They reproduce quickly, so large amounts of product are made in a short time.", "status": "draft"},
+			{"id": "microorganisms-in-biotechnology-3", "command": "Explain", "prompt": "Explain why growing microorganisms at low temperatures saves money.", "answer": "Less energy is needed for heating than in many chemical processes.", "status": "draft"},
+			{"id": "microorganisms-in-biotechnology-4", "command": "State", "prompt": "State one reason why the food source for industrial microorganisms can be cheap.", "answer": "They can grow on waste materials from other industries.", "status": "draft"},
+			{"id": "microorganisms-in-biotechnology-5", "command": "Give", "prompt": "Give one product made by microorganisms, other than food.", "answer": "E.g. penicillin, insulin or enzymes.", "status": "draft"}
+		]
+	},
+	{
+		"id": "microorganisms-as-food",
+		"title": "Microorganisms as food",
+		"topic": "Cloning and biotechnology",
+		"specRefs": ["6.2.1(f)"],
+		"questions": [
+			{"id": "microorganisms-as-food-1", "command": "Name", "prompt": "Name the fungus used to make Quorn mycoprotein.", "answer": "Fusarium (Fusarium venenatum).", "status": "draft"},
+			{"id": "microorganisms-as-food-2", "command": "Give", "prompt": "Give one example of a food made using bacteria.", "answer": "E.g. yoghurt or cheese.", "status": "draft"},
+			{"id": "microorganisms-as-food-3", "command": "State", "prompt": "State two advantages of using microorganisms to produce protein for food.", "answer": "Any two: fast growth; little land needed; low fat; no animal welfare issues; independent of climate; can use waste.", "status": "draft"},
+			{"id": "microorganisms-as-food-4", "command": "State", "prompt": "State one disadvantage of using microorganisms to produce food.", "answer": "E.g. risk of contamination or toxins; people may not want to eat it; flavour or texture must be added.", "status": "draft"},
+			{"id": "microorganisms-as-food-5", "command": "Explain", "prompt": "Explain why single-cell protein must be purified before people eat it.", "answer": "To remove contaminants, toxins and excess nucleic acid.", "status": "draft"}
+		]
+	},
+	{
+		"id": "aseptic-culture-techniques",
+		"title": "Aseptic technique and culturing",
+		"topic": "Cloning and biotechnology",
+		"specRefs": ["6.2.1(g)(i)"],
+		"questions": [
+			{"id": "aseptic-culture-techniques-1", "command": "State", "prompt": "State why an inoculating loop is passed through a flame before use.", "answer": "To sterilise it by killing microorganisms.", "status": "draft"},
+			{"id": "aseptic-culture-techniques-2", "command": "Explain", "prompt": "Explain why the lid of a Petri dish is lifted only slightly during inoculation.", "answer": "To reduce contamination by microorganisms from the air.", "status": "draft"},
+			{"id": "aseptic-culture-techniques-3", "command": "State", "prompt": "State why school cultures are not incubated at 37 °C.", "answer": "To avoid encouraging the growth of pathogens that thrive at human body temperature.", "status": "draft"},
+			{"id": "aseptic-culture-techniques-4", "command": "Name", "prompt": "Name the gel used to make solid culture media.", "answer": "Agar.", "status": "draft"},
+			{"id": "aseptic-culture-techniques-5", "command": "State", "prompt": "State how used agar plates should be made safe before disposal.", "answer": "Sterilise them in an autoclave (without opening them).", "status": "draft"}
+		]
+	},
+	{
+		"id": "batch-continuous-fermentation",
+		"title": "Batch and continuous fermentation",
+		"topic": "Cloning and biotechnology",
+		"specRefs": ["6.2.1(g)(ii)"],
+		"questions": [
+			{"id": "batch-continuous-fermentation-1", "command": "State", "prompt": "State how nutrients are supplied in batch fermentation.", "answer": "A fixed amount is added at the start, with no more added during the process.", "status": "draft"},
+			{"id": "batch-continuous-fermentation-2", "command": "Describe", "prompt": "Describe continuous fermentation.", "answer": "Nutrients are added and products and biomass removed continuously or at regular intervals.", "status": "draft"},
+			{"id": "batch-continuous-fermentation-3", "command": "Name", "prompt": "Name the type of fermentation usually used to make a secondary metabolite such as penicillin.", "answer": "Batch fermentation.", "status": "draft"},
+			{"id": "batch-continuous-fermentation-4", "command": "Explain", "prompt": "Explain why the temperature of an industrial fermenter must be controlled.", "answer": "Respiration releases heat; high temperatures denature enzymes and low temperatures slow growth.", "status": "draft"},
+			{"id": "batch-continuous-fermentation-5", "command": "State", "prompt": "State two conditions, other than temperature, that are controlled in a fermenter.", "answer": "Any two: pH; oxygen concentration; nutrient concentration; sterility; mixing (stirring).", "status": "draft"}
+		]
+	},
+	{
+		"id": "microbial-growth-curve",
+		"title": "The standard growth curve",
+		"topic": "Cloning and biotechnology",
+		"specRefs": ["6.2.1(h)(i)"],
+		"questions": [
+			{"id": "microbial-growth-curve-1", "command": "Name", "prompt": "Name the four phases of the standard growth curve, in order.", "answer": "Lag, log (exponential), stationary and death (decline).", "status": "draft"},
+			{"id": "microbial-growth-curve-2", "command": "Explain", "prompt": "Explain why there is little increase in cell number during the lag phase.", "answer": "Cells are adjusting: taking in water, activating genes and making enzymes.", "status": "draft"},
+			{"id": "microbial-growth-curve-3", "command": "Describe", "prompt": "Describe what happens to the number of cells in the log phase.", "answer": "It doubles at regular intervals (increases exponentially).", "status": "draft"},
+			{"id": "microbial-growth-curve-4", "command": "Explain", "prompt": "Explain why the growth of a closed culture stops in the stationary phase.", "answer": "Nutrients run short and toxic waste builds up, so the death rate equals the rate of cell division.", "status": "draft"},
+			{"id": "microbial-growth-curve-5", "command": "Calculate", "prompt": "Calculate N using N = N₀ × 2ⁿ, when N₀ = 50 cells and the number of divisions n = 4.", "answer": "800 cells.", "status": "draft"}
+		]
+	},
+	{
+		"id": "microbial-growth-practical",
+		"title": "Investigating the growth of microorganisms",
+		"topic": "Cloning and biotechnology",
+		"specRefs": ["6.2.1(h)(ii)"],
+		"questions": [
+			{"id": "microbial-growth-practical-1", "command": "Explain", "prompt": "Explain why a culture is serially diluted before plating for a colony count, and give one safety precaution for the practical.", "answer": "So that the colonies are separate enough to be counted; e.g. keep lids on plates, wash hands or autoclave plates before disposal.", "status": "draft"},
+			{"id": "microbial-growth-practical-2", "command": "State", "prompt": "State what each colony on an agar plate is assumed to have grown from.", "answer": "A single viable cell.", "status": "draft"},
+			{"id": "microbial-growth-practical-3", "command": "State", "prompt": "State how a colorimeter can be used to follow the growth of a broth culture.", "answer": "Measure absorbance: the more cells, the more turbid the broth and the higher the absorbance.", "status": "draft"},
+			{"id": "microbial-growth-practical-4", "command": "State", "prompt": "State two variables to control when investigating the effect of temperature on bacterial growth.", "answer": "Any two: species; initial cell number; nutrient type and volume; pH; incubation time; oxygen supply.", "status": "draft"},
+			{"id": "microbial-growth-practical-5", "command": "Calculate", "prompt": "Calculate the cells per cm³ in a culture if 0.1 cm³ of a 10⁻⁴ dilution gives 45 colonies.", "answer": "4.5 × 10⁶ cells cm⁻³ (45 ÷ 0.1 × 10⁴).", "status": "draft"}
+		]
+	},
+	{
+		"id": "enzyme-immobilisation-methods",
+		"title": "Methods of immobilising enzymes",
+		"topic": "Cloning and biotechnology",
+		"specRefs": ["6.2.1(i)"],
+		"questions": [
+			{"id": "enzyme-immobilisation-methods-1", "command": "Define", "prompt": "Define immobilised enzyme.", "answer": "An enzyme held in place so that it cannot move freely in the reaction mixture.", "status": "draft"},
+			{"id": "enzyme-immobilisation-methods-2", "command": "Name", "prompt": "Name the method that traps enzymes inside a gel such as alginate.", "answer": "Entrapment.", "status": "draft"},
+			{"id": "enzyme-immobilisation-methods-3", "command": "Name", "prompt": "Name the method that binds enzymes to a support by weak forces such as hydrophobic and ionic interactions.", "answer": "Adsorption.", "status": "draft"},
+			{"id": "enzyme-immobilisation-methods-4", "command": "State", "prompt": "State one advantage of covalent bonding over adsorption for immobilising enzymes.", "answer": "The enzyme is much less likely to become detached (leak).", "status": "draft"},
+			{"id": "enzyme-immobilisation-methods-5", "command": "Describe", "prompt": "Describe how membrane separation immobilises an enzyme.", "answer": "A partially permeable membrane keeps the enzyme apart, while small substrate and product molecules pass through.", "status": "draft"}
+		]
+	},
+	{
+		"id": "immobilised-enzyme-uses",
+		"title": "Using immobilised enzymes",
+		"topic": "Cloning and biotechnology",
+		"specRefs": ["6.2.1(i)"],
+		"questions": [
+			{"id": "immobilised-enzyme-uses-1", "command": "State", "prompt": "State two advantages of using immobilised enzymes in industry.", "answer": "Any two: can be reused; product not contaminated with enzyme; more stable to temperature or pH; allows continuous processing.", "status": "draft"},
+			{"id": "immobilised-enzyme-uses-2", "command": "State", "prompt": "State one disadvantage of using immobilised enzymes.", "answer": "E.g. higher set-up cost, or lower rate because active sites are less accessible.", "status": "draft"},
+			{"id": "immobilised-enzyme-uses-3", "command": "State", "prompt": "State how alginate beads containing lactase are made.", "answer": "Drip a mixture of lactase and sodium alginate into calcium chloride solution.", "status": "draft"},
+			{"id": "immobilised-enzyme-uses-4", "command": "State", "prompt": "State how you could test for glucose after milk has passed through a column of immobilised lactase.", "answer": "Use a glucose test strip (a colour change shows glucose is present).", "status": "draft"},
+			{"id": "immobilised-enzyme-uses-5", "command": "Explain", "prompt": "Explain the effect of slowing the flow of milk through a column of lactase beads on the glucose concentration in the product.", "answer": "It increases, as lactose has more time to enter the beads and bind to active sites, so more lactose is hydrolysed.", "status": "draft"}
+		]
+	}
+]

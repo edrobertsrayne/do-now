@@ -1,0 +1,197 @@
+[
+	{
+		"id": "sensory-receptors-transducers",
+		"title": "Sensory receptors as transducers",
+		"topic": "Neuronal communication",
+		"specRefs": ["5.1.3(a)"],
+		"questions": [
+			{"id": "sensory-receptors-transducers-1", "command": "State", "prompt": "State what is meant by saying a sensory receptor is a transducer.", "answer": "It converts one form of energy (a stimulus) into another, an electrical nerve impulse.", "status": "draft"},
+			{"id": "sensory-receptors-transducers-2", "command": "Name", "prompt": "Name the type of stimulus detected by a Pacinian corpuscle.", "answer": "Pressure (mechanical pressure or vibration).", "status": "draft"},
+			{"id": "sensory-receptors-transducers-3", "command": "Describe", "prompt": "Describe what happens to sodium ion channels when a Pacinian corpuscle is deformed by pressure.", "answer": "Stretch-mediated sodium ion channels open and sodium ions diffuse into the neurone.", "status": "draft"},
+			{"id": "sensory-receptors-transducers-4", "command": "Name", "prompt": "Name the change in membrane potential produced in a receptor by a stimulus.", "answer": "Generator potential.", "status": "draft"},
+			{"id": "sensory-receptors-transducers-5", "command": "State", "prompt": "State what must happen to a generator potential for an action potential to be triggered.", "answer": "It must reach the threshold potential.", "status": "draft"}
+		]
+	},
+	{
+		"id": "neurone-types",
+		"title": "Sensory, relay and motor neurones",
+		"topic": "Neuronal communication",
+		"specRefs": ["5.1.3(b)"],
+		"questions": [
+			{"id": "neurone-types-1", "command": "State", "prompt": "State the function of a sensory neurone.", "answer": "Carries impulses from a receptor to the central nervous system.", "status": "draft"},
+			{"id": "neurone-types-2", "command": "State", "prompt": "State the function of a motor neurone.", "answer": "Carries impulses from the central nervous system to an effector.", "status": "draft"},
+			{"id": "neurone-types-3", "command": "State", "prompt": "State the function of a relay neurone.", "answer": "Carries impulses between neurones (such as sensory and motor) within the central nervous system.", "status": "draft"},
+			{"id": "neurone-types-4", "command": "Name", "prompt": "Name the part of a neurone that carries impulses away from the cell body.", "answer": "Axon.", "status": "draft"},
+			{"id": "neurone-types-5", "command": "State", "prompt": "State where the cell body of a sensory neurone lies relative to its dendron and axon.", "answer": "To one side, part way along, between the dendron and the axon.", "status": "draft"}
+		]
+	},
+	{
+		"id": "myelinated-neurones",
+		"title": "Myelinated and non-myelinated neurones",
+		"topic": "Neuronal communication",
+		"specRefs": ["5.1.3(b)", "5.1.3(c)"],
+		"questions": [
+			{"id": "myelinated-neurones-1", "command": "Name", "prompt": "Name the cells whose membranes form the myelin sheath around peripheral neurones.", "answer": "Schwann cells.", "status": "draft"},
+			{"id": "myelinated-neurones-2", "command": "Name", "prompt": "Name the gaps in the myelin sheath.", "answer": "Nodes of Ranvier.", "status": "draft"},
+			{"id": "myelinated-neurones-3", "command": "Name", "prompt": "Name the type of conduction in which an impulse appears to jump from node to node.", "answer": "Saltatory conduction.", "status": "draft"},
+			{"id": "myelinated-neurones-4", "command": "Explain", "prompt": "Explain why myelinated neurones conduct impulses faster than non-myelinated neurones.", "answer": "Myelin insulates the axon, so depolarisation occurs only at the nodes and local currents travel further.", "status": "draft"},
+			{"id": "myelinated-neurones-5", "command": "Calculate", "prompt": "An impulse travels 1.2 m along a motor neurone in 0.015 s. Speed = distance ÷ time. Calculate its speed in m s⁻¹.", "answer": "1.2 ÷ 0.015 = 80 m s⁻¹.", "status": "draft"}
+		]
+	},
+	{
+		"id": "resting-potential",
+		"title": "The resting potential",
+		"topic": "Neuronal communication",
+		"specRefs": ["5.1.3(c)"],
+		"questions": [
+			{"id": "resting-potential-1", "command": "Give", "prompt": "Give a typical value for the resting potential of a neurone.", "answer": "About −70 mV (accept −60 to −70 mV).", "status": "draft"},
+			{"id": "resting-potential-2", "command": "Describe", "prompt": "Describe the ion movement by the sodium-potassium pump in one cycle.", "answer": "Three sodium ions are pumped out and two potassium ions in, by active transport.", "status": "draft"},
+			{"id": "resting-potential-3", "command": "Explain", "prompt": "Explain why potassium ions diffusing out of the axon helps maintain the resting potential.", "answer": "The membrane is more permeable to K⁺ than Na⁺, so positive charge leaves and the inside stays negative.", "status": "draft"},
+			{"id": "resting-potential-4", "command": "State", "prompt": "State what is meant by a polarised membrane.", "answer": "There is a potential difference across it, with the inside negative compared with the outside.", "status": "draft"},
+			{"id": "resting-potential-5", "command": "Name", "prompt": "Name the molecule whose hydrolysis powers the sodium-potassium pump.", "answer": "ATP.", "status": "draft"}
+		]
+	},
+	{
+		"id": "action-potential",
+		"title": "The action potential",
+		"topic": "Neuronal communication",
+		"specRefs": ["5.1.3(c)"],
+		"questions": [
+			{"id": "action-potential-1", "command": "Name", "prompt": "Name the ion whose rapid entry into the axon causes depolarisation.", "answer": "Sodium ions (Na⁺).", "status": "draft"},
+			{"id": "action-potential-2", "command": "State", "prompt": "State what is meant by the threshold potential.", "answer": "The membrane potential that must be reached to trigger an action potential.", "status": "draft"},
+			{"id": "action-potential-3", "command": "Explain", "prompt": "Explain how positive feedback operates during depolarisation.", "answer": "Sodium ion entry depolarises the membrane, which opens more voltage-gated sodium channels, so more sodium enters.", "status": "draft"},
+			{"id": "action-potential-4", "command": "Describe", "prompt": "Describe how the membrane is repolarised after the peak of an action potential.", "answer": "Voltage-gated sodium channels close, voltage-gated potassium channels open and potassium ions diffuse out.", "status": "draft"},
+			{"id": "action-potential-5", "command": "Name", "prompt": "Name the phase in which the potential difference briefly becomes more negative than the resting potential.", "answer": "Hyperpolarisation.", "status": "draft"}
+		]
+	},
+	{
+		"id": "impulse-transmission-frequency",
+		"title": "Transmitting nerve impulses",
+		"topic": "Neuronal communication",
+		"specRefs": ["5.1.3(c)"],
+		"questions": [
+			{"id": "impulse-transmission-frequency-1", "command": "Describe", "prompt": "Describe how local currents move an action potential along an axon.", "answer": "Sodium ions diffuse sideways inside the axon, depolarising the next region to threshold.", "status": "draft"},
+			{"id": "impulse-transmission-frequency-2", "command": "State", "prompt": "State what is meant by the refractory period.", "answer": "A short time after an action potential when another cannot be generated in that region.", "status": "draft"},
+			{"id": "impulse-transmission-frequency-3", "command": "Give", "prompt": "Give one reason why the refractory period is important.", "answer": "Any one: impulses travel in one direction only; impulses stay separate; it limits the frequency of impulses.", "status": "draft"},
+			{"id": "impulse-transmission-frequency-4", "command": "State", "prompt": "State the all-or-nothing principle.", "answer": "If threshold is reached an action potential of the same size occurs; if not, none occurs.", "status": "draft"},
+			{"id": "impulse-transmission-frequency-5", "command": "State", "prompt": "State how a neurone signals that a stimulus is stronger.", "answer": "By sending impulses at a higher frequency (the action potentials are no bigger).", "status": "draft"}
+		]
+	},
+	{
+		"id": "cholinergic-synapse",
+		"title": "The cholinergic synapse",
+		"topic": "Neuronal communication",
+		"specRefs": ["5.1.3(d)"],
+		"questions": [
+			{"id": "cholinergic-synapse-1", "command": "Name", "prompt": "Name the ion that enters the presynaptic knob when an action potential arrives.", "answer": "Calcium ions (Ca²⁺).", "status": "draft"},
+			{"id": "cholinergic-synapse-2", "command": "Name", "prompt": "Name the neurotransmitter at a cholinergic synapse.", "answer": "Acetylcholine.", "status": "draft"},
+			{"id": "cholinergic-synapse-3", "command": "Describe", "prompt": "Describe how neurotransmitter is released into the synaptic cleft.", "answer": "Synaptic vesicles fuse with the presynaptic membrane and release the neurotransmitter by exocytosis.", "status": "draft"},
+			{"id": "cholinergic-synapse-4", "command": "State", "prompt": "State what happens at the postsynaptic membrane when acetylcholine binds to its receptors.", "answer": "Sodium ion channels open and sodium ions diffuse in, depolarising the membrane.", "status": "draft"},
+			{"id": "cholinergic-synapse-5", "command": "Name", "prompt": "Name the enzyme that breaks down acetylcholine and state its two products.", "answer": "Acetylcholinesterase; choline and ethanoic acid (acetate).", "status": "draft"}
+		]
+	},
+	{
+		"id": "synapse-roles-summation",
+		"title": "Summation and types of synapse",
+		"topic": "Neuronal communication",
+		"specRefs": ["5.1.3(d)"],
+		"questions": [
+			{"id": "synapse-roles-summation-1", "command": "State", "prompt": "State what is meant by temporal summation.", "answer": "Several impulses arrive in quick succession from one presynaptic neurone, and together reach threshold.", "status": "draft"},
+			{"id": "synapse-roles-summation-2", "command": "State", "prompt": "State what is meant by spatial summation.", "answer": "Impulses from several presynaptic neurones arrive at one postsynaptic neurone and together reach threshold.", "status": "draft"},
+			{"id": "synapse-roles-summation-3", "command": "State", "prompt": "State the effect of an inhibitory synapse on the postsynaptic membrane.", "answer": "It hyperpolarises it (makes it more negative), so an action potential is less likely.", "status": "draft"},
+			{"id": "synapse-roles-summation-4", "command": "Explain", "prompt": "Explain why impulses pass in only one direction across a synapse.", "answer": "Vesicles of neurotransmitter are only in the presynaptic knob and receptors are on the postsynaptic membrane.", "status": "draft"},
+			{"id": "synapse-roles-summation-5", "command": "State", "prompt": "State the effect of an excitatory neurotransmitter on the postsynaptic membrane.", "answer": "It depolarises it, making an action potential more likely.", "status": "draft"}
+		]
+	},
+	{
+		"id": "endocrine-communication",
+		"title": "Communication by hormones",
+		"topic": "Hormonal communication",
+		"specRefs": ["5.1.4(a)"],
+		"questions": [
+			{"id": "endocrine-communication-1", "command": "State", "prompt": "State what is meant by an endocrine gland.", "answer": "A gland that secretes hormones directly into the blood (it has no duct).", "status": "draft"},
+			{"id": "endocrine-communication-2", "command": "Name", "prompt": "Name the fluid that transports hormones around a mammal's body.", "answer": "Blood (plasma).", "status": "draft"},
+			{"id": "endocrine-communication-3", "command": "State", "prompt": "State how a target cell detects a hormone.", "answer": "The hormone binds to a complementary receptor on or in the cell.", "status": "draft"},
+			{"id": "endocrine-communication-4", "command": "Give", "prompt": "Give one difference between hormonal and nervous communication in the speed or duration of response.", "answer": "Hormonal responses are usually slower to start or longer lasting than nervous ones.", "status": "draft"},
+			{"id": "endocrine-communication-5", "command": "Explain", "prompt": "Explain why steroid hormones can enter target cells directly, unlike peptide hormones.", "answer": "Steroid hormones are lipid soluble, so they can diffuse through the phospholipid bilayer.", "status": "draft"}
+		]
+	},
+	{
+		"id": "adrenal-gland-hormones",
+		"title": "The adrenal glands",
+		"topic": "Hormonal communication",
+		"specRefs": ["5.1.4(b)"],
+		"questions": [
+			{"id": "adrenal-gland-hormones-1", "command": "State", "prompt": "State where the adrenal glands are found.", "answer": "On top of (just above) each kidney.", "status": "draft"},
+			{"id": "adrenal-gland-hormones-2", "command": "Name", "prompt": "Name the outer and inner regions of an adrenal gland.", "answer": "Outer: adrenal cortex. Inner: adrenal medulla.", "status": "draft"},
+			{"id": "adrenal-gland-hormones-3", "command": "Name", "prompt": "Name two hormones secreted by the adrenal medulla.", "answer": "Adrenaline and noradrenaline.", "status": "draft"},
+			{"id": "adrenal-gland-hormones-4", "command": "Name", "prompt": "Name the group of adrenal cortex hormones, including cortisol, that help regulate metabolism.", "answer": "Glucocorticoids.", "status": "draft"},
+			{"id": "adrenal-gland-hormones-5", "command": "Name", "prompt": "Name the group of adrenal cortex hormones, including aldosterone, that control salt and water balance.", "answer": "Mineralocorticoids.", "status": "draft"}
+		]
+	},
+	{
+		"id": "pancreas-histology",
+		"title": "Histology of the pancreas",
+		"topic": "Hormonal communication",
+		"specRefs": ["5.1.4(c)(i)", "5.1.4(c)(ii)"],
+		"questions": [
+			{"id": "pancreas-histology-1", "command": "Name", "prompt": "Name the clusters of endocrine cells in the pancreas.", "answer": "Islets of Langerhans.", "status": "draft"},
+			{"id": "pancreas-histology-2", "command": "State", "prompt": "State which islet cells secrete glucagon and which secrete insulin.", "answer": "Alpha cells secrete glucagon; beta cells secrete insulin.", "status": "draft"},
+			{"id": "pancreas-histology-3", "command": "State", "prompt": "State what the exocrine cells of the pancreas secrete.", "answer": "Digestive enzymes (in pancreatic juice).", "status": "draft"},
+			{"id": "pancreas-histology-4", "command": "Describe", "prompt": "Describe how islets of Langerhans can be recognised among acini in a stained section.", "answer": "As distinct patches of cells that stain differently (usually paler) from the surrounding acini.", "status": "draft"},
+			{"id": "pancreas-histology-5", "command": "State", "prompt": "State why a tissue section is stained before viewing with a light microscope.", "answer": "To give contrast, so that different cells and structures can be told apart.", "status": "draft"}
+		]
+	},
+	{
+		"id": "blood-glucose-regulation",
+		"title": "Regulating blood glucose",
+		"topic": "Hormonal communication",
+		"specRefs": ["5.1.4(d)"],
+		"questions": [
+			{"id": "blood-glucose-regulation-1", "command": "Define", "prompt": "Define glycogenesis.", "answer": "The conversion of glucose into glycogen.", "status": "draft"},
+			{"id": "blood-glucose-regulation-2", "command": "Define", "prompt": "Define glycogenolysis.", "answer": "The breakdown of glycogen into glucose.", "status": "draft"},
+			{"id": "blood-glucose-regulation-3", "command": "Define", "prompt": "Define gluconeogenesis.", "answer": "The production of glucose from non-carbohydrate sources, such as amino acids or glycerol.", "status": "draft"},
+			{"id": "blood-glucose-regulation-4", "command": "Give", "prompt": "Give two effects of insulin that lower blood glucose concentration.", "answer": "Any two: more glucose uptake by cells; more glycogenesis; more glucose used in respiration; more conversion to fat.", "status": "draft"},
+			{"id": "blood-glucose-regulation-5", "command": "Name", "prompt": "Name the hormone released when blood glucose concentration falls too low, and its main target organ.", "answer": "Glucagon; the liver.", "status": "draft"}
+		]
+	},
+	{
+		"id": "insulin-secretion-control",
+		"title": "How beta cells release insulin",
+		"topic": "Hormonal communication",
+		"specRefs": ["5.1.4(d)"],
+		"questions": [
+			{"id": "insulin-secretion-control-1", "command": "State", "prompt": "State what happens to the ATP concentration in a beta cell after it takes in more glucose.", "answer": "It increases, because more glucose is respired.", "status": "draft"},
+			{"id": "insulin-secretion-control-2", "command": "State", "prompt": "State the effect of a raised ATP concentration on the potassium channels of a beta cell.", "answer": "ATP-sensitive potassium channels close.", "status": "draft"},
+			{"id": "insulin-secretion-control-3", "command": "Explain", "prompt": "Explain why closing potassium channels depolarises the beta cell membrane.", "answer": "Positive potassium ions can no longer diffuse out, so the inside becomes less negative.", "status": "draft"},
+			{"id": "insulin-secretion-control-4", "command": "Name", "prompt": "Name the channels that open when a beta cell membrane is depolarised.", "answer": "Voltage-gated calcium ion channels.", "status": "draft"},
+			{"id": "insulin-secretion-control-5", "command": "Describe", "prompt": "Describe what calcium ions entering a beta cell cause to happen.", "answer": "Vesicles containing insulin fuse with the cell surface membrane, releasing insulin by exocytosis.", "status": "draft"}
+		]
+	},
+	{
+		"id": "type-1-type-2-diabetes",
+		"title": "Type 1 and Type 2 diabetes",
+		"topic": "Hormonal communication",
+		"specRefs": ["5.1.4(e)"],
+		"questions": [
+			{"id": "type-1-type-2-diabetes-1", "command": "State", "prompt": "State the usual cause of Type 1 diabetes.", "answer": "An autoimmune attack destroys the beta cells, so little or no insulin is made.", "status": "draft"},
+			{"id": "type-1-type-2-diabetes-2", "command": "State", "prompt": "State the cause of high blood glucose in Type 2 diabetes.", "answer": "Cells respond poorly to insulin (receptors less responsive), or too little insulin is produced.", "status": "draft"},
+			{"id": "type-1-type-2-diabetes-3", "command": "State", "prompt": "State the usual treatment for Type 1 diabetes.", "answer": "Insulin injections (or pump), with blood glucose monitoring and a controlled diet.", "status": "draft"},
+			{"id": "type-1-type-2-diabetes-4", "command": "Give", "prompt": "Give two first-line treatments for Type 2 diabetes.", "answer": "A controlled (low-sugar) diet and regular exercise; accept weight loss.", "status": "draft"},
+			{"id": "type-1-type-2-diabetes-5", "command": "Give", "prompt": "Give two factors that increase the risk of Type 2 diabetes.", "answer": "Any two: obesity; lack of exercise; high-sugar diet; increasing age; family history; ethnic background.", "status": "draft"}
+		]
+	},
+	{
+		"id": "diabetes-new-treatments",
+		"title": "Treatments for diabetes",
+		"topic": "Hormonal communication",
+		"specRefs": ["5.1.4(f)"],
+		"questions": [
+			{"id": "diabetes-new-treatments-1", "command": "Name", "prompt": "Name the type of organism that is genetically modified to make human insulin.", "answer": "Bacteria, such as Escherichia coli (accept yeast).", "status": "draft"},
+			{"id": "diabetes-new-treatments-2", "command": "Give", "prompt": "Give one advantage of insulin from genetically modified bacteria over insulin from animal pancreases.", "answer": "Any one: identical to human insulin; less rejection or allergy; large, reliable supply; fewer ethical objections.", "status": "draft"},
+			{"id": "diabetes-new-treatments-3", "command": "Explain", "prompt": "Explain how stem cells could be used to treat Type 1 diabetes.", "answer": "They could be made to differentiate into beta cells, which are transplanted to produce insulin.", "status": "draft"},
+			{"id": "diabetes-new-treatments-4", "command": "Give", "prompt": "Give one advantage that a successful stem cell treatment would have over insulin injections.", "answer": "Any one: no daily injections; insulin released in response to blood glucose; could be a long-term cure.", "status": "draft"},
+			{"id": "diabetes-new-treatments-5", "command": "Give", "prompt": "Give one problem with using stem cells to treat diabetes.", "answer": "Any one: rejection; immune system may destroy new cells; risk of tumours; ethics of embryonic stem cells.", "status": "draft"}
+		]
+	}
+]

@@ -1,0 +1,366 @@
+[
+	{
+		"id": "microscope-types",
+		"title": "Light and electron microscopes",
+		"topic": "Cell structure",
+		"specRefs": ["2.1.1(a)", "2.1.1(h)"],
+		"questions": [
+			{"id": "microscope-types-1", "command": "Name", "prompt": "Name the type of electron microscope that produces 3D images of the surface of a specimen.", "answer": "Scanning electron microscope (SEM).", "status": "draft"},
+			{"id": "microscope-types-2", "command": "Name", "prompt": "Name the type of electron microscope used to see the internal ultrastructure of organelles in a thin section.", "answer": "Transmission electron microscope (TEM).", "status": "draft"},
+			{"id": "microscope-types-3", "command": "Give", "prompt": "Give the type of microscope best suited to observing the movement of a living single-celled organism.", "answer": "A light microscope.", "status": "draft"},
+			{"id": "microscope-types-4", "command": "Explain", "prompt": "Explain why living specimens cannot be viewed with an electron microscope.", "answer": "The specimen is in a vacuum (and must be fixed or dehydrated), which kills it.", "status": "draft"},
+			{"id": "microscope-types-5", "command": "State", "prompt": "A micrograph shows cells in several colours, stained pink and purple, but no detail inside mitochondria. State the type of microscope used.", "answer": "A light microscope.", "status": "draft"}
+		]
+	},
+	{
+		"id": "slide-preparation-staining",
+		"title": "Preparing and staining slides",
+		"topic": "Cell structure",
+		"specRefs": ["2.1.1(b)", "2.1.1(c)"],
+		"questions": [
+			{"id": "slide-preparation-staining-1", "command": "Explain", "prompt": "Explain why stains are used when preparing slides for light microscopy.", "answer": "To increase contrast so that cell structures can be seen and identified.", "status": "draft"},
+			{"id": "slide-preparation-staining-2", "command": "Describe", "prompt": "Describe how to lower a coverslip onto a wet mount so that air bubbles are not trapped.", "answer": "Rest one edge on the slide and lower it slowly at an angle, using a mounted needle.", "status": "draft"},
+			{"id": "slide-preparation-staining-3", "command": "Explain", "prompt": "Explain why a specimen for light microscopy should be very thin.", "answer": "So that light can pass through it (and cell layers do not overlap).", "status": "draft"},
+			{"id": "slide-preparation-staining-4", "command": "Define", "prompt": "Define differential staining.", "answer": "Using stains that bind to some cell components or cell types but not others, so they can be told apart.", "status": "draft"},
+			{"id": "slide-preparation-staining-5", "command": "State", "prompt": "State one safety precaution when using stains to prepare a microscope slide.", "answer": "Any one: wear eye protection; wear gloves; avoid skin contact.", "status": "draft"}
+		]
+	},
+	{
+		"id": "graticule-calibration",
+		"title": "Eyepiece graticule and stage micrometer",
+		"topic": "Cell structure",
+		"specRefs": ["2.1.1(b)"],
+		"questions": [
+			{"id": "graticule-calibration-1", "command": "State", "prompt": "State what an eyepiece graticule is.", "answer": "A scale with no fixed units in the eyepiece, used to measure specimens.", "status": "draft"},
+			{"id": "graticule-calibration-2", "command": "State", "prompt": "State what a stage micrometer is.", "answer": "A slide carrying an accurate scale of known length, used to calibrate the eyepiece graticule.", "status": "draft"},
+			{"id": "graticule-calibration-3", "command": "Explain", "prompt": "Explain why the eyepiece graticule must be recalibrated for each objective lens.", "answer": "The magnification changes, so each graticule division represents a different length.", "status": "draft"},
+			{"id": "graticule-calibration-4", "command": "Calculate", "prompt": "40 eyepiece units line up with 0.10 mm on a stage micrometer. Calculate the length of one eyepiece unit in µm.", "answer": "0.10 mm = 100 µm; 100 ÷ 40 = 2.5 µm.", "status": "draft"},
+			{"id": "graticule-calibration-5", "command": "Describe", "prompt": "Describe how the two scales are positioned when calibrating an eyepiece graticule.", "answer": "Focus the stage micrometer so its scale lies parallel to the graticule in the field of view, with the zero marks aligned; then find another point where two lines coincide.", "status": "draft"}
+		]
+	},
+	{
+		"id": "biological-drawings",
+		"title": "Drawing cells and tissues",
+		"topic": "Cell structure",
+		"specRefs": ["2.1.1(d)"],
+		"questions": [
+			{"id": "biological-drawings-1", "command": "State", "prompt": "State what a low-power plan of a tissue section should show.", "answer": "The outlines and positions of the tissues, with no individual cells.", "status": "draft"},
+			{"id": "biological-drawings-2", "command": "Give", "prompt": "Give two rules for the lines in a biological drawing.", "answer": "Any two: sharp pencil; single, continuous lines; no sketching; no shading.", "status": "draft"},
+			{"id": "biological-drawings-3", "command": "Give", "prompt": "Give two rules for label lines on a biological drawing.", "answer": "Any two: drawn with a ruler; do not cross; no arrowheads; end touching the structure.", "status": "draft"},
+			{"id": "biological-drawings-4", "command": "State", "prompt": "State what should be included so that the size of a drawn specimen can be judged.", "answer": "A magnification or a scale bar.", "status": "draft"},
+			{"id": "biological-drawings-5", "command": "Describe", "prompt": "Describe how a high-power drawing of cells differs from a low-power plan.", "answer": "It shows a few individual cells in detail, in correct proportion, including cell walls or visible contents.", "status": "draft"}
+		]
+	},
+	{
+		"id": "magnification-resolution",
+		"title": "Magnification and resolution",
+		"topic": "Cell structure",
+		"specRefs": ["2.1.1(e)", "2.1.1(f)"],
+		"questions": [
+			{"id": "magnification-resolution-1", "command": "Define", "prompt": "Define magnification.", "answer": "How many times larger the image is than the real object.", "status": "draft"},
+			{"id": "magnification-resolution-2", "command": "Define", "prompt": "Define resolution.", "answer": "The ability to distinguish two points that are close together as separate.", "status": "draft"},
+			{"id": "magnification-resolution-3", "command": "Calculate", "prompt": "Magnification = image size ÷ actual size. A 5.0 µm cell has an image 20 mm long. Calculate the magnification.", "answer": "20 mm = 20 000 µm; 20 000 ÷ 5.0 = ×4000.", "status": "draft"},
+			{"id": "magnification-resolution-4", "command": "State", "prompt": "State how many nanometres there are in one micrometre.", "answer": "1000.", "status": "draft"},
+			{"id": "magnification-resolution-5", "command": "Give", "prompt": "A calculator shows an actual length of 12.3456 µm from measurements made to 2 significant figures. Give the answer to 2 significant figures.", "answer": "12 µm.", "status": "draft"}
+		]
+	},
+	{
+		"id": "nucleus-ribosomes-er-golgi",
+		"title": "Nucleus, ribosomes, ER and Golgi apparatus",
+		"topic": "Cell structure",
+		"specRefs": ["2.1.1(g)", "2.1.1(h)"],
+		"questions": [
+			{"id": "nucleus-ribosomes-er-golgi-1", "command": "State", "prompt": "State the function of the nucleolus.", "answer": "To make ribosomal RNA and assemble ribosomes.", "status": "draft"},
+			{"id": "nucleus-ribosomes-er-golgi-2", "command": "State", "prompt": "State how rough endoplasmic reticulum differs in appearance from smooth endoplasmic reticulum.", "answer": "Rough ER has ribosomes on its surface.", "status": "draft"},
+			{"id": "nucleus-ribosomes-er-golgi-3", "command": "State", "prompt": "State the function of smooth endoplasmic reticulum.", "answer": "Synthesis of lipids (including steroids); accept carbohydrate synthesis.", "status": "draft"},
+			{"id": "nucleus-ribosomes-er-golgi-4", "command": "Name", "prompt": "Name the organelle that appears as a stack of flattened membrane sacs with vesicles nearby and modifies proteins.", "answer": "Golgi apparatus.", "status": "draft"},
+			{"id": "nucleus-ribosomes-er-golgi-5", "command": "Describe", "prompt": "Describe the structure of the nuclear envelope.", "answer": "A double membrane containing nuclear pores.", "status": "draft"}
+		]
+	},
+	{
+		"id": "mitochondria-chloroplasts-lysosomes",
+		"title": "Mitochondria, chloroplasts and lysosomes",
+		"topic": "Cell structure",
+		"specRefs": ["2.1.1(g)", "2.1.1(h)"],
+		"questions": [
+			{"id": "mitochondria-chloroplasts-lysosomes-1", "command": "State", "prompt": "State the function of mitochondria.", "answer": "Site of aerobic respiration, producing ATP.", "status": "draft"},
+			{"id": "mitochondria-chloroplasts-lysosomes-2", "command": "State", "prompt": "State the function of chloroplasts.", "answer": "Site of photosynthesis.", "status": "draft"},
+			{"id": "mitochondria-chloroplasts-lysosomes-3", "command": "State", "prompt": "State the function of lysosomes.", "answer": "To contain hydrolytic (digestive) enzymes that break down worn-out organelles or ingested material.", "status": "draft"},
+			{"id": "mitochondria-chloroplasts-lysosomes-4", "command": "Name", "prompt": "An organelle has a double membrane and an inner membrane folded into cristae. Name it.", "answer": "Mitochondrion.", "status": "draft"},
+			{"id": "mitochondria-chloroplasts-lysosomes-5", "command": "Name", "prompt": "Name the organelle that contains grana (stacks of thylakoids).", "answer": "Chloroplast.", "status": "draft"}
+		]
+	},
+	{
+		"id": "cell-surface-structures",
+		"title": "Plasma membrane, cell wall, centrioles, flagella and cilia",
+		"topic": "Cell structure",
+		"specRefs": ["2.1.1(g)", "2.1.1(h)"],
+		"questions": [
+			{"id": "cell-surface-structures-1", "command": "State", "prompt": "State the function of the plasma membrane.", "answer": "It controls what enters and leaves the cell.", "status": "draft"},
+			{"id": "cell-surface-structures-2", "command": "Name", "prompt": "Name the main polysaccharide in plant cell walls.", "answer": "Cellulose.", "status": "draft"},
+			{"id": "cell-surface-structures-3", "command": "State", "prompt": "State the role of centrioles in animal cells.", "answer": "They organise the spindle fibres during cell division.", "status": "draft"},
+			{"id": "cell-surface-structures-4", "command": "State", "prompt": "State the function of a flagellum.", "answer": "To move the cell.", "status": "draft"},
+			{"id": "cell-surface-structures-5", "command": "Describe", "prompt": "Describe how cilia differ from a flagellum in length and number on a cell.", "answer": "Cilia are shorter and usually much more numerous.", "status": "draft"}
+		]
+	},
+	{
+		"id": "protein-secretion-pathway",
+		"title": "Making and secreting proteins",
+		"topic": "Cell structure",
+		"specRefs": ["2.1.1(i)"],
+		"questions": [
+			{"id": "protein-secretion-pathway-1", "command": "Name", "prompt": "Name the organelle containing the gene that codes for a secreted protein.", "answer": "Nucleus.", "status": "draft"},
+			{"id": "protein-secretion-pathway-2", "command": "Name", "prompt": "Name the structures on the rough endoplasmic reticulum where secreted proteins are synthesised.", "answer": "Ribosomes.", "status": "draft"},
+			{"id": "protein-secretion-pathway-3", "command": "State", "prompt": "State how a protein is carried from the rough endoplasmic reticulum to the Golgi apparatus.", "answer": "In a (transport) vesicle.", "status": "draft"},
+			{"id": "protein-secretion-pathway-4", "command": "Describe", "prompt": "Describe what happens to a protein in the Golgi apparatus before it is secreted.", "answer": "It is modified (e.g. carbohydrate added) and packaged into secretory vesicles.", "status": "draft"},
+			{"id": "protein-secretion-pathway-5", "command": "Name", "prompt": "Name the process by which a secretory vesicle releases its protein from the cell.", "answer": "Exocytosis.", "status": "draft"}
+		]
+	},
+	{
+		"id": "cytoskeleton",
+		"title": "The cytoskeleton",
+		"topic": "Cell structure",
+		"specRefs": ["2.1.1(j)"],
+		"questions": [
+			{"id": "cytoskeleton-1", "command": "State", "prompt": "State what the cytoskeleton is.", "answer": "A network of protein fibres in the cytoplasm.", "status": "draft"},
+			{"id": "cytoskeleton-2", "command": "Give", "prompt": "Give three roles of the cytoskeleton.", "answer": "Mechanical strength (support), transport within cells and cell movement.", "status": "draft"},
+			{"id": "cytoskeleton-3", "command": "Name", "prompt": "Name the type of cytoskeleton fibre along which motor proteins move vesicles and which forms the spindle.", "answer": "Microtubules.", "status": "draft"},
+			{"id": "cytoskeleton-4", "command": "State", "prompt": "State the energy source used by motor proteins to move organelles along the cytoskeleton.", "answer": "ATP.", "status": "draft"},
+			{"id": "cytoskeleton-5", "command": "Give", "prompt": "Give one example of cell movement that depends on the cytoskeleton.", "answer": "Any one: phagocytosis (e.g. by neutrophils); beating of cilia or flagella; muscle contraction.", "status": "draft"}
+		]
+	},
+	{
+		"id": "prokaryotic-eukaryotic-ultrastructure",
+		"title": "Prokaryotic and eukaryotic cells compared",
+		"topic": "Cell structure",
+		"specRefs": ["2.1.1(k)"],
+		"questions": [
+			{"id": "prokaryotic-eukaryotic-ultrastructure-1", "command": "State", "prompt": "State how the DNA of a prokaryotic cell differs in location from that of a eukaryotic cell.", "answer": "It is free in the cytoplasm, not enclosed in a nucleus.", "status": "draft"},
+			{"id": "prokaryotic-eukaryotic-ultrastructure-2", "command": "State", "prompt": "State the size of the ribosomes in prokaryotic and eukaryotic cytoplasm.", "answer": "Prokaryotic 70S; eukaryotic 80S.", "status": "draft"},
+			{"id": "prokaryotic-eukaryotic-ultrastructure-3", "command": "Name", "prompt": "Name the substance that forms bacterial cell walls.", "answer": "Peptidoglycan (murein).", "status": "draft"},
+			{"id": "prokaryotic-eukaryotic-ultrastructure-4", "command": "Name", "prompt": "Name the small loops of DNA found in many prokaryotes in addition to the main chromosome.", "answer": "Plasmids.", "status": "draft"},
+			{"id": "prokaryotic-eukaryotic-ultrastructure-5", "command": "Give", "prompt": "Give two structures found in both prokaryotic and eukaryotic cells.", "answer": "Any two: plasma membrane, cytoplasm, ribosomes, DNA.", "status": "draft"}
+		]
+	},
+	{
+		"id": "water-properties",
+		"title": "Water and hydrogen bonding",
+		"topic": "Biological molecules",
+		"specRefs": ["2.1.2(a)"],
+		"questions": [
+			{"id": "water-properties-1", "command": "Explain", "prompt": "Explain why water molecules form hydrogen bonds with each other.", "answer": "Water is polar: δ+ hydrogen of one molecule is attracted to δ− oxygen of another.", "status": "draft"},
+			{"id": "water-properties-2", "command": "Explain", "prompt": "Explain why water is a good solvent for ions and polar molecules.", "answer": "Its polar molecules are attracted to and surround the ions or polar molecules.", "status": "draft"},
+			{"id": "water-properties-3", "command": "Explain", "prompt": "Explain why evaporation of water is an effective way of cooling organisms.", "answer": "Water has a high latent heat of vaporisation, so much heat is removed to break hydrogen bonds.", "status": "draft"},
+			{"id": "water-properties-4", "command": "Explain", "prompt": "Explain why the temperature of a large pond changes only slowly, making it a stable habitat.", "answer": "Water has a high specific heat capacity because of its hydrogen bonds.", "status": "draft"},
+			{"id": "water-properties-5", "command": "Explain", "prompt": "Explain why the ice on a pond floats and why this helps aquatic organisms.", "answer": "Ice is less dense than liquid water; it insulates the water below, which stays liquid.", "status": "draft"}
+		]
+	},
+	{
+		"id": "monomers-polymers-elements",
+		"title": "Monomers, polymers and chemical elements",
+		"topic": "Biological molecules",
+		"specRefs": ["2.1.2(b)", "2.1.2(c)"],
+		"questions": [
+			{"id": "monomers-polymers-elements-1", "command": "Define", "prompt": "Define polymer.", "answer": "A large molecule made of many similar repeating units (monomers) bonded together.", "status": "draft"},
+			{"id": "monomers-polymers-elements-2", "command": "Name", "prompt": "Name the type of reaction that joins two monomers and releases a water molecule.", "answer": "Condensation.", "status": "draft"},
+			{"id": "monomers-polymers-elements-3", "command": "Name", "prompt": "Name the type of reaction that uses water to break a bond between monomers.", "answer": "Hydrolysis.", "status": "draft"},
+			{"id": "monomers-polymers-elements-4", "command": "Give", "prompt": "Give the chemical elements found in all carbohydrates and lipids.", "answer": "Carbon, hydrogen and oxygen.", "status": "draft"},
+			{"id": "monomers-polymers-elements-5", "command": "Give", "prompt": "Give the element found in nucleic acids but not normally in proteins.", "answer": "Phosphorus.", "status": "draft"}
+		]
+	},
+	{
+		"id": "monosaccharides",
+		"title": "Glucose and ribose",
+		"topic": "Biological molecules",
+		"specRefs": ["2.1.2(d)"],
+		"questions": [
+			{"id": "monosaccharides-1", "command": "State", "prompt": "State the number of carbon atoms in a hexose and in a pentose.", "answer": "Hexose six; pentose five.", "status": "draft"},
+			{"id": "monosaccharides-2", "command": "Describe", "prompt": "Describe the structural difference between α-glucose and β-glucose.", "answer": "On carbon 1 the OH group is below the ring in α-glucose and above it in β-glucose.", "status": "draft"},
+			{"id": "monosaccharides-3", "command": "Name", "prompt": "Name the pentose sugar found in RNA.", "answer": "Ribose.", "status": "draft"},
+			{"id": "monosaccharides-4", "command": "Explain", "prompt": "Explain why glucose is soluble in water.", "answer": "It has many polar OH groups that form hydrogen bonds with water.", "status": "draft"},
+			{"id": "monosaccharides-5", "command": "Name", "prompt": "Name the pentose sugar found in DNA.", "answer": "Deoxyribose.", "status": "draft"}
+		]
+	},
+	{
+		"id": "disaccharides-glycosidic-bonds",
+		"title": "Disaccharides and glycosidic bonds",
+		"topic": "Biological molecules",
+		"specRefs": ["2.1.2(e)"],
+		"questions": [
+			{"id": "disaccharides-glycosidic-bonds-1", "command": "Name", "prompt": "Name the two monosaccharides that join to form maltose.", "answer": "Two glucose (α-glucose) molecules.", "status": "draft"},
+			{"id": "disaccharides-glycosidic-bonds-2", "command": "Name", "prompt": "Name the two monosaccharides that join to form sucrose.", "answer": "Glucose and fructose.", "status": "draft"},
+			{"id": "disaccharides-glycosidic-bonds-3", "command": "Name", "prompt": "Name the two monosaccharides that join to form lactose.", "answer": "Glucose and galactose.", "status": "draft"},
+			{"id": "disaccharides-glycosidic-bonds-4", "command": "Name", "prompt": "Name the bond formed between two monosaccharides and the type of reaction that forms it.", "answer": "Glycosidic bond; condensation.", "status": "draft"},
+			{"id": "disaccharides-glycosidic-bonds-5", "command": "Describe", "prompt": "Describe what happens when a glycosidic bond is hydrolysed.", "answer": "A water molecule is used to break the bond, separating the sugar units.", "status": "draft"}
+		]
+	},
+	{
+		"id": "polysaccharide-structure",
+		"title": "Structure of starch, glycogen and cellulose",
+		"topic": "Biological molecules",
+		"specRefs": ["2.1.2(f)"],
+		"questions": [
+			{"id": "polysaccharide-structure-1", "command": "Name", "prompt": "Name the two polysaccharides that make up starch.", "answer": "Amylose and amylopectin.", "status": "draft"},
+			{"id": "polysaccharide-structure-2", "command": "State", "prompt": "State the glycosidic bonds present in amylopectin.", "answer": "α-1,4 and α-1,6 glycosidic bonds.", "status": "draft"},
+			{"id": "polysaccharide-structure-3", "command": "Describe", "prompt": "Describe the shape of an amylose molecule.", "answer": "An unbranched chain coiled into a helix.", "status": "draft"},
+			{"id": "polysaccharide-structure-4", "command": "State", "prompt": "State how glycogen differs in structure from amylopectin.", "answer": "Glycogen is more highly branched (with shorter branches).", "status": "draft"},
+			{"id": "polysaccharide-structure-5", "command": "Describe", "prompt": "Describe how adjacent glucose molecules are arranged in a cellulose chain.", "answer": "β-glucose joined by β-1,4 glycosidic bonds, with alternate molecules rotated 180°, giving a straight chain.", "status": "draft"}
+		]
+	},
+	{
+		"id": "carbohydrate-functions",
+		"title": "How carbohydrate structure suits function",
+		"topic": "Biological molecules",
+		"specRefs": ["2.1.2(g)"],
+		"questions": [
+			{"id": "carbohydrate-functions-1", "command": "Explain", "prompt": "Explain why starch is a good storage molecule in terms of its effect on water potential.", "answer": "It is insoluble, so it does not affect the water potential of the cell.", "status": "draft"},
+			{"id": "carbohydrate-functions-2", "command": "Explain", "prompt": "Explain why the many branches of glycogen are useful to animals.", "answer": "They give many ends for rapid hydrolysis, releasing glucose quickly.", "status": "draft"},
+			{"id": "carbohydrate-functions-3", "command": "Explain", "prompt": "Explain why the coiled and branched shape of starch is an advantage for storage.", "answer": "It is compact, so much glucose is stored in a small space.", "status": "draft"},
+			{"id": "carbohydrate-functions-4", "command": "Explain", "prompt": "Explain how cellulose chains give plant cell walls their strength.", "answer": "Many hydrogen bonds link parallel chains into microfibrils with high tensile strength.", "status": "draft"},
+			{"id": "carbohydrate-functions-5", "command": "Explain", "prompt": "Explain why glucose is suited to being a respiratory substrate that is transported around organisms.", "answer": "It is small and soluble, so it is easily transported, and it is readily broken down to release energy.", "status": "draft"}
+		]
+	},
+	{
+		"id": "triglycerides-ester-bonds",
+		"title": "Triglycerides and ester bonds",
+		"topic": "Biological molecules",
+		"specRefs": ["2.1.2(h)", "2.1.2(i)", "2.1.2(j)"],
+		"questions": [
+			{"id": "triglycerides-ester-bonds-1", "command": "Name", "prompt": "Name the molecules from which a triglyceride is made.", "answer": "One glycerol and three fatty acids.", "status": "draft"},
+			{"id": "triglycerides-ester-bonds-2", "command": "State", "prompt": "State the number of water molecules released when one triglyceride is formed.", "answer": "Three.", "status": "draft"},
+			{"id": "triglycerides-ester-bonds-3", "command": "Name", "prompt": "Name the bond that joins a fatty acid to glycerol.", "answer": "Ester bond.", "status": "draft"},
+			{"id": "triglycerides-ester-bonds-4", "command": "State", "prompt": "State how an unsaturated fatty acid differs from a saturated fatty acid.", "answer": "It has at least one carbon–carbon double bond in its hydrocarbon chain.", "status": "draft"},
+			{"id": "triglycerides-ester-bonds-5", "command": "Explain", "prompt": "Explain why triglycerides are good energy storage molecules.", "answer": "Many C–H bonds give a high energy content per gram, and they are insoluble, so do not affect water potential.", "status": "draft"}
+		]
+	},
+	{
+		"id": "phospholipids-cholesterol",
+		"title": "Phospholipids and cholesterol",
+		"topic": "Biological molecules",
+		"specRefs": ["2.1.2(h)", "2.1.2(j)"],
+		"questions": [
+			{"id": "phospholipids-cholesterol-1", "command": "Name", "prompt": "Name the components of a phospholipid molecule.", "answer": "Glycerol, two fatty acids and a phosphate group.", "status": "draft"},
+			{"id": "phospholipids-cholesterol-2", "command": "State", "prompt": "State which part of a phospholipid is hydrophilic.", "answer": "The phosphate head.", "status": "draft"},
+			{"id": "phospholipids-cholesterol-3", "command": "Describe", "prompt": "Describe how phospholipids arrange themselves in water to form a membrane.", "answer": "A bilayer with hydrophilic heads facing the water and hydrophobic tails facing inwards.", "status": "draft"},
+			{"id": "phospholipids-cholesterol-4", "command": "State", "prompt": "State the role of cholesterol in cell membranes.", "answer": "It regulates fluidity and helps to stabilise the membrane.", "status": "draft"},
+			{"id": "phospholipids-cholesterol-5", "command": "Name", "prompt": "Name one type of hormone made from cholesterol.", "answer": "Steroid hormones (accept a named one, e.g. oestrogen or testosterone).", "status": "draft"}
+		]
+	},
+	{
+		"id": "amino-acids-peptide-bonds",
+		"title": "Amino acids and peptide bonds",
+		"topic": "Biological molecules",
+		"specRefs": ["2.1.2(k)", "2.1.2(l)"],
+		"questions": [
+			{"id": "amino-acids-peptide-bonds-1", "command": "Name", "prompt": "Name the groups bonded to the central carbon of an amino acid, other than a hydrogen atom.", "answer": "Amino (NH₂) group, carboxyl (COOH) group and R group.", "status": "draft"},
+			{"id": "amino-acids-peptide-bonds-2", "command": "State", "prompt": "State which part of an amino acid differs between the different types of amino acid.", "answer": "The R group.", "status": "draft"},
+			{"id": "amino-acids-peptide-bonds-3", "command": "Name", "prompt": "Name the bond formed between two amino acids.", "answer": "Peptide bond.", "status": "draft"},
+			{"id": "amino-acids-peptide-bonds-4", "command": "Name", "prompt": "Name the type of reaction that breaks a polypeptide into amino acids.", "answer": "Hydrolysis.", "status": "draft"},
+			{"id": "amino-acids-peptide-bonds-5", "command": "Describe", "prompt": "Describe which groups react when a dipeptide forms.", "answer": "The carboxyl group of one amino acid and the amino group of the other, releasing water.", "status": "draft"}
+		]
+	},
+	{
+		"id": "protein-structure-levels",
+		"title": "Levels of protein structure",
+		"topic": "Biological molecules",
+		"specRefs": ["2.1.2(m)"],
+		"questions": [
+			{"id": "protein-structure-levels-1", "command": "Define", "prompt": "Define the primary structure of a protein.", "answer": "The sequence of amino acids in the polypeptide chain.", "status": "draft"},
+			{"id": "protein-structure-levels-2", "command": "Name", "prompt": "Name two types of secondary structure and the bond that holds them.", "answer": "α-helix and β-pleated sheet; hydrogen bonds.", "status": "draft"},
+			{"id": "protein-structure-levels-3", "command": "Describe", "prompt": "Describe the tertiary structure of a protein.", "answer": "The further folding of the polypeptide into a specific 3D shape, held by bonds between R groups.", "status": "draft"},
+			{"id": "protein-structure-levels-4", "command": "State", "prompt": "State what is meant by the quaternary structure of a protein.", "answer": "The association of two or more polypeptide chains (and any prosthetic groups).", "status": "draft"},
+			{"id": "protein-structure-levels-5", "command": "Name", "prompt": "Name the strong covalent bond that can form between two cysteine R groups.", "answer": "Disulfide bond.", "status": "draft"}
+		]
+	},
+	{
+		"id": "globular-proteins",
+		"title": "Globular proteins",
+		"topic": "Biological molecules",
+		"specRefs": ["2.1.2(n)"],
+		"questions": [
+			{"id": "globular-proteins-1", "command": "Explain", "prompt": "Explain why globular proteins are usually soluble in water.", "answer": "Hydrophilic R groups are on the outside and hydrophobic R groups are folded inside.", "status": "draft"},
+			{"id": "globular-proteins-2", "command": "State", "prompt": "State why haemoglobin is described as a conjugated protein.", "answer": "It has a non-protein prosthetic group (haem) attached.", "status": "draft"},
+			{"id": "globular-proteins-3", "command": "State", "prompt": "State the number of polypeptide chains in a haemoglobin molecule.", "answer": "Four (two α and two β).", "status": "draft"},
+			{"id": "globular-proteins-4", "command": "State", "prompt": "State the function of insulin.", "answer": "A hormone that lowers blood glucose concentration.", "status": "draft"},
+			{"id": "globular-proteins-5", "command": "State", "prompt": "State one use of molecular modelling software when studying a protein such as an enzyme.", "answer": "Any one: viewing its 3D shape; examining the active site; seeing how molecules bind; comparing structures.", "status": "draft"}
+		]
+	},
+	{
+		"id": "fibrous-proteins",
+		"title": "Fibrous proteins",
+		"topic": "Biological molecules",
+		"specRefs": ["2.1.2(o)"],
+		"questions": [
+			{"id": "fibrous-proteins-1", "command": "Name", "prompt": "Name the fibrous protein that gives strength to tendons and bone.", "answer": "Collagen.", "status": "draft"},
+			{"id": "fibrous-proteins-2", "command": "Name", "prompt": "Name the fibrous protein found in hair and nails.", "answer": "Keratin.", "status": "draft"},
+			{"id": "fibrous-proteins-3", "command": "Name", "prompt": "Name the fibrous protein that allows the walls of arteries and alveoli to stretch and recoil.", "answer": "Elastin.", "status": "draft"},
+			{"id": "fibrous-proteins-4", "command": "State", "prompt": "State how fibrous proteins differ from globular proteins in solubility.", "answer": "Fibrous proteins are insoluble; globular proteins are usually soluble.", "status": "draft"},
+			{"id": "fibrous-proteins-5", "command": "Explain", "prompt": "Explain why collagen is suited to its role in artery walls.", "answer": "It is strong and not very elastic, so it helps prevent the wall bursting under high pressure.", "status": "draft"}
+		]
+	},
+	{
+		"id": "inorganic-ions",
+		"title": "Inorganic ions",
+		"topic": "Biological molecules",
+		"specRefs": ["2.1.2(p)"],
+		"questions": [
+			{"id": "inorganic-ions-1", "command": "Give", "prompt": "Give the symbols for the nitrate ion and the ammonium ion.", "answer": "NO₃⁻ and NH₄⁺.", "status": "draft"},
+			{"id": "inorganic-ions-2", "command": "Name", "prompt": "Name the ion with the symbol HCO₃⁻ and state one role.", "answer": "Hydrogencarbonate; transports carbon dioxide in blood or buffers pH.", "status": "draft"},
+			{"id": "inorganic-ions-3", "command": "Name", "prompt": "Name the ion needed for muscle contraction and for the release of neurotransmitter at synapses.", "answer": "Calcium ions, Ca²⁺.", "status": "draft"},
+			{"id": "inorganic-ions-4", "command": "State", "prompt": "State the role of phosphate ions (PO₄³⁻) in nucleic acids.", "answer": "They form part of each nucleotide and the sugar-phosphate backbone.", "status": "draft"},
+			{"id": "inorganic-ions-5", "command": "State", "prompt": "State what determines the pH of a solution, in terms of an ion.", "answer": "The concentration of hydrogen ions (H⁺).", "status": "draft"}
+		]
+	},
+	{
+		"id": "benedicts-sugar-tests",
+		"title": "Testing for reducing and non-reducing sugars",
+		"topic": "Biological molecules",
+		"specRefs": ["2.1.2(q)"],
+		"questions": [
+			{"id": "benedicts-sugar-tests-1", "command": "Describe", "prompt": "Describe how to carry out Benedict's test for a reducing sugar safely.", "answer": "Add Benedict's reagent and heat in a water bath (about 80 °C or above), wearing eye protection.", "status": "draft"},
+			{"id": "benedicts-sugar-tests-2", "command": "State", "prompt": "State the colour change that shows a high concentration of reducing sugar in Benedict's test.", "answer": "Blue to brick red (precipitate).", "status": "draft"},
+			{"id": "benedicts-sugar-tests-3", "command": "Describe", "prompt": "A sample gives a negative Benedict's test. Describe the next steps used to test for a non-reducing sugar.", "answer": "Heat a fresh sample with dilute hydrochloric acid, neutralise with alkali, then heat with Benedict's reagent.", "status": "draft"},
+			{"id": "benedicts-sugar-tests-4", "command": "Explain", "prompt": "Explain why the sample is neutralised before repeating Benedict's test after acid hydrolysis.", "answer": "Benedict's reagent only works in alkaline conditions.", "status": "draft"},
+			{"id": "benedicts-sugar-tests-5", "command": "Name", "prompt": "Name a common disaccharide that is a non-reducing sugar.", "answer": "Sucrose.", "status": "draft"}
+		]
+	},
+	{
+		"id": "protein-starch-lipid-tests",
+		"title": "Testing for proteins, starch and lipids",
+		"topic": "Biological molecules",
+		"specRefs": ["2.1.2(q)"],
+		"questions": [
+			{"id": "protein-starch-lipid-tests-1", "command": "State", "prompt": "State the positive result of the biuret test for protein.", "answer": "Blue changes to purple (lilac).", "status": "draft"},
+			{"id": "protein-starch-lipid-tests-2", "command": "State", "prompt": "State the positive result of the iodine test for starch.", "answer": "Yellow-brown changes to blue-black.", "status": "draft"},
+			{"id": "protein-starch-lipid-tests-3", "command": "Describe", "prompt": "Describe how to carry out the emulsion test for lipids.", "answer": "Shake the sample with ethanol, then pour the liquid into water.", "status": "draft"},
+			{"id": "protein-starch-lipid-tests-4", "command": "State", "prompt": "State the positive result of the emulsion test.", "answer": "A cloudy white emulsion.", "status": "draft"},
+			{"id": "protein-starch-lipid-tests-5", "command": "Explain", "prompt": "Explain why there should be no naked flames nearby during the emulsion test.", "answer": "Ethanol is highly flammable.", "status": "draft"}
+		]
+	},
+	{
+		"id": "colorimetry",
+		"title": "Colorimetry and calibration curves",
+		"topic": "Biological molecules",
+		"specRefs": ["2.1.2(r)"],
+		"questions": [
+			{"id": "colorimetry-1", "command": "State", "prompt": "State why a colorimeter is zeroed using a blank before readings are taken.", "answer": "So that absorbance is due only to the substance being measured, not the solvent, reagent or cuvette.", "status": "draft"},
+			{"id": "colorimetry-2", "command": "Explain", "prompt": "A red filter is used with blue Benedict's solution. Explain why.", "answer": "Blue solution absorbs red light most strongly, giving the greatest sensitivity.", "status": "draft"},
+			{"id": "colorimetry-3", "command": "Describe", "prompt": "Describe how a calibration curve is used to find an unknown concentration.", "answer": "Plot absorbance of known concentrations, then read off the concentration matching the unknown's absorbance.", "status": "draft"},
+			{"id": "colorimetry-4", "command": "Calculate", "prompt": "Calculate the volumes of 10% glucose stock and water needed to make 10 cm³ of 2% glucose solution.", "answer": "2 cm³ of stock and 8 cm³ of water.", "status": "draft"},
+			{"id": "colorimetry-5", "command": "State", "prompt": "State one safety precaution when using Benedict's reagent and a hot water bath in a colorimetry investigation.", "answer": "Wear eye protection (Benedict's reagent is an irritant); handle hot water bath with care.", "status": "draft"}
+		]
+	},
+	{
+		"id": "biomolecule-chromatography",
+		"title": "Paper and thin layer chromatography",
+		"topic": "Biological molecules",
+		"specRefs": ["2.1.2(s)(i)", "2.1.2(s)(ii)"],
+		"questions": [
+			{"id": "biomolecule-chromatography-1", "command": "Explain", "prompt": "Explain why different molecules travel different distances during chromatography.", "answer": "They differ in solubility in the mobile phase and in attraction (adsorption) to the stationary phase.", "status": "draft"},
+			{"id": "biomolecule-chromatography-2", "command": "Explain", "prompt": "Explain why the origin line is drawn in pencil.", "answer": "Pencil does not dissolve in the solvent; ink would separate and contaminate the result.", "status": "draft"},
+			{"id": "biomolecule-chromatography-3", "command": "Explain", "prompt": "Explain why the solvent level must start below the origin line.", "answer": "So the sample spots do not dissolve into the solvent in the beaker.", "status": "draft"},
+			{"id": "biomolecule-chromatography-4", "command": "Name", "prompt": "Name a locating agent for amino acids on a chromatogram and give one safety precaution for using it.", "answer": "Ninhydrin; spray in a fume cupboard (or wear gloves and eye protection).", "status": "draft"},
+			{"id": "biomolecule-chromatography-5", "command": "Calculate", "prompt": "Rf = distance moved by solute ÷ distance moved by solvent. A spot moves 3.0 cm and the solvent 12.0 cm. Calculate Rf.", "answer": "3.0 ÷ 12.0 = 0.25 (no unit).", "status": "draft"}
+		]
+	}
+]

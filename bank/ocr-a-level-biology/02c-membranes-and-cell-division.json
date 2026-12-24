@@ -1,0 +1,327 @@
+[
+	{
+		"id": "membrane-roles",
+		"title": "Roles of membranes",
+		"topic": "Biological membranes",
+		"specRefs": ["2.1.5(a)"],
+		"questions": [
+			{"id": "membrane-roles-1", "command": "State", "prompt": "State what is meant by a partially permeable membrane.", "answer": "It allows some substances to pass through but not others.", "status": "draft"},
+			{"id": "membrane-roles-2", "command": "Give", "prompt": "Give one advantage of membranes forming compartments within a cell.", "answer": "Any one: separates incompatible reactions; keeps enzymes and substrates concentrated; maintains local conditions.", "status": "draft"},
+			{"id": "membrane-roles-3", "command": "Name", "prompt": "Name a membrane in a cell that is the site of chemical reactions of photosynthesis.", "answer": "Thylakoid membrane.", "status": "draft"},
+			{"id": "membrane-roles-4", "command": "Name", "prompt": "Name the inner mitochondrial membrane folds where many reactions of respiration take place.", "answer": "Cristae.", "status": "draft"},
+			{"id": "membrane-roles-5", "command": "Give", "prompt": "Give two roles of the cell surface membrane.", "answer": "Any two: controls entry and exit of substances; cell signalling; site of reactions; cell recognition.", "status": "draft"}
+		]
+	},
+	{
+		"id": "fluid-mosaic-model",
+		"title": "The fluid mosaic model",
+		"topic": "Biological membranes",
+		"specRefs": ["2.1.5(b)"],
+		"questions": [
+			{"id": "fluid-mosaic-model-1", "command": "Explain", "prompt": "Explain why the membrane model is described as fluid.", "answer": "The phospholipids (and some proteins) can move about within the layer.", "status": "draft"},
+			{"id": "fluid-mosaic-model-2", "command": "Explain", "prompt": "Explain why the membrane model is described as a mosaic.", "answer": "Proteins of different shapes and sizes are scattered among the phospholipids.", "status": "draft"},
+			{"id": "fluid-mosaic-model-3", "command": "State", "prompt": "State what a glycoprotein is.", "answer": "A protein with a carbohydrate chain attached.", "status": "draft"},
+			{"id": "fluid-mosaic-model-4", "command": "State", "prompt": "State one role of glycolipids in membranes.", "answer": "Any one: cell recognition; acting as antigens; helping cells stick together; stabilising the membrane.", "status": "draft"},
+			{"id": "fluid-mosaic-model-5", "command": "State", "prompt": "State the role of channel proteins and carrier proteins.", "answer": "To transport substances, such as ions and polar molecules, across the membrane.", "status": "draft"}
+		]
+	},
+	{
+		"id": "membrane-receptors",
+		"title": "Membrane receptors and cell signalling",
+		"topic": "Biological membranes",
+		"specRefs": ["2.1.5(a)", "2.1.5(b)"],
+		"questions": [
+			{"id": "membrane-receptors-1", "command": "Explain", "prompt": "Explain why a hormone only affects its target cells.", "answer": "Only they have receptors with a shape complementary to the hormone.", "status": "draft"},
+			{"id": "membrane-receptors-2", "command": "State", "prompt": "State what is meant by cell signalling.", "answer": "Communication between cells, for example by one cell releasing a chemical that another detects.", "status": "draft"},
+			{"id": "membrane-receptors-3", "command": "Name", "prompt": "Name the membrane molecules, often glycoproteins, to which hormones bind.", "answer": "Receptors.", "status": "draft"},
+			{"id": "membrane-receptors-4", "command": "Explain", "prompt": "Explain how a medicinal drug can block the action of a hormone.", "answer": "It has a complementary shape to the receptor and binds to it, preventing the hormone binding.", "status": "draft"},
+			{"id": "membrane-receptors-5", "command": "Explain", "prompt": "Explain how a medicinal drug can mimic the effect of a hormone.", "answer": "It has a similar shape, so binds to the same receptor and triggers the same response.", "status": "draft"}
+		]
+	},
+	{
+		"id": "membrane-permeability",
+		"title": "Factors affecting membrane permeability",
+		"topic": "Biological membranes",
+		"specRefs": ["2.1.5(c)(i)"],
+		"questions": [
+			{"id": "membrane-permeability-1", "command": "Explain", "prompt": "Explain why increasing temperature increases membrane permeability, before proteins denature.", "answer": "Phospholipids gain kinetic energy and move more, leaving larger gaps.", "status": "draft"},
+			{"id": "membrane-permeability-2", "command": "Explain", "prompt": "Explain why very high temperatures greatly increase membrane permeability.", "answer": "Membrane proteins denature and the bilayer is disrupted.", "status": "draft"},
+			{"id": "membrane-permeability-3", "command": "Explain", "prompt": "Explain why ethanol increases membrane permeability.", "answer": "It dissolves lipids, disrupting the phospholipid bilayer.", "status": "draft"},
+			{"id": "membrane-permeability-4", "command": "State", "prompt": "State what can happen to a cell membrane at temperatures below 0 °C.", "answer": "Ice crystals can pierce it, so it becomes more permeable after thawing.", "status": "draft"},
+			{"id": "membrane-permeability-5", "command": "State", "prompt": "State the effect of increasing ethanol concentration on membrane permeability.", "answer": "Permeability increases.", "status": "draft"}
+		]
+	},
+	{
+		"id": "membrane-permeability-practical",
+		"title": "Investigating membrane permeability",
+		"topic": "Biological membranes",
+		"specRefs": ["2.1.5(c)(ii)"],
+		"questions": [
+			{"id": "membrane-permeability-practical-1", "command": "State", "prompt": "State one safety precaution when heating beetroot pieces in water baths at high temperatures.", "answer": "Any one: use tongs or a tube holder for hot tubes; wear eye protection.", "status": "draft"},
+			{"id": "membrane-permeability-practical-2", "command": "Explain", "prompt": "Explain why cut beetroot pieces are rinsed before starting the experiment.", "answer": "To remove pigment released from cells damaged by cutting.", "status": "draft"},
+			{"id": "membrane-permeability-practical-3", "command": "State", "prompt": "State how a colorimeter reading shows that more pigment has leaked out.", "answer": "Higher absorbance (lower transmission).", "status": "draft"},
+			{"id": "membrane-permeability-practical-4", "command": "Give", "prompt": "Give two variables to control when investigating the effect of temperature on beetroot permeability.", "answer": "Any two: size or surface area of pieces; volume of water; time; beetroot used.", "status": "draft"},
+			{"id": "membrane-permeability-practical-5", "command": "Explain", "prompt": "Explain why a green filter is used to measure the red beetroot pigment.", "answer": "Red pigment absorbs green light most strongly.", "status": "draft"}
+		]
+	},
+	{
+		"id": "diffusion-facilitated-diffusion",
+		"title": "Diffusion and facilitated diffusion",
+		"topic": "Biological membranes",
+		"specRefs": ["2.1.5(d)(i)"],
+		"questions": [
+			{"id": "diffusion-facilitated-diffusion-1", "command": "Define", "prompt": "Define diffusion.", "answer": "Net movement of particles from a higher to a lower concentration (down a concentration gradient).", "status": "draft"},
+			{"id": "diffusion-facilitated-diffusion-2", "command": "Explain", "prompt": "Explain why diffusion is described as passive.", "answer": "It uses no ATP; it relies on the kinetic energy of the particles.", "status": "draft"},
+			{"id": "diffusion-facilitated-diffusion-3", "command": "State", "prompt": "State how facilitated diffusion differs from simple diffusion.", "answer": "It uses channel or carrier proteins.", "status": "draft"},
+			{"id": "diffusion-facilitated-diffusion-4", "command": "Explain", "prompt": "Explain why sodium ions cannot diffuse directly through the phospholipid bilayer.", "answer": "They are charged and are repelled by the hydrophobic fatty acid tails.", "status": "draft"},
+			{"id": "diffusion-facilitated-diffusion-5", "command": "Give", "prompt": "Give three factors that increase the rate of simple diffusion.", "answer": "Any three: steeper gradient, larger surface area, shorter distance, higher temperature, smaller molecules.", "status": "draft"}
+		]
+	},
+	{
+		"id": "diffusion-model-cells-practical",
+		"title": "Investigating diffusion in model cells",
+		"topic": "Biological membranes",
+		"specRefs": ["2.1.5(d)(ii)"],
+		"questions": [
+			{"id": "diffusion-model-cells-practical-1", "command": "State", "prompt": "Agar cubes containing indicator are placed in acid. State the measurement used to compare diffusion rates.", "answer": "The time for the colour to change completely (or the distance diffused in a set time).", "status": "draft"},
+			{"id": "diffusion-model-cells-practical-2", "command": "State", "prompt": "State the effect on surface area to volume ratio of making an agar cube larger.", "answer": "It decreases.", "status": "draft"},
+			{"id": "diffusion-model-cells-practical-3", "command": "Name", "prompt": "Name a material used to make a model cell with a partially permeable membrane.", "answer": "Visking (dialysis) tubing.", "status": "draft"},
+			{"id": "diffusion-model-cells-practical-4", "command": "Give", "prompt": "Give one limitation of timing the colour change of an agar cube by eye, and why it matters.", "answer": "The end point is subjective, so times are uncertain or hard to repeat.", "status": "draft"},
+			{"id": "diffusion-model-cells-practical-5", "command": "State", "prompt": "State one safety precaution when cutting agar cubes and placing them in dilute acid.", "answer": "Any one: cut away from fingers on a tile; wear eye protection.", "status": "draft"}
+		]
+	},
+	{
+		"id": "active-bulk-transport",
+		"title": "Active transport, endocytosis and exocytosis",
+		"topic": "Biological membranes",
+		"specRefs": ["2.1.5(d)(i)"],
+		"questions": [
+			{"id": "active-bulk-transport-1", "command": "Define", "prompt": "Define active transport.", "answer": "Movement of substances against a concentration gradient using ATP and carrier proteins.", "status": "draft"},
+			{"id": "active-bulk-transport-2", "command": "Name", "prompt": "Name the type of membrane protein used in active transport.", "answer": "Carrier protein (pump).", "status": "draft"},
+			{"id": "active-bulk-transport-3", "command": "Define", "prompt": "Define endocytosis.", "answer": "Bulk movement into a cell, with the membrane engulfing material to form a vesicle.", "status": "draft"},
+			{"id": "active-bulk-transport-4", "command": "Describe", "prompt": "Describe what happens during exocytosis.", "answer": "A vesicle fuses with the cell surface membrane and releases its contents outside the cell.", "status": "draft"},
+			{"id": "active-bulk-transport-5", "command": "Explain", "prompt": "Explain why a respiratory poison stops active transport.", "answer": "It reduces ATP production, and active transport needs ATP.", "status": "draft"}
+		]
+	},
+	{
+		"id": "osmosis-water-potential",
+		"title": "Osmosis and water potential",
+		"topic": "Biological membranes",
+		"specRefs": ["2.1.5(e)(i)"],
+		"questions": [
+			{"id": "osmosis-water-potential-1", "command": "Define", "prompt": "Define osmosis.", "answer": "Net movement of water from higher to lower water potential across a partially permeable membrane.", "status": "draft"},
+			{"id": "osmosis-water-potential-2", "command": "State", "prompt": "State the water potential of pure water, with units.", "answer": "0 kPa.", "status": "draft"},
+			{"id": "osmosis-water-potential-3", "command": "State", "prompt": "State the effect of adding solute on the water potential of pure water.", "answer": "It lowers it (makes it negative).", "status": "draft"},
+			{"id": "osmosis-water-potential-4", "command": "State", "prompt": "State the direction of net water movement between cells at −200 kPa and −500 kPa.", "answer": "From the cell at −200 kPa to the cell at −500 kPa.", "status": "draft"},
+			{"id": "osmosis-water-potential-5", "command": "State", "prompt": "State the net movement of water when two solutions of equal water potential are separated by a membrane.", "answer": "There is no net movement.", "status": "draft"}
+		]
+	},
+	{
+		"id": "osmosis-plant-animal-cells",
+		"title": "Effects of osmosis on cells",
+		"topic": "Biological membranes",
+		"specRefs": ["2.1.5(e)(i)"],
+		"questions": [
+			{"id": "osmosis-plant-animal-cells-1", "command": "State", "prompt": "State what happens to a red blood cell placed in pure water.", "answer": "Water enters by osmosis and the cell bursts (lysis).", "status": "draft"},
+			{"id": "osmosis-plant-animal-cells-2", "command": "State", "prompt": "State what happens to a red blood cell placed in a concentrated salt solution.", "answer": "It loses water and shrinks (crenates).", "status": "draft"},
+			{"id": "osmosis-plant-animal-cells-3", "command": "Explain", "prompt": "Explain why a plant cell does not burst in pure water.", "answer": "The strong cell wall resists expansion; the cell becomes turgid.", "status": "draft"},
+			{"id": "osmosis-plant-animal-cells-4", "command": "Define", "prompt": "Define plasmolysis.", "answer": "The cell membrane pulling away from the cell wall as a plant cell loses water.", "status": "draft"},
+			{"id": "osmosis-plant-animal-cells-5", "command": "State", "prompt": "State what fills the space between the cell wall and membrane of a plasmolysed cell.", "answer": "The external (bathing) solution.", "status": "draft"}
+		]
+	},
+	{
+		"id": "water-potential-practical",
+		"title": "Investigating water potential of tissue",
+		"topic": "Biological membranes",
+		"specRefs": ["2.1.5(e)(ii)"],
+		"questions": [
+			{"id": "water-potential-practical-1", "command": "Explain", "prompt": "Explain why potato cylinders are blotted dry before being weighed.", "answer": "To remove surface liquid that would add to the mass.", "status": "draft"},
+			{"id": "water-potential-practical-2", "command": "Explain", "prompt": "Explain why percentage change in mass is used rather than change in mass.", "answer": "It allows comparison of pieces with different starting masses.", "status": "draft"},
+			{"id": "water-potential-practical-3", "command": "State", "prompt": "State how a graph of percentage change in mass against sucrose concentration gives the tissue's water potential.", "answer": "Read the concentration at the x-intercept (no change); look up the water potential of that concentration.", "status": "draft"},
+			{"id": "water-potential-practical-4", "command": "Calculate", "prompt": "Percentage change = change in mass ÷ initial mass × 100. A potato piece goes from 2.50 g to 2.20 g. Calculate the percentage change.", "answer": "(−0.30 ÷ 2.50) × 100 = −12%.", "status": "draft"},
+			{"id": "water-potential-practical-5", "command": "State", "prompt": "State one safety precaution when cutting potato cylinders to equal lengths.", "answer": "Cut on a tile with the blade moving away from the fingers.", "status": "draft"}
+		]
+	},
+	{
+		"id": "cell-cycle-phases",
+		"title": "The cell cycle",
+		"topic": "Cell division, cell diversity and cellular organisation",
+		"specRefs": ["2.1.6(a)"],
+		"questions": [
+			{"id": "cell-cycle-phases-1", "command": "Name", "prompt": "Name the three stages of interphase in order.", "answer": "G1, S, G2.", "status": "draft"},
+			{"id": "cell-cycle-phases-2", "command": "State", "prompt": "State what happens during the S phase.", "answer": "DNA is replicated.", "status": "draft"},
+			{"id": "cell-cycle-phases-3", "command": "State", "prompt": "State what happens during G1.", "answer": "The cell grows, and makes proteins and organelles.", "status": "draft"},
+			{"id": "cell-cycle-phases-4", "command": "Define", "prompt": "Define cytokinesis.", "answer": "Division of the cytoplasm to form two cells.", "status": "draft"},
+			{"id": "cell-cycle-phases-5", "command": "State", "prompt": "State how the daughter cells of mitosis compare genetically with the parent cell.", "answer": "They are genetically identical.", "status": "draft"}
+		]
+	},
+	{
+		"id": "cell-cycle-checkpoints",
+		"title": "Regulating the cell cycle",
+		"topic": "Cell division, cell diversity and cellular organisation",
+		"specRefs": ["2.1.6(b)"],
+		"questions": [
+			{"id": "cell-cycle-checkpoints-1", "command": "State", "prompt": "State the purpose of cell cycle checkpoints.", "answer": "To make sure each stage is complete and correct before the cycle continues.", "status": "draft"},
+			{"id": "cell-cycle-checkpoints-2", "command": "Give", "prompt": "Give one thing checked at the G1 checkpoint.", "answer": "Any one: cell size; nutrients; growth factors; DNA damage.", "status": "draft"},
+			{"id": "cell-cycle-checkpoints-3", "command": "Give", "prompt": "Give one thing checked at the G2 checkpoint.", "answer": "Any one: DNA has replicated fully; DNA damage; cell size.", "status": "draft"},
+			{"id": "cell-cycle-checkpoints-4", "command": "State", "prompt": "State what is checked at the spindle assembly (metaphase) checkpoint.", "answer": "That all chromosomes are attached to spindle fibres.", "status": "draft"},
+			{"id": "cell-cycle-checkpoints-5", "command": "Name", "prompt": "Name the disease that can result when control of the cell cycle fails.", "answer": "Cancer.", "status": "draft"}
+		]
+	},
+	{
+		"id": "mitosis-stages",
+		"title": "Stages of mitosis",
+		"topic": "Cell division, cell diversity and cellular organisation",
+		"specRefs": ["2.1.6(c)"],
+		"questions": [
+			{"id": "mitosis-stages-1", "command": "Name", "prompt": "Name the four stages of mitosis in order.", "answer": "Prophase, metaphase, anaphase, telophase.", "status": "draft"},
+			{"id": "mitosis-stages-2", "command": "Name", "prompt": "Name the stage of mitosis in which chromosomes condense and the nuclear envelope breaks down.", "answer": "Prophase.", "status": "draft"},
+			{"id": "mitosis-stages-3", "command": "Describe", "prompt": "Describe what happens to chromosomes during metaphase.", "answer": "They line up along the equator, attached to spindle fibres by their centromeres.", "status": "draft"},
+			{"id": "mitosis-stages-4", "command": "Describe", "prompt": "Describe what happens during anaphase of mitosis.", "answer": "Centromeres divide and sister chromatids are pulled to opposite poles.", "status": "draft"},
+			{"id": "mitosis-stages-5", "command": "Name", "prompt": "Name the stage in which nuclear envelopes reform around two sets of chromosomes.", "answer": "Telophase.", "status": "draft"}
+		]
+	},
+	{
+		"id": "mitosis-root-tip-practical",
+		"title": "Observing mitosis in plant tissue",
+		"topic": "Cell division, cell diversity and cellular organisation",
+		"specRefs": ["2.1.6(d)"],
+		"questions": [
+			{"id": "mitosis-root-tip-practical-1", "command": "Explain", "prompt": "Explain why root tips are used to observe mitosis.", "answer": "They contain meristem tissue, where cells are actively dividing.", "status": "draft"},
+			{"id": "mitosis-root-tip-practical-2", "command": "Explain", "prompt": "Explain why a root tip is warmed in hydrochloric acid, and give one safety precaution.", "answer": "To break down the middle lamella so cells separate; wear eye protection (or gloves).", "status": "draft"},
+			{"id": "mitosis-root-tip-practical-3", "command": "Explain", "prompt": "Explain why the stained root tip is squashed under the coverslip.", "answer": "To spread it into a single layer of cells so light passes through and cells can be seen.", "status": "draft"},
+			{"id": "mitosis-root-tip-practical-4", "command": "Name", "prompt": "Name a stain that can be used to make chromosomes visible in a root tip squash.", "answer": "Any one: acetic orcein; toluidine blue; Feulgen (Schiff's) stain.", "status": "draft"},
+			{"id": "mitosis-root-tip-practical-5", "command": "Calculate", "prompt": "Mitotic index = cells in mitosis ÷ total cells. 15 of 120 cells are in mitosis. Calculate the mitotic index.", "answer": "15 ÷ 120 = 0.125 (accept 12.5%).", "status": "draft"}
+		]
+	},
+	{
+		"id": "mitosis-significance",
+		"title": "Why mitosis matters",
+		"topic": "Cell division, cell diversity and cellular organisation",
+		"specRefs": ["2.1.6(e)"],
+		"questions": [
+			{"id": "mitosis-significance-1", "command": "Give", "prompt": "Give three roles of mitosis in living organisms.", "answer": "Growth, tissue repair (replacing cells) and asexual reproduction.", "status": "draft"},
+			{"id": "mitosis-significance-2", "command": "Explain", "prompt": "Explain why it is important that mitosis produces genetically identical cells when repairing tissue.", "answer": "New cells have the same genes, so can carry out the same function.", "status": "draft"},
+			{"id": "mitosis-significance-3", "command": "Name", "prompt": "Name a fungus that reproduces asexually by budding.", "answer": "Yeast.", "status": "draft"},
+			{"id": "mitosis-significance-4", "command": "Give", "prompt": "Give one example of asexual reproduction in plants.", "answer": "Any one: runners; tubers; bulbs; suckers.", "status": "draft"},
+			{"id": "mitosis-significance-5", "command": "Name", "prompt": "Name an animal that can reproduce asexually by budding.", "answer": "Hydra.", "status": "draft"}
+		]
+	},
+	{
+		"id": "meiosis-significance",
+		"title": "Why meiosis matters",
+		"topic": "Cell division, cell diversity and cellular organisation",
+		"specRefs": ["2.1.6(f)"],
+		"questions": [
+			{"id": "meiosis-significance-1", "command": "State", "prompt": "State what is meant by a haploid cell.", "answer": "A cell with one set of chromosomes (one of each homologous pair).", "status": "draft"},
+			{"id": "meiosis-significance-2", "command": "Explain", "prompt": "Explain why gametes must be haploid.", "answer": "So that fertilisation restores the diploid number.", "status": "draft"},
+			{"id": "meiosis-significance-3", "command": "Describe", "prompt": "Describe what happens in crossing over.", "answer": "Non-sister chromatids of homologous chromosomes exchange sections of DNA.", "status": "draft"},
+			{"id": "meiosis-significance-4", "command": "Describe", "prompt": "Describe independent assortment in meiosis I.", "answer": "Each homologous pair lines up at random, independently of other pairs, mixing maternal and paternal chromosomes.", "status": "draft"},
+			{"id": "meiosis-significance-5", "command": "State", "prompt": "State how many cells are produced by meiosis of one parent cell and how they compare genetically.", "answer": "Four; genetically different.", "status": "draft"}
+		]
+	},
+	{
+		"id": "meiosis-stages",
+		"title": "Stages of meiosis",
+		"topic": "Cell division, cell diversity and cellular organisation",
+		"specRefs": ["2.1.6(g)"],
+		"questions": [
+			{"id": "meiosis-stages-1", "command": "Define", "prompt": "Define homologous chromosomes.", "answer": "A pair of chromosomes, one from each parent, with the same genes at the same loci (alleles may differ).", "status": "draft"},
+			{"id": "meiosis-stages-2", "command": "Name", "prompt": "Name the stage of meiosis in which homologous chromosomes pair up and crossing over occurs.", "answer": "Prophase 1.", "status": "draft"},
+			{"id": "meiosis-stages-3", "command": "Name", "prompt": "Name the stage of meiosis in which homologous chromosomes are pulled to opposite poles.", "answer": "Anaphase 1.", "status": "draft"},
+			{"id": "meiosis-stages-4", "command": "Name", "prompt": "Name the stage of meiosis in which sister chromatids are pulled to opposite poles.", "answer": "Anaphase 2.", "status": "draft"},
+			{"id": "meiosis-stages-5", "command": "State", "prompt": "A section of anther shows pairs of homologous chromosomes lined up on the equator. State the stage.", "answer": "Metaphase 1.", "status": "draft"}
+		]
+	},
+	{
+		"id": "specialised-animal-cells",
+		"title": "Specialised animal cells",
+		"topic": "Cell division, cell diversity and cellular organisation",
+		"specRefs": ["2.1.6(h)"],
+		"questions": [
+			{"id": "specialised-animal-cells-1", "command": "Explain", "prompt": "Explain how the biconcave shape of an erythrocyte helps its function.", "answer": "It increases surface area to volume ratio for faster oxygen diffusion.", "status": "draft"},
+			{"id": "specialised-animal-cells-2", "command": "Explain", "prompt": "Explain why a neutrophil has a flexible shape and a multi-lobed nucleus.", "answer": "So it can squeeze through capillary walls to reach pathogens.", "status": "draft"},
+			{"id": "specialised-animal-cells-3", "command": "Explain", "prompt": "Explain how squamous epithelial cells are adapted for exchange.", "answer": "They are very thin and flat, giving a short diffusion distance.", "status": "draft"},
+			{"id": "specialised-animal-cells-4", "command": "Describe", "prompt": "Describe the function of ciliated epithelial cells in the airways.", "answer": "Their cilia beat to move mucus (and trapped particles) away from the lungs.", "status": "draft"},
+			{"id": "specialised-animal-cells-5", "command": "Give", "prompt": "Give two adaptations of a sperm cell.", "answer": "Any two: flagellum to swim; many mitochondria for ATP; acrosome with enzymes; haploid nucleus; streamlined.", "status": "draft"}
+		]
+	},
+	{
+		"id": "specialised-plant-cells",
+		"title": "Specialised plant cells",
+		"topic": "Cell division, cell diversity and cellular organisation",
+		"specRefs": ["2.1.6(h)"],
+		"questions": [
+			{"id": "specialised-plant-cells-1", "command": "Explain", "prompt": "Explain how a palisade mesophyll cell is adapted for photosynthesis.", "answer": "It has many chloroplasts to absorb light (also tall and tightly packed).", "status": "draft"},
+			{"id": "specialised-plant-cells-2", "command": "Explain", "prompt": "Explain how a root hair cell is adapted for absorption.", "answer": "Its long hair-like extension gives a large surface area for uptake of water and mineral ions.", "status": "draft"},
+			{"id": "specialised-plant-cells-3", "command": "State", "prompt": "State the function of guard cells.", "answer": "To open and close stomata, controlling gas exchange and water loss.", "status": "draft"},
+			{"id": "specialised-plant-cells-4", "command": "Describe", "prompt": "Describe how guard cells cause a stoma to open.", "answer": "They take in water, become turgid and bend apart because the inner wall is thicker.", "status": "draft"},
+			{"id": "specialised-plant-cells-5", "command": "State", "prompt": "A root hair cell is viewed under a light microscope. State why no chloroplasts are seen.", "answer": "It is underground with no light, so it does not photosynthesise.", "status": "draft"}
+		]
+	},
+	{
+		"id": "tissues-organs-organ-systems",
+		"title": "Tissues, organs and organ systems",
+		"topic": "Cell division, cell diversity and cellular organisation",
+		"specRefs": ["2.1.6(i)"],
+		"questions": [
+			{"id": "tissues-organs-organ-systems-1", "command": "Define", "prompt": "Define tissue.", "answer": "A group of similar cells working together to perform a particular function.", "status": "draft"},
+			{"id": "tissues-organs-organ-systems-2", "command": "Define", "prompt": "Define organ.", "answer": "A group of different tissues working together to perform a particular function.", "status": "draft"},
+			{"id": "tissues-organs-organ-systems-3", "command": "State", "prompt": "State what is meant by an organ system.", "answer": "A group of organs working together to carry out a life function.", "status": "draft"},
+			{"id": "tissues-organs-organ-systems-4", "command": "Name", "prompt": "Name the firm connective tissue that supports the trachea and prevents it collapsing.", "answer": "Cartilage.", "status": "draft"},
+			{"id": "tissues-organs-organ-systems-5", "command": "Name", "prompt": "Name the plant tissue that transports water and the tissue that transports assimilates.", "answer": "Xylem (water); phloem (assimilates).", "status": "draft"}
+		]
+	},
+	{
+		"id": "stem-cell-features",
+		"title": "Stem cells and differentiation",
+		"topic": "Cell division, cell diversity and cellular organisation",
+		"specRefs": ["2.1.6(j)"],
+		"questions": [
+			{"id": "stem-cell-features-1", "command": "Define", "prompt": "Define stem cell.", "answer": "An undifferentiated cell that can divide repeatedly and differentiate into specialised cells.", "status": "draft"},
+			{"id": "stem-cell-features-2", "command": "Define", "prompt": "Define differentiation.", "answer": "The process by which a cell becomes specialised for a particular function.", "status": "draft"},
+			{"id": "stem-cell-features-3", "command": "State", "prompt": "State what is meant by a totipotent stem cell.", "answer": "One that can produce any cell type, including extra-embryonic (placental) cells.", "status": "draft"},
+			{"id": "stem-cell-features-4", "command": "State", "prompt": "State how a pluripotent stem cell differs from a multipotent stem cell.", "answer": "Pluripotent can form almost all cell types; multipotent only a limited range.", "status": "draft"},
+			{"id": "stem-cell-features-5", "command": "Explain", "prompt": "Explain why stem cells are described as a renewing source of undifferentiated cells.", "answer": "They divide by mitosis to produce more stem cells.", "status": "draft"}
+		]
+	},
+	{
+		"id": "blood-cell-production",
+		"title": "Producing erythrocytes and neutrophils",
+		"topic": "Cell division, cell diversity and cellular organisation",
+		"specRefs": ["2.1.6(k)"],
+		"questions": [
+			{"id": "blood-cell-production-1", "command": "Name", "prompt": "Name the tissue in which erythrocytes and neutrophils are produced from stem cells.", "answer": "Bone marrow.", "status": "draft"},
+			{"id": "blood-cell-production-2", "command": "State", "prompt": "State what happens to the nucleus as an erythrocyte develops.", "answer": "It is lost (ejected).", "status": "draft"},
+			{"id": "blood-cell-production-3", "command": "Name", "prompt": "Name the protein that fills a developing erythrocyte.", "answer": "Haemoglobin.", "status": "draft"},
+			{"id": "blood-cell-production-4", "command": "State", "prompt": "State two features a developing neutrophil gains.", "answer": "Any two: multi-lobed nucleus; many lysosomes; granular cytoplasm; ability to carry out phagocytosis.", "status": "draft"},
+			{"id": "blood-cell-production-5", "command": "State", "prompt": "State whether erythrocytes and neutrophils come from the same or different types of stem cell.", "answer": "The same type of (multipotent) stem cell.", "status": "draft"}
+		]
+	},
+	{
+		"id": "xylem-phloem-differentiation",
+		"title": "Producing xylem and phloem",
+		"topic": "Cell division, cell diversity and cellular organisation",
+		"specRefs": ["2.1.6(l)"],
+		"questions": [
+			{"id": "xylem-phloem-differentiation-1", "command": "Name", "prompt": "Name the plant tissue containing the stem cells that form xylem and phloem.", "answer": "Meristem (cambium).", "status": "draft"},
+			{"id": "xylem-phloem-differentiation-2", "command": "Name", "prompt": "Name the substance deposited in the walls of developing xylem vessels.", "answer": "Lignin.", "status": "draft"},
+			{"id": "xylem-phloem-differentiation-3", "command": "Describe", "prompt": "Describe what happens to the end walls and contents of cells forming a xylem vessel.", "answer": "The end walls break down and the cell contents die, leaving a hollow tube.", "status": "draft"},
+			{"id": "xylem-phloem-differentiation-4", "command": "Describe", "prompt": "Describe the changes to a cell as it becomes a sieve tube element.", "answer": "It loses its nucleus and most organelles, and its end walls form sieve plates.", "status": "draft"},
+			{"id": "xylem-phloem-differentiation-5", "command": "Name", "prompt": "Name the type of cell that develops alongside a sieve tube element and supports it metabolically.", "answer": "Companion cell.", "status": "draft"}
+		]
+	},
+	{
+		"id": "stem-cell-potential-uses",
+		"title": "Potential uses of stem cells",
+		"topic": "Cell division, cell diversity and cellular organisation",
+		"specRefs": ["2.1.6(m)"],
+		"questions": [
+			{"id": "stem-cell-potential-uses-1", "command": "Give", "prompt": "Give one example of damaged tissue that stem cells could be used to repair.", "answer": "Any one: heart muscle; skin (burns); spinal cord; bone or cartilage; pancreas.", "status": "draft"},
+			{"id": "stem-cell-potential-uses-2", "command": "Explain", "prompt": "Explain how stem cells could be used to treat a neurological condition.", "answer": "They could differentiate into nerve cells to replace damaged or lost ones.", "status": "draft"},
+			{"id": "stem-cell-potential-uses-3", "command": "State", "prompt": "State how stem cells are useful in developmental biology research.", "answer": "They show how cells divide and differentiate as organisms develop.", "status": "draft"},
+			{"id": "stem-cell-potential-uses-4", "command": "Give", "prompt": "Give one ethical objection to using embryonic stem cells.", "answer": "The embryo is destroyed (it has the potential to become a human and cannot consent).", "status": "draft"},
+			{"id": "stem-cell-potential-uses-5", "command": "Explain", "prompt": "Explain one advantage of using a patient's own stem cells in treatment.", "answer": "The cells are not rejected, as they carry the patient's own antigens.", "status": "draft"}
+		]
+	}
+]

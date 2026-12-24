@@ -1,0 +1,223 @@
+[
+	{
+		"id": "pathogen-types-diseases",
+		"title": "Pathogens and the diseases they cause",
+		"topic": "Communicable diseases, disease prevention and the immune system",
+		"specRefs": ["4.1.1(a)"],
+		"questions": [
+			{"id": "pathogen-types-diseases-1", "command": "Define", "prompt": "Define a pathogen.", "answer": "A microorganism (or virus) that causes disease.", "status": "draft"},
+			{"id": "pathogen-types-diseases-2", "command": "Name", "prompt": "Name the type of pathogen that causes tuberculosis.", "answer": "Bacterium.", "status": "draft"},
+			{"id": "pathogen-types-diseases-3", "command": "Name", "prompt": "Name the type of organism that causes malaria and late blight.", "answer": "Protoctista.", "status": "draft"},
+			{"id": "pathogen-types-diseases-4", "command": "Name", "prompt": "Name one plant disease caused by a fungus.", "answer": "Black sigatoka (in bananas).", "status": "draft"},
+			{"id": "pathogen-types-diseases-5", "command": "Name", "prompt": "Name a plant disease caused by a virus and one caused by a bacterium.", "answer": "Virus: tobacco mosaic (TMV). Bacterium: ring rot (in potatoes).", "status": "draft"}
+		]
+	},
+	{
+		"id": "pathogen-transmission",
+		"title": "Transmission of pathogens",
+		"topic": "Communicable diseases, disease prevention and the immune system",
+		"specRefs": ["4.1.1(b)"],
+		"questions": [
+			{"id": "pathogen-transmission-1", "command": "Name", "prompt": "Name the vector that transmits malaria.", "answer": "The female Anopheles mosquito (accept mosquito).", "status": "draft"},
+			{"id": "pathogen-transmission-2", "command": "Explain", "prompt": "Explain why overcrowded living conditions increase the spread of tuberculosis.", "answer": "It spreads in droplets, and people are in close contact for long periods.", "status": "draft"},
+			{"id": "pathogen-transmission-3", "command": "Name", "prompt": "Name the reproductive structures by which many fungal plant pathogens spread in the wind.", "answer": "Spores.", "status": "draft"},
+			{"id": "pathogen-transmission-4", "command": "Explain", "prompt": "Explain why some plant diseases spread more quickly in warm, damp weather.", "answer": "The conditions favour pathogen growth and the production and germination of spores.", "status": "draft"},
+			{"id": "pathogen-transmission-5", "command": "Give", "prompt": "Give two ways in which HIV can be transmitted between people.", "answer": "Any two: unprotected sex; sharing needles; blood transfusion; mother to baby.", "status": "draft"}
+		]
+	},
+	{
+		"id": "plant-pathogen-defences",
+		"title": "Plant defences against pathogens",
+		"topic": "Communicable diseases, disease prevention and the immune system",
+		"specRefs": ["4.1.1(c)"],
+		"questions": [
+			{"id": "plant-pathogen-defences-1", "command": "Name", "prompt": "Name the polysaccharide that plants deposit to limit the spread of pathogens.", "answer": "Callose.", "status": "draft"},
+			{"id": "plant-pathogen-defences-2", "command": "State", "prompt": "State where callose is deposited to stop a pathogen spreading through phloem.", "answer": "In the sieve plates (sieve tubes).", "status": "draft"},
+			{"id": "plant-pathogen-defences-3", "command": "Explain", "prompt": "Explain how callose between the cell wall and cell surface membrane helps defend a plant.", "answer": "It forms a barrier that makes it harder for pathogens to enter cells.", "status": "draft"},
+			{"id": "plant-pathogen-defences-4", "command": "Name", "prompt": "Name one type of defensive chemical produced by plants against pathogens.", "answer": "Any one: antibacterial or antifungal compounds; phenols; tannins; terpenoids; alkaloids; hydrolytic enzymes.", "status": "draft"},
+			{"id": "plant-pathogen-defences-5", "command": "State", "prompt": "State how callose in plasmodesmata limits infection.", "answer": "It blocks them, stopping the pathogen passing to neighbouring cells.", "status": "draft"}
+		]
+	},
+	{
+		"id": "barriers-to-pathogens",
+		"title": "Skin, mucous membranes and expulsive reflexes",
+		"topic": "Communicable diseases, disease prevention and the immune system",
+		"specRefs": ["4.1.1(d)"],
+		"questions": [
+			{"id": "barriers-to-pathogens-1", "command": "Explain", "prompt": "Explain what is meant by a non-specific defence.", "answer": "A defence that acts in the same way against all pathogens.", "status": "draft"},
+			{"id": "barriers-to-pathogens-2", "command": "State", "prompt": "State how intact skin protects against pathogens.", "answer": "It forms a physical barrier that stops them entering.", "status": "draft"},
+			{"id": "barriers-to-pathogens-3", "command": "State", "prompt": "State the role of mucus in the airways.", "answer": "It traps pathogens.", "status": "draft"},
+			{"id": "barriers-to-pathogens-4", "command": "Name", "prompt": "Name two expulsive reflexes.", "answer": "Coughing and sneezing (also accept vomiting).", "status": "draft"},
+			{"id": "barriers-to-pathogens-5", "command": "State", "prompt": "State how stomach acid acts as a defence against pathogens.", "answer": "Its low pH kills many pathogens that are swallowed.", "status": "draft"}
+		]
+	},
+	{
+		"id": "clotting-inflammation-repair",
+		"title": "Blood clotting, wound repair and inflammation",
+		"topic": "Communicable diseases, disease prevention and the immune system",
+		"specRefs": ["4.1.1(d)"],
+		"questions": [
+			{"id": "clotting-inflammation-repair-1", "command": "Name", "prompt": "Name the cell fragments that release clotting substances at a wound.", "answer": "Platelets.", "status": "draft"},
+			{"id": "clotting-inflammation-repair-2", "command": "Name", "prompt": "Name the insoluble protein that forms a mesh in a blood clot.", "answer": "Fibrin.", "status": "draft"},
+			{"id": "clotting-inflammation-repair-3", "command": "Explain", "prompt": "Explain how a fibrin network helps to form a clot.", "answer": "It traps platelets (and blood cells), forming a plug over the wound.", "status": "draft"},
+			{"id": "clotting-inflammation-repair-4", "command": "Explain", "prompt": "Explain why an inflamed area becomes swollen.", "answer": "Blood vessels dilate and become more permeable, so more fluid leaks into the tissue.", "status": "draft"},
+			{"id": "clotting-inflammation-repair-5", "command": "Describe", "prompt": "Describe how the skin repairs itself after a clot has formed.", "answer": "Cells divide by mitosis, new tissue (with collagen) replaces the damaged tissue and the scab falls off.", "status": "draft"}
+		]
+	},
+	{
+		"id": "phagocytosis",
+		"title": "Phagocytosis",
+		"topic": "Communicable diseases, disease prevention and the immune system",
+		"specRefs": ["4.1.1(e)(i)"],
+		"questions": [
+			{"id": "phagocytosis-1", "command": "Name", "prompt": "Name the vesicle formed when a phagocyte engulfs a pathogen.", "answer": "Phagosome.", "status": "draft"},
+			{"id": "phagocytosis-2", "command": "State", "prompt": "State what happens when a lysosome fuses with a phagosome.", "answer": "Lysosomal enzymes digest the pathogen.", "status": "draft"},
+			{"id": "phagocytosis-3", "command": "Define", "prompt": "Define an antigen-presenting cell.", "answer": "A cell that displays a pathogen's antigens on its cell surface membrane.", "status": "draft"},
+			{"id": "phagocytosis-4", "command": "State", "prompt": "State the role of cytokines in the response to infection.", "answer": "They are cell signalling molecules that attract phagocytes and stimulate immune cells.", "status": "draft"},
+			{"id": "phagocytosis-5", "command": "State", "prompt": "State how opsonins help phagocytosis.", "answer": "They bind to a pathogen and mark it, making it easier for phagocytes to bind and engulf it.", "status": "draft"}
+		]
+	},
+	{
+		"id": "blood-smears",
+		"title": "Examining blood smears",
+		"topic": "Communicable diseases, disease prevention and the immune system",
+		"specRefs": ["4.1.1(e)(ii)"],
+		"questions": [
+			{"id": "blood-smears-1", "command": "Describe", "prompt": "Describe how to make a thin blood smear.", "answer": "Put a drop of blood near one end of a slide and draw it along with the edge of a second slide held at an angle.", "status": "draft"},
+			{"id": "blood-smears-2", "command": "Explain", "prompt": "Explain why a blood smear should be only one cell thick.", "answer": "So light passes through and individual cells can be seen without overlapping.", "status": "draft"},
+			{"id": "blood-smears-3", "command": "State", "prompt": "State how a neutrophil can be recognised in a stained blood smear.", "answer": "It has a lobed nucleus and granular cytoplasm.", "status": "draft"},
+			{"id": "blood-smears-4", "command": "State", "prompt": "State how a lymphocyte can be recognised in a stained blood smear.", "answer": "A large round nucleus filling most of the cell.", "status": "draft"},
+			{"id": "blood-smears-5", "command": "Give", "prompt": "Give one precaution when handling blood samples.", "answer": "Any one: wear gloves; cover cuts; disinfect surfaces; dispose of slides and sharps safely; handle only your own blood.", "status": "draft"}
+		]
+	},
+	{
+		"id": "lymphocyte-roles",
+		"title": "Roles of B and T lymphocytes",
+		"topic": "Communicable diseases, disease prevention and the immune system",
+		"specRefs": ["4.1.1(f)"],
+		"questions": [
+			{"id": "lymphocyte-roles-1", "command": "Name", "prompt": "Name the cells that secrete large quantities of antibody.", "answer": "Plasma cells.", "status": "draft"},
+			{"id": "lymphocyte-roles-2", "command": "State", "prompt": "State the role of T helper cells.", "answer": "They release interleukins that stimulate B cells and other T cells (and phagocytes).", "status": "draft"},
+			{"id": "lymphocyte-roles-3", "command": "State", "prompt": "State how T killer cells destroy infected cells.", "answer": "They release perforin, making holes in the cell surface membrane (cytotoxic chemicals).", "status": "draft"},
+			{"id": "lymphocyte-roles-4", "command": "Name", "prompt": "Name the type of lymphocyte that develops into plasma cells.", "answer": "B lymphocyte.", "status": "draft"},
+			{"id": "lymphocyte-roles-5", "command": "State", "prompt": "State where T lymphocytes mature.", "answer": "In the thymus.", "status": "draft"}
+		]
+	},
+	{
+		"id": "clonal-selection-expansion",
+		"title": "Clonal selection and expansion",
+		"topic": "Communicable diseases, disease prevention and the immune system",
+		"specRefs": ["4.1.1(f)"],
+		"questions": [
+			{"id": "clonal-selection-expansion-1", "command": "Define", "prompt": "Define clonal selection.", "answer": "The activation of the lymphocyte whose receptor is complementary to a particular antigen.", "status": "draft"},
+			{"id": "clonal-selection-expansion-2", "command": "Define", "prompt": "Define clonal expansion.", "answer": "The division of a selected lymphocyte by mitosis to produce many identical cells.", "status": "draft"},
+			{"id": "clonal-selection-expansion-3", "command": "Name", "prompt": "Name the cell signalling molecules released by T helper cells that stimulate B cells.", "answer": "Interleukins.", "status": "draft"},
+			{"id": "clonal-selection-expansion-4", "command": "Give", "prompt": "Give these in order: antibody secretion, clonal expansion, antigen presentation, clonal selection.", "answer": "Antigen presentation, clonal selection, clonal expansion, antibody secretion.", "status": "draft"},
+			{"id": "clonal-selection-expansion-5", "command": "Name", "prompt": "Name the two main cell types formed when a selected B lymphocyte clone differentiates.", "answer": "Plasma cells and B memory cells.", "status": "draft"}
+		]
+	},
+	{
+		"id": "primary-secondary-response",
+		"title": "Primary and secondary immune responses",
+		"topic": "Communicable diseases, disease prevention and the immune system",
+		"specRefs": ["4.1.1(g)"],
+		"questions": [
+			{"id": "primary-secondary-response-1", "command": "Give", "prompt": "Give two ways the secondary immune response differs from the primary response.", "answer": "Any two: faster; more antibodies produced; higher concentration lasts longer.", "status": "draft"},
+			{"id": "primary-secondary-response-2", "command": "Name", "prompt": "Name the cells that remain in the body after a primary response and give long-term immunity.", "answer": "B and T memory cells.", "status": "draft"},
+			{"id": "primary-secondary-response-3", "command": "Explain", "prompt": "Explain why the primary response is relatively slow.", "answer": "The correct lymphocytes must first be selected and then divide and differentiate.", "status": "draft"},
+			{"id": "primary-secondary-response-4", "command": "Explain", "prompt": "Explain why a person often has no symptoms on meeting the same pathogen again.", "answer": "Memory cells respond so quickly that the pathogen is destroyed before it causes illness.", "status": "draft"},
+			{"id": "primary-secondary-response-5", "command": "Explain", "prompt": "Explain why someone can catch influenza more than once.", "answer": "The virus's antigens change, so existing memory cells do not recognise them.", "status": "draft"}
+		]
+	},
+	{
+		"id": "antibody-structure",
+		"title": "Structure of antibodies",
+		"topic": "Communicable diseases, disease prevention and the immune system",
+		"specRefs": ["4.1.1(h)"],
+		"questions": [
+			{"id": "antibody-structure-1", "command": "State", "prompt": "State the number of polypeptide chains in an antibody molecule.", "answer": "Four (two heavy and two light).", "status": "draft"},
+			{"id": "antibody-structure-2", "command": "Name", "prompt": "Name the bonds that hold the polypeptide chains of an antibody together.", "answer": "Disulfide bonds.", "status": "draft"},
+			{"id": "antibody-structure-3", "command": "Name", "prompt": "Name the region of an antibody that binds to an antigen.", "answer": "The variable region.", "status": "draft"},
+			{"id": "antibody-structure-4", "command": "State", "prompt": "State the function of the hinge region of an antibody.", "answer": "It gives flexibility, so the antibody can bind antigens different distances apart.", "status": "draft"},
+			{"id": "antibody-structure-5", "command": "Explain", "prompt": "Explain why an antibody binds to only one type of antigen.", "answer": "Its variable region has a specific shape that is complementary to that antigen.", "status": "draft"}
+		]
+	},
+	{
+		"id": "antibody-actions",
+		"title": "Opsonins, agglutinins and anti-toxins",
+		"topic": "Communicable diseases, disease prevention and the immune system",
+		"specRefs": ["4.1.1(i)"],
+		"questions": [
+			{"id": "antibody-actions-1", "command": "State", "prompt": "State how agglutinins act against pathogens.", "answer": "They bind to several pathogens at once, clumping them together.", "status": "draft"},
+			{"id": "antibody-actions-2", "command": "Explain", "prompt": "Explain why clumping pathogens helps the body.", "answer": "They cannot spread as easily and many can be engulfed at once.", "status": "draft"},
+			{"id": "antibody-actions-3", "command": "State", "prompt": "State how anti-toxins act.", "answer": "They bind to toxins, neutralising them.", "status": "draft"},
+			{"id": "antibody-actions-4", "command": "Name", "prompt": "Name the type of antibody that binds to a pathogen and helps a phagocyte to attach.", "answer": "Opsonin.", "status": "draft"},
+			{"id": "antibody-actions-5", "command": "State", "prompt": "State how an antibody can stop a virus infecting a cell.", "answer": "It binds to the virus's surface antigens, so the virus cannot attach to the host cell.", "status": "draft"}
+		]
+	},
+	{
+		"id": "types-of-immunity",
+		"title": "Active, passive, natural and artificial immunity",
+		"topic": "Communicable diseases, disease prevention and the immune system",
+		"specRefs": ["4.1.1(j)"],
+		"questions": [
+			{"id": "types-of-immunity-1", "command": "State", "prompt": "State the key difference between active and passive immunity.", "answer": "In active immunity the body makes its own antibodies; in passive immunity they come from elsewhere.", "status": "draft"},
+			{"id": "types-of-immunity-2", "command": "Name", "prompt": "Name the type of immunity a baby gets from antibodies in breast milk.", "answer": "Natural passive immunity.", "status": "draft"},
+			{"id": "types-of-immunity-3", "command": "Name", "prompt": "Name the type of immunity gained from a vaccination.", "answer": "Artificial active immunity.", "status": "draft"},
+			{"id": "types-of-immunity-4", "command": "Give", "prompt": "Give one example of artificial passive immunity.", "answer": "An injection of antibodies, such as tetanus antitoxin or antivenom.", "status": "draft"},
+			{"id": "types-of-immunity-5", "command": "Explain", "prompt": "Explain why passive immunity is only short-term.", "answer": "The antibodies are broken down and no memory cells are made.", "status": "draft"}
+		]
+	},
+	{
+		"id": "autoimmune-diseases",
+		"title": "Autoimmune diseases",
+		"topic": "Communicable diseases, disease prevention and the immune system",
+		"specRefs": ["4.1.1(k)"],
+		"questions": [
+			{"id": "autoimmune-diseases-1", "command": "Define", "prompt": "Define an autoimmune disease.", "answer": "A disease in which the immune system attacks the body's own healthy tissues.", "status": "draft"},
+			{"id": "autoimmune-diseases-2", "command": "Name", "prompt": "Name one example of an autoimmune disease that affects joints.", "answer": "Rheumatoid arthritis.", "status": "draft"},
+			{"id": "autoimmune-diseases-3", "command": "State", "prompt": "State what the immune system wrongly treats as foreign in an autoimmune disease.", "answer": "Self antigens.", "status": "draft"},
+			{"id": "autoimmune-diseases-4", "command": "State", "prompt": "State the tissue that is attacked in rheumatoid arthritis.", "answer": "The tissue lining the joints.", "status": "draft"},
+			{"id": "autoimmune-diseases-5", "command": "State", "prompt": "State one type of drug used to treat autoimmune diseases.", "answer": "Immunosuppressants (accept anti-inflammatory drugs).", "status": "draft"}
+		]
+	},
+	{
+		"id": "vaccination-programmes",
+		"title": "Vaccines and vaccination programmes",
+		"topic": "Communicable diseases, disease prevention and the immune system",
+		"specRefs": ["4.1.1(l)"],
+		"questions": [
+			{"id": "vaccination-programmes-1", "command": "State", "prompt": "State what a vaccine contains that stimulates an immune response.", "answer": "Antigens (from dead or weakened pathogens or parts of them, or genetic material coding for them).", "status": "draft"},
+			{"id": "vaccination-programmes-2", "command": "Define", "prompt": "Define herd immunity.", "answer": "So many people are immune that the pathogen cannot spread easily, protecting those who are not immune.", "status": "draft"},
+			{"id": "vaccination-programmes-3", "command": "Explain", "prompt": "Explain why the influenza vaccine is changed each year.", "answer": "The virus's antigens change through mutation.", "status": "draft"},
+			{"id": "vaccination-programmes-4", "command": "Define", "prompt": "Define an epidemic.", "answer": "A rapid increase in the number of cases of a disease in a population or area.", "status": "draft"},
+			{"id": "vaccination-programmes-5", "command": "Explain", "prompt": "Explain how vaccinating close contacts of an infected person helps prevent an epidemic.", "answer": "It makes them immune, forming a ring that stops the pathogen spreading further.", "status": "draft"}
+		]
+	},
+	{
+		"id": "sources-of-medicines",
+		"title": "Sources of medicines",
+		"topic": "Communicable diseases, disease prevention and the immune system",
+		"specRefs": ["4.1.1(m)"],
+		"questions": [
+			{"id": "sources-of-medicines-1", "command": "Name", "prompt": "Name the type of organism from which penicillin was first obtained.", "answer": "A fungus (Penicillium mould).", "status": "draft"},
+			{"id": "sources-of-medicines-2", "command": "Name", "prompt": "Name a medicine obtained from a plant.", "answer": "Any one: aspirin (willow); digoxin (foxglove); paclitaxel (yew); artemisinin (sweet wormwood); quinine (cinchona).", "status": "draft"},
+			{"id": "sources-of-medicines-3", "command": "Explain", "prompt": "Explain why maintaining biodiversity matters for developing new medicines.", "answer": "Undiscovered or unstudied organisms may contain useful compounds that would be lost if they became extinct.", "status": "draft"},
+			{"id": "sources-of-medicines-4", "command": "Define", "prompt": "Define personalised medicine.", "answer": "Treatment tailored to an individual's genetic make-up.", "status": "draft"},
+			{"id": "sources-of-medicines-5", "command": "Give", "prompt": "Give one benefit of personalised medicine.", "answer": "Any one: more effective drug or dose; fewer side effects; less wasted treatment.", "status": "draft"}
+		]
+	},
+	{
+		"id": "antibiotic-benefits-risks",
+		"title": "Benefits and risks of antibiotics",
+		"topic": "Communicable diseases, disease prevention and the immune system",
+		"specRefs": ["4.1.1(n)"],
+		"questions": [
+			{"id": "antibiotic-benefits-risks-1", "command": "Name", "prompt": "Name the first antibiotic to be discovered and widely used.", "answer": "Penicillin.", "status": "draft"},
+			{"id": "antibiotic-benefits-risks-2", "command": "State", "prompt": "State the type of pathogen that antibiotics are used to treat.", "answer": "Bacteria.", "status": "draft"},
+			{"id": "antibiotic-benefits-risks-3", "command": "Give", "prompt": "Give one risk of the widespread use of antibiotics.", "answer": "It selects for antibiotic-resistant bacteria.", "status": "draft"},
+			{"id": "antibiotic-benefits-risks-4", "command": "Name", "prompt": "Name two antibiotic-resistant bacteria associated with hospital infections.", "answer": "MRSA (meticillin-resistant Staphylococcus aureus) and Clostridium difficile.", "status": "draft"},
+			{"id": "antibiotic-benefits-risks-5", "command": "Give", "prompt": "Give two ways to slow the spread of antibiotic resistance.", "answer": "Any two: prescribe only when needed; not for viral infections; complete the course; good hygiene; less use in farming.", "status": "draft"}
+		]
+	}
+]

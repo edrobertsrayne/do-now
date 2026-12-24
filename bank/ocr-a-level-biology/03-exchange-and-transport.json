@@ -1,0 +1,405 @@
+[
+	{
+		"id": "need-for-exchange-surfaces",
+		"title": "Why organisms need exchange surfaces",
+		"topic": "Exchange surfaces",
+		"specRefs": ["3.1.1(a)"],
+		"questions": [
+			{"id": "need-for-exchange-surfaces-1", "command": "State", "prompt": "State what happens to the surface area to volume ratio of an organism as it gets larger.", "answer": "It decreases.", "status": "draft"},
+			{"id": "need-for-exchange-surfaces-2", "command": "Explain", "prompt": "Explain why diffusion across the body surface is enough for a single-celled organism.", "answer": "It has a large surface area to volume ratio and a short diffusion distance, so diffusion meets its needs.", "status": "draft"},
+			{"id": "need-for-exchange-surfaces-3", "command": "Give", "prompt": "Give two reasons why large, active animals need specialised exchange surfaces.", "answer": "Small surface area to volume ratio and high metabolic activity (also accept: long diffusion distance).", "status": "draft"},
+			{"id": "need-for-exchange-surfaces-4", "command": "Calculate", "prompt": "Calculate the surface area to volume ratio of a cube with 2 cm sides. Surface area to volume ratio = surface area ÷ volume.", "answer": "Surface area 24 cm², volume 8 cm³, so 3 : 1 (3 cm⁻¹).", "status": "draft"},
+			{"id": "need-for-exchange-surfaces-5", "command": "State", "prompt": "State how a high level of metabolic activity affects an organism's need for a specialised exchange surface.", "answer": "It increases the demand for oxygen (and removal of carbon dioxide), so a specialised surface is more likely to be needed.", "status": "draft"}
+		]
+	},
+	{
+		"id": "efficient-exchange-surfaces",
+		"title": "Features of efficient exchange surfaces",
+		"topic": "Exchange surfaces",
+		"specRefs": ["3.1.1(b)"],
+		"questions": [
+			{"id": "efficient-exchange-surfaces-1", "command": "State", "prompt": "State how a root hair cell increases the rate of uptake by the root.", "answer": "Its long hair gives a large surface area.", "status": "draft"},
+			{"id": "efficient-exchange-surfaces-2", "command": "State", "prompt": "State how the wall of an alveolus gives a short diffusion distance.", "answer": "It is one cell thick (a single layer of flattened squamous epithelial cells).", "status": "draft"},
+			{"id": "efficient-exchange-surfaces-3", "command": "Name", "prompt": "Name two processes that maintain a steep oxygen concentration gradient at an alveolus.", "answer": "Ventilation and blood flow (good blood supply).", "status": "draft"},
+			{"id": "efficient-exchange-surfaces-4", "command": "Explain", "prompt": "Explain how a good blood supply helps gas exchange at the gills.", "answer": "Blood carries absorbed oxygen away (and brings carbon dioxide), maintaining a steep concentration gradient.", "status": "draft"},
+			{"id": "efficient-exchange-surfaces-5", "command": "Give", "prompt": "Give three features of an efficient exchange surface.", "answer": "Any three: large surface area; thin (short diffusion distance); good blood supply; ventilation; permeable.", "status": "draft"}
+		]
+	},
+	{
+		"id": "mammalian-airway-tissues",
+		"title": "Tissues of the mammalian gas exchange system",
+		"topic": "Exchange surfaces",
+		"specRefs": ["3.1.1(c)"],
+		"questions": [
+			{"id": "mammalian-airway-tissues-1", "command": "State", "prompt": "State the function of the cartilage in the trachea.", "answer": "It holds the airway open, preventing collapse when pressure falls.", "status": "draft"},
+			{"id": "mammalian-airway-tissues-2", "command": "Describe", "prompt": "Describe how goblet cells and ciliated epithelium protect the lungs.", "answer": "Goblet cells secrete mucus that traps pathogens and dust; cilia waft the mucus up towards the throat.", "status": "draft"},
+			{"id": "mammalian-airway-tissues-3", "command": "State", "prompt": "State what happens to a bronchiole when its smooth muscle contracts.", "answer": "It constricts (the lumen narrows), reducing air flow.", "status": "draft"},
+			{"id": "mammalian-airway-tissues-4", "command": "State", "prompt": "State the function of elastic fibres in the walls of the alveoli.", "answer": "They stretch on inhalation and recoil to help push air out.", "status": "draft"},
+			{"id": "mammalian-airway-tissues-5", "command": "Explain", "prompt": "Explain why you view a prepared slide of the trachea with the low-power objective first.", "answer": "It gives a wide field of view, making it easier to find and focus on the tissues.", "status": "draft"}
+		]
+	},
+	{
+		"id": "mammalian-ventilation",
+		"title": "Ventilation in mammals",
+		"topic": "Exchange surfaces",
+		"specRefs": ["3.1.1(d)"],
+		"questions": [
+			{"id": "mammalian-ventilation-1", "command": "Name", "prompt": "Name the muscles that contract to move the ribs up and out during inhalation.", "answer": "External intercostal muscles.", "status": "draft"},
+			{"id": "mammalian-ventilation-2", "command": "Describe", "prompt": "Describe what the diaphragm does during inhalation.", "answer": "It contracts and flattens (moves down).", "status": "draft"},
+			{"id": "mammalian-ventilation-3", "command": "State", "prompt": "State how the volume and pressure inside the thorax change during inhalation.", "answer": "Volume increases and pressure falls below atmospheric pressure.", "status": "draft"},
+			{"id": "mammalian-ventilation-4", "command": "Name", "prompt": "Name the muscles that contract to pull the ribs down and in during forced exhalation.", "answer": "Internal intercostal muscles.", "status": "draft"},
+			{"id": "mammalian-ventilation-5", "command": "Explain", "prompt": "Explain why air leaves the lungs during exhalation.", "answer": "Thorax volume decreases, so pressure in the lungs rises above atmospheric pressure and air moves out down the pressure gradient.", "status": "draft"}
+		]
+	},
+	{
+		"id": "spirometer-lung-volumes",
+		"title": "Spirometers and lung volumes",
+		"topic": "Exchange surfaces",
+		"specRefs": ["3.1.1(e)"],
+		"questions": [
+			{"id": "spirometer-lung-volumes-1", "command": "Define", "prompt": "Define tidal volume.", "answer": "The volume of air breathed in or out in one breath at rest.", "status": "draft"},
+			{"id": "spirometer-lung-volumes-2", "command": "Define", "prompt": "Define vital capacity.", "answer": "The maximum volume of air that can be breathed out after the deepest possible breath in.", "status": "draft"},
+			{"id": "spirometer-lung-volumes-3", "command": "Give", "prompt": "Give two safety precautions when using a spirometer with a person.", "answer": "Any two: disinfected mouthpiece; fresh soda lime; enough oxygen or air; no heart or breathing problems; stop if unwell; water level not too high.", "status": "draft"},
+			{"id": "spirometer-lung-volumes-4", "command": "Explain", "prompt": "Explain why the total volume of gas in a spirometer with soda lime falls as a person breathes.", "answer": "Oxygen is taken up, and the carbon dioxide breathed out is absorbed by the soda lime.", "status": "draft"},
+			{"id": "spirometer-lung-volumes-5", "command": "Calculate", "prompt": "Calculate the ventilation rate for a tidal volume of 0.5 dm³ and 14 breaths per minute. Ventilation rate = tidal volume × breathing rate.", "answer": "0.5 × 14 = 7 dm³ min⁻¹.", "status": "draft"}
+		]
+	},
+	{
+		"id": "bony-fish-gas-exchange",
+		"title": "Gas exchange in bony fish",
+		"topic": "Exchange surfaces",
+		"specRefs": ["3.1.1(f)"],
+		"questions": [
+			{"id": "bony-fish-gas-exchange-1", "command": "Name", "prompt": "Name the bony flap that covers and protects the gills.", "answer": "The operculum.", "status": "draft"},
+			{"id": "bony-fish-gas-exchange-2", "command": "Name", "prompt": "Name the thin folds on gill filaments where gas exchange takes place.", "answer": "Lamellae (gill plates).", "status": "draft"},
+			{"id": "bony-fish-gas-exchange-3", "command": "Define", "prompt": "Define countercurrent flow in a fish gill.", "answer": "Blood and water flow in opposite directions across the lamellae.", "status": "draft"},
+			{"id": "bony-fish-gas-exchange-4", "command": "Explain", "prompt": "Explain the advantage of countercurrent flow in gills.", "answer": "A concentration gradient is kept along the whole lamella, so more oxygen diffuses into the blood.", "status": "draft"},
+			{"id": "bony-fish-gas-exchange-5", "command": "Describe", "prompt": "Describe what happens to the buccal cavity to draw water into a fish's mouth.", "answer": "Its floor lowers, increasing volume and decreasing pressure, so water flows in.", "status": "draft"}
+		]
+	},
+	{
+		"id": "insect-gas-exchange",
+		"title": "Gas exchange in insects",
+		"topic": "Exchange surfaces",
+		"specRefs": ["3.1.1(f)"],
+		"questions": [
+			{"id": "insect-gas-exchange-1", "command": "Name", "prompt": "Name the openings in an insect's exoskeleton through which air enters.", "answer": "Spiracles.", "status": "draft"},
+			{"id": "insect-gas-exchange-2", "command": "Name", "prompt": "Name the air-filled tubes that carry air into an insect's body.", "answer": "Tracheae (and tracheoles).", "status": "draft"},
+			{"id": "insect-gas-exchange-3", "command": "State", "prompt": "State what happens to the tracheal fluid in the tracheoles during intense activity.", "answer": "It is withdrawn into the tissues (its volume decreases).", "status": "draft"},
+			{"id": "insect-gas-exchange-4", "command": "Explain", "prompt": "Explain the advantage of insects being able to close their spiracles.", "answer": "It reduces water loss.", "status": "draft"},
+			{"id": "insect-gas-exchange-5", "command": "Describe", "prompt": "Describe how some active insects increase air flow through their tracheae.", "answer": "Thoracic or abdominal movements change body volume and pressure, pumping air in and out.", "status": "draft"}
+		]
+	},
+	{
+		"id": "gas-exchange-dissection",
+		"title": "Dissecting gas exchange systems",
+		"topic": "Exchange surfaces",
+		"specRefs": ["3.1.1(g)"],
+		"questions": [
+			{"id": "gas-exchange-dissection-1", "command": "Name", "prompt": "Name the bony structure that must be cut away to expose the gills of a fish.", "answer": "The operculum.", "status": "draft"},
+			{"id": "gas-exchange-dissection-2", "command": "State", "prompt": "State why fish gills are placed in water to observe their structure.", "answer": "The water supports and separates the filaments so they do not stick together.", "status": "draft"},
+			{"id": "gas-exchange-dissection-3", "command": "Give", "prompt": "Give one safety precaution when using a scalpel in a dissection.", "answer": "Any one: cut away from the body and fingers; use a tile or board; carry with the blade pointing down or covered.", "status": "draft"},
+			{"id": "gas-exchange-dissection-4", "command": "Give", "prompt": "Give two rules for drawing a dissected gill.", "answer": "Any two: sharp pencil; clear continuous lines; no shading; large drawing; ruled label lines that do not cross.", "status": "draft"},
+			{"id": "gas-exchange-dissection-5", "command": "Describe", "prompt": "Describe what insect tracheae look like under a light microscope.", "answer": "Branching tubes with rings or spirals of thickening in their walls.", "status": "draft"}
+		]
+	},
+	{
+		"id": "exchange-surface-histology",
+		"title": "Exchange surfaces under the microscope",
+		"topic": "Exchange surfaces",
+		"specRefs": ["3.1.1(h)"],
+		"questions": [
+			{"id": "exchange-surface-histology-1", "command": "Name", "prompt": "Name the lung structures seen as many small, thin-walled air spaces in a section.", "answer": "Alveoli.", "status": "draft"},
+			{"id": "exchange-surface-histology-2", "command": "State", "prompt": "State one safety precaution when using a light microscope.", "answer": "Any one: carry it with two hands; handle glass slides carefully; keep liquids away from the electrical lamp.", "status": "draft"},
+			{"id": "exchange-surface-histology-3", "command": "Name", "prompt": "Name the cells seen as pale, cup-shaped cells among the ciliated epithelial cells of an airway.", "answer": "Goblet cells.", "status": "draft"},
+			{"id": "exchange-surface-histology-4", "command": "State", "prompt": "State how you could tell a section of bronchus from a section of bronchiole.", "answer": "The bronchus has cartilage and a wider lumen; the bronchiole has no cartilage.", "status": "draft"},
+			{"id": "exchange-surface-histology-5", "command": "Describe", "prompt": "Describe how to avoid damaging a slide when focusing with a high-power objective.", "answer": "Focus on low power first, then use only the fine focus so the lens does not hit the slide.", "status": "draft"}
+		]
+	},
+	{
+		"id": "need-for-animal-transport",
+		"title": "Why animals need transport systems",
+		"topic": "Transport in animals",
+		"specRefs": ["3.1.2(a)"],
+		"questions": [
+			{"id": "need-for-animal-transport-1", "command": "Give", "prompt": "Give three factors that determine whether an animal needs a transport system.", "answer": "Size, surface area to volume ratio and metabolic rate (level of activity).", "status": "draft"},
+			{"id": "need-for-animal-transport-2", "command": "Explain", "prompt": "Explain why diffusion alone cannot supply the inner cells of a large animal.", "answer": "The diffusion distance is too long, so diffusion is too slow to meet demand.", "status": "draft"},
+			{"id": "need-for-animal-transport-3", "command": "Name", "prompt": "Name two substances that an animal's transport system delivers to respiring cells.", "answer": "Oxygen and glucose (accept other nutrients).", "status": "draft"},
+			{"id": "need-for-animal-transport-4", "command": "Name", "prompt": "Name one waste product of metabolism that an animal's transport system removes.", "answer": "Carbon dioxide (or urea).", "status": "draft"},
+			{"id": "need-for-animal-transport-5", "command": "Explain", "prompt": "Explain why an active animal needs a more efficient transport system than an inactive one of similar size.", "answer": "It has a higher metabolic rate, so it needs oxygen and glucose faster and makes more waste.", "status": "draft"}
+		]
+	},
+	{
+		"id": "circulatory-system-types",
+		"title": "Types of circulatory system",
+		"topic": "Transport in animals",
+		"specRefs": ["3.1.2(b)"],
+		"questions": [
+			{"id": "circulatory-system-types-1", "command": "Define", "prompt": "Define a closed circulatory system.", "answer": "One in which blood stays inside vessels.", "status": "draft"},
+			{"id": "circulatory-system-types-2", "command": "Name", "prompt": "Name the type of circulatory system found in insects.", "answer": "Open.", "status": "draft"},
+			{"id": "circulatory-system-types-3", "command": "State", "prompt": "State how many times blood passes through the heart in one complete circuit of a fish.", "answer": "Once.", "status": "draft"},
+			{"id": "circulatory-system-types-4", "command": "Define", "prompt": "Define a double circulatory system.", "answer": "Blood passes through the heart twice for each complete circuit of the body.", "status": "draft"},
+			{"id": "circulatory-system-types-5", "command": "Explain", "prompt": "Explain one advantage of a double circulation in mammals.", "answer": "Blood pressure can be raised again after the lungs, so blood reaches the body faster (or lungs get lower pressure).", "status": "draft"}
+		]
+	},
+	{
+		"id": "blood-vessel-structure",
+		"title": "Structure of blood vessels",
+		"topic": "Transport in animals",
+		"specRefs": ["3.1.2(c)"],
+		"questions": [
+			{"id": "blood-vessel-structure-1", "command": "Explain", "prompt": "Explain why the walls of arteries near the heart contain many elastic fibres.", "answer": "To stretch and recoil, withstanding high pressure and smoothing blood flow.", "status": "draft"},
+			{"id": "blood-vessel-structure-2", "command": "State", "prompt": "State the function of the smooth muscle in the walls of arterioles.", "answer": "It contracts to narrow the lumen and control blood flow to tissues.", "status": "draft"},
+			{"id": "blood-vessel-structure-3", "command": "State", "prompt": "State how the structure of a capillary wall suits exchange.", "answer": "It is a single layer of endothelial cells, giving a short diffusion distance.", "status": "draft"},
+			{"id": "blood-vessel-structure-4", "command": "Name", "prompt": "Name the structures in veins that prevent the backflow of blood.", "answer": "Valves.", "status": "draft"},
+			{"id": "blood-vessel-structure-5", "command": "State", "prompt": "State how you could tell an artery from a vein in a transverse section under a microscope.", "answer": "The artery has a thicker wall (more muscle and elastic tissue) and a narrower, rounder lumen.", "status": "draft"}
+		]
+	},
+	{
+		"id": "tissue-fluid-lymph",
+		"title": "Tissue fluid and lymph",
+		"topic": "Transport in animals",
+		"specRefs": ["3.1.2(d)"],
+		"questions": [
+			{"id": "tissue-fluid-lymph-1", "command": "Name", "prompt": "Name the pressure that forces fluid out of the arterial end of a capillary.", "answer": "Hydrostatic pressure.", "status": "draft"},
+			{"id": "tissue-fluid-lymph-2", "command": "Name", "prompt": "Name the pressure, due to plasma proteins, that draws water back into capillaries.", "answer": "Oncotic pressure.", "status": "draft"},
+			{"id": "tissue-fluid-lymph-3", "command": "Explain", "prompt": "Explain why tissue fluid contains far fewer proteins than blood plasma.", "answer": "Most plasma proteins are too large to pass through the capillary wall.", "status": "draft"},
+			{"id": "tissue-fluid-lymph-4", "command": "State", "prompt": "State what happens to the tissue fluid that does not return to the capillaries.", "answer": "It drains into the lymphatic vessels and becomes lymph, which returns to the blood.", "status": "draft"},
+			{"id": "tissue-fluid-lymph-5", "command": "Name", "prompt": "Name a type of blood cell that is found in blood but not normally in tissue fluid.", "answer": "Red blood cell (erythrocyte).", "status": "draft"}
+		]
+	},
+	{
+		"id": "mammalian-heart-structure",
+		"title": "Structure of the mammalian heart",
+		"topic": "Transport in animals",
+		"specRefs": ["3.1.2(e)(i)"],
+		"questions": [
+			{"id": "mammalian-heart-structure-1", "command": "Name", "prompt": "Name the blood vessel that carries deoxygenated blood from the heart to the lungs.", "answer": "Pulmonary artery.", "status": "draft"},
+			{"id": "mammalian-heart-structure-2", "command": "Name", "prompt": "Name the valve between the left atrium and the left ventricle.", "answer": "Left atrioventricular valve (bicuspid or mitral valve).", "status": "draft"},
+			{"id": "mammalian-heart-structure-3", "command": "Explain", "prompt": "Explain why the wall of the left ventricle is thicker than that of the right.", "answer": "It must create higher pressure to pump blood around the whole body.", "status": "draft"},
+			{"id": "mammalian-heart-structure-4", "command": "Name", "prompt": "Name the blood vessels that supply the heart muscle with oxygenated blood.", "answer": "Coronary arteries.", "status": "draft"},
+			{"id": "mammalian-heart-structure-5", "command": "Name", "prompt": "Name the structure that separates the two ventricles.", "answer": "The septum.", "status": "draft"}
+		]
+	},
+	{
+		"id": "heart-dissection",
+		"title": "Dissecting a mammalian heart",
+		"topic": "Transport in animals",
+		"specRefs": ["3.1.2(e)(ii)"],
+		"questions": [
+			{"id": "heart-dissection-1", "command": "State", "prompt": "State how you can identify the left side of a whole heart by feeling its wall.", "answer": "The left ventricle wall feels thicker and firmer.", "status": "draft"},
+			{"id": "heart-dissection-2", "command": "State", "prompt": "State the function of the tendinous cords seen inside a ventricle.", "answer": "They stop the atrioventricular valves turning inside out when the ventricle contracts.", "status": "draft"},
+			{"id": "heart-dissection-3", "command": "Give", "prompt": "Give two safety precautions for dissecting a heart.", "answer": "Any two: cut away from yourself; use a board; wear gloves or cover cuts; disinfect surfaces; wash hands; dispose of tissue safely.", "status": "draft"},
+			{"id": "heart-dissection-4", "command": "Explain", "prompt": "Explain why a sharp scalpel is safer than a blunt one.", "answer": "It needs less force, so it is less likely to slip.", "status": "draft"},
+			{"id": "heart-dissection-5", "command": "Name", "prompt": "Name the structures at the base of the aorta that look like small pockets.", "answer": "Semilunar valves.", "status": "draft"}
+		]
+	},
+	{
+		"id": "cardiac-cycle",
+		"title": "The cardiac cycle",
+		"topic": "Transport in animals",
+		"specRefs": ["3.1.2(f)"],
+		"questions": [
+			{"id": "cardiac-cycle-1", "command": "Define", "prompt": "Define systole.", "answer": "The contraction of heart muscle.", "status": "draft"},
+			{"id": "cardiac-cycle-2", "command": "State", "prompt": "State what causes the atrioventricular valves to close.", "answer": "Ventricular pressure rising above atrial pressure.", "status": "draft"},
+			{"id": "cardiac-cycle-3", "command": "State", "prompt": "State what causes the semilunar valves to open.", "answer": "Ventricular pressure rising above the pressure in the arteries.", "status": "draft"},
+			{"id": "cardiac-cycle-4", "command": "Define", "prompt": "Define cardiac output.", "answer": "The volume of blood pumped by one ventricle per minute.", "status": "draft"},
+			{"id": "cardiac-cycle-5", "command": "Calculate", "prompt": "Calculate the cardiac output for a heart rate of 70 beats per minute and stroke volume of 80 cm³. Cardiac output = heart rate × stroke volume.", "answer": "70 × 80 = 5600 cm³ min⁻¹ (5.6 dm³ min⁻¹).", "status": "draft"}
+		]
+	},
+	{
+		"id": "heart-action-coordination",
+		"title": "Coordinating the heartbeat",
+		"topic": "Transport in animals",
+		"specRefs": ["3.1.2(g)"],
+		"questions": [
+			{"id": "heart-action-coordination-1", "command": "State", "prompt": "State what is meant by cardiac muscle being myogenic.", "answer": "It starts its own contractions without nervous stimulation.", "status": "draft"},
+			{"id": "heart-action-coordination-2", "command": "Name", "prompt": "Name the region of the heart that initiates each heartbeat.", "answer": "Sino-atrial node (SAN).", "status": "draft"},
+			{"id": "heart-action-coordination-3", "command": "Explain", "prompt": "Explain why the atrio-ventricular node delays the electrical impulse.", "answer": "So the atria finish contracting and empty before the ventricles contract.", "status": "draft"},
+			{"id": "heart-action-coordination-4", "command": "Name", "prompt": "Name the tissue that carries the impulse from the AVN down the septum.", "answer": "Purkyne tissue (accept Purkinje; bundle of His).", "status": "draft"},
+			{"id": "heart-action-coordination-5", "command": "Explain", "prompt": "Explain why the ventricles contract from the apex upwards.", "answer": "The impulse is carried to the apex first, so blood is pushed up into the arteries.", "status": "draft"}
+		]
+	},
+	{
+		"id": "electrocardiograms",
+		"title": "ECG traces",
+		"topic": "Transport in animals",
+		"specRefs": ["3.1.2(h)"],
+		"questions": [
+			{"id": "electrocardiograms-1", "command": "State", "prompt": "State what the P wave of an ECG represents.", "answer": "Atrial depolarisation (excitation of the atria).", "status": "draft"},
+			{"id": "electrocardiograms-2", "command": "State", "prompt": "State what the T wave of an ECG represents.", "answer": "Ventricular repolarisation.", "status": "draft"},
+			{"id": "electrocardiograms-3", "command": "Define", "prompt": "Define tachycardia.", "answer": "A resting heart rate above 100 beats per minute in an adult.", "status": "draft"},
+			{"id": "electrocardiograms-4", "command": "Name", "prompt": "Name the abnormality in which the heart muscle contracts irregularly and in an uncoordinated way.", "answer": "Fibrillation.", "status": "draft"},
+			{"id": "electrocardiograms-5", "command": "Define", "prompt": "Define an ectopic heartbeat.", "answer": "An extra or early beat, outside the normal rhythm.", "status": "draft"}
+		]
+	},
+	{
+		"id": "haemoglobin-oxygen-transport",
+		"title": "Haemoglobin and oxygen",
+		"topic": "Transport in animals",
+		"specRefs": ["3.1.2(i)"],
+		"questions": [
+			{"id": "haemoglobin-oxygen-transport-1", "command": "Name", "prompt": "Name the compound formed when oxygen binds to haemoglobin.", "answer": "Oxyhaemoglobin.", "status": "draft"},
+			{"id": "haemoglobin-oxygen-transport-2", "command": "State", "prompt": "State the maximum number of oxygen molecules that one haemoglobin molecule can carry.", "answer": "Four.", "status": "draft"},
+			{"id": "haemoglobin-oxygen-transport-3", "command": "Name", "prompt": "Name the ion in each haem group that binds oxygen.", "answer": "Iron(II) ion, Fe²⁺.", "status": "draft"},
+			{"id": "haemoglobin-oxygen-transport-4", "command": "State", "prompt": "State how the affinity of haemoglobin for oxygen changes after the first oxygen molecule binds.", "answer": "It increases, because the molecule changes shape (cooperative binding).", "status": "draft"},
+			{"id": "haemoglobin-oxygen-transport-5", "command": "Explain", "prompt": "Explain why oxyhaemoglobin unloads oxygen in respiring tissues.", "answer": "The partial pressure of oxygen there is low, so haemoglobin has a lower saturation and releases oxygen.", "status": "draft"}
+		]
+	},
+	{
+		"id": "carbon-dioxide-transport",
+		"title": "Transporting carbon dioxide",
+		"topic": "Transport in animals",
+		"specRefs": ["3.1.2(i)"],
+		"questions": [
+			{"id": "carbon-dioxide-transport-1", "command": "Name", "prompt": "Name the enzyme in red blood cells that joins carbon dioxide and water.", "answer": "Carbonic anhydrase.", "status": "draft"},
+			{"id": "carbon-dioxide-transport-2", "command": "Name", "prompt": "Name the ion in which most carbon dioxide is carried in the blood.", "answer": "Hydrogencarbonate ion, HCO₃⁻.", "status": "draft"},
+			{"id": "carbon-dioxide-transport-3", "command": "Name", "prompt": "Name the compound formed when haemoglobin accepts hydrogen ions.", "answer": "Haemoglobinic acid.", "status": "draft"},
+			{"id": "carbon-dioxide-transport-4", "command": "Explain", "prompt": "Explain why chloride ions move into red blood cells in the chloride shift.", "answer": "To balance the charge as hydrogencarbonate ions diffuse out into the plasma.", "status": "draft"},
+			{"id": "carbon-dioxide-transport-5", "command": "Name", "prompt": "Name the compound formed when carbon dioxide binds directly to haemoglobin.", "answer": "Carbaminohaemoglobin.", "status": "draft"}
+		]
+	},
+	{
+		"id": "oxygen-dissociation-curves",
+		"title": "Oxygen dissociation curves",
+		"topic": "Transport in animals",
+		"specRefs": ["3.1.2(j)"],
+		"questions": [
+			{"id": "oxygen-dissociation-curves-1", "command": "Name", "prompt": "Name the shape of the oxygen dissociation curve for adult haemoglobin.", "answer": "Sigmoid (S-shaped).", "status": "draft"},
+			{"id": "oxygen-dissociation-curves-2", "command": "State", "prompt": "State where the curve for fetal haemoglobin lies compared with the adult curve.", "answer": "To the left.", "status": "draft"},
+			{"id": "oxygen-dissociation-curves-3", "command": "Explain", "prompt": "Explain why fetal haemoglobin needs a higher affinity for oxygen than adult haemoglobin.", "answer": "So it can take up oxygen from the mother's blood in the placenta at a low partial pressure of oxygen.", "status": "draft"},
+			{"id": "oxygen-dissociation-curves-4", "command": "State", "prompt": "State which way the curve shifts when the carbon dioxide concentration rises.", "answer": "To the right.", "status": "draft"},
+			{"id": "oxygen-dissociation-curves-5", "command": "Explain", "prompt": "Explain the advantage of the Bohr effect to actively respiring tissues.", "answer": "More carbon dioxide lowers haemoglobin's affinity, so more oxygen is released where it is needed.", "status": "draft"}
+		]
+	},
+	{
+		"id": "need-for-plant-transport",
+		"title": "Why plants need transport systems",
+		"topic": "Transport in plants",
+		"specRefs": ["3.1.3(a)"],
+		"questions": [
+			{"id": "need-for-plant-transport-1", "command": "Explain", "prompt": "Explain why a large multicellular plant cannot rely on diffusion alone.", "answer": "Distances are too long and the surface area to volume ratio of the plant is too small.", "status": "draft"},
+			{"id": "need-for-plant-transport-2", "command": "Name", "prompt": "Name two substances that must be transported from a plant's roots to its leaves.", "answer": "Water and mineral ions.", "status": "draft"},
+			{"id": "need-for-plant-transport-3", "command": "Name", "prompt": "Name the main sugar that must be transported from leaves to roots.", "answer": "Sucrose.", "status": "draft"},
+			{"id": "need-for-plant-transport-4", "command": "Explain", "prompt": "Explain why root cells cannot make their own sugars.", "answer": "They receive no light and have no chloroplasts, so cannot photosynthesise.", "status": "draft"},
+			{"id": "need-for-plant-transport-5", "command": "Explain", "prompt": "Explain why a single-celled alga does not need a transport system.", "answer": "It has a large surface area to volume ratio and short distances, so diffusion is enough.", "status": "draft"}
+		]
+	},
+	{
+		"id": "plant-vascular-tissue",
+		"title": "Xylem and phloem",
+		"topic": "Transport in plants",
+		"specRefs": ["3.1.3(b)(i)"],
+		"questions": [
+			{"id": "plant-vascular-tissue-1", "command": "State", "prompt": "State two substances transported by phloem.", "answer": "Sucrose and amino acids.", "status": "draft"},
+			{"id": "plant-vascular-tissue-2", "command": "Give", "prompt": "Give two features of a mature xylem vessel that allow water to flow easily.", "answer": "Any two: no cytoplasm or organelles; no end walls; continuous hollow tube.", "status": "draft"},
+			{"id": "plant-vascular-tissue-3", "command": "State", "prompt": "State the function of the lignin in xylem vessel walls.", "answer": "It strengthens the walls and prevents collapse under tension (also waterproofs).", "status": "draft"},
+			{"id": "plant-vascular-tissue-4", "command": "Name", "prompt": "Name the cells closely linked to sieve tube elements that carry out their metabolism.", "answer": "Companion cells.", "status": "draft"},
+			{"id": "plant-vascular-tissue-5", "command": "Describe", "prompt": "Describe the position of the xylem and phloem in the root of a herbaceous dicotyledonous plant.", "answer": "Xylem forms a central core, often X-shaped, with phloem between its arms.", "status": "draft"}
+		]
+	},
+	{
+		"id": "vascular-tissue-practical",
+		"title": "Observing xylem and phloem",
+		"topic": "Transport in plants",
+		"specRefs": ["3.1.3(b)(ii)", "3.1.3(b)(iii)"],
+		"questions": [
+			{"id": "vascular-tissue-practical-1", "command": "Explain", "prompt": "Explain why a stain is added to a thin section of plant tissue.", "answer": "To give contrast so that different tissues can be seen.", "status": "draft"},
+			{"id": "vascular-tissue-practical-2", "command": "Describe", "prompt": "Describe how you could show which tissue carries water up a celery stalk.", "answer": "Stand it in water containing a dye, then cut sections and see which tissue (xylem) is stained.", "status": "draft"},
+			{"id": "vascular-tissue-practical-3", "command": "Name", "prompt": "Name the direction of cut that shows xylem vessels as long continuous tubes.", "answer": "Longitudinal.", "status": "draft"},
+			{"id": "vascular-tissue-practical-4", "command": "Describe", "prompt": "Describe where the vascular bundles lie in a transverse section of a dicotyledonous stem.", "answer": "In a ring near the outer edge.", "status": "draft"},
+			{"id": "vascular-tissue-practical-5", "command": "Give", "prompt": "Give one safety precaution when cutting thin sections of a plant stem.", "answer": "Any one: cut on a tile with the blade pointing away from your fingers; use a sharp blade; handle glass slides carefully.", "status": "draft"}
+		]
+	},
+	{
+		"id": "transpiration-rate-factors",
+		"title": "Transpiration and its rate",
+		"topic": "Transport in plants",
+		"specRefs": ["3.1.3(c)(i)"],
+		"questions": [
+			{"id": "transpiration-rate-factors-1", "command": "Define", "prompt": "Define transpiration.", "answer": "The loss of water vapour from the aerial parts of a plant, mainly by evaporation and diffusion out of the leaves.", "status": "draft"},
+			{"id": "transpiration-rate-factors-2", "command": "Explain", "prompt": "Explain why transpiration is a consequence of gas exchange.", "answer": "Stomata open to take in carbon dioxide, which lets water vapour diffuse out.", "status": "draft"},
+			{"id": "transpiration-rate-factors-3", "command": "State", "prompt": "State the effect of increased humidity on the rate of transpiration.", "answer": "It decreases the rate.", "status": "draft"},
+			{"id": "transpiration-rate-factors-4", "command": "Explain", "prompt": "Explain why transpiration is faster in moving air.", "answer": "Water vapour is blown away, keeping a steep water vapour potential gradient.", "status": "draft"},
+			{"id": "transpiration-rate-factors-5", "command": "Explain", "prompt": "Explain why a higher temperature increases the rate of transpiration.", "answer": "Water molecules have more kinetic energy, so they evaporate and diffuse faster.", "status": "draft"}
+		]
+	},
+	{
+		"id": "potometer-practical",
+		"title": "Using a potometer",
+		"topic": "Transport in plants",
+		"specRefs": ["3.1.3(c)(ii)"],
+		"questions": [
+			{"id": "potometer-practical-1", "command": "Give", "prompt": "Give one safety precaution when using a potometer.", "answer": "Any one: cut the shoot on a tile away from your fingers; keep water away from electrical equipment; handle glassware carefully.", "status": "draft"},
+			{"id": "potometer-practical-2", "command": "Explain", "prompt": "Explain why the shoot is cut and fitted into the potometer under water.", "answer": "To stop air entering the xylem and breaking the water column.", "status": "draft"},
+			{"id": "potometer-practical-3", "command": "Explain", "prompt": "Explain why water uptake is not exactly equal to water lost by transpiration.", "answer": "Some water is used in photosynthesis or to keep cells turgid (some is made in respiration).", "status": "draft"},
+			{"id": "potometer-practical-4", "command": "Give", "prompt": "Give two variables to control when investigating the effect of wind speed with a potometer.", "answer": "Any two: temperature; light intensity; humidity; same shoot or leaf area.", "status": "draft"},
+			{"id": "potometer-practical-5", "command": "Calculate", "prompt": "Calculate the percentage error in a 40 mm bubble movement read with an uncertainty of ± 1 mm. Percentage error = uncertainty ÷ reading × 100.", "answer": "1 ÷ 40 × 100 = 2.5%.", "status": "draft"}
+		]
+	},
+	{
+		"id": "apoplast-symplast-pathways",
+		"title": "Water movement into and across the root",
+		"topic": "Transport in plants",
+		"specRefs": ["3.1.3(d)"],
+		"questions": [
+			{"id": "apoplast-symplast-pathways-1", "command": "Describe", "prompt": "Describe the apoplast pathway.", "answer": "Water moves through the cell walls and the spaces between cells.", "status": "draft"},
+			{"id": "apoplast-symplast-pathways-2", "command": "Describe", "prompt": "Describe the symplast pathway.", "answer": "Water moves through the cytoplasm, from cell to cell via plasmodesmata.", "status": "draft"},
+			{"id": "apoplast-symplast-pathways-3", "command": "Name", "prompt": "Name the waterproof band in endodermal cell walls that blocks the apoplast pathway.", "answer": "The Casparian strip.", "status": "draft"},
+			{"id": "apoplast-symplast-pathways-4", "command": "Explain", "prompt": "Explain why water enters a root hair cell from the soil.", "answer": "The cell has a lower (more negative) water potential than the soil water, so water enters by osmosis.", "status": "draft"},
+			{"id": "apoplast-symplast-pathways-5", "command": "Name", "prompt": "Name the process by which mineral ions are moved into the xylem against a concentration gradient.", "answer": "Active transport.", "status": "draft"}
+		]
+	},
+	{
+		"id": "transpiration-stream",
+		"title": "The transpiration stream",
+		"topic": "Transport in plants",
+		"specRefs": ["3.1.3(d)"],
+		"questions": [
+			{"id": "transpiration-stream-1", "command": "Define", "prompt": "Define cohesion between water molecules.", "answer": "Attraction between water molecules due to hydrogen bonding.", "status": "draft"},
+			{"id": "transpiration-stream-2", "command": "Name", "prompt": "Name the attraction between water molecules and the walls of xylem vessels.", "answer": "Adhesion.", "status": "draft"},
+			{"id": "transpiration-stream-3", "command": "State", "prompt": "State what creates the tension that pulls water up the xylem.", "answer": "Evaporation of water from leaf cells and its loss by transpiration.", "status": "draft"},
+			{"id": "transpiration-stream-4", "command": "State", "prompt": "State which has the lower water potential, the air outside a leaf or the water in its xylem.", "answer": "The air outside the leaf.", "status": "draft"},
+			{"id": "transpiration-stream-5", "command": "Explain", "prompt": "Explain how cohesion allows water to be pulled up a tall plant.", "answer": "Hydrogen bonds hold water molecules together, so a continuous column moves up under tension.", "status": "draft"}
+		]
+	},
+	{
+		"id": "xerophytes-hydrophytes",
+		"title": "Adaptations to water availability",
+		"topic": "Transport in plants",
+		"specRefs": ["3.1.3(e)"],
+		"questions": [
+			{"id": "xerophytes-hydrophytes-1", "command": "Explain", "prompt": "Explain how rolled leaves help marram grass to reduce water loss.", "answer": "They trap moist air next to the stomata, reducing the water potential gradient.", "status": "draft"},
+			{"id": "xerophytes-hydrophytes-2", "command": "State", "prompt": "State how the spines of a cactus reduce water loss.", "answer": "The leaves are reduced to spines, giving a small surface area.", "status": "draft"},
+			{"id": "xerophytes-hydrophytes-3", "command": "Name", "prompt": "Name the feature of a cactus stem that allows it to survive long dry periods.", "answer": "Water storage tissue (it is succulent).", "status": "draft"},
+			{"id": "xerophytes-hydrophytes-4", "command": "State", "prompt": "State where the stomata are found on a floating water lily leaf.", "answer": "On the upper surface.", "status": "draft"},
+			{"id": "xerophytes-hydrophytes-5", "command": "Explain", "prompt": "Explain the value of large air spaces in the tissues of a water lily.", "answer": "They give buoyancy and let oxygen diffuse to submerged parts.", "status": "draft"}
+		]
+	},
+	{
+		"id": "translocation-sources-sinks",
+		"title": "Translocation",
+		"topic": "Transport in plants",
+		"specRefs": ["3.1.3(f)"],
+		"questions": [
+			{"id": "translocation-sources-sinks-1", "command": "Define", "prompt": "Define translocation in plants.", "answer": "The energy-requiring transport of assimilates, such as sucrose, in the phloem from sources to sinks.", "status": "draft"},
+			{"id": "translocation-sources-sinks-2", "command": "Define", "prompt": "Define a source in translocation.", "answer": "A part of the plant that loads assimilates into the phloem.", "status": "draft"},
+			{"id": "translocation-sources-sinks-3", "command": "Give", "prompt": "Give two examples of sinks in a plant.", "answer": "Any two: growing roots; meristems; developing fruits or seeds; storage organs.", "status": "draft"},
+			{"id": "translocation-sources-sinks-4", "command": "Explain", "prompt": "Explain why sucrose rather than glucose is transported in phloem.", "answer": "It is soluble but less reactive, so it is less likely to be used during transport.", "status": "draft"},
+			{"id": "translocation-sources-sinks-5", "command": "Describe", "prompt": "Describe how a pressure gradient moves sap from source to sink.", "answer": "Water enters by osmosis at the source, raising hydrostatic pressure, so sap flows to the lower pressure at the sink (mass flow).", "status": "draft"}
+		]
+	},
+	{
+		"id": "phloem-loading-unloading",
+		"title": "Loading and unloading phloem",
+		"topic": "Transport in plants",
+		"specRefs": ["3.1.3(f)"],
+		"questions": [
+			{"id": "phloem-loading-unloading-1", "command": "Name", "prompt": "Name the ion actively pumped out of companion cells during phloem loading.", "answer": "Hydrogen ion, H⁺.", "status": "draft"},
+			{"id": "phloem-loading-unloading-2", "command": "Name", "prompt": "Name the process by which sucrose enters companion cells with returning hydrogen ions.", "answer": "Co-transport.", "status": "draft"},
+			{"id": "phloem-loading-unloading-3", "command": "State", "prompt": "State how sucrose moves from a companion cell into a sieve tube element.", "answer": "By diffusion through plasmodesmata.", "status": "draft"},
+			{"id": "phloem-loading-unloading-4", "command": "Explain", "prompt": "Explain why companion cells contain many mitochondria.", "answer": "To make ATP for the active transport used in loading.", "status": "draft"},
+			{"id": "phloem-loading-unloading-5", "command": "Explain", "prompt": "Explain why water leaves the phloem at a sink.", "answer": "Removing sucrose raises the water potential in the sieve tube, so water moves out by osmosis.", "status": "draft"}
+		]
+	}
+]

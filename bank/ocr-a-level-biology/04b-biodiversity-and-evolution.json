@@ -1,0 +1,288 @@
+[
+	{
+		"id": "biodiversity-levels",
+		"title": "Levels of biodiversity",
+		"topic": "Biodiversity",
+		"specRefs": ["4.2.1(a)"],
+		"questions": [
+			{"id": "biodiversity-levels-1", "command": "Name", "prompt": "Name the three levels at which biodiversity can be considered.", "answer": "Habitat, species and genetic.", "status": "draft"},
+			{"id": "biodiversity-levels-2", "command": "Define", "prompt": "Define a habitat.", "answer": "The place where an organism lives.", "status": "draft"},
+			{"id": "biodiversity-levels-3", "command": "Give", "prompt": "Give two examples of habitats that contribute to habitat biodiversity.", "answer": "Any two: sand dunes; woodland; meadow; stream.", "status": "draft"},
+			{"id": "biodiversity-levels-4", "command": "Define", "prompt": "Define genetic biodiversity.", "answer": "The variety of alleles within a species or population.", "status": "draft"},
+			{"id": "biodiversity-levels-5", "command": "State", "prompt": "State the level of biodiversity shown by the different breeds of dog.", "answer": "Genetic biodiversity.", "status": "draft"}
+		]
+	},
+	{
+		"id": "sampling-strategies",
+		"title": "Random and non-random sampling",
+		"topic": "Biodiversity",
+		"specRefs": ["4.2.1(b)(i)"],
+		"questions": [
+			{"id": "sampling-strategies-1", "command": "Explain", "prompt": "Explain why sampling is used to measure biodiversity.", "answer": "It is usually impractical to count every organism, so a representative part is studied.", "status": "draft"},
+			{"id": "sampling-strategies-2", "command": "Describe", "prompt": "Describe how to choose quadrat positions at random.", "answer": "Lay out a grid with two tape measures and use random numbers as coordinates.", "status": "draft"},
+			{"id": "sampling-strategies-3", "command": "Define", "prompt": "Define opportunistic sampling.", "answer": "Sampling the organisms or places that are conveniently available.", "status": "draft"},
+			{"id": "sampling-strategies-4", "command": "Name", "prompt": "Name the sampling method that divides a habitat into distinct areas and samples each in proportion to its size.", "answer": "Stratified sampling.", "status": "draft"},
+			{"id": "sampling-strategies-5", "command": "Name", "prompt": "Name the sampling method that takes samples at regular intervals along a line.", "answer": "Systematic sampling.", "status": "draft"}
+		]
+	},
+	{
+		"id": "field-sampling-techniques",
+		"title": "Collecting samples in the field",
+		"topic": "Biodiversity",
+		"specRefs": ["4.2.1(b)(ii)"],
+		"questions": [
+			{"id": "field-sampling-techniques-1", "command": "Name", "prompt": "Name the equipment used to collect insects from long grass.", "answer": "A sweep net.", "status": "draft"},
+			{"id": "field-sampling-techniques-2", "command": "Name", "prompt": "Name the equipment used to suck up small insects for identification.", "answer": "A pooter.", "status": "draft"},
+			{"id": "field-sampling-techniques-3", "command": "Describe", "prompt": "Describe how to set up a pitfall trap.", "answer": "Sink a container into the ground with its rim level with the surface, and cover it with a raised lid.", "status": "draft"},
+			{"id": "field-sampling-techniques-4", "command": "Explain", "prompt": "Explain why pitfall traps should be checked frequently.", "answer": "So trapped animals do not die or eat one another.", "status": "draft"},
+			{"id": "field-sampling-techniques-5", "command": "Give", "prompt": "Give one safety precaution when sampling invertebrates in the field.", "answer": "Any one: wash hands after handling organisms; avoid touching your face; be aware of hazards such as water, traffic and stings.", "status": "draft"}
+		]
+	},
+	{
+		"id": "species-richness-evenness",
+		"title": "Species richness and evenness",
+		"topic": "Biodiversity",
+		"specRefs": ["4.2.1(c)"],
+		"questions": [
+			{"id": "species-richness-evenness-1", "command": "Define", "prompt": "Define species richness.", "answer": "The number of different species in a habitat.", "status": "draft"},
+			{"id": "species-richness-evenness-2", "command": "Define", "prompt": "Define species evenness.", "answer": "A measure of how similar the numbers of individuals of each species are.", "status": "draft"},
+			{"id": "species-richness-evenness-3", "command": "State", "prompt": "State how species richness is measured in a habitat.", "answer": "Sample the habitat and count the number of different species found.", "status": "draft"},
+			{"id": "species-richness-evenness-4", "command": "State", "prompt": "State what must be recorded for each species to assess evenness.", "answer": "The number of individuals (abundance).", "status": "draft"},
+			{"id": "species-richness-evenness-5", "command": "State", "prompt": "State which habitat has greater species evenness: A has 50 daisies and 50 clover plants; B has 95 daisies and 5 clover plants.", "answer": "Habitat A.", "status": "draft"}
+		]
+	},
+	{
+		"id": "simpsons-index-diversity",
+		"title": "Simpson's Index of Diversity",
+		"topic": "Biodiversity",
+		"specRefs": ["4.2.1(d)"],
+		"questions": [
+			{"id": "simpsons-index-diversity-1", "command": "State", "prompt": "State what n and N mean in Simpson's Index of Diversity, D = 1 − Σ(n/N)².", "answer": "n is the number of individuals of one species; N is the total number of individuals of all species.", "status": "draft"},
+			{"id": "simpsons-index-diversity-2", "command": "State", "prompt": "State what a high value of Simpson's Index of Diversity shows about a habitat.", "answer": "High diversity, and the habitat is likely to be stable.", "status": "draft"},
+			{"id": "simpsons-index-diversity-3", "command": "State", "prompt": "State what a low value of Simpson's Index of Diversity shows about a habitat.", "answer": "Low diversity: dominated by few species, and easily damaged by change.", "status": "draft"},
+			{"id": "simpsons-index-diversity-4", "command": "Calculate", "prompt": "Calculate D for 5 individuals of species A and 5 of species B. D = 1 − Σ(n/N)².", "answer": "1 − (0.5² + 0.5²) = 1 − 0.5 = 0.5.", "status": "draft"},
+			{"id": "simpsons-index-diversity-5", "command": "State", "prompt": "State which habitat has the greater diversity: one with Simpson's Index D = 0.8 or one with D = 0.2.", "answer": "The habitat with D = 0.8.", "status": "draft"}
+		]
+	},
+	{
+		"id": "genetic-biodiversity-assessment",
+		"title": "Assessing genetic biodiversity",
+		"topic": "Biodiversity",
+		"specRefs": ["4.2.1(e)"],
+		"questions": [
+			{"id": "genetic-biodiversity-assessment-1", "command": "Define", "prompt": "Define a polymorphic gene locus.", "answer": "A locus that has two or more alleles.", "status": "draft"},
+			{"id": "genetic-biodiversity-assessment-2", "command": "Calculate", "prompt": "Calculate the proportion of polymorphic loci in a population with 30 polymorphic loci out of 200. Proportion = polymorphic loci ÷ total loci.", "answer": "30 ÷ 200 = 0.15.", "status": "draft"},
+			{"id": "genetic-biodiversity-assessment-3", "command": "State", "prompt": "State what a higher proportion of polymorphic loci shows.", "answer": "Greater genetic biodiversity.", "status": "draft"},
+			{"id": "genetic-biodiversity-assessment-4", "command": "Explain", "prompt": "Explain why small, isolated populations often have low genetic diversity.", "answer": "Few individuals and no gene flow, so inbreeding occurs and alleles are lost.", "status": "draft"},
+			{"id": "genetic-biodiversity-assessment-5", "command": "Explain", "prompt": "Explain why zoos assess genetic diversity in captive breeding programmes.", "answer": "To choose unrelated mates and so reduce inbreeding.", "status": "draft"}
+		]
+	},
+	{
+		"id": "biodiversity-threats",
+		"title": "Factors affecting biodiversity",
+		"topic": "Biodiversity",
+		"specRefs": ["4.2.1(f)"],
+		"questions": [
+			{"id": "biodiversity-threats-1", "command": "Define", "prompt": "Define monoculture.", "answer": "Growing a single crop over a large area.", "status": "draft"},
+			{"id": "biodiversity-threats-2", "command": "Explain", "prompt": "Explain how monoculture reduces biodiversity.", "answer": "Few plant species means fewer habitats and food sources for other organisms.", "status": "draft"},
+			{"id": "biodiversity-threats-3", "command": "Give", "prompt": "Give one way in which human population growth reduces biodiversity.", "answer": "Any one: habitat destruction; over-exploitation; pollution; more land for farming or building.", "status": "draft"},
+			{"id": "biodiversity-threats-4", "command": "Give", "prompt": "Give one way in which climate change may reduce biodiversity.", "answer": "Any one: species cannot adapt or move fast enough; habitats are lost; diseases or pests spread.", "status": "draft"},
+			{"id": "biodiversity-threats-5", "command": "State", "prompt": "State why crops with low genetic diversity are at risk from a new disease.", "answer": "All plants are likely to be susceptible, so the whole crop may be lost.", "status": "draft"}
+		]
+	},
+	{
+		"id": "reasons-to-maintain-biodiversity",
+		"title": "Reasons for maintaining biodiversity",
+		"topic": "Biodiversity",
+		"specRefs": ["4.2.1(g)"],
+		"questions": [
+			{"id": "reasons-to-maintain-biodiversity-1", "command": "Define", "prompt": "Define a keystone species.", "answer": "A species with a much larger effect on its ecosystem than its abundance would suggest.", "status": "draft"},
+			{"id": "reasons-to-maintain-biodiversity-2", "command": "State", "prompt": "State one economic problem caused by continuous monoculture.", "answer": "Soil depletion, leading to lower yields (or higher fertiliser costs).", "status": "draft"},
+			{"id": "reasons-to-maintain-biodiversity-3", "command": "Give", "prompt": "Give one aesthetic reason for maintaining biodiversity.", "answer": "Protecting landscapes that people enjoy.", "status": "draft"},
+			{"id": "reasons-to-maintain-biodiversity-4", "command": "Explain", "prompt": "Explain why maintaining a genetic resource is important.", "answer": "It keeps alleles that may be needed for breeding new crops or for medicines.", "status": "draft"},
+			{"id": "reasons-to-maintain-biodiversity-5", "command": "Explain", "prompt": "Explain why losing one species can affect many others.", "answer": "Species are interdependent, for example through food webs or pollination.", "status": "draft"}
+		]
+	},
+	{
+		"id": "in-situ-ex-situ-conservation",
+		"title": "In situ and ex situ conservation",
+		"topic": "Biodiversity",
+		"specRefs": ["4.2.1(h)"],
+		"questions": [
+			{"id": "in-situ-ex-situ-conservation-1", "command": "Define", "prompt": "Define in situ conservation.", "answer": "Conserving species in their natural habitat.", "status": "draft"},
+			{"id": "in-situ-ex-situ-conservation-2", "command": "Define", "prompt": "Define ex situ conservation.", "answer": "Conserving species away from their natural habitat.", "status": "draft"},
+			{"id": "in-situ-ex-situ-conservation-3", "command": "Give", "prompt": "Give two examples of in situ conservation.", "answer": "Marine conservation zones and wildlife reserves.", "status": "draft"},
+			{"id": "in-situ-ex-situ-conservation-4", "command": "Explain", "prompt": "Explain why seed banks are an efficient way to conserve plants.", "answer": "Many seeds of many species are stored in a small space for a long time at low cost.", "status": "draft"},
+			{"id": "in-situ-ex-situ-conservation-5", "command": "Give", "prompt": "Give one disadvantage of breeding endangered animals in zoos.", "answer": "Any one: limited gene pool; animals may not adapt to the wild; disease; high cost; habitat not protected.", "status": "draft"}
+		]
+	},
+	{
+		"id": "conservation-agreements",
+		"title": "Conservation agreements",
+		"topic": "Biodiversity",
+		"specRefs": ["4.2.1(i)"],
+		"questions": [
+			{"id": "conservation-agreements-1", "command": "State", "prompt": "State the aim of CITES.", "answer": "To control international trade in endangered species so that it does not threaten their survival.", "status": "draft"},
+			{"id": "conservation-agreements-2", "command": "State", "prompt": "State the aim of the Rio Convention on Biological Diversity (CBD).", "answer": "To conserve biodiversity, use it sustainably and share the benefits of genetic resources fairly.", "status": "draft"},
+			{"id": "conservation-agreements-3", "command": "State", "prompt": "State the aim of the Countryside Stewardship Scheme.", "answer": "To pay farmers and land managers to conserve and improve the environment and wildlife.", "status": "draft"},
+			{"id": "conservation-agreements-4", "command": "Name", "prompt": "Name the agreement that regulates international trade in ivory.", "answer": "CITES.", "status": "draft"},
+			{"id": "conservation-agreements-5", "command": "Explain", "prompt": "Explain why international agreements are needed for conservation.", "answer": "Species, trade and threats cross national borders, so countries must cooperate.", "status": "draft"}
+		]
+	},
+	{
+		"id": "taxonomic-hierarchy",
+		"title": "The taxonomic hierarchy",
+		"topic": "Classification and evolution",
+		"specRefs": ["4.2.2(a)"],
+		"questions": [
+			{"id": "taxonomic-hierarchy-1", "command": "Name", "prompt": "Name the highest taxonomic rank.", "answer": "Domain.", "status": "draft"},
+			{"id": "taxonomic-hierarchy-2", "command": "Name", "prompt": "Name the rank that comes between phylum and order.", "answer": "Class.", "status": "draft"},
+			{"id": "taxonomic-hierarchy-3", "command": "Name", "prompt": "Name the rank that comes between order and genus.", "answer": "Family.", "status": "draft"},
+			{"id": "taxonomic-hierarchy-4", "command": "Give", "prompt": "Give the ranks from kingdom to species in order.", "answer": "Kingdom, phylum, class, order, family, genus, species.", "status": "draft"},
+			{"id": "taxonomic-hierarchy-5", "command": "State", "prompt": "State what happens to the number of similarities between members as you move down the hierarchy.", "answer": "It increases.", "status": "draft"}
+		]
+	},
+	{
+		"id": "binomial-naming",
+		"title": "The binomial system",
+		"topic": "Classification and evolution",
+		"specRefs": ["4.2.2(b)"],
+		"questions": [
+			{"id": "binomial-naming-1", "command": "Name", "prompt": "Name the two parts of a binomial name.", "answer": "Genus and species.", "status": "draft"},
+			{"id": "binomial-naming-2", "command": "State", "prompt": "State which part of a binomial name has a capital letter.", "answer": "The genus.", "status": "draft"},
+			{"id": "binomial-naming-3", "command": "State", "prompt": "State how a binomial name is shown when handwritten.", "answer": "It is underlined.", "status": "draft"},
+			{"id": "binomial-naming-4", "command": "Give", "prompt": "Give one advantage of the binomial system.", "answer": "It gives each species a name understood by scientists in all languages (avoids confusion from common names).", "status": "draft"},
+			{"id": "binomial-naming-5", "command": "State", "prompt": "State what the lion, Panthera leo, and the tiger, Panthera tigris, have in common from their names.", "answer": "They belong to the same genus.", "status": "draft"}
+		]
+	},
+	{
+		"id": "five-kingdoms",
+		"title": "The five kingdoms",
+		"topic": "Classification and evolution",
+		"specRefs": ["4.2.2(c)(i)"],
+		"questions": [
+			{"id": "five-kingdoms-1", "command": "Name", "prompt": "Name the kingdom whose members have no nucleus.", "answer": "Prokaryotae.", "status": "draft"},
+			{"id": "five-kingdoms-2", "command": "Name", "prompt": "Name the kingdom whose members are saprotrophic or parasitic and have cell walls of chitin.", "answer": "Fungi.", "status": "draft"},
+			{"id": "five-kingdoms-3", "command": "State", "prompt": "State two features of members of the kingdom Plantae.", "answer": "Any two: multicellular; eukaryotic; cellulose cell walls; photosynthesise (autotrophic); contain chlorophyll.", "status": "draft"},
+			{"id": "five-kingdoms-4", "command": "State", "prompt": "State how members of the kingdom Animalia obtain their nutrition.", "answer": "Heterotrophically, by taking in and digesting food.", "status": "draft"},
+			{"id": "five-kingdoms-5", "command": "Name", "prompt": "Name the kingdom that includes mainly single-celled eukaryotes such as Amoeba.", "answer": "Protoctista.", "status": "draft"}
+		]
+	},
+	{
+		"id": "three-domains",
+		"title": "The three domains of life",
+		"topic": "Classification and evolution",
+		"specRefs": ["4.2.2(c)(ii)"],
+		"questions": [
+			{"id": "three-domains-1", "command": "Name", "prompt": "Name the three domains of life.", "answer": "Bacteria, Archaea and Eukarya.", "status": "draft"},
+			{"id": "three-domains-2", "command": "Name", "prompt": "Name the domain that contains animals, plants, fungi and protoctists.", "answer": "Eukarya.", "status": "draft"},
+			{"id": "three-domains-3", "command": "Name", "prompt": "Name the kingdom that is split between two domains in the three-domain system.", "answer": "Prokaryotae.", "status": "draft"},
+			{"id": "three-domains-4", "command": "Give", "prompt": "Give one type of molecular evidence that led to the three-domain system.", "answer": "Differences in ribosomal RNA (also accept RNA polymerase, membrane lipids or DNA sequences).", "status": "draft"},
+			{"id": "three-domains-5", "command": "State", "prompt": "State how archaeal cell membrane lipids differ from those of bacteria.", "answer": "Archaea have ether bonds and branched chains; bacteria have ester bonds and unbranched fatty acids.", "status": "draft"}
+		]
+	},
+	{
+		"id": "phylogeny",
+		"title": "Classification and phylogeny",
+		"topic": "Classification and evolution",
+		"specRefs": ["4.2.2(d)"],
+		"questions": [
+			{"id": "phylogeny-1", "command": "Define", "prompt": "Define phylogeny.", "answer": "The evolutionary relationships between organisms.", "status": "draft"},
+			{"id": "phylogeny-2", "command": "State", "prompt": "State what a branch point on a phylogenetic tree represents.", "answer": "A common ancestor.", "status": "draft"},
+			{"id": "phylogeny-3", "command": "State", "prompt": "State how a phylogenetic tree shows that two species are closely related.", "answer": "They share a recent common ancestor.", "status": "draft"},
+			{"id": "phylogeny-4", "command": "Give", "prompt": "Give one advantage of phylogenetic classification over classification by appearance alone.", "answer": "Any one: it reflects evolutionary history; a continuous tree with no forced ranks; less misled by convergent features.", "status": "draft"},
+			{"id": "phylogeny-5", "command": "State", "prompt": "State what the tip of a branch that ends before the present shows.", "answer": "The group became extinct.", "status": "draft"}
+		]
+	},
+	{
+		"id": "evolution-theory-evidence",
+		"title": "Evidence for evolution",
+		"topic": "Classification and evolution",
+		"specRefs": ["4.2.2(e)"],
+		"questions": [
+			{"id": "evolution-theory-evidence-1", "command": "Name", "prompt": "Name the two scientists who proposed the theory of evolution by natural selection.", "answer": "Charles Darwin and Alfred Russel Wallace.", "status": "draft"},
+			{"id": "evolution-theory-evidence-2", "command": "State", "prompt": "State how fossils in rock strata give evidence for evolution.", "answer": "They show organisms changing over time, with simpler forms in older rocks.", "status": "draft"},
+			{"id": "evolution-theory-evidence-3", "command": "State", "prompt": "State what more similar DNA base sequences suggest about two species.", "answer": "They are more closely related (diverged from a common ancestor more recently).", "status": "draft"},
+			{"id": "evolution-theory-evidence-4", "command": "Name", "prompt": "Name one protein whose amino acid sequence is used to compare species.", "answer": "Cytochrome c (accept haemoglobin).", "status": "draft"},
+			{"id": "evolution-theory-evidence-5", "command": "Give", "prompt": "Give one reason why the fossil record is incomplete.", "answer": "Any one: soft parts rarely fossilise; conditions for fossilisation are rare; fossils destroyed or not yet found.", "status": "draft"}
+		]
+	},
+	{
+		"id": "intraspecific-interspecific-variation",
+		"title": "Types and causes of variation",
+		"topic": "Classification and evolution",
+		"specRefs": ["4.2.2(f)"],
+		"questions": [
+			{"id": "intraspecific-interspecific-variation-1", "command": "Define", "prompt": "Define intraspecific variation.", "answer": "Variation between members of the same species.", "status": "draft"},
+			{"id": "intraspecific-interspecific-variation-2", "command": "Define", "prompt": "Define interspecific variation.", "answer": "Variation between different species.", "status": "draft"},
+			{"id": "intraspecific-interspecific-variation-3", "command": "State", "prompt": "State whether human ABO blood group is continuous or discontinuous variation.", "answer": "Discontinuous.", "status": "draft"},
+			{"id": "intraspecific-interspecific-variation-4", "command": "State", "prompt": "State two features of continuous variation.", "answer": "Any two: a range with no distinct categories; usually many genes; affected by the environment.", "status": "draft"},
+			{"id": "intraspecific-interspecific-variation-5", "command": "Give", "prompt": "Give one example of variation in humans caused only by the environment.", "answer": "Any one: a scar; a tattoo; the language spoken.", "status": "draft"}
+		]
+	},
+	{
+		"id": "variation-statistics",
+		"title": "Statistics for variation data",
+		"topic": "Classification and evolution",
+		"specRefs": ["4.2.2(f)", "4.2.1(b)(ii)"],
+		"questions": [
+			{"id": "variation-statistics-1", "command": "State", "prompt": "State what standard deviation shows about a set of data.", "answer": "The spread of the values about the mean.", "status": "draft"},
+			{"id": "variation-statistics-2", "command": "State", "prompt": "State what a large standard deviation shows about a characteristic in a sample.", "answer": "The values vary widely about the mean.", "status": "draft"},
+			{"id": "variation-statistics-3", "command": "Name", "prompt": "Name the test used to compare the means of two sets of continuous data.", "answer": "Student's t-test.", "status": "draft"},
+			{"id": "variation-statistics-4", "command": "Name", "prompt": "Name the test used to find whether two variables are correlated when the data can be ranked.", "answer": "Spearman's rank correlation coefficient.", "status": "draft"},
+			{"id": "variation-statistics-5", "command": "State", "prompt": "State the conclusion when a test statistic for a difference exceeds the critical value at p = 0.05 in a t-test.", "answer": "The difference is significant; reject the null hypothesis (less than 5% probability it is due to chance).", "status": "draft"}
+		]
+	},
+	{
+		"id": "adaptation-types",
+		"title": "Anatomical, physiological and behavioural adaptations",
+		"topic": "Classification and evolution",
+		"specRefs": ["4.2.2(g)"],
+		"questions": [
+			{"id": "adaptation-types-1", "command": "Define", "prompt": "Define an adaptation.", "answer": "A feature that increases an organism's chance of surviving and reproducing.", "status": "draft"},
+			{"id": "adaptation-types-2", "command": "Name", "prompt": "Name the type of adaptation shown by the thick fur of an Arctic mammal.", "answer": "Anatomical.", "status": "draft"},
+			{"id": "adaptation-types-3", "command": "Name", "prompt": "Name the type of adaptation shown by birds migrating in winter.", "answer": "Behavioural.", "status": "draft"},
+			{"id": "adaptation-types-4", "command": "Name", "prompt": "Name the type of adaptation shown by a snake producing venom.", "answer": "Physiological.", "status": "draft"},
+			{"id": "adaptation-types-5", "command": "Give", "prompt": "Give one behavioural adaptation that helps a desert animal avoid overheating.", "answer": "Any one: staying in a burrow or shade in the day; being nocturnal.", "status": "draft"}
+		]
+	},
+	{
+		"id": "convergent-evolution",
+		"title": "Similar features in unrelated organisms",
+		"topic": "Classification and evolution",
+		"specRefs": ["4.2.2(g)"],
+		"questions": [
+			{"id": "convergent-evolution-1", "command": "Define", "prompt": "Define convergent evolution.", "answer": "Unrelated organisms independently evolving similar features.", "status": "draft"},
+			{"id": "convergent-evolution-2", "command": "Explain", "prompt": "Explain why unrelated organisms can develop similar anatomical features.", "answer": "They face similar selection pressures in similar environments or niches.", "status": "draft"},
+			{"id": "convergent-evolution-3", "command": "Define", "prompt": "Define analogous structures.", "answer": "Structures with a similar function but a different evolutionary origin.", "status": "draft"},
+			{"id": "convergent-evolution-4", "command": "Name", "prompt": "Name the Australian marsupial that resembles the placental mole.", "answer": "The marsupial mole.", "status": "draft"},
+			{"id": "convergent-evolution-5", "command": "State", "prompt": "State one feature shared by marsupial and placental moles as a result of burrowing.", "answer": "Any one: streamlined body; large front claws; reduced eyes; short dense fur.", "status": "draft"}
+		]
+	},
+	{
+		"id": "natural-selection-mechanism",
+		"title": "How natural selection works",
+		"topic": "Classification and evolution",
+		"specRefs": ["4.2.2(h)"],
+		"questions": [
+			{"id": "natural-selection-mechanism-1", "command": "Name", "prompt": "Name the original source of new alleles in a population.", "answer": "Mutation.", "status": "draft"},
+			{"id": "natural-selection-mechanism-2", "command": "Define", "prompt": "Define a selection pressure.", "answer": "An environmental factor that affects an organism's chance of surviving and reproducing.", "status": "draft"},
+			{"id": "natural-selection-mechanism-3", "command": "Explain", "prompt": "Explain why individuals with advantageous characteristics become more common.", "answer": "They are more likely to survive, reproduce and pass on the advantageous alleles.", "status": "draft"},
+			{"id": "natural-selection-mechanism-4", "command": "State", "prompt": "State what happens to the frequency of an advantageous allele over many generations.", "answer": "It increases.", "status": "draft"},
+			{"id": "natural-selection-mechanism-5", "command": "Explain", "prompt": "Explain why genetic variation is needed for natural selection.", "answer": "Without differences between individuals, none has an advantage that can be selected.", "status": "draft"}
+		]
+	},
+	{
+		"id": "pesticide-drug-resistance",
+		"title": "Evolution of pesticide and drug resistance",
+		"topic": "Classification and evolution",
+		"specRefs": ["4.2.2(i)"],
+		"questions": [
+			{"id": "pesticide-drug-resistance-1", "command": "State", "prompt": "State how an insect population first comes to include resistant individuals.", "answer": "A random mutation produces an allele giving resistance.", "status": "draft"},
+			{"id": "pesticide-drug-resistance-2", "command": "Explain", "prompt": "Explain why a resistant insect population develops when a pesticide is used repeatedly.", "answer": "Resistant insects survive and reproduce, passing on the resistance allele.", "status": "draft"},
+			{"id": "pesticide-drug-resistance-3", "command": "State", "prompt": "State one implication of pesticide resistance for people.", "answer": "Any one: crop losses; more disease spread by insect vectors; need for new or more pesticide.", "status": "draft"},
+			{"id": "pesticide-drug-resistance-4", "command": "State", "prompt": "State one implication of drug resistance in microorganisms for people.", "answer": "Any one: infections become harder or impossible to treat; more deaths; higher costs; new drugs needed.", "status": "draft"},
+			{"id": "pesticide-drug-resistance-5", "command": "Explain", "prompt": "Explain why resistance evolves quickly in bacteria.", "answer": "They reproduce very rapidly, so resistant alleles spread through the population quickly.", "status": "draft"}
+		]
+	}
+]

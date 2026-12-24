@@ -1,0 +1,223 @@
+[
+	{
+		"id": "need-for-communication-systems",
+		"title": "Why organisms need communication systems",
+		"topic": "Communication and homeostasis",
+		"specRefs": ["5.1.1(a)"],
+		"questions": [
+			{"id": "need-for-communication-systems-1", "command": "Give", "prompt": "Give the main reason multicellular organisms need communication systems.", "answer": "To detect and respond to internal and external changes, coordinating the activities of different cells and organs.", "status": "draft"},
+			{"id": "need-for-communication-systems-2", "command": "Name", "prompt": "Name the two types of system animals use to communicate and coordinate responses.", "answer": "The nervous system and the endocrine (hormonal) system; accept electrical and chemical.", "status": "draft"},
+			{"id": "need-for-communication-systems-3", "command": "State", "prompt": "State what is meant by a stimulus.", "answer": "A detectable change in the internal or external environment that leads to a response.", "status": "draft"},
+			{"id": "need-for-communication-systems-4", "command": "Give", "prompt": "Give one external change that a plant must respond to.", "answer": "Any one: light intensity or direction; temperature; water availability; gravity; herbivory or touch.", "status": "draft"},
+			{"id": "need-for-communication-systems-5", "command": "State", "prompt": "State why the activities of different organs must be coordinated.", "answer": "Organs depend on one another, so they must work together to meet the needs of the whole organism.", "status": "draft"}
+		]
+	},
+	{
+		"id": "cell-signalling",
+		"title": "Cell signalling",
+		"topic": "Communication and homeostasis",
+		"specRefs": ["5.1.1(b)"],
+		"questions": [
+			{"id": "cell-signalling-1", "command": "State", "prompt": "State one way in which a cell can signal directly to an adjacent cell.", "answer": "Any one: contact between surface molecules; molecules passing through gap junctions or plasmodesmata.", "status": "draft"},
+			{"id": "cell-signalling-2", "command": "Name", "prompt": "Name the type of cell signalling used between cells that are far apart in an animal.", "answer": "Endocrine (hormonal) signalling.", "status": "draft"},
+			{"id": "cell-signalling-3", "command": "Name", "prompt": "Name the type of signalling in which a released chemical acts on cells close to the one releasing it.", "answer": "Paracrine signalling (accept local signalling).", "status": "draft"},
+			{"id": "cell-signalling-4", "command": "State", "prompt": "State what a target cell must have in order to respond to a signal molecule.", "answer": "A receptor with a shape complementary to the signal molecule.", "status": "draft"},
+			{"id": "cell-signalling-5", "command": "Give", "prompt": "Give one example of signalling between distant cells in an animal.", "answer": "E.g. insulin acting on liver cells (any hormone and its target).", "status": "draft"}
+		]
+	},
+	{
+		"id": "homeostasis-principles",
+		"title": "Receptors, effectors and homeostasis",
+		"topic": "Communication and homeostasis",
+		"specRefs": ["5.1.1(c)"],
+		"questions": [
+			{"id": "homeostasis-principles-1", "command": "Define", "prompt": "Define homeostasis.", "answer": "The maintenance of a relatively constant internal environment despite changes in internal or external conditions.", "status": "draft"},
+			{"id": "homeostasis-principles-2", "command": "State", "prompt": "State the role of a receptor in homeostasis.", "answer": "It detects a stimulus (a change) and sends information about it.", "status": "draft"},
+			{"id": "homeostasis-principles-3", "command": "State", "prompt": "State the role of an effector in homeostasis.", "answer": "A muscle or gland that carries out a response to restore the steady state.", "status": "draft"},
+			{"id": "homeostasis-principles-4", "command": "Name", "prompt": "Name the two types of effector in mammals.", "answer": "Muscles and glands.", "status": "draft"},
+			{"id": "homeostasis-principles-5", "command": "Give", "prompt": "Give the difference between what a receptor does and what an effector does.", "answer": "A receptor detects a change; an effector brings about a response.", "status": "draft"}
+		]
+	},
+	{
+		"id": "feedback-mechanisms",
+		"title": "Negative and positive feedback",
+		"topic": "Communication and homeostasis",
+		"specRefs": ["5.1.1(c)"],
+		"questions": [
+			{"id": "feedback-mechanisms-1", "command": "Define", "prompt": "Define negative feedback.", "answer": "A change from the normal level triggers a response that reverses the change, returning conditions towards the normal level.", "status": "draft"},
+			{"id": "feedback-mechanisms-2", "command": "Define", "prompt": "Define positive feedback.", "answer": "A change triggers a response that increases the change further.", "status": "draft"},
+			{"id": "feedback-mechanisms-3", "command": "Give", "prompt": "Give one example of negative feedback in mammals.", "answer": "Any one: control of blood glucose; body temperature; blood water potential.", "status": "draft"},
+			{"id": "feedback-mechanisms-4", "command": "Give", "prompt": "Give one example of positive feedback in mammals.", "answer": "Any one: oxytocin increasing uterine contractions in birth; sodium ion entry in an action potential; blood clotting.", "status": "draft"},
+			{"id": "feedback-mechanisms-5", "command": "State", "prompt": "State which type of feedback is usually involved in homeostasis.", "answer": "Negative feedback.", "status": "draft"}
+		]
+	},
+	{
+		"id": "endotherm-temperature-control",
+		"title": "Temperature control in endotherms",
+		"topic": "Communication and homeostasis",
+		"specRefs": ["5.1.1(d)"],
+		"questions": [
+			{"id": "endotherm-temperature-control-1", "command": "Name", "prompt": "Name the part of the brain that monitors blood temperature and coordinates temperature control.", "answer": "Hypothalamus.", "status": "draft"},
+			{"id": "endotherm-temperature-control-2", "command": "State", "prompt": "State where peripheral temperature receptors are found and what they detect.", "answer": "In the skin; they detect changes in the external (surface) temperature.", "status": "draft"},
+			{"id": "endotherm-temperature-control-3", "command": "Describe", "prompt": "Describe how arterioles near the skin surface help a mammal lose heat.", "answer": "They dilate (vasodilation), so more blood flows through capillaries near the surface and more heat is radiated away.", "status": "draft"},
+			{"id": "endotherm-temperature-control-4", "command": "Explain", "prompt": "Explain how shivering helps to raise body temperature.", "answer": "Rapid muscle contractions increase respiration, which releases more heat.", "status": "draft"},
+			{"id": "endotherm-temperature-control-5", "command": "State", "prompt": "State one safety precaution when investigating the effect of exercise on skin temperature.", "answer": "Any one: volunteers must be healthy and consent; wear suitable footwear and clear the area; stop if unwell; disinfect probes.", "status": "draft"}
+		]
+	},
+	{
+		"id": "ectotherm-temperature-control",
+		"title": "Temperature control in ectotherms",
+		"topic": "Communication and homeostasis",
+		"specRefs": ["5.1.1(d)"],
+		"questions": [
+			{"id": "ectotherm-temperature-control-1", "command": "Define", "prompt": "Define ectotherm.", "answer": "An animal that relies mainly on external sources of heat to control its body temperature.", "status": "draft"},
+			{"id": "ectotherm-temperature-control-2", "command": "Give", "prompt": "Give one behaviour a lizard uses to warm up.", "answer": "Any one: basking in the sun; lying on a warm rock; turning its body side-on to the sun; flattening its body.", "status": "draft"},
+			{"id": "ectotherm-temperature-control-3", "command": "Give", "prompt": "Give one behaviour an ectotherm uses to avoid overheating.", "answer": "Any one: moving into shade; going into a burrow; entering water; facing the sun head-on; raising its body off hot ground.", "status": "draft"},
+			{"id": "ectotherm-temperature-control-4", "command": "Give", "prompt": "Give one advantage of being an ectotherm rather than an endotherm.", "answer": "Any one: less food needed; less respiration used to generate heat; a greater proportion of energy can go to growth.", "status": "draft"},
+			{"id": "ectotherm-temperature-control-5", "command": "State", "prompt": "State one ethical consideration when observing how woodlice or other ectotherms respond to temperature.", "answer": "Any one: avoid extreme temperatures; handle gently; cause no harm or stress; return them to their habitat afterwards.", "status": "draft"}
+		]
+	},
+	{
+		"id": "excretion-importance",
+		"title": "Excretion and why it matters",
+		"topic": "Excretion as an example of homeostatic control",
+		"specRefs": ["5.1.2(a)"],
+		"questions": [
+			{"id": "excretion-importance-1", "command": "Define", "prompt": "Define excretion.", "answer": "The removal of the waste products of metabolism from the body.", "status": "draft"},
+			{"id": "excretion-importance-2", "command": "Name", "prompt": "Name the organ that removes carbon dioxide from a mammal's body.", "answer": "Lungs.", "status": "draft"},
+			{"id": "excretion-importance-3", "command": "Explain", "prompt": "Explain why a build-up of carbon dioxide in the blood is harmful.", "answer": "It forms carbonic acid, which lowers blood pH and can affect the structure of enzymes and other proteins.", "status": "draft"},
+			{"id": "excretion-importance-4", "command": "Name", "prompt": "Name the nitrogenous waste excreted in mammalian urine that is made from excess amino acids.", "answer": "Urea.", "status": "draft"},
+			{"id": "excretion-importance-5", "command": "State", "prompt": "State why excess amino acids are deaminated rather than stored.", "answer": "The body cannot store amino acids (or proteins), and the amino group forms toxic ammonia.", "status": "draft"}
+		]
+	},
+	{
+		"id": "liver-structure-histology",
+		"title": "Structure of the liver",
+		"topic": "Excretion as an example of homeostatic control",
+		"specRefs": ["5.1.2(b)(i)", "5.1.2(b)(ii)"],
+		"questions": [
+			{"id": "liver-structure-histology-1", "command": "Name", "prompt": "Name the two blood vessels that carry blood into the liver.", "answer": "Hepatic artery and hepatic portal vein.", "status": "draft"},
+			{"id": "liver-structure-histology-2", "command": "Name", "prompt": "Name the channels that carry blood from the edge of a liver lobule to the central vein.", "answer": "Sinusoids.", "status": "draft"},
+			{"id": "liver-structure-histology-3", "command": "Name", "prompt": "Name the specialised macrophages found in the sinusoids of the liver.", "answer": "Kupffer cells.", "status": "draft"},
+			{"id": "liver-structure-histology-4", "command": "Name", "prompt": "Name the small channels that carry bile away from hepatocytes.", "answer": "Bile canaliculi.", "status": "draft"},
+			{"id": "liver-structure-histology-5", "command": "State", "prompt": "State what is found at the centre of a liver lobule in a stained section.", "answer": "A central vein (intralobular vessel, a branch of the hepatic vein).", "status": "draft"}
+		]
+	},
+	{
+		"id": "liver-functions",
+		"title": "Functions of the liver",
+		"topic": "Excretion as an example of homeostatic control",
+		"specRefs": ["5.1.2(b)(i)"],
+		"questions": [
+			{"id": "liver-functions-1", "command": "Name", "prompt": "Name the storage carbohydrate made from glucose in liver cells.", "answer": "Glycogen.", "status": "draft"},
+			{"id": "liver-functions-2", "command": "Name", "prompt": "Name the two substances used by liver cells to make urea.", "answer": "Ammonia and carbon dioxide.", "status": "draft"},
+			{"id": "liver-functions-3", "command": "Name", "prompt": "Name the enzyme in liver cells that breaks down hydrogen peroxide.", "answer": "Catalase.", "status": "draft"},
+			{"id": "liver-functions-4", "command": "Name", "prompt": "Name the enzyme that begins the breakdown of ethanol in liver cells.", "answer": "Alcohol (ethanol) dehydrogenase.", "status": "draft"},
+			{"id": "liver-functions-5", "command": "Name", "prompt": "Name the process that removes the amino group from an amino acid.", "answer": "Deamination.", "status": "draft"}
+		]
+	},
+	{
+		"id": "kidney-structure-dissection",
+		"title": "Structure and dissection of the kidney",
+		"topic": "Excretion as an example of homeostatic control",
+		"specRefs": ["5.1.2(c)(i)", "5.1.2(c)(ii)"],
+		"questions": [
+			{"id": "kidney-structure-dissection-1", "command": "Name", "prompt": "Name the outer region and the inner region of a mammalian kidney.", "answer": "Outer: cortex. Inner: medulla.", "status": "draft"},
+			{"id": "kidney-structure-dissection-2", "command": "Name", "prompt": "Name the tube that carries urine from the kidney to the bladder.", "answer": "Ureter.", "status": "draft"},
+			{"id": "kidney-structure-dissection-3", "command": "Name", "prompt": "Name the region of the kidney where urine collects before entering the ureter.", "answer": "Renal pelvis.", "status": "draft"},
+			{"id": "kidney-structure-dissection-4", "command": "Name", "prompt": "Name the blood vessel that carries blood into the kidney.", "answer": "Renal artery.", "status": "draft"},
+			{"id": "kidney-structure-dissection-5", "command": "Give", "prompt": "Give two safety precautions when dissecting a kidney.", "answer": "Any two: cut away from your fingers; use a sharp blade; wear gloves; disinfect surfaces and tools; wash hands; cover cuts.", "status": "draft"}
+		]
+	},
+	{
+		"id": "nephron-structure-histology",
+		"title": "Structure of the nephron",
+		"topic": "Excretion as an example of homeostatic control",
+		"specRefs": ["5.1.2(c)(i)", "5.1.2(c)(iii)"],
+		"questions": [
+			{"id": "nephron-structure-histology-1", "command": "State", "prompt": "State the order of the parts of a nephron, starting at the Bowman's capsule and ending at the collecting duct.", "answer": "Bowman's capsule, proximal convoluted tubule, loop of Henle, distal convoluted tubule, collecting duct.", "status": "draft"},
+			{"id": "nephron-structure-histology-2", "command": "Name", "prompt": "Name the knot of capillaries inside a Bowman's capsule.", "answer": "Glomerulus.", "status": "draft"},
+			{"id": "nephron-structure-histology-3", "command": "Name", "prompt": "Name the region of the kidney in which glomeruli are seen in a stained section.", "answer": "Cortex.", "status": "draft"},
+			{"id": "nephron-structure-histology-4", "command": "Name", "prompt": "Name the vessel that takes blood into a glomerulus.", "answer": "Afferent arteriole.", "status": "draft"},
+			{"id": "nephron-structure-histology-5", "command": "Give", "prompt": "Give one feature that identifies a proximal convoluted tubule in a stained section.", "answer": "Any one: cells with a brush border (microvilli), making the lumen look fuzzy; thick cuboidal epithelium.", "status": "draft"}
+		]
+	},
+	{
+		"id": "ultrafiltration",
+		"title": "Ultrafiltration",
+		"topic": "Excretion as an example of homeostatic control",
+		"specRefs": ["5.1.2(c)(i)"],
+		"questions": [
+			{"id": "ultrafiltration-1", "command": "Explain", "prompt": "Explain why there is a high blood pressure in the glomerulus.", "answer": "The afferent arteriole is wider than the efferent arteriole.", "status": "draft"},
+			{"id": "ultrafiltration-2", "command": "Name", "prompt": "Name the three layers that filtrate passes through from the glomerulus into the Bowman's capsule.", "answer": "Capillary endothelium, basement membrane, and the epithelium of the Bowman's capsule (podocytes).", "status": "draft"},
+			{"id": "ultrafiltration-3", "command": "Name", "prompt": "Name the layer that acts as the molecular filter during ultrafiltration.", "answer": "Basement membrane.", "status": "draft"},
+			{"id": "ultrafiltration-4", "command": "Name", "prompt": "Name two components of blood that do not normally pass into the glomerular filtrate.", "answer": "Any two: red blood cells; white blood cells; platelets; large proteins.", "status": "draft"},
+			{"id": "ultrafiltration-5", "command": "Name", "prompt": "Name the specialised cells of the Bowman's capsule that have foot-like processes with gaps between them.", "answer": "Podocytes.", "status": "draft"}
+		]
+	},
+	{
+		"id": "selective-reabsorption",
+		"title": "Selective reabsorption",
+		"topic": "Excretion as an example of homeostatic control",
+		"specRefs": ["5.1.2(c)(i)"],
+		"questions": [
+			{"id": "selective-reabsorption-1", "command": "Name", "prompt": "Name the part of the nephron where most selective reabsorption takes place.", "answer": "Proximal convoluted tubule.", "status": "draft"},
+			{"id": "selective-reabsorption-2", "command": "Give", "prompt": "Give two adaptations of proximal convoluted tubule cells for reabsorption.", "answer": "Any two: microvilli; many mitochondria; co-transporter proteins; highly folded basal membrane; tight junctions.", "status": "draft"},
+			{"id": "selective-reabsorption-3", "command": "Name", "prompt": "Name the ion that is co-transported with glucose into proximal tubule cells.", "answer": "Sodium ion (Na⁺).", "status": "draft"},
+			{"id": "selective-reabsorption-4", "command": "Explain", "prompt": "Explain why sodium ions diffuse from the tubule lumen into the epithelial cells.", "answer": "Sodium ions are actively pumped out of the cells into the blood side, keeping their concentration inside the cells low.", "status": "draft"},
+			{"id": "selective-reabsorption-5", "command": "State", "prompt": "State how much of the glucose in the filtrate is normally reabsorbed.", "answer": "All of it (100%).", "status": "draft"}
+		]
+	},
+	{
+		"id": "loop-of-henle-urine",
+		"title": "The loop of Henle and urine production",
+		"topic": "Excretion as an example of homeostatic control",
+		"specRefs": ["5.1.2(c)(i)"],
+		"questions": [
+			{"id": "loop-of-henle-urine-1", "command": "State", "prompt": "State which ions are actively transported out of the ascending limb of the loop of Henle.", "answer": "Sodium and chloride ions.", "status": "draft"},
+			{"id": "loop-of-henle-urine-2", "command": "Describe", "prompt": "Describe the permeability to water of the two limbs of the loop of Henle.", "answer": "Descending limb is permeable to water; ascending limb is impermeable to water.", "status": "draft"},
+			{"id": "loop-of-henle-urine-3", "command": "State", "prompt": "State what happens to the water potential of the medulla tissue fluid from the outer to the inner medulla.", "answer": "It decreases (becomes more negative).", "status": "draft"},
+			{"id": "loop-of-henle-urine-4", "command": "Name", "prompt": "Name the arrangement in which the two limbs of the loop of Henle work together to build up ions in the medulla.", "answer": "Countercurrent multiplier.", "status": "draft"},
+			{"id": "loop-of-henle-urine-5", "command": "Explain", "prompt": "Explain why water leaves the collecting duct as it passes through the medulla.", "answer": "The surrounding tissue fluid has a lower water potential, so water leaves by osmosis (if the walls are permeable).", "status": "draft"}
+		]
+	},
+	{
+		"id": "adh-osmoregulation",
+		"title": "ADH and blood water potential",
+		"topic": "Excretion as an example of homeostatic control",
+		"specRefs": ["5.1.2(d)"],
+		"questions": [
+			{"id": "adh-osmoregulation-1", "command": "Name", "prompt": "Name the receptors that detect changes in the water potential of the blood, and state where they are.", "answer": "Osmoreceptors, in the hypothalamus.", "status": "draft"},
+			{"id": "adh-osmoregulation-2", "command": "Name", "prompt": "Name the gland that releases ADH into the blood.", "answer": "Posterior pituitary gland.", "status": "draft"},
+			{"id": "adh-osmoregulation-3", "command": "Describe", "prompt": "Describe the effect of ADH on the walls of the collecting duct.", "answer": "It makes them more permeable to water, as vesicles containing aquaporins fuse with the cell surface membrane.", "status": "draft"},
+			{"id": "adh-osmoregulation-4", "command": "Describe", "prompt": "Describe the volume and concentration of urine produced when blood water potential is low.", "answer": "A small volume of concentrated urine.", "status": "draft"},
+			{"id": "adh-osmoregulation-5", "command": "Explain", "prompt": "Explain how ADH release changes when blood water potential rises, and why this is negative feedback.", "answer": "Less ADH is released, so the collecting duct is less permeable, less water is reabsorbed and more is lost in dilute urine; this lowers the blood water potential back towards normal, reversing the change.", "status": "draft"}
+		]
+	},
+	{
+		"id": "kidney-failure",
+		"title": "Kidney failure and its treatment",
+		"topic": "Excretion as an example of homeostatic control",
+		"specRefs": ["5.1.2(e)"],
+		"questions": [
+			{"id": "kidney-failure-1", "command": "State", "prompt": "State what is meant by glomerular filtration rate (GFR).", "answer": "The volume of filtrate formed by the kidneys per minute.", "status": "draft"},
+			{"id": "kidney-failure-2", "command": "Give", "prompt": "Give one problem caused by kidney failure.", "answer": "Any one: urea or toxins build up; electrolyte imbalance; fluid retention or high blood pressure.", "status": "draft"},
+			{"id": "kidney-failure-3", "command": "Explain", "prompt": "In haemodialysis, explain why the dialysis fluid contains no urea.", "answer": "To keep a concentration gradient so urea diffuses out of the blood into the fluid.", "status": "draft"},
+			{"id": "kidney-failure-4", "command": "Give", "prompt": "Give one advantage of a kidney transplant over haemodialysis.", "answer": "Any one: no regular dialysis sessions; fewer diet and fluid restrictions; better quality of life; cheaper in the long term.", "status": "draft"},
+			{"id": "kidney-failure-5", "command": "State", "prompt": "State why immunosuppressant drugs are needed after a kidney transplant.", "answer": "To reduce the risk of the immune system rejecting the donor kidney.", "status": "draft"}
+		]
+	},
+	{
+		"id": "urine-diagnostic-tests",
+		"title": "Using urine in diagnosis",
+		"topic": "Excretion as an example of homeostatic control",
+		"specRefs": ["5.1.2(f)"],
+		"questions": [
+			{"id": "urine-diagnostic-tests-1", "command": "Name", "prompt": "Name the hormone detected in urine by a pregnancy test.", "answer": "Human chorionic gonadotrophin (hCG).", "status": "draft"},
+			{"id": "urine-diagnostic-tests-2", "command": "Name", "prompt": "Name the type of antibody, made from a single clone of cells, used in pregnancy test sticks.", "answer": "Monoclonal antibody.", "status": "draft"},
+			{"id": "urine-diagnostic-tests-3", "command": "Explain", "prompt": "Explain why the antibodies in a pregnancy test bind only to the hormone being tested for.", "answer": "Their binding sites have a shape complementary to that hormone only.", "status": "draft"},
+			{"id": "urine-diagnostic-tests-4", "command": "Name", "prompt": "Name the laboratory technique, often with mass spectrometry, used to test urine for anabolic steroids or drugs.", "answer": "Gas chromatography (accept liquid chromatography).", "status": "draft"},
+			{"id": "urine-diagnostic-tests-5", "command": "State", "prompt": "State one precaution for hygiene or safety when testing urine samples (or artificial urine).", "answer": "Any one: wear gloves; wear eye protection; disinfect spills and apparatus; only handle your own sample; dispose of safely.", "status": "draft"}
+		]
+	}
+]
