@@ -1,0 +1,223 @@
+[
+	{
+		"id": "nucleotide-structure",
+		"title": "Nucleotides",
+		"topic": "Nucleotides and nucleic acids",
+		"specRefs": ["2.1.3(a)"],
+		"questions": [
+			{"id": "nucleotide-structure-1", "command": "Name", "prompt": "Name the three components of a DNA nucleotide.", "answer": "Phosphate group, deoxyribose and a nitrogenous base.", "status": "draft"},
+			{"id": "nucleotide-structure-2", "command": "Name", "prompt": "Name the two purine bases.", "answer": "Adenine and guanine.", "status": "draft"},
+			{"id": "nucleotide-structure-3", "command": "Name", "prompt": "Name the pyrimidine base found in RNA but not in DNA.", "answer": "Uracil.", "status": "draft"},
+			{"id": "nucleotide-structure-4", "command": "State", "prompt": "State two ways in which an RNA nucleotide can differ from a DNA nucleotide.", "answer": "It contains ribose instead of deoxyribose, and can contain uracil instead of thymine.", "status": "draft"},
+			{"id": "nucleotide-structure-5", "command": "State", "prompt": "State one thing that molecular modelling software allows you to do when studying nucleotides.", "answer": "Any one: view them in 3D; rotate them; compare structures; see how bases pair and hydrogen bond.", "status": "draft"}
+		]
+	},
+	{
+		"id": "phosphodiester-bonds",
+		"title": "Polynucleotides and phosphodiester bonds",
+		"topic": "Nucleotides and nucleic acids",
+		"specRefs": ["2.1.3(b)"],
+		"questions": [
+			{"id": "phosphodiester-bonds-1", "command": "Name", "prompt": "Name the bond that joins adjacent nucleotides in a polynucleotide.", "answer": "Phosphodiester bond.", "status": "draft"},
+			{"id": "phosphodiester-bonds-2", "command": "Name", "prompt": "Name the type of reaction that forms a phosphodiester bond.", "answer": "Condensation.", "status": "draft"},
+			{"id": "phosphodiester-bonds-3", "command": "Describe", "prompt": "Describe which parts of two nucleotides are joined by a phosphodiester bond.", "answer": "The phosphate group of one and the pentose sugar of the next.", "status": "draft"},
+			{"id": "phosphodiester-bonds-4", "command": "Name", "prompt": "Name the structure formed by the repeating sugar and phosphate groups of a polynucleotide.", "answer": "Sugar-phosphate backbone.", "status": "draft"},
+			{"id": "phosphodiester-bonds-5", "command": "State", "prompt": "State what is needed, as well as an enzyme, to break a phosphodiester bond.", "answer": "A water molecule (hydrolysis).", "status": "draft"}
+		]
+	},
+	{
+		"id": "atp-adp-structure",
+		"title": "ATP and ADP",
+		"topic": "Nucleotides and nucleic acids",
+		"specRefs": ["2.1.3(c)"],
+		"questions": [
+			{"id": "atp-adp-structure-1", "command": "Name", "prompt": "Name the three types of component in an ATP molecule.", "answer": "Adenine, ribose and three phosphate groups.", "status": "draft"},
+			{"id": "atp-adp-structure-2", "command": "State", "prompt": "State how ADP differs in structure from ATP.", "answer": "ADP has two phosphate groups; ATP has three.", "status": "draft"},
+			{"id": "atp-adp-structure-3", "command": "Name", "prompt": "Name the products of the hydrolysis of ATP to remove one phosphate group.", "answer": "ADP and inorganic phosphate (Pᵢ).", "status": "draft"},
+			{"id": "atp-adp-structure-4", "command": "State", "prompt": "State why ATP is described as a phosphorylated nucleotide.", "answer": "It is a nucleotide (base and pentose sugar) with additional phosphate groups.", "status": "draft"},
+			{"id": "atp-adp-structure-5", "command": "Give", "prompt": "Give one reason why ATP is a suitable immediate source of energy for cells.", "answer": "Any one: releases energy in small, manageable amounts; one-step hydrolysis; soluble; easily regenerated.", "status": "draft"}
+		]
+	},
+	{
+		"id": "dna-double-helix",
+		"title": "The DNA double helix",
+		"topic": "Nucleotides and nucleic acids",
+		"specRefs": ["2.1.3(d)(i)"],
+		"questions": [
+			{"id": "dna-double-helix-1", "command": "State", "prompt": "State the complementary base pairs in DNA.", "answer": "Adenine with thymine; guanine with cytosine.", "status": "draft"},
+			{"id": "dna-double-helix-2", "command": "Name", "prompt": "Name the bonds that hold the two strands of DNA together.", "answer": "Hydrogen bonds.", "status": "draft"},
+			{"id": "dna-double-helix-3", "command": "State", "prompt": "State what is meant by describing the two strands of DNA as antiparallel.", "answer": "They run in opposite directions (one 5′ to 3′, the other 3′ to 5′).", "status": "draft"},
+			{"id": "dna-double-helix-4", "command": "State", "prompt": "State the number of hydrogen bonds between A and T, and between C and G.", "answer": "Two between A and T; three between C and G.", "status": "draft"},
+			{"id": "dna-double-helix-5", "command": "Calculate", "prompt": "A double-stranded DNA sample contains 30% adenine. Calculate the percentage of guanine.", "answer": "T = 30%, so G + C = 40%; G = 20%.", "status": "draft"}
+		]
+	},
+	{
+		"id": "dna-purification-practical",
+		"title": "Purifying DNA by precipitation",
+		"topic": "Nucleotides and nucleic acids",
+		"specRefs": ["2.1.3(d)(ii)"],
+		"questions": [
+			{"id": "dna-purification-practical-1", "command": "Explain", "prompt": "Explain why detergent is added when extracting DNA from plant tissue.", "answer": "It disrupts the lipid membranes, releasing the DNA.", "status": "draft"},
+			{"id": "dna-purification-practical-2", "command": "Explain", "prompt": "Explain why salt is added during DNA extraction.", "answer": "Sodium ions neutralise the negative charge on DNA, so the molecules clump together.", "status": "draft"},
+			{"id": "dna-purification-practical-3", "command": "Explain", "prompt": "Explain why protease is added during DNA purification.", "answer": "To digest the proteins (such as histones) associated with the DNA.", "status": "draft"},
+			{"id": "dna-purification-practical-4", "command": "Explain", "prompt": "Explain why ice-cold ethanol is layered on top of the filtrate.", "answer": "DNA is insoluble in cold ethanol, so it precipitates.", "status": "draft"},
+			{"id": "dna-purification-practical-5", "command": "Give", "prompt": "Give one safety precaution needed because ethanol is used to precipitate DNA.", "answer": "Keep it away from naked flames, as it is highly flammable (accept wear eye protection).", "status": "draft"}
+		]
+	},
+	{
+		"id": "semi-conservative-replication",
+		"title": "DNA replication",
+		"topic": "Nucleotides and nucleic acids",
+		"specRefs": ["2.1.3(e)"],
+		"questions": [
+			{"id": "semi-conservative-replication-1", "command": "State", "prompt": "State what is meant by semi-conservative replication.", "answer": "Each new DNA molecule has one original strand and one newly made strand.", "status": "draft"},
+			{"id": "semi-conservative-replication-2", "command": "Name", "prompt": "Name the enzyme that unwinds DNA and breaks the hydrogen bonds between bases during replication.", "answer": "DNA helicase.", "status": "draft"},
+			{"id": "semi-conservative-replication-3", "command": "State", "prompt": "State the role of DNA polymerase in replication.", "answer": "It joins adjacent nucleotides on the new strand by forming phosphodiester bonds.", "status": "draft"},
+			{"id": "semi-conservative-replication-4", "command": "Explain", "prompt": "Explain why accurate DNA replication is important.", "answer": "It conserves the genetic information, so daughter cells receive the same base sequences.", "status": "draft"},
+			{"id": "semi-conservative-replication-5", "command": "Name", "prompt": "Name the term for a random, spontaneous change in the DNA base sequence during replication.", "answer": "A mutation.", "status": "draft"}
+		]
+	},
+	{
+		"id": "genetic-code-features",
+		"title": "The genetic code",
+		"topic": "Nucleotides and nucleic acids",
+		"specRefs": ["2.1.3(f)"],
+		"questions": [
+			{"id": "genetic-code-features-1", "command": "State", "prompt": "State what is meant by the genetic code being a triplet code.", "answer": "A sequence of three bases codes for one amino acid.", "status": "draft"},
+			{"id": "genetic-code-features-2", "command": "State", "prompt": "State what is meant by the genetic code being degenerate.", "answer": "Most amino acids are coded for by more than one triplet.", "status": "draft"},
+			{"id": "genetic-code-features-3", "command": "State", "prompt": "State what is meant by the genetic code being non-overlapping.", "answer": "Each base is read as part of only one triplet.", "status": "draft"},
+			{"id": "genetic-code-features-4", "command": "State", "prompt": "State what is meant by the genetic code being universal.", "answer": "The same triplets code for the same amino acids in (almost) all organisms.", "status": "draft"},
+			{"id": "genetic-code-features-5", "command": "Describe", "prompt": "Describe how a gene determines the primary structure of a polypeptide.", "answer": "The order of base triplets in the gene determines the order of amino acids.", "status": "draft"}
+		]
+	},
+	{
+		"id": "transcription-mrna",
+		"title": "Transcription",
+		"topic": "Nucleotides and nucleic acids",
+		"specRefs": ["2.1.3(g)"],
+		"questions": [
+			{"id": "transcription-mrna-1", "command": "State", "prompt": "State where transcription takes place in a eukaryotic cell.", "answer": "In the nucleus.", "status": "draft"},
+			{"id": "transcription-mrna-2", "command": "Name", "prompt": "Name the enzyme that joins RNA nucleotides together during transcription.", "answer": "RNA polymerase.", "status": "draft"},
+			{"id": "transcription-mrna-3", "command": "Name", "prompt": "Name the DNA strand that is used to build the complementary mRNA molecule.", "answer": "The template (antisense) strand.", "status": "draft"},
+			{"id": "transcription-mrna-4", "command": "Give", "prompt": "Give the mRNA sequence transcribed from the DNA template sequence TACGGA.", "answer": "AUGCCU.", "status": "draft"},
+			{"id": "transcription-mrna-5", "command": "State", "prompt": "State how mRNA leaves the nucleus.", "answer": "Through a nuclear pore.", "status": "draft"}
+		]
+	},
+	{
+		"id": "translation-ribosomes",
+		"title": "Translation",
+		"topic": "Nucleotides and nucleic acids",
+		"specRefs": ["2.1.3(g)"],
+		"questions": [
+			{"id": "translation-ribosomes-1", "command": "Name", "prompt": "Name the organelle where translation takes place.", "answer": "Ribosome.", "status": "draft"},
+			{"id": "translation-ribosomes-2", "command": "Define", "prompt": "Define codon.", "answer": "A sequence of three bases on mRNA that codes for an amino acid (or a stop signal).", "status": "draft"},
+			{"id": "translation-ribosomes-3", "command": "State", "prompt": "State the role of tRNA in translation.", "answer": "It carries a specific amino acid to the ribosome, where its anticodon pairs with the mRNA codon.", "status": "draft"},
+			{"id": "translation-ribosomes-4", "command": "Name", "prompt": "Name the type of RNA that, with proteins, makes up ribosomes.", "answer": "Ribosomal RNA (rRNA).", "status": "draft"},
+			{"id": "translation-ribosomes-5", "command": "State", "prompt": "State what happens when a ribosome reaches a stop codon on mRNA.", "answer": "Translation stops and the polypeptide is released.", "status": "draft"}
+		]
+	},
+	{
+		"id": "enzyme-roles",
+		"title": "Roles of enzymes",
+		"topic": "Enzymes",
+		"specRefs": ["2.1.4(a)", "2.1.4(b)"],
+		"questions": [
+			{"id": "enzyme-roles-1", "command": "Define", "prompt": "Define enzyme.", "answer": "A biological catalyst (a protein that speeds up a reaction without being used up).", "status": "draft"},
+			{"id": "enzyme-roles-2", "command": "Define", "prompt": "Define metabolism.", "answer": "All the chemical reactions that take place in an organism.", "status": "draft"},
+			{"id": "enzyme-roles-3", "command": "Name", "prompt": "Name an enzyme that catalyses an intracellular reaction and state its substrate.", "answer": "Catalase; hydrogen peroxide.", "status": "draft"},
+			{"id": "enzyme-roles-4", "command": "Name", "prompt": "Name an enzyme that catalyses an extracellular reaction in the mouth and state its substrate.", "answer": "Amylase; starch.", "status": "draft"},
+			{"id": "enzyme-roles-5", "command": "State", "prompt": "State what is meant by an extracellular enzyme.", "answer": "One that is secreted and works outside the cell.", "status": "draft"}
+		]
+	},
+	{
+		"id": "enzyme-mechanism",
+		"title": "How enzymes work",
+		"topic": "Enzymes",
+		"specRefs": ["2.1.4(c)"],
+		"questions": [
+			{"id": "enzyme-mechanism-1", "command": "Explain", "prompt": "Explain why an enzyme is specific to one substrate.", "answer": "Its active site has a specific tertiary shape complementary to that substrate only.", "status": "draft"},
+			{"id": "enzyme-mechanism-2", "command": "Describe", "prompt": "Describe the lock and key hypothesis.", "answer": "The substrate fits exactly into a rigid active site of complementary shape.", "status": "draft"},
+			{"id": "enzyme-mechanism-3", "command": "Describe", "prompt": "Describe the induced-fit hypothesis.", "answer": "The active site changes shape slightly as the substrate binds, giving a closer fit.", "status": "draft"},
+			{"id": "enzyme-mechanism-4", "command": "State", "prompt": "State how enzymes increase the rate of a reaction, in terms of energy.", "answer": "They lower the activation energy.", "status": "draft"},
+			{"id": "enzyme-mechanism-5", "command": "Name", "prompt": "Name the complex formed when the substrate is bound in the active site before the reaction occurs.", "answer": "Enzyme-substrate complex.", "status": "draft"}
+		]
+	},
+	{
+		"id": "enzymes-temperature-ph",
+		"title": "Temperature, pH and enzyme activity",
+		"topic": "Enzymes",
+		"specRefs": ["2.1.4(d)(i)"],
+		"questions": [
+			{"id": "enzymes-temperature-ph-1", "command": "Explain", "prompt": "Explain why raising the temperature towards the optimum increases the rate of an enzyme reaction.", "answer": "More kinetic energy, so more frequent successful collisions and more enzyme-substrate complexes.", "status": "draft"},
+			{"id": "enzymes-temperature-ph-2", "command": "Explain", "prompt": "Explain why the rate falls sharply above the optimum temperature.", "answer": "Bonds holding the tertiary structure break; the active site changes shape and the enzyme denatures.", "status": "draft"},
+			{"id": "enzymes-temperature-ph-3", "command": "Explain", "prompt": "Explain why a change in pH away from the optimum reduces enzyme activity.", "answer": "H⁺ or OH⁻ ions disrupt ionic and hydrogen bonds, altering the shape or charge of the active site.", "status": "draft"},
+			{"id": "enzymes-temperature-ph-4", "command": "State", "prompt": "State what a temperature coefficient (Q10) of 2 shows.", "answer": "The rate of reaction doubles when the temperature rises by 10 °C.", "status": "draft"},
+			{"id": "enzymes-temperature-ph-5", "command": "Define", "prompt": "Define optimum temperature of an enzyme.", "answer": "The temperature at which the rate of reaction is greatest.", "status": "draft"}
+		]
+	},
+	{
+		"id": "enzymes-concentration",
+		"title": "Enzyme and substrate concentration",
+		"topic": "Enzymes",
+		"specRefs": ["2.1.4(d)(i)"],
+		"questions": [
+			{"id": "enzymes-concentration-1", "command": "Explain", "prompt": "Explain why increasing substrate concentration increases the initial rate when it is low.", "answer": "More frequent collisions with active sites, so more enzyme-substrate complexes form.", "status": "draft"},
+			{"id": "enzymes-concentration-2", "command": "Explain", "prompt": "Explain why the rate levels off at high substrate concentration.", "answer": "All active sites are occupied (saturated); enzyme concentration is limiting.", "status": "draft"},
+			{"id": "enzymes-concentration-3", "command": "State", "prompt": "State the effect of increasing enzyme concentration on initial rate when substrate is in excess.", "answer": "The rate increases in proportion.", "status": "draft"},
+			{"id": "enzymes-concentration-4", "command": "Define", "prompt": "Define limiting factor.", "answer": "The factor in short supply that restricts the rate; increasing it increases the rate.", "status": "draft"},
+			{"id": "enzymes-concentration-5", "command": "Explain", "prompt": "Explain why the rate of an enzyme-controlled reaction falls as the reaction proceeds.", "answer": "Substrate is used up, so fewer enzyme-substrate complexes form per second.", "status": "draft"}
+		]
+	},
+	{
+		"id": "enzyme-rate-practical",
+		"title": "Investigating enzyme activity",
+		"topic": "Enzymes",
+		"specRefs": ["2.1.4(d)(ii)"],
+		"questions": [
+			{"id": "enzyme-rate-practical-1", "command": "Name", "prompt": "In an investigation of the effect of temperature on catalase activity, name the independent variable.", "answer": "Temperature.", "status": "draft"},
+			{"id": "enzyme-rate-practical-2", "command": "State", "prompt": "State how pH is kept constant in an enzyme investigation.", "answer": "Use a buffer solution.", "status": "draft"},
+			{"id": "enzyme-rate-practical-3", "command": "Describe", "prompt": "Describe how to find the initial rate from a graph of product formed against time.", "answer": "Draw a tangent to the curve at time zero and calculate its gradient.", "status": "draft"},
+			{"id": "enzyme-rate-practical-4", "command": "State", "prompt": "State one safety precaution when using hydrogen peroxide to investigate catalase activity.", "answer": "Wear eye protection (it is an irritant).", "status": "draft"},
+			{"id": "enzyme-rate-practical-5", "command": "State", "prompt": "A graph shows rate (y) against enzyme concentration (x) as a straight line. State what a y-intercept of zero shows.", "answer": "There is no reaction when no enzyme is present.", "status": "draft"}
+		]
+	},
+	{
+		"id": "cofactors-coenzymes",
+		"title": "Cofactors and coenzymes",
+		"topic": "Enzymes",
+		"specRefs": ["2.1.4(e)"],
+		"questions": [
+			{"id": "cofactors-coenzymes-1", "command": "Define", "prompt": "Define cofactor.", "answer": "A non-protein substance needed for an enzyme to work.", "status": "draft"},
+			{"id": "cofactors-coenzymes-2", "command": "State", "prompt": "State how a coenzyme differs from an inorganic cofactor.", "answer": "A coenzyme is an organic molecule.", "status": "draft"},
+			{"id": "cofactors-coenzymes-3", "command": "Name", "prompt": "Name the inorganic ion that is a cofactor for amylase.", "answer": "Chloride ion, Cl⁻.", "status": "draft"},
+			{"id": "cofactors-coenzymes-4", "command": "State", "prompt": "State the dietary source of many coenzymes.", "answer": "Vitamins.", "status": "draft"},
+			{"id": "cofactors-coenzymes-5", "command": "Describe", "prompt": "Describe a control used to show that amylase needs chloride ions.", "answer": "Repeat without chloride ions (replace with an equal volume of water), keeping all else the same.", "status": "draft"}
+		]
+	},
+	{
+		"id": "competitive-non-competitive-inhibitors",
+		"title": "Competitive and non-competitive inhibitors",
+		"topic": "Enzymes",
+		"specRefs": ["2.1.4(f)"],
+		"questions": [
+			{"id": "competitive-non-competitive-inhibitors-1", "command": "State", "prompt": "State where a competitive inhibitor binds to an enzyme.", "answer": "At the active site.", "status": "draft"},
+			{"id": "competitive-non-competitive-inhibitors-2", "command": "State", "prompt": "State where a non-competitive inhibitor binds to an enzyme.", "answer": "At a site other than the active site (an allosteric site).", "status": "draft"},
+			{"id": "competitive-non-competitive-inhibitors-3", "command": "Explain", "prompt": "Explain why increasing substrate concentration reduces the effect of a competitive inhibitor.", "answer": "Substrate is more likely than inhibitor to collide with and occupy the active sites.", "status": "draft"},
+			{"id": "competitive-non-competitive-inhibitors-4", "command": "Describe", "prompt": "Describe the effect of a non-competitive inhibitor on the maximum rate of reaction.", "answer": "It is lowered, even at high substrate concentration.", "status": "draft"},
+			{"id": "competitive-non-competitive-inhibitors-5", "command": "State", "prompt": "In an investigation of inhibitor concentration on enzyme rate, state two variables that must be controlled.", "answer": "Any two: temperature, pH, enzyme concentration, substrate concentration, volumes.", "status": "draft"}
+		]
+	},
+	{
+		"id": "end-product-irreversible-inhibition",
+		"title": "End-product and non-reversible inhibition",
+		"topic": "Enzymes",
+		"specRefs": ["2.1.4(f)"],
+		"questions": [
+			{"id": "end-product-irreversible-inhibition-1", "command": "Describe", "prompt": "Describe end-product inhibition.", "answer": "The final product of a metabolic pathway inhibits an enzyme earlier in the pathway.", "status": "draft"},
+			{"id": "end-product-irreversible-inhibition-2", "command": "Explain", "prompt": "Explain the advantage to a cell of end-product inhibition.", "answer": "It stops product building up and resources being wasted; the pathway restarts when product is used.", "status": "draft"},
+			{"id": "end-product-irreversible-inhibition-3", "command": "State", "prompt": "State how a non-reversible inhibitor usually binds to an enzyme.", "answer": "By strong covalent bonds, so it does not leave.", "status": "draft"},
+			{"id": "end-product-irreversible-inhibition-4", "command": "State", "prompt": "State the effect on an enzyme of removing a reversible inhibitor.", "answer": "The enzyme regains its activity.", "status": "draft"},
+			{"id": "end-product-irreversible-inhibition-5", "command": "Name", "prompt": "Name the process of which end-product inhibition is an example, in which a change reverses its own cause.", "answer": "Negative feedback.", "status": "draft"}
+		]
+	}
+]
