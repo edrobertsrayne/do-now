@@ -1,0 +1,223 @@
+[
+	{
+		"id": "ecosystem-biotic-abiotic-factors",
+		"title": "Ecosystems and their factors",
+		"topic": "Ecosystems",
+		"specRefs": ["6.3.1(a)"],
+		"questions": [
+			{"id": "ecosystem-biotic-abiotic-factors-1", "command": "Define", "prompt": "Define ecosystem.", "answer": "All the living organisms in an area and the non-living factors, and their interactions.", "status": "draft"},
+			{"id": "ecosystem-biotic-abiotic-factors-2", "command": "Give", "prompt": "Give two examples of biotic factors.", "answer": "Any two: predation; competition; disease; food supply.", "status": "draft"},
+			{"id": "ecosystem-biotic-abiotic-factors-3", "command": "Give", "prompt": "Give two examples of abiotic factors.", "answer": "Any two: light intensity; temperature; water; soil pH; mineral ions; oxygen; wind.", "status": "draft"},
+			{"id": "ecosystem-biotic-abiotic-factors-4", "command": "Explain", "prompt": "Explain what is meant by saying that ecosystems are dynamic.", "answer": "They are constantly changing, for example in population sizes and conditions.", "status": "draft"},
+			{"id": "ecosystem-biotic-abiotic-factors-5", "command": "Give", "prompt": "Give one example of a small ecosystem and one example of a large ecosystem.", "answer": "E.g. small: rock pool or tree; large: forest or ocean.", "status": "draft"}
+		]
+	},
+	{
+		"id": "measuring-biomass",
+		"title": "Measuring biomass",
+		"topic": "Ecosystems",
+		"specRefs": ["6.3.1(b)"],
+		"questions": [
+			{"id": "measuring-biomass-1", "command": "Define", "prompt": "Define biomass.", "answer": "The mass of living material (in an organism or trophic level).", "status": "draft"},
+			{"id": "measuring-biomass-2", "command": "Explain", "prompt": "Explain why dry mass is used rather than fresh mass when comparing biomass.", "answer": "Water content varies, so fresh mass is unreliable.", "status": "draft"},
+			{"id": "measuring-biomass-3", "command": "Describe", "prompt": "Describe how a sample is dried to find its dry mass.", "answer": "Heat in an oven at a low temperature, reweighing until the mass is constant.", "status": "draft"},
+			{"id": "measuring-biomass-4", "command": "Name", "prompt": "Name the technique of burning a dry sample to find its chemical energy content.", "answer": "Calorimetry.", "status": "draft"},
+			{"id": "measuring-biomass-5", "command": "Calculate", "prompt": "Calculate the percentage of fresh mass that is dry mass when a 20 g leaf sample has a dry mass of 5 g.", "answer": "25% (5 ÷ 20 × 100).", "status": "draft"}
+		]
+	},
+	{
+		"id": "biomass-transfer-efficiency",
+		"title": "Efficiency of biomass transfer",
+		"topic": "Ecosystems",
+		"specRefs": ["6.3.1(b)"],
+		"questions": [
+			{"id": "biomass-transfer-efficiency-1", "command": "Define", "prompt": "Define trophic level.", "answer": "The position (feeding level) of an organism in a food chain.", "status": "draft"},
+			{"id": "biomass-transfer-efficiency-2", "command": "Give", "prompt": "Give two ways in which biomass is lost between a herbivore and a carnivore.", "answer": "Any two: respiration (CO₂ and water); urine; faeces (egestion); parts not eaten.", "status": "draft"},
+			{"id": "biomass-transfer-efficiency-3", "command": "Explain", "prompt": "Explain why food chains rarely have more than four or five trophic levels.", "answer": "Biomass and energy are lost at each transfer, so too little remains to support another level.", "status": "draft"},
+			{"id": "biomass-transfer-efficiency-4", "command": "Explain", "prompt": "Explain why the transfer from producers to primary consumers is often inefficient.", "answer": "Plant material such as cellulose and lignin is hard to digest, and some parts are not eaten.", "status": "draft"},
+			{"id": "biomass-transfer-efficiency-5", "command": "Calculate", "prompt": "Calculate efficiency (biomass transferred ÷ biomass intake × 100) for intake 12 000 kg and transfer 1200 kg.", "answer": "10%.", "status": "draft"}
+		]
+	},
+	{
+		"id": "manipulating-biomass-transfer",
+		"title": "Human manipulation of biomass transfer",
+		"topic": "Ecosystems",
+		"specRefs": ["6.3.1(b)"],
+		"questions": [
+			{"id": "manipulating-biomass-transfer-1", "command": "Explain", "prompt": "Explain how keeping livestock warm and indoors increases the efficiency of meat production.", "answer": "Less biomass is respired for movement and keeping warm, so more goes into growth.", "status": "draft"},
+			{"id": "manipulating-biomass-transfer-2", "command": "Give", "prompt": "Give two ways in which farmers increase the productivity of crop plants.", "answer": "Any two: fertilisers; irrigation; pesticides; herbicides; extra light or CO₂ in glasshouses; selective breeding.", "status": "draft"},
+			{"id": "manipulating-biomass-transfer-3", "command": "Explain", "prompt": "Explain why weeding increases crop productivity.", "answer": "It reduces competition for light, water and mineral ions.", "status": "draft"},
+			{"id": "manipulating-biomass-transfer-4", "command": "State", "prompt": "State why young animals are often slaughtered before reaching adulthood.", "answer": "They convert more of their food into biomass while they are growing.", "status": "draft"},
+			{"id": "manipulating-biomass-transfer-5", "command": "Explain", "prompt": "Explain why more people can be fed if they eat crops rather than meat.", "answer": "There are fewer trophic levels, so less biomass and energy are lost.", "status": "draft"}
+		]
+	},
+	{
+		"id": "nitrogen-cycle-microorganisms",
+		"title": "The nitrogen cycle",
+		"topic": "Ecosystems",
+		"specRefs": ["6.3.1(c)"],
+		"questions": [
+			{"id": "nitrogen-cycle-microorganisms-1", "command": "Name", "prompt": "Name the bacterium that converts ammonium ions into nitrite ions.", "answer": "Nitrosomonas.", "status": "draft"},
+			{"id": "nitrogen-cycle-microorganisms-2", "command": "Name", "prompt": "Name the bacterium that converts nitrite ions into nitrate ions.", "answer": "Nitrobacter.", "status": "draft"},
+			{"id": "nitrogen-cycle-microorganisms-3", "command": "Name", "prompt": "Name the nitrogen-fixing bacterium that lives in the root nodules of legumes.", "answer": "Rhizobium.", "status": "draft"},
+			{"id": "nitrogen-cycle-microorganisms-4", "command": "Name", "prompt": "Name one free-living nitrogen-fixing bacterium in the soil.", "answer": "Azotobacter.", "status": "draft"},
+			{"id": "nitrogen-cycle-microorganisms-5", "command": "Define", "prompt": "Define denitrification.", "answer": "The conversion of nitrates into nitrogen gas by bacteria in anaerobic conditions.", "status": "draft"}
+		]
+	},
+	{
+		"id": "decomposers-carbon-recycling",
+		"title": "Decomposers and carbon recycling",
+		"topic": "Ecosystems",
+		"specRefs": ["6.3.1(c)"],
+		"questions": [
+			{"id": "decomposers-carbon-recycling-1", "command": "Define", "prompt": "Define decomposer.", "answer": "An organism, such as a bacterium or fungus, that breaks down dead organisms and waste.", "status": "draft"},
+			{"id": "decomposers-carbon-recycling-2", "command": "Name", "prompt": "Name the process that removes carbon dioxide from the atmosphere into living organisms.", "answer": "Photosynthesis.", "status": "draft"},
+			{"id": "decomposers-carbon-recycling-3", "command": "Name", "prompt": "Name two processes in living organisms or their remains that return carbon dioxide to the atmosphere.", "answer": "Respiration and decomposition.", "status": "draft"},
+			{"id": "decomposers-carbon-recycling-4", "command": "Give", "prompt": "Give one physical or chemical process that removes carbon dioxide from the atmosphere.", "answer": "Dissolving in oceans (or other water).", "status": "draft"},
+			{"id": "decomposers-carbon-recycling-5", "command": "Describe", "prompt": "Describe how carbon locked in fossil fuels returns to the atmosphere.", "answer": "Combustion releases it as carbon dioxide.", "status": "draft"}
+		]
+	},
+	{
+		"id": "primary-succession",
+		"title": "Primary succession",
+		"topic": "Ecosystems",
+		"specRefs": ["6.3.1(d)"],
+		"questions": [
+			{"id": "primary-succession-1", "command": "Define", "prompt": "Define primary succession.", "answer": "The change in communities over time, starting on land with no soil, such as bare rock.", "status": "draft"},
+			{"id": "primary-succession-2", "command": "Define", "prompt": "Define pioneer species.", "answer": "The first species to colonise bare ground.", "status": "draft"},
+			{"id": "primary-succession-3", "command": "Explain", "prompt": "Explain how pioneer species help other plants to colonise.", "answer": "When they die and decompose they add organic matter, forming soil that holds water and minerals.", "status": "draft"},
+			{"id": "primary-succession-4", "command": "Define", "prompt": "Define climax community.", "answer": "The final, stable community of a succession.", "status": "draft"},
+			{"id": "primary-succession-5", "command": "Describe", "prompt": "Describe how species diversity usually changes during the early stages of succession.", "answer": "It increases.", "status": "draft"}
+		]
+	},
+	{
+		"id": "deflected-succession",
+		"title": "Deflected succession",
+		"topic": "Ecosystems",
+		"specRefs": ["6.3.1(d)"],
+		"questions": [
+			{"id": "deflected-succession-1", "command": "Define", "prompt": "Define deflected succession.", "answer": "Succession that human activity stops or diverts, preventing the natural climax community.", "status": "draft"},
+			{"id": "deflected-succession-2", "command": "Name", "prompt": "Name the stable community produced by a deflected succession.", "answer": "Plagioclimax.", "status": "draft"},
+			{"id": "deflected-succession-3", "command": "Give", "prompt": "Give two human activities that can deflect succession.", "answer": "Any two: grazing livestock; mowing; burning; applying herbicide or fertiliser; clearing vegetation.", "status": "draft"},
+			{"id": "deflected-succession-4", "command": "Explain", "prompt": "Explain why regular mowing stops woody plants from establishing.", "answer": "Their growing points are cut off, whereas grasses grow from low down and survive.", "status": "draft"},
+			{"id": "deflected-succession-5", "command": "Predict", "prompt": "Predict what happens to a grazed grassland if grazing stops permanently.", "answer": "Succession resumes: shrubs and then trees grow, towards a climax community.", "status": "draft"}
+		]
+	},
+	{
+		"id": "distribution-abundance-sampling",
+		"title": "Measuring distribution and abundance",
+		"topic": "Ecosystems",
+		"specRefs": ["6.3.1(e)(i)", "6.3.1(e)(ii)"],
+		"questions": [
+			{"id": "distribution-abundance-sampling-1", "command": "Name", "prompt": "Name the sampling method used to study how species change across an environmental gradient.", "answer": "A transect (line or belt).", "status": "draft"},
+			{"id": "distribution-abundance-sampling-2", "command": "Describe", "prompt": "Describe how quadrats are placed for random sampling.", "answer": "Lay out a grid and use random number coordinates.", "status": "draft"},
+			{"id": "distribution-abundance-sampling-3", "command": "State", "prompt": "State how a suitable number of quadrats can be found using a running mean.", "answer": "Sample until the running mean (or cumulative species count) levels off.", "status": "draft"},
+			{"id": "distribution-abundance-sampling-4", "command": "Name", "prompt": "Name the statistical test for a correlation between species abundance and an abiotic factor, using ranked data.", "answer": "Spearman's rank correlation coefficient.", "status": "draft"},
+			{"id": "distribution-abundance-sampling-5", "command": "Calculate", "prompt": "Calculate the number of daisies per m² if the mean count in 0.25 m² quadrats is 3.", "answer": "12 per m².", "status": "draft"}
+		]
+	},
+	{
+		"id": "carrying-capacity",
+		"title": "Limiting factors and carrying capacity",
+		"topic": "Populations and sustainability",
+		"specRefs": ["6.3.2(a)"],
+		"questions": [
+			{"id": "carrying-capacity-1", "command": "Define", "prompt": "Define carrying capacity.", "answer": "The maximum population size that an environment can support over time.", "status": "draft"},
+			{"id": "carrying-capacity-2", "command": "Define", "prompt": "Define limiting factor, in the context of population size.", "answer": "A factor that restricts further growth of a population.", "status": "draft"},
+			{"id": "carrying-capacity-3", "command": "Explain", "prompt": "Explain why population growth is rapid in the exponential phase.", "answer": "Resources are plentiful, so birth rate is much higher than death rate.", "status": "draft"},
+			{"id": "carrying-capacity-4", "command": "Describe", "prompt": "Describe the relationship between birth rate and death rate when a population is stable.", "answer": "They are approximately equal (with no net migration).", "status": "draft"},
+			{"id": "carrying-capacity-5", "command": "Give", "prompt": "Give one density-independent factor that can reduce population size.", "answer": "E.g. flood, fire, drought or severe frost.", "status": "draft"}
+		]
+	},
+	{
+		"id": "predator-prey-populations",
+		"title": "Predator-prey relationships",
+		"topic": "Populations and sustainability",
+		"specRefs": ["6.3.2(b)"],
+		"questions": [
+			{"id": "predator-prey-populations-1", "command": "Describe", "prompt": "Describe what happens to a predator population after its prey population increases.", "answer": "It increases, after a delay, as there is more food.", "status": "draft"},
+			{"id": "predator-prey-populations-2", "command": "Explain", "prompt": "Explain why the prey population falls when the predator population is high.", "answer": "More prey are eaten than are replaced by reproduction.", "status": "draft"},
+			{"id": "predator-prey-populations-3", "command": "Explain", "prompt": "Explain why the predator population falls after the prey population falls.", "answer": "There is less food, so more predators die and fewer reproduce.", "status": "draft"},
+			{"id": "predator-prey-populations-4", "command": "Explain", "prompt": "Explain why there is a time lag between changes in prey and predator numbers.", "answer": "Predators take time to reproduce (or to starve).", "status": "draft"},
+			{"id": "predator-prey-populations-5", "command": "Suggest", "prompt": "Suggest one reason why predator-prey cycles in the wild are less regular than in a laboratory.", "answer": "E.g. other predators or food sources, disease or abiotic factors also affect numbers.", "status": "draft"}
+		]
+	},
+	{
+		"id": "interspecific-intraspecific-competition",
+		"title": "Competition between and within species",
+		"topic": "Populations and sustainability",
+		"specRefs": ["6.3.2(b)"],
+		"questions": [
+			{"id": "interspecific-intraspecific-competition-1", "command": "Define", "prompt": "Define interspecific competition.", "answer": "Competition between members of different species.", "status": "draft"},
+			{"id": "interspecific-intraspecific-competition-2", "command": "Define", "prompt": "Define intraspecific competition.", "answer": "Competition between members of the same species.", "status": "draft"},
+			{"id": "interspecific-intraspecific-competition-3", "command": "State", "prompt": "State the possible outcome when one species is much better adapted than another competing for the same niche.", "answer": "It outcompetes the other, which declines and may disappear (competitive exclusion).", "status": "draft"},
+			{"id": "interspecific-intraspecific-competition-4", "command": "Explain", "prompt": "Explain how intraspecific competition keeps a population near its carrying capacity.", "answer": "As numbers rise, competition increases and the population falls; as it falls, competition eases and it grows.", "status": "draft"},
+			{"id": "interspecific-intraspecific-competition-5", "command": "Name", "prompt": "Name two resources that plants compete for.", "answer": "Any two: light; water; mineral ions; space; carbon dioxide; pollinators.", "status": "draft"}
+		]
+	},
+	{
+		"id": "conservation-preservation",
+		"title": "Conservation and preservation",
+		"topic": "Populations and sustainability",
+		"specRefs": ["6.3.2(c)"],
+		"questions": [
+			{"id": "conservation-preservation-1", "command": "Define", "prompt": "Define conservation.", "answer": "Maintaining ecosystems and biodiversity by active management, allowing sustainable use.", "status": "draft"},
+			{"id": "conservation-preservation-2", "command": "Define", "prompt": "Define preservation.", "answer": "Protecting an ecosystem by keeping it untouched, without human use or interference.", "status": "draft"},
+			{"id": "conservation-preservation-3", "command": "Give", "prompt": "Give one economic reason for conserving biological resources.", "answer": "E.g. provides food, timber or drugs, or income from tourism.", "status": "draft"},
+			{"id": "conservation-preservation-4", "command": "Give", "prompt": "Give one social reason for conserving biological resources.", "answer": "E.g. recreation, health and enjoyment of natural places.", "status": "draft"},
+			{"id": "conservation-preservation-5", "command": "Give", "prompt": "Give one ethical reason for conserving biological resources.", "answer": "E.g. every species has a right to exist, or we should leave resources for future generations.", "status": "draft"}
+		]
+	},
+	{
+		"id": "sustainable-timber",
+		"title": "Sustainable timber production",
+		"topic": "Populations and sustainability",
+		"specRefs": ["6.3.2(d)"],
+		"questions": [
+			{"id": "sustainable-timber-1", "command": "Define", "prompt": "Define coppicing.", "answer": "Cutting a tree trunk close to the ground so that new shoots grow from the stump.", "status": "draft"},
+			{"id": "sustainable-timber-2", "command": "State", "prompt": "State how pollarding differs from coppicing.", "answer": "The trunk is cut higher up, so grazing animals cannot reach the new shoots.", "status": "draft"},
+			{"id": "sustainable-timber-3", "command": "Describe", "prompt": "Describe selective felling.", "answer": "Removing only some (usually the largest or diseased) trees and leaving the rest.", "status": "draft"},
+			{"id": "sustainable-timber-4", "command": "Explain", "prompt": "Explain why rotational coppicing supports high biodiversity.", "answer": "Areas are at different stages of regrowth, giving a variety of habitats and light levels.", "status": "draft"},
+			{"id": "sustainable-timber-5", "command": "State", "prompt": "State why replanted trees are spaced out in managed woodland.", "answer": "To reduce competition, so each tree grows faster and larger.", "status": "draft"}
+		]
+	},
+	{
+		"id": "sustainable-fishing",
+		"title": "Sustainable fishing",
+		"topic": "Populations and sustainability",
+		"specRefs": ["6.3.2(d)"],
+		"questions": [
+			{"id": "sustainable-fishing-1", "command": "Define", "prompt": "Define sustainable fishing.", "answer": "Catching fish at a rate that lets the population replace itself for the future.", "status": "draft"},
+			{"id": "sustainable-fishing-2", "command": "State", "prompt": "State the purpose of a fishing quota.", "answer": "To limit the number or mass of fish caught, so enough remain to breed.", "status": "draft"},
+			{"id": "sustainable-fishing-3", "command": "Explain", "prompt": "Explain how a minimum mesh size helps to conserve fish stocks.", "answer": "Young fish escape through the net and can grow and breed.", "status": "draft"},
+			{"id": "sustainable-fishing-4", "command": "State", "prompt": "State why fishing may be banned during certain seasons.", "answer": "To allow fish to spawn (breed) undisturbed.", "status": "draft"},
+			{"id": "sustainable-fishing-5", "command": "Give", "prompt": "Give one disadvantage of fish farming.", "answer": "E.g. disease or parasites spreading to wild fish, pollution from waste, or wild fish used as feed.", "status": "draft"}
+		]
+	},
+	{
+		"id": "balancing-conservation-human-needs",
+		"title": "Balancing conservation and human needs",
+		"topic": "Populations and sustainability",
+		"specRefs": ["6.3.2(e)"],
+		"questions": [
+			{"id": "balancing-conservation-human-needs-1", "command": "Suggest", "prompt": "Suggest one way to protect elephants while stopping them damaging villagers' crops.", "answer": "E.g. fences or deterrents such as chilli or beehives, or compensating farmers.", "status": "draft"},
+			{"id": "balancing-conservation-human-needs-2", "command": "Suggest", "prompt": "Suggest how local people near a protected rainforest could earn income without clearing it.", "answer": "E.g. ecotourism, work as rangers, or sustainable harvesting of forest products.", "status": "draft"},
+			{"id": "balancing-conservation-human-needs-3", "command": "Suggest", "prompt": "A peat bog is wanted for compost. Suggest one way to meet gardeners' needs and conserve the bog.", "answer": "Use peat-free composts, such as composted bark or green waste.", "status": "draft"},
+			{"id": "balancing-conservation-human-needs-4", "command": "Suggest", "prompt": "A park's trampled paths are damaging rare plants. Suggest one way to keep visitors and protect the plants.", "answer": "E.g. surfaced paths or boardwalks, fencing off sensitive areas, or rotating routes.", "status": "draft"},
+			{"id": "balancing-conservation-human-needs-5", "command": "Explain", "prompt": "Explain why involving local people helps a conservation scheme to succeed.", "answer": "If they benefit from it and are consulted, they are more likely to support and protect it.", "status": "draft"}
+		]
+	},
+	{
+		"id": "controlling-human-impact",
+		"title": "Controlling the effects of human activities",
+		"topic": "Populations and sustainability",
+		"specRefs": ["6.3.2(e)"],
+		"questions": [
+			{"id": "controlling-human-impact-1", "command": "Give", "prompt": "Give one way in which an introduced species can harm native populations.", "answer": "E.g. competing with, preying on or bringing disease to native species.", "status": "draft"},
+			{"id": "controlling-human-impact-2", "command": "Explain", "prompt": "Explain how fertiliser run-off can cause fish to die.", "answer": "Algae grow, block light and kill plants; decomposers respire, using up dissolved oxygen.", "status": "draft"},
+			{"id": "controlling-human-impact-3", "command": "Give", "prompt": "Give one way of controlling the effect of tourism on a fragile ecosystem.", "answer": "E.g. limiting visitor numbers, marked paths, or restricted areas.", "status": "draft"},
+			{"id": "controlling-human-impact-4", "command": "State", "prompt": "State how wildlife corridors help animal populations affected by roads or farmland.", "answer": "They link habitats, allowing movement and interbreeding.", "status": "draft"},
+			{"id": "controlling-human-impact-5", "command": "Give", "prompt": "Give one way in which the effects of hunting on an animal population can be controlled.", "answer": "E.g. hunting bans, licences, quotas or closed seasons.", "status": "draft"}
+		]
+	}
+]

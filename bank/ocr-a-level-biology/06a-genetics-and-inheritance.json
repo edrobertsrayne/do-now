@@ -1,0 +1,288 @@
+[
+	{
+		"id": "gene-mutation-types",
+		"title": "Types of gene mutation",
+		"topic": "Cellular control",
+		"specRefs": ["6.1.1(a)"],
+		"questions": [
+			{"id": "gene-mutation-types-1", "command": "Define", "prompt": "Define gene mutation.", "answer": "A change in the sequence of DNA bases (nucleotides) in a gene.", "status": "draft"},
+			{"id": "gene-mutation-types-2", "command": "Name", "prompt": "Name the type of gene mutation in which one base is replaced by a different base.", "answer": "Substitution.", "status": "draft"},
+			{"id": "gene-mutation-types-3", "command": "Name", "prompt": "Name the two types of gene mutation that can cause a frameshift.", "answer": "Insertion and deletion.", "status": "draft"},
+			{"id": "gene-mutation-types-4", "command": "Explain", "prompt": "Explain what is meant by a frameshift.", "answer": "The reading frame of the triplets moves, so every triplet after the mutation is read differently.", "status": "draft"},
+			{"id": "gene-mutation-types-5", "command": "Explain", "prompt": "Explain why inserting three consecutive bases does not cause a frameshift.", "answer": "Bases are read in triplets, so the reading frame after the insertion is unchanged.", "status": "draft"}
+		]
+	},
+	{
+		"id": "gene-mutation-effects",
+		"title": "Effects of gene mutations",
+		"topic": "Cellular control",
+		"specRefs": ["6.1.1(a)"],
+		"questions": [
+			{"id": "gene-mutation-effects-1", "command": "Explain", "prompt": "Explain why some base substitutions do not change the amino acid sequence.", "answer": "The genetic code is degenerate: the new triplet can code for the same amino acid.", "status": "draft"},
+			{"id": "gene-mutation-effects-2", "command": "Explain", "prompt": "Explain how a change in one amino acid can stop an enzyme working.", "answer": "Bonding changes, altering the tertiary structure and active site shape, so the substrate cannot bind.", "status": "draft"},
+			{"id": "gene-mutation-effects-3", "command": "Describe", "prompt": "Describe the effect on a polypeptide of a mutation that creates a premature stop codon.", "answer": "Translation stops early, giving a shortened polypeptide that is usually non-functional.", "status": "draft"},
+			{"id": "gene-mutation-effects-4", "command": "Define", "prompt": "Define neutral mutation.", "answer": "A mutation that neither helps nor harms the organism's chance of survival and reproduction.", "status": "draft"},
+			{"id": "gene-mutation-effects-5", "command": "Explain", "prompt": "Explain what makes a mutation beneficial.", "answer": "It gives a characteristic that increases the organism's chance of surviving and reproducing.", "status": "draft"}
+		]
+	},
+	{
+		"id": "lac-operon",
+		"title": "The lac operon",
+		"topic": "Cellular control",
+		"specRefs": ["6.1.1(b)"],
+		"questions": [
+			{"id": "lac-operon-1", "command": "Name", "prompt": "Name the protein made by the regulator gene of the lac operon.", "answer": "The repressor protein.", "status": "draft"},
+			{"id": "lac-operon-2", "command": "Name", "prompt": "Name the region of the lac operon to which the repressor protein binds.", "answer": "The operator.", "status": "draft"},
+			{"id": "lac-operon-3", "command": "Name", "prompt": "Name the enzyme that binds to the promoter of the lac operon.", "answer": "RNA polymerase.", "status": "draft"},
+			{"id": "lac-operon-4", "command": "Describe", "prompt": "Describe what happens to the repressor protein when lactose is present.", "answer": "Lactose (allolactose) binds to it, changing its shape so it can no longer bind to the operator.", "status": "draft"},
+			{"id": "lac-operon-5", "command": "Name", "prompt": "Name the two enzymes, coded for by the lac operon, that let E. coli take up and hydrolyse lactose.", "answer": "β-galactosidase and lactose permease.", "status": "draft"}
+		]
+	},
+	{
+		"id": "eukaryotic-gene-regulation",
+		"title": "Controlling gene expression in eukaryotes",
+		"topic": "Cellular control",
+		"specRefs": ["6.1.1(b)"],
+		"questions": [
+			{"id": "eukaryotic-gene-regulation-1", "command": "State", "prompt": "State the role of transcription factors.", "answer": "They bind to DNA to switch transcription of genes on or off (increase or decrease its rate).", "status": "draft"},
+			{"id": "eukaryotic-gene-regulation-2", "command": "Define", "prompt": "Define intron.", "answer": "A non-coding sequence of DNA or primary mRNA within a gene.", "status": "draft"},
+			{"id": "eukaryotic-gene-regulation-3", "command": "Describe", "prompt": "Describe how primary mRNA is changed to produce mature mRNA.", "answer": "Introns are removed and the exons are joined together (splicing).", "status": "draft"},
+			{"id": "eukaryotic-gene-regulation-4", "command": "Name", "prompt": "Name the molecule that activates some proteins after translation.", "answer": "Cyclic AMP (cAMP).", "status": "draft"},
+			{"id": "eukaryotic-gene-regulation-5", "command": "State", "prompt": "State the level of gene control at which introns are removed from mRNA.", "answer": "Post-transcriptional.", "status": "draft"}
+		]
+	},
+	{
+		"id": "homeobox-hox-genes",
+		"title": "Homeobox and Hox genes",
+		"topic": "Cellular control",
+		"specRefs": ["6.1.1(c)"],
+		"questions": [
+			{"id": "homeobox-hox-genes-1", "command": "State", "prompt": "State the role of Hox genes.", "answer": "They control the development of the body plan.", "status": "draft"},
+			{"id": "homeobox-hox-genes-2", "command": "Name", "prompt": "Name the larger group of genes of which Hox genes are a subset.", "answer": "Homeobox genes.", "status": "draft"},
+			{"id": "homeobox-hox-genes-3", "command": "Explain", "prompt": "Explain what is meant by saying that homeobox sequences are highly conserved.", "answer": "They have changed very little during evolution, so are very similar in different organisms.", "status": "draft"},
+			{"id": "homeobox-hox-genes-4", "command": "Name", "prompt": "Name three kingdoms whose members share similar homeobox sequences.", "answer": "Plants, animals and fungi.", "status": "draft"},
+			{"id": "homeobox-hox-genes-5", "command": "Explain", "prompt": "Explain why a mutation in a Hox gene can have large effects.", "answer": "Hox genes regulate the expression of many other genes, so body parts may develop abnormally or in the wrong place.", "status": "draft"}
+		]
+	},
+	{
+		"id": "apoptosis-body-form",
+		"title": "Mitosis and apoptosis in development",
+		"topic": "Cellular control",
+		"specRefs": ["6.1.1(d)"],
+		"questions": [
+			{"id": "apoptosis-body-form-1", "command": "Define", "prompt": "Define apoptosis.", "answer": "Programmed cell death.", "status": "draft"},
+			{"id": "apoptosis-body-form-2", "command": "State", "prompt": "State the role of mitosis in the development of body form.", "answer": "It produces more genetically identical cells for growth.", "status": "draft"},
+			{"id": "apoptosis-body-form-3", "command": "Give", "prompt": "Give one example of apoptosis shaping body form.", "answer": "One of: separation of fingers or toes; loss of a tadpole's tail.", "status": "draft"},
+			{"id": "apoptosis-body-form-4", "command": "Describe", "prompt": "Describe two events that occur in a cell during apoptosis.", "answer": "Any two: enzymes break down the cytoskeleton; chromatin condenses and DNA fragments; blebs form; vesicles are engulfed by phagocytes.", "status": "draft"},
+			{"id": "apoptosis-body-form-5", "command": "Name", "prompt": "Name two types of stimulus that genes controlling the cell cycle and apoptosis respond to.", "answer": "Internal stimuli (such as DNA damage) and external stimuli (such as stress or hormones).", "status": "draft"}
+		]
+	},
+	{
+		"id": "phenotypic-variation-causes",
+		"title": "Genes, environment and phenotype",
+		"topic": "Patterns of inheritance",
+		"specRefs": ["6.1.2(a)(i)"],
+		"questions": [
+			{"id": "phenotypic-variation-causes-1", "command": "Define", "prompt": "Define phenotype.", "answer": "The observable characteristics of an organism, resulting from its genotype and environment.", "status": "draft"},
+			{"id": "phenotypic-variation-causes-2", "command": "Define", "prompt": "Define etiolation.", "answer": "The growth of a plant in too little light, giving long, weak, pale stems and small yellow leaves.", "status": "draft"},
+			{"id": "phenotypic-variation-causes-3", "command": "Explain", "prompt": "Explain why an etiolated plant is pale or yellow.", "answer": "Without enough light it does not produce chlorophyll.", "status": "draft"},
+			{"id": "phenotypic-variation-causes-4", "command": "Give", "prompt": "Give one example of diet affecting the phenotype of an animal.", "answer": "E.g. body mass depends on food intake; height is reduced by poor nutrition.", "status": "draft"},
+			{"id": "phenotypic-variation-causes-5", "command": "Explain", "prompt": "Explain why two genetically identical plants grown in different soils may look different.", "answer": "Their environments differ (e.g. mineral ion supply), which changes their phenotypes.", "status": "draft"}
+		]
+	},
+	{
+		"id": "sexual-reproduction-variation",
+		"title": "Variation from sexual reproduction",
+		"topic": "Patterns of inheritance",
+		"specRefs": ["6.1.2(a)(ii)"],
+		"questions": [
+			{"id": "sexual-reproduction-variation-1", "command": "Name", "prompt": "Name the type of cell division that produces genetically different gametes in animals.", "answer": "Meiosis.", "status": "draft"},
+			{"id": "sexual-reproduction-variation-2", "command": "Name", "prompt": "Name the process in meiosis that exchanges alleles between non-sister chromatids.", "answer": "Crossing over.", "status": "draft"},
+			{"id": "sexual-reproduction-variation-3", "command": "State", "prompt": "State the stage of meiosis in which independent assortment of homologous chromosomes occurs.", "answer": "Metaphase I.", "status": "draft"},
+			{"id": "sexual-reproduction-variation-4", "command": "Explain", "prompt": "Explain how fertilisation increases genetic variation.", "answer": "Any male gamete can fuse with any female gamete (random fusion), giving new combinations of alleles.", "status": "draft"},
+			{"id": "sexual-reproduction-variation-5", "command": "Explain", "prompt": "Explain how independent assortment increases genetic variation.", "answer": "Homologous pairs line up randomly, so gametes receive different mixtures of maternal and paternal chromosomes.", "status": "draft"}
+		]
+	},
+	{
+		"id": "monogenic-inheritance",
+		"title": "Monogenic inheritance",
+		"topic": "Patterns of inheritance",
+		"specRefs": ["6.1.2(b)(i)"],
+		"questions": [
+			{"id": "monogenic-inheritance-1", "command": "Define", "prompt": "Define allele.", "answer": "A different version of the same gene.", "status": "draft"},
+			{"id": "monogenic-inheritance-2", "command": "Define", "prompt": "Define homozygous.", "answer": "Having two identical alleles of a gene.", "status": "draft"},
+			{"id": "monogenic-inheritance-3", "command": "Define", "prompt": "Define recessive allele.", "answer": "An allele expressed in the phenotype only when no dominant allele is present.", "status": "draft"},
+			{"id": "monogenic-inheritance-4", "command": "State", "prompt": "State the expected phenotype ratio from crossing a heterozygote with a homozygous recessive organism.", "answer": "1 : 1.", "status": "draft"},
+			{"id": "monogenic-inheritance-5", "command": "Calculate", "prompt": "Calculate the expected number of white-flowered offspring out of 200 from Rr × Rr, where R (red) is dominant to r (white).", "answer": "50 (¼ × 200).", "status": "draft"}
+		]
+	},
+	{
+		"id": "codominance-multiple-alleles",
+		"title": "Codominance and multiple alleles",
+		"topic": "Patterns of inheritance",
+		"specRefs": ["6.1.2(b)(i)"],
+		"questions": [
+			{"id": "codominance-multiple-alleles-1", "command": "Define", "prompt": "Define codominance.", "answer": "Both alleles are expressed in the phenotype of a heterozygote.", "status": "draft"},
+			{"id": "codominance-multiple-alleles-2", "command": "Define", "prompt": "Define multiple alleles.", "answer": "A gene with more than two alleles in the population.", "status": "draft"},
+			{"id": "codominance-multiple-alleles-3", "command": "State", "prompt": "State the genotype of a person with blood group AB.", "answer": "IᴬIᴮ.", "status": "draft"},
+			{"id": "codominance-multiple-alleles-4", "command": "State", "prompt": "State the two possible genotypes of a person with blood group A.", "answer": "IᴬIᴬ and IᴬIᴼ.", "status": "draft"},
+			{"id": "codominance-multiple-alleles-5", "command": "State", "prompt": "State the probability that parents with genotypes IᴬIᴼ and IᴮIᴼ have a child with blood group O.", "answer": "¼ (25%, 0.25).", "status": "draft"}
+		]
+	},
+	{
+		"id": "dihybrid-inheritance",
+		"title": "Dihybrid inheritance",
+		"topic": "Patterns of inheritance",
+		"specRefs": ["6.1.2(b)(i)"],
+		"questions": [
+			{"id": "dihybrid-inheritance-1", "command": "State", "prompt": "State what is meant by dihybrid inheritance.", "answer": "The inheritance of two different genes at the same time.", "status": "draft"},
+			{"id": "dihybrid-inheritance-2", "command": "Name", "prompt": "Name the four types of gamete produced by an AaBb organism when the genes are unlinked.", "answer": "AB, Ab, aB and ab.", "status": "draft"},
+			{"id": "dihybrid-inheritance-3", "command": "State", "prompt": "State the expected phenotype ratio from AaBb × AaBb with unlinked genes and complete dominance.", "answer": "9 : 3 : 3 : 1.", "status": "draft"},
+			{"id": "dihybrid-inheritance-4", "command": "State", "prompt": "State the expected phenotype ratio from a dihybrid test cross, AaBb × aabb, with unlinked genes and complete dominance.", "answer": "1 : 1 : 1 : 1.", "status": "draft"},
+			{"id": "dihybrid-inheritance-5", "command": "Calculate", "prompt": "Calculate the expected number of aabb offspring out of 160 from AaBb × AaBb, where the genes are unlinked.", "answer": "10 (1/16 × 160).", "status": "draft"}
+		]
+	},
+	{
+		"id": "sex-linkage",
+		"title": "Sex linkage",
+		"topic": "Patterns of inheritance",
+		"specRefs": ["6.1.2(b)(i)", "6.1.2(b)(ii)"],
+		"questions": [
+			{"id": "sex-linkage-1", "command": "Define", "prompt": "Define sex-linked gene.", "answer": "A gene located on a sex chromosome.", "status": "draft"},
+			{"id": "sex-linkage-2", "command": "Explain", "prompt": "Explain why males are more likely than females to show an X-linked recessive condition.", "answer": "Males have only one X chromosome, so a single recessive allele is expressed.", "status": "draft"},
+			{"id": "sex-linkage-3", "command": "Explain", "prompt": "Explain why a man cannot pass an X-linked allele to his son.", "answer": "A son receives the Y chromosome, not the X chromosome, from his father.", "status": "draft"},
+			{"id": "sex-linkage-4", "command": "State", "prompt": "State what is meant by a carrier of an X-linked recessive condition.", "answer": "A heterozygous female who does not show the condition but can pass on the allele.", "status": "draft"},
+			{"id": "sex-linkage-5", "command": "State", "prompt": "State the probability that a carrier mother and an unaffected father have a child who is an affected son (X-linked recessive).", "answer": "¼ (25%, 0.25).", "status": "draft"}
+		]
+	},
+	{
+		"id": "autosomal-linkage",
+		"title": "Autosomal linkage",
+		"topic": "Patterns of inheritance",
+		"specRefs": ["6.1.2(b)(ii)"],
+		"questions": [
+			{"id": "autosomal-linkage-1", "command": "Define", "prompt": "Define autosomal linkage.", "answer": "Two or more genes located on the same autosome, so their alleles tend to be inherited together.", "status": "draft"},
+			{"id": "autosomal-linkage-2", "command": "Explain", "prompt": "Explain why linked genes do not give the expected 9 : 3 : 3 : 1 ratio.", "answer": "They are on the same chromosome so do not assort independently; parental combinations are more common.", "status": "draft"},
+			{"id": "autosomal-linkage-3", "command": "Name", "prompt": "Name the process that produces recombinant gametes from linked genes.", "answer": "Crossing over.", "status": "draft"},
+			{"id": "autosomal-linkage-4", "command": "State", "prompt": "State the effect on the number of recombinant offspring of two linked genes being closer together.", "answer": "There are fewer recombinants.", "status": "draft"},
+			{"id": "autosomal-linkage-5", "command": "Calculate", "prompt": "Calculate the percentage of recombinant offspring when 30 of 200 offspring are recombinants.", "answer": "15% (30 ÷ 200 × 100).", "status": "draft"}
+		]
+	},
+	{
+		"id": "epistasis",
+		"title": "Epistasis",
+		"topic": "Patterns of inheritance",
+		"specRefs": ["6.1.2(b)(ii)"],
+		"questions": [
+			{"id": "epistasis-1", "command": "Define", "prompt": "Define epistasis.", "answer": "The interaction of genes at different loci in which one gene masks or suppresses the expression of another.", "status": "draft"},
+			{"id": "epistasis-2", "command": "State", "prompt": "State the F₂ ratio typical of recessive epistasis.", "answer": "9 : 3 : 4.", "status": "draft"},
+			{"id": "epistasis-3", "command": "State", "prompt": "State the F₂ ratio typical of dominant epistasis.", "answer": "12 : 3 : 1.", "status": "draft"},
+			{"id": "epistasis-4", "command": "State", "prompt": "State the F₂ ratio expected when two genes each need a dominant allele to produce a pigment.", "answer": "9 : 7 (pigmented : unpigmented).", "status": "draft"},
+			{"id": "epistasis-5", "command": "Calculate", "prompt": "Calculate the expected number of unpigmented offspring out of 160 from a cross that gives a 9 : 7 ratio of pigmented : unpigmented.", "answer": "70 (7/16 × 160).", "status": "draft"}
+		]
+	},
+	{
+		"id": "chi-squared-test",
+		"title": "The chi-squared test",
+		"topic": "Patterns of inheritance",
+		"specRefs": ["6.1.2(c)"],
+		"questions": [
+			{"id": "chi-squared-test-1", "command": "State", "prompt": "State when the chi-squared test is used to analyse the results of a genetic cross.", "answer": "To test whether the difference between observed and expected numbers in categories is significant.", "status": "draft"},
+			{"id": "chi-squared-test-2", "command": "State", "prompt": "State the null hypothesis for a chi-squared test on the results of a genetic cross.", "answer": "There is no significant difference between the observed and expected results.", "status": "draft"},
+			{"id": "chi-squared-test-3", "command": "State", "prompt": "State the number of degrees of freedom when there are four phenotype categories.", "answer": "3.", "status": "draft"},
+			{"id": "chi-squared-test-4", "command": "State", "prompt": "State the conclusion when chi-squared is greater than the critical value at p = 0.05.", "answer": "The difference is significant (under 5% probability it is due to chance), so reject the null hypothesis.", "status": "draft"},
+			{"id": "chi-squared-test-5", "command": "Calculate", "prompt": "Calculate χ² = Σ (O − E)² ÷ E for observed numbers 60 and 40, each with an expected number of 50.", "answer": "4.0 (100 ÷ 50 + 100 ÷ 50).", "status": "draft"}
+		]
+	},
+	{
+		"id": "continuous-discontinuous-genetics",
+		"title": "Genetic basis of continuous and discontinuous variation",
+		"topic": "Patterns of inheritance",
+		"specRefs": ["6.1.2(d)"],
+		"questions": [
+			{"id": "continuous-discontinuous-genetics-1", "command": "State", "prompt": "State how many genes usually control a characteristic showing discontinuous variation.", "answer": "One or a few.", "status": "draft"},
+			{"id": "continuous-discontinuous-genetics-2", "command": "State", "prompt": "State how many genes usually control a characteristic showing continuous variation.", "answer": "Many (it is polygenic).", "status": "draft"},
+			{"id": "continuous-discontinuous-genetics-3", "command": "Give", "prompt": "Give one human example of discontinuous variation.", "answer": "E.g. ABO blood group.", "status": "draft"},
+			{"id": "continuous-discontinuous-genetics-4", "command": "Describe", "prompt": "Describe the effect of the environment on characteristics showing continuous variation.", "answer": "It often has a large effect, unlike on most discontinuous characteristics.", "status": "draft"},
+			{"id": "continuous-discontinuous-genetics-5", "command": "Explain", "prompt": "Explain why a polygenic characteristic shows a range of phenotypes.", "answer": "Many genes each have a small, additive effect, giving many possible combinations.", "status": "draft"}
+		]
+	},
+	{
+		"id": "stabilising-directional-selection",
+		"title": "Stabilising and directional selection",
+		"topic": "Patterns of inheritance",
+		"specRefs": ["6.1.2(e)"],
+		"questions": [
+			{"id": "stabilising-directional-selection-1", "command": "Name", "prompt": "Name the type of selection that favours the average phenotype.", "answer": "Stabilising selection.", "status": "draft"},
+			{"id": "stabilising-directional-selection-2", "command": "Name", "prompt": "Name the type of selection that favours one extreme phenotype.", "answer": "Directional selection.", "status": "draft"},
+			{"id": "stabilising-directional-selection-3", "command": "Describe", "prompt": "Describe the effect of stabilising selection on the mean and range of a characteristic.", "answer": "The mean stays the same and the range (standard deviation) decreases.", "status": "draft"},
+			{"id": "stabilising-directional-selection-4", "command": "State", "prompt": "State the type of environment in which directional selection is likely.", "answer": "A changing environment (a new selection pressure).", "status": "draft"},
+			{"id": "stabilising-directional-selection-5", "command": "Name", "prompt": "Name the type of selection shown when babies of intermediate birth mass are most likely to survive.", "answer": "Stabilising selection.", "status": "draft"}
+		]
+	},
+	{
+		"id": "genetic-drift-bottleneck-founder",
+		"title": "Genetic drift, bottlenecks and the founder effect",
+		"topic": "Patterns of inheritance",
+		"specRefs": ["6.1.2(e)"],
+		"questions": [
+			{"id": "genetic-drift-bottleneck-founder-1", "command": "Define", "prompt": "Define genetic drift.", "answer": "A change in allele frequencies in a population due to chance.", "status": "draft"},
+			{"id": "genetic-drift-bottleneck-founder-2", "command": "Explain", "prompt": "Explain why genetic drift has a greater effect in small populations.", "answer": "Chance events change a larger proportion of the alleles, so alleles are more easily lost.", "status": "draft"},
+			{"id": "genetic-drift-bottleneck-founder-3", "command": "Define", "prompt": "Define genetic bottleneck.", "answer": "A large, sharp reduction in population size that reduces genetic diversity.", "status": "draft"},
+			{"id": "genetic-drift-bottleneck-founder-4", "command": "Define", "prompt": "Define founder effect.", "answer": "Reduced genetic diversity when a few individuals leave a population and start a new one.", "status": "draft"},
+			{"id": "genetic-drift-bottleneck-founder-5", "command": "State", "prompt": "State the effect of a genetic bottleneck on the gene pool.", "answer": "It is smaller: alleles are lost and allele frequencies change.", "status": "draft"}
+		]
+	},
+	{
+		"id": "hardy-weinberg-principle",
+		"title": "The Hardy-Weinberg principle",
+		"topic": "Patterns of inheritance",
+		"specRefs": ["6.1.2(f)"],
+		"questions": [
+			{"id": "hardy-weinberg-principle-1", "command": "State", "prompt": "State three assumptions of the Hardy-Weinberg principle.", "answer": "Any three: large population; random mating; no mutation; no selection; no migration.", "status": "draft"},
+			{"id": "hardy-weinberg-principle-2", "command": "State", "prompt": "State what p represents in the Hardy-Weinberg equations.", "answer": "The frequency of the dominant allele.", "status": "draft"},
+			{"id": "hardy-weinberg-principle-3", "command": "State", "prompt": "State what 2pq represents in the Hardy-Weinberg equations.", "answer": "The frequency of heterozygotes.", "status": "draft"},
+			{"id": "hardy-weinberg-principle-4", "command": "State", "prompt": "State what q² represents in the Hardy-Weinberg equations.", "answer": "The frequency of the homozygous recessive genotype.", "status": "draft"},
+			{"id": "hardy-weinberg-principle-5", "command": "Calculate", "prompt": "Calculate the heterozygote frequency if q² = 0.04. Use p + q = 1 and p² + 2pq + q² = 1.", "answer": "0.32 (q = 0.2, p = 0.8, 2 × 0.8 × 0.2).", "status": "draft"}
+		]
+	},
+	{
+		"id": "isolating-mechanisms-speciation",
+		"title": "Isolation and speciation",
+		"topic": "Patterns of inheritance",
+		"specRefs": ["6.1.2(g)"],
+		"questions": [
+			{"id": "isolating-mechanisms-speciation-1", "command": "Define", "prompt": "Define species.", "answer": "A group of similar organisms that can interbreed to produce fertile offspring.", "status": "draft"},
+			{"id": "isolating-mechanisms-speciation-2", "command": "Name", "prompt": "Name the type of speciation caused by geographical isolation.", "answer": "Allopatric speciation.", "status": "draft"},
+			{"id": "isolating-mechanisms-speciation-3", "command": "Name", "prompt": "Name the type of speciation that occurs in populations living in the same area.", "answer": "Sympatric speciation.", "status": "draft"},
+			{"id": "isolating-mechanisms-speciation-4", "command": "Give", "prompt": "Give two ways in which populations in the same area may be reproductively isolated.", "answer": "Any two: different breeding seasons; different courtship behaviour; incompatible genitalia; gametes cannot fuse; infertile hybrids.", "status": "draft"},
+			{"id": "isolating-mechanisms-speciation-5", "command": "Explain", "prompt": "Explain why isolation is needed for two populations to become separate species.", "answer": "It stops gene flow, so genetic differences accumulate until they cannot interbreed to give fertile offspring.", "status": "draft"}
+		]
+	},
+	{
+		"id": "artificial-selection",
+		"title": "Artificial selection",
+		"topic": "Patterns of inheritance",
+		"specRefs": ["6.1.2(h)(i)"],
+		"questions": [
+			{"id": "artificial-selection-1", "command": "Define", "prompt": "Define artificial selection.", "answer": "Humans choosing organisms with desired characteristics to breed, over many generations.", "status": "draft"},
+			{"id": "artificial-selection-2", "command": "Describe", "prompt": "Describe the main steps in selective breeding, after the desired characteristic has been chosen.", "answer": "Breed the individuals that show it best; select the best offspring; repeat over many generations.", "status": "draft"},
+			{"id": "artificial-selection-3", "command": "Give", "prompt": "Give one characteristic selected for in dairy cattle.", "answer": "E.g. high milk yield (or long lactation, docility, resistance to mastitis).", "status": "draft"},
+			{"id": "artificial-selection-4", "command": "Give", "prompt": "Give one characteristic selected for in bread wheat.", "answer": "E.g. high yield, short strong stems, disease resistance or high gluten content.", "status": "draft"},
+			{"id": "artificial-selection-5", "command": "Explain", "prompt": "Explain why wild types of crop plants should be conserved.", "answer": "They are a genetic resource: alleles such as disease resistance can be bred back into crops.", "status": "draft"}
+		]
+	},
+	{
+		"id": "artificial-selection-ethics",
+		"title": "Ethics of artificial selection",
+		"topic": "Patterns of inheritance",
+		"specRefs": ["6.1.2(h)(ii)"],
+		"questions": [
+			{"id": "artificial-selection-ethics-1", "command": "Define", "prompt": "Define inbreeding.", "answer": "Breeding between closely related individuals.", "status": "draft"},
+			{"id": "artificial-selection-ethics-2", "command": "Explain", "prompt": "Explain why inbreeding can harm health.", "answer": "It increases homozygosity, so harmful recessive alleles are more likely to be expressed.", "status": "draft"},
+			{"id": "artificial-selection-ethics-3", "command": "Give", "prompt": "Give one health problem caused by selective breeding in dogs.", "answer": "E.g. breathing difficulty in pugs or bulldogs; hip problems in German shepherds.", "status": "draft"},
+			{"id": "artificial-selection-ethics-4", "command": "Give", "prompt": "Give one welfare concern about selecting broiler chickens for very fast growth.", "answer": "E.g. legs cannot support their mass, or heart failure.", "status": "draft"},
+			{"id": "artificial-selection-ethics-5", "command": "Suggest", "prompt": "Suggest how a dog breeder could reduce the harm caused by inbreeding.", "answer": "E.g. outcross to less related dogs; screen parents genetically; do not breed from affected dogs.", "status": "draft"}
+		]
+	}
+]
