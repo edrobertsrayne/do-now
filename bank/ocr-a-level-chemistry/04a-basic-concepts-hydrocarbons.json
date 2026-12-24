@@ -5,7 +5,13 @@
 		"topic": "Basic concepts of organic chemistry",
 		"specRefs": ["4.1.1(a)"],
 		"prerequisites": ["covalent-bonding"],
-		"questions": []
+		"questions": [
+			{"id": "organic-nomenclature-1", "command": "Name", "prompt": "Name the alkane CH₃CH(CH₃)CH₂CH₃.", "answer": "2-Methylbutane.", "status": "draft"},
+			{"id": "organic-nomenclature-2", "command": "Name", "prompt": "Name the compound CH₃CH₂CH(OH)CH₃.", "answer": "Butan-2-ol.", "status": "draft"},
+			{"id": "organic-nomenclature-3", "command": "Name", "prompt": "Name the compound CH₃CHBrCH₂Cl.", "answer": "2-Bromo-1-chloropropane.", "status": "draft"},
+			{"id": "organic-nomenclature-4", "command": "State", "prompt": "State the structural formula of 2,2-dimethylpropane.", "answer": "C(CH₃)₄.", "status": "draft"},
+			{"id": "organic-nomenclature-5", "command": "State", "prompt": "State the name of the alkyl group C₂H₅–.", "answer": "Ethyl.", "status": "draft"}
+		]
 	},
 	{
 		"id": "organic-formulae",
@@ -13,7 +19,13 @@
 		"topic": "Basic concepts of organic chemistry",
 		"specRefs": ["4.1.1(b)", "4.1.1(d)"],
 		"prerequisites": ["organic-nomenclature", "empirical-molecular-formulae"],
-		"questions": []
+		"questions": [
+			{"id": "organic-formulae-1", "command": "State", "prompt": "State the general formula of the alkanes.", "answer": "CₙH₂ₙ₊₂.", "status": "draft"},
+			{"id": "organic-formulae-2", "command": "Define", "prompt": "Define the term empirical formula.", "answer": "The simplest whole number ratio of atoms of each element present in a compound.", "status": "draft"},
+			{"id": "organic-formulae-3", "command": "Define", "prompt": "Define the term molecular formula.", "answer": "The actual number of atoms of each element in a molecule.", "status": "draft"},
+			{"id": "organic-formulae-4", "command": "State", "prompt": "State what a displayed formula shows.", "answer": "The relative positioning of all the atoms and all the bonds between them.", "status": "draft"},
+			{"id": "organic-formulae-5", "command": "State", "prompt": "State the molecular and empirical formulae of cyclohexane.", "answer": "Molecular: C₆H₁₂. Empirical: CH₂.", "status": "draft"}
+		]
 	},
 	{
 		"id": "functional-groups-homologous-series",
@@ -21,7 +33,13 @@
 		"topic": "Basic concepts of organic chemistry",
 		"specRefs": ["4.1.1(c)", "4.1.1(d)"],
 		"prerequisites": ["organic-formulae"],
-		"questions": []
+		"questions": [
+			{"id": "functional-groups-homologous-series-1", "command": "Define", "prompt": "Define the term homologous series.", "answer": "A series of organic compounds with the same functional group, in which each successive member differs by CH₂.", "status": "draft"},
+			{"id": "functional-groups-homologous-series-2", "command": "Define", "prompt": "Define the term functional group.", "answer": "A group of atoms responsible for the characteristic reactions of a compound.", "status": "draft"},
+			{"id": "functional-groups-homologous-series-3", "command": "Define", "prompt": "Define the term aliphatic.", "answer": "A compound containing carbon and hydrogen joined in straight chains, branched chains or non-aromatic rings.", "status": "draft"},
+			{"id": "functional-groups-homologous-series-4", "command": "Define", "prompt": "Define the term alicyclic.", "answer": "An aliphatic compound arranged in non-aromatic rings, with or without side chains.", "status": "draft"},
+			{"id": "functional-groups-homologous-series-5", "command": "Define", "prompt": "Define the term saturated.", "answer": "Containing single carbon–carbon bonds only.", "status": "draft"}
+		]
 	},
 	{
 		"id": "structural-isomerism",
@@ -29,7 +47,13 @@
 		"topic": "Basic concepts of organic chemistry",
 		"specRefs": ["4.1.1(e)"],
 		"prerequisites": ["functional-groups-homologous-series"],
-		"questions": []
+		"questions": [
+			{"id": "structural-isomerism-1", "command": "Define", "prompt": "Define the term structural isomers.", "answer": "Compounds with the same molecular formula but different structural formulae.", "status": "draft"},
+			{"id": "structural-isomerism-2", "command": "State", "prompt": "State the number of structural isomers with the molecular formula C₅H₁₂.", "answer": "3 (pentane, 2-methylbutane and 2,2-dimethylpropane).", "status": "draft"},
+			{"id": "structural-isomerism-3", "command": "State", "prompt": "State the number of structural isomers with the molecular formula C₄H₉Br.", "answer": "4.", "status": "draft"},
+			{"id": "structural-isomerism-4", "command": "Name", "prompt": "Name the two alcohols with the molecular formula C₃H₈O.", "answer": "Propan-1-ol and propan-2-ol.", "status": "draft"},
+			{"id": "structural-isomerism-5", "command": "Name", "prompt": "Name the aldehyde and the ketone with the molecular formula C₃H₆O.", "answer": "Propanal and propanone.", "status": "draft"}
+		]
 	},
 	{
 		"id": "bond-fission-curly-arrows",
@@ -37,7 +61,13 @@
 		"topic": "Basic concepts of organic chemistry",
 		"specRefs": ["4.1.1(f)", "4.1.1(g)", "4.1.1(h)", "4.1.1(i)"],
 		"prerequisites": ["covalent-bonding", "electronegativity-polarity"],
-		"questions": []
+		"questions": [
+			{"id": "bond-fission-curly-arrows-1", "command": "Define", "prompt": "Define homolytic fission.", "answer": "Breaking of a covalent bond in which each bonded atom receives one electron from the bonding pair, forming two radicals.", "status": "draft"},
+			{"id": "bond-fission-curly-arrows-2", "command": "Define", "prompt": "Define heterolytic fission.", "answer": "Breaking of a covalent bond in which one of the bonded atoms receives both electrons from the bonding pair.", "status": "draft"},
+			{"id": "bond-fission-curly-arrows-3", "command": "Define", "prompt": "Define the term radical.", "answer": "A species with an unpaired electron.", "status": "draft"},
+			{"id": "bond-fission-curly-arrows-4", "command": "State", "prompt": "State what a curly arrow represents in a reaction mechanism.", "answer": "The movement of a pair of electrons.", "status": "draft"},
+			{"id": "bond-fission-curly-arrows-5", "command": "State", "prompt": "State the type of particles formed by heterolytic fission of a neutral molecule.", "answer": "A positive ion (cation) and a negative ion (anion).", "status": "draft"}
+		]
 	},
 	{
 		"id": "alkane-properties",
@@ -45,7 +75,13 @@
 		"topic": "Alkanes",
 		"specRefs": ["4.1.2(a)", "4.1.2(b)", "4.1.2(c)"],
 		"prerequisites": ["functional-groups-homologous-series", "molecular-shapes", "london-dipole-forces"],
-		"questions": []
+		"questions": [
+			{"id": "alkane-properties-1", "command": "State", "prompt": "State the type of covalent bond in alkanes and how it forms.", "answer": "A σ-bond, formed by the direct (head-on) overlap of orbitals between the bonding atoms.", "status": "draft"},
+			{"id": "alkane-properties-2", "command": "State", "prompt": "State the shape and bond angle around each carbon atom in an alkane.", "answer": "Tetrahedral, 109.5°.", "status": "draft"},
+			{"id": "alkane-properties-3", "command": "Explain", "prompt": "Explain why the boiling points of the straight-chain alkanes increase with chain length.", "answer": "There is more surface contact and more electrons, so London forces are stronger and need more energy to overcome.", "status": "draft"},
+			{"id": "alkane-properties-4", "command": "Explain", "prompt": "Explain why a branched alkane has a lower boiling point than its straight-chain isomer.", "answer": "Branched molecules have fewer points of surface contact, so the London forces between them are weaker.", "status": "draft"},
+			{"id": "alkane-properties-5", "command": "State", "prompt": "State what rotation is possible about a C–C σ-bond.", "answer": "Free rotation.", "status": "draft"}
+		]
 	},
 	{
 		"id": "alkane-combustion",
@@ -53,7 +89,13 @@
 		"topic": "Alkanes",
 		"specRefs": ["4.1.2(d)", "4.1.2(e)"],
 		"prerequisites": ["alkane-properties", "reacting-quantities"],
-		"questions": []
+		"questions": [
+			{"id": "alkane-combustion-1", "command": "Explain", "prompt": "Explain why alkanes have low reactivity.", "answer": "The C–C and C–H σ-bonds have high bond enthalpies and have very low polarity.", "status": "draft"},
+			{"id": "alkane-combustion-2", "command": "State", "prompt": "State the products of the complete combustion of an alkane.", "answer": "Carbon dioxide and water.", "status": "draft"},
+			{"id": "alkane-combustion-3", "command": "State", "prompt": "State the condition that leads to incomplete combustion of an alkane.", "answer": "A limited supply of oxygen.", "status": "draft"},
+			{"id": "alkane-combustion-4", "command": "Explain", "prompt": "Explain why carbon monoxide is toxic.", "answer": "It binds to haemoglobin more strongly than oxygen does, so less oxygen is carried in the blood.", "status": "draft"},
+			{"id": "alkane-combustion-5", "command": "Balance", "prompt": "Balance this equation for complete combustion: C₃H₈ + O₂ → CO₂ + H₂O", "answer": "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O", "status": "draft"}
+		]
 	},
 	{
 		"id": "radical-substitution",
@@ -61,7 +103,13 @@
 		"topic": "Alkanes",
 		"specRefs": ["4.1.2(f)", "4.1.2(g)"],
 		"prerequisites": ["alkane-properties", "bond-fission-curly-arrows"],
-		"questions": []
+		"questions": [
+			{"id": "radical-substitution-1", "command": "State", "prompt": "State the condition needed for methane to react with chlorine.", "answer": "Ultraviolet radiation.", "status": "draft"},
+			{"id": "radical-substitution-2", "command": "Name", "prompt": "Name the three stages of the radical substitution mechanism.", "answer": "Initiation, propagation and termination.", "status": "draft"},
+			{"id": "radical-substitution-3", "command": "State", "prompt": "State the type of bond fission that occurs in Cl₂ in the initiation step.", "answer": "Homolytic fission.", "status": "draft"},
+			{"id": "radical-substitution-4", "command": "Write", "prompt": "Write the two propagation steps for the chlorination of methane to form chloromethane.", "answer": "CH₄ + Cl• → •CH₃ + HCl, then •CH₃ + Cl₂ → CH₃Cl + Cl•.", "status": "draft"},
+			{"id": "radical-substitution-5", "command": "State", "prompt": "State two limitations of radical substitution in organic synthesis.", "answer": "Further substitution can occur, and substitution can occur at different positions on a carbon chain, giving a mixture of products.", "status": "draft"}
+		]
 	},
 	{
 		"id": "alkene-bonding",
@@ -69,7 +117,13 @@
 		"topic": "Alkenes",
 		"specRefs": ["4.1.3(a)", "4.1.3(b)", "4.1.3(e)"],
 		"prerequisites": ["alkane-properties"],
-		"questions": []
+		"questions": [
+			{"id": "alkene-bonding-1", "command": "Describe", "prompt": "Describe how a π-bond forms.", "answer": "By the sideways overlap of adjacent p-orbitals, above and below the bonding carbon atoms.", "status": "draft"},
+			{"id": "alkene-bonding-2", "command": "State", "prompt": "State the shape and bond angle around each carbon atom of a C=C bond.", "answer": "Trigonal planar, 120°.", "status": "draft"},
+			{"id": "alkene-bonding-3", "command": "State", "prompt": "State the types of bond that make up a C=C double bond.", "answer": "One σ-bond and one π-bond.", "status": "draft"},
+			{"id": "alkene-bonding-4", "command": "Explain", "prompt": "Explain why there is restricted rotation about a C=C bond.", "answer": "The π-bond fixes the carbon atoms in position, as rotation would break the sideways overlap of the p-orbitals.", "status": "draft"},
+			{"id": "alkene-bonding-5", "command": "Explain", "prompt": "Explain why alkenes are more reactive than alkanes.", "answer": "The π-bond has a lower bond enthalpy than the σ-bond, so it breaks more readily.", "status": "draft"}
+		]
 	},
 	{
 		"id": "e-z-isomerism",
@@ -77,7 +131,13 @@
 		"topic": "Alkenes",
 		"specRefs": ["4.1.3(c)", "4.1.3(d)"],
 		"prerequisites": ["alkene-bonding", "structural-isomerism"],
-		"questions": []
+		"questions": [
+			{"id": "e-z-isomerism-1", "command": "Define", "prompt": "Define the term stereoisomers.", "answer": "Compounds with the same structural formula but a different arrangement of atoms in space.", "status": "draft"},
+			{"id": "e-z-isomerism-2", "command": "State", "prompt": "State the two features a molecule needs to show E/Z isomerism.", "answer": "A C=C double bond and two different groups attached to each carbon atom of the double bond.", "status": "draft"},
+			{"id": "e-z-isomerism-3", "command": "State", "prompt": "State how priority is assigned to the groups on a C=C carbon atom in the Cahn–Ingold–Prelog rules.", "answer": "The atom with the higher atomic number, at the first point of difference, has the higher priority.", "status": "draft"},
+			{"id": "e-z-isomerism-4", "command": "State", "prompt": "State the arrangement of the higher priority groups in a Z isomer.", "answer": "They are on the same side of the double bond.", "status": "draft"},
+			{"id": "e-z-isomerism-5", "command": "State", "prompt": "State the condition for E/Z isomers to be described as cis and trans isomers.", "answer": "One of the groups on each carbon atom of the C=C bond is the same (for example, hydrogen).", "status": "draft"}
+		]
 	},
 	{
 		"id": "alkene-addition-reactions",
@@ -85,7 +145,13 @@
 		"topic": "Alkenes",
 		"specRefs": ["4.1.3(f)", "1.2.2(d)(iii)"],
 		"prerequisites": ["alkene-bonding"],
-		"questions": []
+		"questions": [
+			{"id": "alkene-addition-reactions-1", "command": "State", "prompt": "State the reagent and catalyst used to convert an alkene into an alkane.", "answer": "Hydrogen, with a nickel catalyst.", "status": "draft"},
+			{"id": "alkene-addition-reactions-2", "command": "State", "prompt": "State the reagent and catalyst used to convert an alkene into an alcohol.", "answer": "Steam, with an acid catalyst such as H₃PO₄.", "status": "draft"},
+			{"id": "alkene-addition-reactions-3", "command": "Describe", "prompt": "Describe the test for an alkene and the positive result.", "answer": "Add bromine water: it changes from orange to colourless.", "status": "draft"},
+			{"id": "alkene-addition-reactions-4", "command": "Name", "prompt": "Name the product of the reaction of ethene with bromine.", "answer": "1,2-Dibromoethane.", "status": "draft"},
+			{"id": "alkene-addition-reactions-5", "command": "Name", "prompt": "Name the type of organic product formed when an alkene reacts with a hydrogen halide.", "answer": "A haloalkane.", "status": "draft"}
+		]
 	},
 	{
 		"id": "electrophilic-addition-mechanism",
@@ -93,7 +159,13 @@
 		"topic": "Alkenes",
 		"specRefs": ["4.1.3(g)", "4.1.3(h)", "4.1.3(i)"],
 		"prerequisites": ["alkene-addition-reactions", "bond-fission-curly-arrows"],
-		"questions": []
+		"questions": [
+			{"id": "electrophilic-addition-mechanism-1", "command": "Define", "prompt": "Define the term electrophile.", "answer": "An electron pair acceptor.", "status": "draft"},
+			{"id": "electrophilic-addition-mechanism-2", "command": "Name", "prompt": "Name the mechanism for the reaction of an alkene with hydrogen bromide.", "answer": "Electrophilic addition.", "status": "draft"},
+			{"id": "electrophilic-addition-mechanism-3", "command": "Name", "prompt": "Name the type of intermediate formed in electrophilic addition to an alkene.", "answer": "A carbocation.", "status": "draft"},
+			{"id": "electrophilic-addition-mechanism-4", "command": "Name", "prompt": "Name the major product of the reaction of propene with hydrogen bromide.", "answer": "2-Bromopropane.", "status": "draft"},
+			{"id": "electrophilic-addition-mechanism-5", "command": "Explain", "prompt": "Explain, using Markownikoff's rule, which carbocation gives the major product in an addition to an unsymmetrical alkene.", "answer": "The more stable one: tertiary is more stable than secondary, which is more stable than primary.", "status": "draft"}
+		]
 	},
 	{
 		"id": "addition-polymers",
@@ -101,7 +173,13 @@
 		"topic": "Alkenes",
 		"specRefs": ["4.1.3(j)"],
 		"prerequisites": ["alkene-addition-reactions"],
-		"questions": []
+		"questions": [
+			{"id": "addition-polymers-1", "command": "Name", "prompt": "Name the polymer formed from chloroethene.", "answer": "Poly(chloroethene).", "status": "draft"},
+			{"id": "addition-polymers-2", "command": "Name", "prompt": "Name the monomer used to make poly(propene).", "answer": "Propene.", "status": "draft"},
+			{"id": "addition-polymers-3", "command": "State", "prompt": "State the repeat unit of poly(ethene).", "answer": "–CH₂–CH₂–", "status": "draft"},
+			{"id": "addition-polymers-4", "command": "State", "prompt": "State the repeat unit of poly(propene).", "answer": "–CH₂–CH(CH₃)–", "status": "draft"},
+			{"id": "addition-polymers-5", "command": "Name", "prompt": "Name the monomer with repeat unit –CF₂–CF₂–.", "answer": "Tetrafluoroethene.", "status": "draft"}
+		]
 	},
 	{
 		"id": "polymer-waste-sustainability",
@@ -109,6 +187,12 @@
 		"topic": "Alkenes",
 		"specRefs": ["4.1.3(k)", "4.1.3(l)"],
 		"prerequisites": ["addition-polymers"],
-		"questions": []
+		"questions": [
+			{"id": "polymer-waste-sustainability-1", "command": "State", "prompt": "State how combustion of waste polymers can be made useful.", "answer": "The energy released is used to generate electricity (or heat).", "status": "draft"},
+			{"id": "polymer-waste-sustainability-2", "command": "State", "prompt": "State one use of waste polymers as a chemical resource other than combustion for energy.", "answer": "As an organic feedstock for making plastics and other organic chemicals.", "status": "draft"},
+			{"id": "polymer-waste-sustainability-3", "command": "Explain", "prompt": "Explain why the waste gases from burning PVC must be treated.", "answer": "Burning PVC releases toxic hydrogen chloride, which must be removed, for example by neutralising it with a base.", "status": "draft"},
+			{"id": "polymer-waste-sustainability-4", "command": "State", "prompt": "State two types of degradable polymer.", "answer": "Biodegradable and photodegradable polymers.", "status": "draft"},
+			{"id": "polymer-waste-sustainability-5", "command": "State", "prompt": "State one benefit of sorting and recycling polymers.", "answer": "It conserves finite fossil fuel resources (or reduces waste sent to landfill).", "status": "draft"}
+		]
 	}
 ]
