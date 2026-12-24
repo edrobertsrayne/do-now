@@ -5,7 +5,13 @@
 		"topic": "Enthalpy changes",
 		"specRefs": ["3.2.1(a)", "3.2.1(b)", "3.2.1(c)"],
 		"prerequisites": ["covalent-bonding"],
-		"questions": []
+		"questions": [
+			{"id": "exothermic-endothermic-profiles-1", "command": "State", "prompt": "State the sign of ΔH for an exothermic reaction.", "answer": "Negative.", "status": "draft"},
+			{"id": "exothermic-endothermic-profiles-2", "command": "State", "prompt": "State what happens to the temperature of the surroundings during an endothermic reaction.", "answer": "It decreases.", "status": "draft"},
+			{"id": "exothermic-endothermic-profiles-3", "command": "Define", "prompt": "Define activation energy.", "answer": "The minimum energy required for a reaction to take place.", "status": "draft"},
+			{"id": "exothermic-endothermic-profiles-4", "command": "State", "prompt": "State how the energy of the products compares with that of the reactants on an exothermic enthalpy profile diagram.", "answer": "The products are lower in energy than the reactants.", "status": "draft"},
+			{"id": "exothermic-endothermic-profiles-5", "command": "State", "prompt": "State whether bond breaking is exothermic or endothermic.", "answer": "Endothermic.", "status": "draft"}
+		]
 	},
 	{
 		"id": "standard-enthalpy-changes",
@@ -13,7 +19,13 @@
 		"topic": "Enthalpy changes",
 		"specRefs": ["3.2.1(d)"],
 		"prerequisites": ["exothermic-endothermic-profiles", "mole-molar-mass"],
-		"questions": []
+		"questions": [
+			{"id": "standard-enthalpy-changes-1", "command": "State", "prompt": "State the standard pressure and the temperature usually quoted for standard enthalpy changes.", "answer": "100 kPa and 298 K (25 °C).", "status": "draft"},
+			{"id": "standard-enthalpy-changes-2", "command": "Define", "prompt": "Define standard enthalpy change of formation.", "answer": "The enthalpy change when 1 mol of a compound is formed from its elements in their standard states, under standard conditions.", "status": "draft"},
+			{"id": "standard-enthalpy-changes-3", "command": "Define", "prompt": "Define standard enthalpy change of combustion.", "answer": "The enthalpy change when 1 mol of a substance is burned completely in oxygen, under standard conditions.", "status": "draft"},
+			{"id": "standard-enthalpy-changes-4", "command": "Define", "prompt": "Define standard enthalpy change of neutralisation.", "answer": "The enthalpy change when an acid and a base react to form 1 mol of H₂O(l), under standard conditions.", "status": "draft"},
+			{"id": "standard-enthalpy-changes-5", "command": "State", "prompt": "State the value of the standard enthalpy change of formation of O₂(g).", "answer": "0 kJ mol⁻¹ (it is an element in its standard state).", "status": "draft"}
+		]
 	},
 	{
 		"id": "calorimetry",
@@ -21,7 +33,14 @@
 		"topic": "Enthalpy changes",
 		"specRefs": ["3.2.1(e)", "3.2.1(h)", "1.1.4(c)", "1.1.4(e)", "1.2.2(a)"],
 		"prerequisites": ["standard-enthalpy-changes"],
-		"questions": []
+		"questions": [
+			{"id": "calorimetry-1", "command": "State", "prompt": "State what m represents when q = mcΔT is used for a reaction in aqueous solution.", "answer": "The mass of the solution (the substance changing temperature), not the mass of the solid added.", "status": "draft"},
+			{"id": "calorimetry-2", "command": "Calculate", "prompt": "Calculate the energy, in kJ, needed to raise the temperature of 50.0 g of water by 10.0 K (c = 4.18 J g⁻¹ K⁻¹). Give 3 significant figures.", "answer": "2.09 kJ.", "status": "draft"},
+			{"id": "calorimetry-3", "command": "Calculate", "prompt": "Calculate ΔH, in kJ mol⁻¹, when a reaction of 0.0500 mol releases 2.09 kJ of energy to the surroundings.", "answer": "−41.8 kJ mol⁻¹.", "status": "draft"},
+			{"id": "calorimetry-4", "command": "State", "prompt": "State one reason why an experimental enthalpy change of combustion is usually less exothermic than the data book value.", "answer": "Heat loss to the surroundings (accept incomplete combustion, evaporation of fuel or non-standard conditions).", "status": "draft"},
+			{"id": "calorimetry-5", "command": "State", "prompt": "State how the maximum temperature change is estimated from a cooling curve when a reaction is not instantaneous.", "answer": "Extrapolate the cooling line back to the time of mixing and read the temperature difference there.", "status": "draft"},
+			{"id": "calorimetry-6", "command": "Calculate", "prompt": "Calculate ΔH of neutralisation, in kJ mol⁻¹ to 3 significant figures, when 0.0250 mol of water forms and 50.0 g of solution rises by 6.8 K (c = 4.18 J g⁻¹ K⁻¹).", "answer": "−56.8 kJ mol⁻¹.", "status": "draft"}
+		]
 	},
 	{
 		"id": "bond-enthalpies",
@@ -29,7 +48,13 @@
 		"topic": "Enthalpy changes",
 		"specRefs": ["3.2.1(f)(i)", "3.2.1(f)(ii)", "3.2.1(f)(iii)"],
 		"prerequisites": ["standard-enthalpy-changes"],
-		"questions": []
+		"questions": [
+			{"id": "bond-enthalpies-1", "command": "Define", "prompt": "Define average bond enthalpy.", "answer": "The average enthalpy change when 1 mol of a given type of bond is broken in gaseous molecules.", "status": "draft"},
+			{"id": "bond-enthalpies-2", "command": "State", "prompt": "State the sign of a bond enthalpy.", "answer": "Positive (bond breaking is endothermic).", "status": "draft"},
+			{"id": "bond-enthalpies-3", "command": "State", "prompt": "State why an average bond enthalpy may differ from the value for that bond in a particular molecule.", "answer": "It is an average over the bond in many different molecules (environments).", "status": "draft"},
+			{"id": "bond-enthalpies-4", "command": "Calculate", "prompt": "Calculate ΔH for H₂(g) + Cl₂(g) → 2HCl(g). Bond enthalpies / kJ mol⁻¹: H–H 436, Cl–Cl 243, H–Cl 432.", "answer": "−185 kJ mol⁻¹.", "status": "draft"},
+			{"id": "bond-enthalpies-5", "command": "Calculate", "prompt": "Calculate ΔH for N₂(g) + 3H₂(g) → 2NH₃(g). Bond enthalpies / kJ mol⁻¹: N≡N 945, H–H 436, N–H 391.", "answer": "−93 kJ mol⁻¹.", "status": "draft"}
+		]
 	},
 	{
 		"id": "hess-law-cycles",
@@ -37,7 +62,13 @@
 		"topic": "Enthalpy changes",
 		"specRefs": ["3.2.1(g)", "3.2.1(h)"],
 		"prerequisites": ["calorimetry"],
-		"questions": []
+		"questions": [
+			{"id": "hess-law-cycles-1", "command": "State", "prompt": "State Hess' law.", "answer": "The enthalpy change of a reaction is independent of the route taken, provided the initial and final conditions are the same.", "status": "draft"},
+			{"id": "hess-law-cycles-2", "command": "State", "prompt": "State why the enthalpy change of formation of methane cannot be measured directly.", "answer": "Carbon and hydrogen do not react to give only methane (other hydrocarbons form and the reaction is difficult to carry out).", "status": "draft"},
+			{"id": "hess-law-cycles-3", "command": "Calculate", "prompt": "Calculate ΔH for CaCO₃(s) → CaO(s) + CO₂(g). ΔfH / kJ mol⁻¹: CaCO₃ −1207, CaO −635, CO₂ −394.", "answer": "+178 kJ mol⁻¹.", "status": "draft"},
+			{"id": "hess-law-cycles-4", "command": "Calculate", "prompt": "Calculate the enthalpy change of combustion of methane. ΔfH / kJ mol⁻¹: CH₄(g) −75, CO₂(g) −394, H₂O(l) −286.", "answer": "−891 kJ mol⁻¹.", "status": "draft"},
+			{"id": "hess-law-cycles-5", "command": "Calculate", "prompt": "Calculate the enthalpy change of formation of methane. ΔcH / kJ mol⁻¹: C(s) −394, H₂(g) −286, CH₄(g) −890.", "answer": "−76 kJ mol⁻¹.", "status": "draft"}
+		]
 	},
 	{
 		"id": "collision-theory-rate",
@@ -45,7 +76,13 @@
 		"topic": "Reaction rates",
 		"specRefs": ["3.2.2(a)", "3.2.2(b)", "1.1.3(d)"],
 		"prerequisites": ["exothermic-endothermic-profiles"],
-		"questions": []
+		"questions": [
+			{"id": "collision-theory-rate-1", "command": "State", "prompt": "State the two requirements for a collision between particles to result in a reaction.", "answer": "The particles must have energy of at least the activation energy and collide with the correct orientation.", "status": "draft"},
+			{"id": "collision-theory-rate-2", "command": "Explain", "prompt": "Explain why increasing the concentration of a solution increases the rate of reaction.", "answer": "There are more particles per unit volume, so collisions are more frequent.", "status": "draft"},
+			{"id": "collision-theory-rate-3", "command": "Explain", "prompt": "Explain why increasing the pressure of a gaseous reaction increases its rate.", "answer": "The molecules are closer together (more per unit volume), so collisions are more frequent.", "status": "draft"},
+			{"id": "collision-theory-rate-4", "command": "State", "prompt": "State how the rate at a particular time is found from a graph of concentration against time.", "answer": "Draw a tangent to the curve at that time and find its gradient.", "status": "draft"},
+			{"id": "collision-theory-rate-5", "command": "Calculate", "prompt": "Calculate the mean rate, in cm³ s⁻¹, when 48 cm³ of gas is collected in the first 60 s of a reaction.", "answer": "0.80 cm³ s⁻¹.", "status": "draft"}
+		]
 	},
 	{
 		"id": "catalysts",
@@ -53,7 +90,13 @@
 		"topic": "Reaction rates",
 		"specRefs": ["3.2.2(c)", "3.2.2(d)"],
 		"prerequisites": ["collision-theory-rate"],
-		"questions": []
+		"questions": [
+			{"id": "catalysts-1", "command": "Define", "prompt": "Define catalyst.", "answer": "A substance that increases the rate of a reaction without being used up overall.", "status": "draft"},
+			{"id": "catalysts-2", "command": "State", "prompt": "State how a catalyst increases the rate of a reaction.", "answer": "It provides an alternative reaction route with a lower activation energy.", "status": "draft"},
+			{"id": "catalysts-3", "command": "Define", "prompt": "Define homogeneous catalyst.", "answer": "A catalyst in the same physical state (phase) as the reactants.", "status": "draft"},
+			{"id": "catalysts-4", "command": "Name", "prompt": "Name the heterogeneous catalyst used in the Haber process.", "answer": "Iron.", "status": "draft"},
+			{"id": "catalysts-5", "command": "State", "prompt": "State one benefit to industry, other than a faster rate, of using a catalyst.", "answer": "Lower temperatures (or pressures) can be used, reducing energy demand and CO₂ emissions from burning fossil fuels.", "status": "draft"}
+		]
 	},
 	{
 		"id": "measuring-reaction-rates",
@@ -61,7 +104,13 @@
 		"topic": "Reaction rates",
 		"specRefs": ["3.2.2(e)", "1.1.1(b)", "1.2.2(l)(ii)"],
 		"prerequisites": ["collision-theory-rate", "gas-volumes-ideal-gas"],
-		"questions": []
+		"questions": [
+			{"id": "measuring-reaction-rates-1", "command": "Name", "prompt": "Name a piece of apparatus used to measure the volume of gas produced during a reaction.", "answer": "Gas syringe (accept inverted measuring cylinder or burette over water).", "status": "draft"},
+			{"id": "measuring-reaction-rates-2", "command": "State", "prompt": "State how a top-pan balance can be used to follow the rate of a reaction that produces a gas.", "answer": "Record the loss in mass at regular time intervals.", "status": "draft"},
+			{"id": "measuring-reaction-rates-3", "command": "State", "prompt": "State why measuring mass loss is unsuitable for a reaction that produces hydrogen.", "answer": "Hydrogen has a very low molar mass, so the change in mass is too small to measure accurately.", "status": "draft"},
+			{"id": "measuring-reaction-rates-4", "command": "State", "prompt": "State what it means when a graph of gas volume against time becomes horizontal.", "answer": "The reaction has stopped (a reactant has been used up).", "status": "draft"},
+			{"id": "measuring-reaction-rates-5", "command": "State", "prompt": "State how the initial rate is found from a graph of gas volume against time.", "answer": "Find the gradient of a tangent to the curve at t = 0.", "status": "draft"}
+		]
 	},
 	{
 		"id": "boltzmann-distribution",
@@ -69,7 +118,13 @@
 		"topic": "Reaction rates",
 		"specRefs": ["3.2.2(f)", "3.2.2(g)"],
 		"prerequisites": ["collision-theory-rate", "catalysts"],
-		"questions": []
+		"questions": [
+			{"id": "boltzmann-distribution-1", "command": "State", "prompt": "State what is plotted on each axis of a Boltzmann distribution.", "answer": "Number of molecules (y-axis) against energy (x-axis).", "status": "draft"},
+			{"id": "boltzmann-distribution-2", "command": "State", "prompt": "State what the total area under a Boltzmann distribution represents.", "answer": "The total number of molecules.", "status": "draft"},
+			{"id": "boltzmann-distribution-3", "command": "State", "prompt": "State how the peak of a Boltzmann distribution changes when the temperature is increased.", "answer": "It becomes lower and moves to higher energy (to the right).", "status": "draft"},
+			{"id": "boltzmann-distribution-4", "command": "Explain", "prompt": "Explain why the rate of reaction increases when temperature increases, using the Boltzmann distribution.", "answer": "A greater proportion of molecules have energy greater than or equal to the activation energy.", "status": "draft"},
+			{"id": "boltzmann-distribution-5", "command": "State", "prompt": "State why a Boltzmann distribution curve starts at the origin.", "answer": "No molecules have zero energy.", "status": "draft"}
+		]
 	},
 	{
 		"id": "dynamic-equilibrium-le-chatelier",
@@ -77,7 +132,13 @@
 		"topic": "Chemical equilibrium",
 		"specRefs": ["3.2.3(a)", "3.2.3(b)", "3.2.3(c)"],
 		"prerequisites": ["collision-theory-rate"],
-		"questions": []
+		"questions": [
+			{"id": "dynamic-equilibrium-le-chatelier-1", "command": "State", "prompt": "State two features of a dynamic equilibrium in a closed system.", "answer": "The forward and reverse reactions occur at the same rate, and the concentrations of reactants and products remain constant.", "status": "draft"},
+			{"id": "dynamic-equilibrium-le-chatelier-2", "command": "State", "prompt": "State le Chatelier's principle.", "answer": "When a system in dynamic equilibrium is subjected to a change, the position of equilibrium shifts to minimise the change.", "status": "draft"},
+			{"id": "dynamic-equilibrium-le-chatelier-3", "command": "State", "prompt": "State the effect on the position of equilibrium of increasing the temperature when the forward reaction is exothermic.", "answer": "It shifts to the left (in the endothermic direction).", "status": "draft"},
+			{"id": "dynamic-equilibrium-le-chatelier-4", "command": "State", "prompt": "State the effect of increasing the pressure on the position of equilibrium of N₂(g) + 3H₂(g) ⇌ 2NH₃(g).", "answer": "It shifts to the right (the side with fewer moles of gas).", "status": "draft"},
+			{"id": "dynamic-equilibrium-le-chatelier-5", "command": "State", "prompt": "State the effect of a catalyst on the position of equilibrium.", "answer": "No effect (it increases the forward and reverse rates equally).", "status": "draft"}
+		]
 	},
 	{
 		"id": "equilibrium-investigations-industry",
@@ -85,7 +146,13 @@
 		"topic": "Chemical equilibrium",
 		"specRefs": ["3.2.3(d)", "3.2.3(e)"],
 		"prerequisites": ["dynamic-equilibrium-le-chatelier", "catalysts"],
-		"questions": []
+		"questions": [
+			{"id": "equilibrium-investigations-industry-1", "command": "State", "prompt": "State the colour change on adding acid to aqueous chromate(VI) ions, CrO₄²⁻.", "answer": "Yellow to orange.", "status": "draft"},
+			{"id": "equilibrium-investigations-industry-2", "command": "State", "prompt": "State what is seen when more aqueous KSCN is added to the equilibrium Fe³⁺(aq) + SCN⁻(aq) ⇌ [Fe(SCN)]²⁺(aq).", "answer": "The blood-red colour becomes darker.", "status": "draft"},
+			{"id": "equilibrium-investigations-industry-3", "command": "Explain", "prompt": "Explain why a very low temperature is not used in the Haber process, although the forward reaction is exothermic.", "answer": "The rate of reaction would be too slow.", "status": "draft"},
+			{"id": "equilibrium-investigations-industry-4", "command": "State", "prompt": "State one reason why a very high pressure is not used in the Haber process.", "answer": "High cost of generating and containing the pressure (accept safety risk).", "status": "draft"},
+			{"id": "equilibrium-investigations-industry-5", "command": "State", "prompt": "State why a compromise temperature is used in industry for an exothermic reversible reaction.", "answer": "To give an acceptable equilibrium yield at an acceptable rate.", "status": "draft"}
+		]
 	},
 	{
 		"id": "kc-introduction",
@@ -93,6 +160,12 @@
 		"topic": "Chemical equilibrium",
 		"specRefs": ["3.2.3(f)", "3.2.3(g)"],
 		"prerequisites": ["dynamic-equilibrium-le-chatelier", "solution-concentration"],
-		"questions": []
+		"questions": [
+			{"id": "kc-introduction-1", "command": "State", "prompt": "State what square brackets, as in [HI], represent in a Kc expression.", "answer": "Concentration in mol dm⁻³ (at equilibrium).", "status": "draft"},
+			{"id": "kc-introduction-2", "command": "State", "prompt": "State what a value of Kc much greater than 1 indicates about the position of equilibrium.", "answer": "It lies well to the right (products favoured).", "status": "draft"},
+			{"id": "kc-introduction-3", "command": "Calculate", "prompt": "Calculate Kc for H₂(g) + I₂(g) ⇌ 2HI(g) when the equilibrium concentrations in mol dm⁻³ are [H₂] = 0.10, [I₂] = 0.10 and [HI] = 0.70.", "answer": "49 (no units).", "status": "draft"},
+			{"id": "kc-introduction-4", "command": "Calculate", "prompt": "Calculate Kc, with units, for N₂O₄(g) ⇌ 2NO₂(g) when [N₂O₄] = 0.50 mol dm⁻³ and [NO₂] = 0.20 mol dm⁻³.", "answer": "0.080 mol dm⁻³.", "status": "draft"},
+			{"id": "kc-introduction-5", "command": "State", "prompt": "State the units of Kc for N₂(g) + 3H₂(g) ⇌ 2NH₃(g).", "answer": "dm⁶ mol⁻².", "status": "draft"}
+		]
 	}
 ]
