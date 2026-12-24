@@ -1,0 +1,154 @@
+[
+	{
+		"id": "atomic-structure-isotopes",
+		"title": "Atoms, ions and isotopes",
+		"topic": "Atomic structure and isotopes",
+		"specRefs": ["2.1.1(a)", "2.1.1(b)"],
+		"prerequisites": [],
+		"questions": []
+	},
+	{
+		"id": "relative-masses",
+		"title": "Relative isotopic, atomic, molecular and formula masses",
+		"topic": "Atomic structure and isotopes",
+		"specRefs": ["2.1.1(c)", "2.1.1(e)"],
+		"prerequisites": ["atomic-structure-isotopes"],
+		"questions": []
+	},
+	{
+		"id": "mass-spectrometry-isotopes",
+		"title": "Mass spectrometry and relative atomic mass",
+		"topic": "Atomic structure and isotopes",
+		"specRefs": ["2.1.1(d)"],
+		"prerequisites": ["relative-masses"],
+		"questions": []
+	},
+	{
+		"id": "ionic-formulae",
+		"title": "Ionic charges and formulae of ionic compounds",
+		"topic": "Compounds, formulae and equations",
+		"specRefs": ["2.1.2(a)"],
+		"prerequisites": ["atomic-structure-isotopes"],
+		"questions": []
+	},
+	{
+		"id": "balanced-ionic-equations",
+		"title": "Balanced and ionic equations with state symbols",
+		"topic": "Compounds, formulae and equations",
+		"specRefs": ["2.1.2(b)"],
+		"prerequisites": ["ionic-formulae"],
+		"questions": []
+	},
+	{
+		"id": "mole-molar-mass",
+		"title": "Amount of substance, the Avogadro constant and molar mass",
+		"topic": "Amount of substance",
+		"specRefs": ["2.1.3(a)", "2.1.3(e)"],
+		"prerequisites": ["relative-masses"],
+		"questions": []
+	},
+	{
+		"id": "empirical-molecular-formulae",
+		"title": "Empirical and molecular formulae",
+		"topic": "Amount of substance",
+		"specRefs": ["2.1.3(b)", "2.1.3(c)"],
+		"prerequisites": ["mole-molar-mass"],
+		"questions": []
+	},
+	{
+		"id": "water-of-crystallisation",
+		"title": "Water of crystallisation and determining moles by mass",
+		"topic": "Amount of substance",
+		"specRefs": ["2.1.3(d)", "2.1.3(i)", "1.1.3(a)"],
+		"prerequisites": ["mole-molar-mass"],
+		"questions": []
+	},
+	{
+		"id": "solution-concentration",
+		"title": "Concentration and volumes of solutions",
+		"topic": "Amount of substance",
+		"specRefs": ["2.1.3(a)", "2.1.3(e)"],
+		"prerequisites": ["mole-molar-mass"],
+		"questions": []
+	},
+	{
+		"id": "gas-volumes-ideal-gas",
+		"title": "Molar gas volume and the ideal gas equation",
+		"topic": "Amount of substance",
+		"specRefs": ["2.1.3(a)", "2.1.3(e)", "2.1.3(f)"],
+		"prerequisites": ["mole-molar-mass"],
+		"questions": []
+	},
+	{
+		"id": "reacting-quantities",
+		"title": "Reacting masses, gas volumes and stoichiometry",
+		"topic": "Amount of substance",
+		"specRefs": ["2.1.3(e)", "2.1.3(g)"],
+		"prerequisites": ["balanced-ionic-equations", "solution-concentration", "gas-volumes-ideal-gas"],
+		"questions": []
+	},
+	{
+		"id": "yield-atom-economy",
+		"title": "Percentage yield and atom economy",
+		"topic": "Amount of substance",
+		"specRefs": ["2.1.3(h)", "2.1.3(j)"],
+		"prerequisites": ["reacting-quantities"],
+		"questions": []
+	},
+	{
+		"id": "measuring-mass-volume",
+		"title": "Measuring mass, solution volume and gas volume, with uncertainties",
+		"topic": "Amount of substance",
+		"specRefs": ["2.1.3(i)", "1.1.3(c)", "1.1.4(d)", "1.2.2(a)"],
+		"prerequisites": ["reacting-quantities"],
+		"questions": []
+	},
+	{
+		"id": "acids-bases-neutralisation",
+		"title": "Acids, alkalis, strong and weak acids, and neutralisation",
+		"topic": "Acids",
+		"specRefs": ["2.1.4(a)", "2.1.4(b)", "2.1.4(c)"],
+		"prerequisites": ["balanced-ionic-equations"],
+		"questions": []
+	},
+	{
+		"id": "standard-solutions",
+		"title": "Preparing a standard solution",
+		"topic": "Acids",
+		"specRefs": ["2.1.4(d)", "1.2.2(e)"],
+		"prerequisites": ["solution-concentration"],
+		"questions": []
+	},
+	{
+		"id": "titration-technique",
+		"title": "Carrying out acid-base titrations",
+		"topic": "Acids",
+		"specRefs": ["2.1.4(d)", "1.1.4(b)", "1.1.4(d)", "1.2.2(d)(i)"],
+		"prerequisites": ["acids-bases-neutralisation", "standard-solutions"],
+		"questions": []
+	},
+	{
+		"id": "titration-calculations",
+		"title": "Acid-base titration calculations",
+		"topic": "Acids",
+		"specRefs": ["2.1.4(e)", "1.1.3(b)"],
+		"prerequisites": ["titration-technique", "reacting-quantities"],
+		"questions": []
+	},
+	{
+		"id": "oxidation-number",
+		"title": "Oxidation numbers and Roman numerals",
+		"topic": "Redox",
+		"specRefs": ["2.1.5(a)", "2.1.5(b)", "2.1.5(c)"],
+		"prerequisites": ["ionic-formulae"],
+		"questions": []
+	},
+	{
+		"id": "redox-reactions",
+		"title": "Oxidation, reduction and reactions of metals with acids",
+		"topic": "Redox",
+		"specRefs": ["2.1.5(d)", "2.1.5(e)", "2.1.5(f)"],
+		"prerequisites": ["oxidation-number", "acids-bases-neutralisation"],
+		"questions": []
+	}
+]

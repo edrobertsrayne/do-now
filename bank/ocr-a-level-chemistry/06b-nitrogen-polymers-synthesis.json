@@ -1,0 +1,82 @@
+[
+	{
+		"id": "amine-basicity",
+		"title": "Basicity of amines and salt formation",
+		"topic": "Amines",
+		"specRefs": ["6.2.1(a)"],
+		"prerequisites": ["bronsted-lowry", "haloalkane-hydrolysis"],
+		"questions": []
+	},
+	{
+		"id": "amine-preparation",
+		"title": "Preparation of aliphatic and aromatic amines",
+		"topic": "Amines",
+		"specRefs": ["6.2.1(b)"],
+		"prerequisites": ["amine-basicity", "arene-electrophilic-substitution"],
+		"questions": []
+	},
+	{
+		"id": "amino-acids-amides",
+		"title": "Amino acid reactions and amide structures",
+		"topic": "Amino acids, amides and chirality",
+		"specRefs": ["6.2.2(a)", "6.2.2(b)"],
+		"prerequisites": ["amine-basicity", "carboxylic-acids"],
+		"questions": []
+	},
+	{
+		"id": "optical-isomerism",
+		"title": "Optical isomerism and chiral centres",
+		"topic": "Amino acids, amides and chirality",
+		"specRefs": ["6.2.2(c)", "6.2.2(d)"],
+		"prerequisites": ["e-z-isomerism"],
+		"questions": []
+	},
+	{
+		"id": "condensation-polymers",
+		"title": "Forming polyesters and polyamides",
+		"topic": "Polyesters and polyamides",
+		"specRefs": ["6.2.3(a)"],
+		"prerequisites": ["esters", "acyl-chlorides", "amino-acids-amides"],
+		"questions": []
+	},
+	{
+		"id": "polymer-hydrolysis-prediction",
+		"title": "Hydrolysis of condensation polymers and predicting polymer type",
+		"topic": "Polyesters and polyamides",
+		"specRefs": ["6.2.3(b)", "6.2.3(c)"],
+		"prerequisites": ["condensation-polymers", "addition-polymers"],
+		"questions": []
+	},
+	{
+		"id": "nitriles-carbon-chain",
+		"title": "Extending carbon chains with cyanide and reactions of nitriles",
+		"topic": "Carbon-carbon bond formation",
+		"specRefs": ["6.2.4(a)", "6.2.4(b)", "6.2.4(c)"],
+		"prerequisites": ["haloalkane-hydrolysis", "carbonyl-reactions"],
+		"questions": []
+	},
+	{
+		"id": "friedel-crafts",
+		"title": "Friedel-Crafts alkylation and acylation",
+		"topic": "Carbon-carbon bond formation",
+		"specRefs": ["6.2.4(d)", "6.2.4(a)"],
+		"prerequisites": ["arene-electrophilic-substitution", "acyl-chlorides"],
+		"questions": []
+	},
+	{
+		"id": "organic-solid-preparation",
+		"title": "Preparing an organic solid: reflux, filtration, recrystallisation and melting point",
+		"topic": "Organic synthesis",
+		"specRefs": ["6.2.5(a)(i)", "6.2.5(a)(ii)", "1.2.2(b)", "1.2.2(d)(ii)", "1.2.2(d)(iv)", "1.2.2(g)(i)", "1.2.2(h)"],
+		"prerequisites": ["organic-liquid-preparation"],
+		"questions": []
+	},
+	{
+		"id": "multi-stage-synthesis",
+		"title": "Multi-stage synthetic routes",
+		"topic": "Organic synthesis",
+		"specRefs": ["6.2.5(b)", "6.2.5(c)"],
+		"prerequisites": ["two-stage-synthesis", "nitriles-carbon-chain", "amine-preparation", "friedel-crafts"],
+		"questions": []
+	}
+]

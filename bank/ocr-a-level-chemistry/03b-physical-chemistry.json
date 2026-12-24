@@ -1,0 +1,98 @@
+[
+	{
+		"id": "exothermic-endothermic-profiles",
+		"title": "Exothermic and endothermic reactions, profile diagrams and activation energy",
+		"topic": "Enthalpy changes",
+		"specRefs": ["3.2.1(a)", "3.2.1(b)", "3.2.1(c)"],
+		"prerequisites": ["covalent-bonding"],
+		"questions": []
+	},
+	{
+		"id": "standard-enthalpy-changes",
+		"title": "Standard conditions and definitions of enthalpy changes",
+		"topic": "Enthalpy changes",
+		"specRefs": ["3.2.1(d)"],
+		"prerequisites": ["exothermic-endothermic-profiles", "mole-molar-mass"],
+		"questions": []
+	},
+	{
+		"id": "calorimetry",
+		"title": "Calorimetry and q = mcΔT",
+		"topic": "Enthalpy changes",
+		"specRefs": ["3.2.1(e)", "3.2.1(h)", "1.1.4(c)", "1.1.4(e)", "1.2.2(a)"],
+		"prerequisites": ["standard-enthalpy-changes"],
+		"questions": []
+	},
+	{
+		"id": "bond-enthalpies",
+		"title": "Average bond enthalpies",
+		"topic": "Enthalpy changes",
+		"specRefs": ["3.2.1(f)(i)", "3.2.1(f)(ii)", "3.2.1(f)(iii)"],
+		"prerequisites": ["standard-enthalpy-changes"],
+		"questions": []
+	},
+	{
+		"id": "hess-law-cycles",
+		"title": "Hess' law and enthalpy cycles, including indirect determination",
+		"topic": "Enthalpy changes",
+		"specRefs": ["3.2.1(g)", "3.2.1(h)"],
+		"prerequisites": ["calorimetry"],
+		"questions": []
+	},
+	{
+		"id": "collision-theory-rate",
+		"title": "Collision theory, concentration, pressure and rate from graphs",
+		"topic": "Reaction rates",
+		"specRefs": ["3.2.2(a)", "3.2.2(b)", "1.1.3(d)"],
+		"prerequisites": ["exothermic-endothermic-profiles"],
+		"questions": []
+	},
+	{
+		"id": "catalysts",
+		"title": "Homogeneous and heterogeneous catalysts",
+		"topic": "Reaction rates",
+		"specRefs": ["3.2.2(c)", "3.2.2(d)"],
+		"prerequisites": ["collision-theory-rate"],
+		"questions": []
+	},
+	{
+		"id": "measuring-reaction-rates",
+		"title": "Techniques for investigating reaction rates",
+		"topic": "Reaction rates",
+		"specRefs": ["3.2.2(e)", "1.1.1(b)", "1.2.2(l)(ii)"],
+		"prerequisites": ["collision-theory-rate", "gas-volumes-ideal-gas"],
+		"questions": []
+	},
+	{
+		"id": "boltzmann-distribution",
+		"title": "The Boltzmann distribution",
+		"topic": "Reaction rates",
+		"specRefs": ["3.2.2(f)", "3.2.2(g)"],
+		"prerequisites": ["collision-theory-rate", "catalysts"],
+		"questions": []
+	},
+	{
+		"id": "dynamic-equilibrium-le-chatelier",
+		"title": "Dynamic equilibrium and le Chatelier's principle",
+		"topic": "Chemical equilibrium",
+		"specRefs": ["3.2.3(a)", "3.2.3(b)", "3.2.3(c)"],
+		"prerequisites": ["collision-theory-rate"],
+		"questions": []
+	},
+	{
+		"id": "equilibrium-investigations-industry",
+		"title": "Investigating equilibrium shifts and industrial compromise",
+		"topic": "Chemical equilibrium",
+		"specRefs": ["3.2.3(d)", "3.2.3(e)"],
+		"prerequisites": ["dynamic-equilibrium-le-chatelier", "catalysts"],
+		"questions": []
+	},
+	{
+		"id": "kc-introduction",
+		"title": "The equilibrium constant Kc",
+		"topic": "Chemical equilibrium",
+		"specRefs": ["3.2.3(f)", "3.2.3(g)"],
+		"prerequisites": ["dynamic-equilibrium-le-chatelier", "solution-concentration"],
+		"questions": []
+	}
+]

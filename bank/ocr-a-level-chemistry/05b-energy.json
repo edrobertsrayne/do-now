@@ -1,0 +1,90 @@
+[
+	{
+		"id": "lattice-enthalpy-born-haber",
+		"title": "Lattice enthalpy and Born-Haber cycles",
+		"topic": "Lattice enthalpy",
+		"specRefs": ["5.2.1(a)", "5.2.1(b)"],
+		"prerequisites": ["hess-law-cycles", "ionic-bonding-lattices", "ionisation-energy"],
+		"questions": []
+	},
+	{
+		"id": "solution-hydration-enthalpy",
+		"title": "Enthalpy changes of solution and hydration",
+		"topic": "Lattice enthalpy",
+		"specRefs": ["5.2.1(c)", "5.2.1(d)", "3.2.1(h)"],
+		"prerequisites": ["lattice-enthalpy-born-haber", "calorimetry"],
+		"questions": []
+	},
+	{
+		"id": "lattice-hydration-factors",
+		"title": "Effect of ionic charge and radius on lattice and hydration enthalpies",
+		"topic": "Lattice enthalpy",
+		"specRefs": ["5.2.1(e)"],
+		"prerequisites": ["solution-hydration-enthalpy"],
+		"questions": []
+	},
+	{
+		"id": "entropy",
+		"title": "Entropy and entropy changes",
+		"topic": "Enthalpy and entropy",
+		"specRefs": ["5.2.2(a)", "5.2.2(b)", "5.2.2(c)"],
+		"prerequisites": ["standard-enthalpy-changes"],
+		"questions": []
+	},
+	{
+		"id": "gibbs-free-energy",
+		"title": "Free energy and feasibility",
+		"topic": "Enthalpy and entropy",
+		"specRefs": ["5.2.2(d)", "5.2.2(e)", "5.2.2(f)"],
+		"prerequisites": ["entropy"],
+		"questions": []
+	},
+	{
+		"id": "redox-half-equations",
+		"title": "Oxidising and reducing agents and constructing redox equations",
+		"topic": "Redox and electrode potentials",
+		"specRefs": ["5.2.3(a)", "5.2.3(b)", "5.2.3(c)"],
+		"prerequisites": ["redox-reactions"],
+		"questions": []
+	},
+	{
+		"id": "redox-titrations-manganate",
+		"title": "Iron(II)-manganate(VII) titrations",
+		"topic": "Redox and electrode potentials",
+		"specRefs": ["5.2.3(d)", "5.2.3(e)(i)", "5.2.3(e)(ii)", "1.2.1(h)", "1.2.1(i)"],
+		"prerequisites": ["redox-half-equations", "titration-calculations"],
+		"questions": []
+	},
+	{
+		"id": "redox-titrations-thiosulfate",
+		"title": "Iodine-thiosulfate titrations",
+		"topic": "Redox and electrode potentials",
+		"specRefs": ["5.2.3(d)", "5.2.3(e)(i)", "5.2.3(e)(ii)", "1.1.4(a)"],
+		"prerequisites": ["redox-half-equations", "titration-calculations"],
+		"questions": []
+	},
+	{
+		"id": "standard-electrode-potentials",
+		"title": "Standard electrode potentials and measuring cell potentials",
+		"topic": "Redox and electrode potentials",
+		"specRefs": ["5.2.3(f)", "5.2.3(g)", "1.2.2(j)"],
+		"prerequisites": ["redox-half-equations", "dynamic-equilibrium-le-chatelier"],
+		"questions": []
+	},
+	{
+		"id": "cell-potential-feasibility",
+		"title": "Cell potentials and predicting feasibility",
+		"topic": "Redox and electrode potentials",
+		"specRefs": ["5.2.3(h)", "5.2.3(i)"],
+		"prerequisites": ["standard-electrode-potentials"],
+		"questions": []
+	},
+	{
+		"id": "storage-fuel-cells",
+		"title": "Storage cells and fuel cells",
+		"topic": "Redox and electrode potentials",
+		"specRefs": ["5.2.3(j)", "5.2.3(k)"],
+		"prerequisites": ["cell-potential-feasibility"],
+		"questions": []
+	}
+]

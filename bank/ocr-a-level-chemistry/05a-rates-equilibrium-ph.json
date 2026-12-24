@@ -1,0 +1,154 @@
+[
+	{
+		"id": "orders-rate-equations",
+		"title": "Orders, rate equations and initial rates",
+		"topic": "How fast?",
+		"specRefs": ["5.1.1(a)", "5.1.1(b)", "1.1.3(a)"],
+		"prerequisites": ["collision-theory-rate"],
+		"questions": []
+	},
+	{
+		"id": "rate-constant-units",
+		"title": "Calculating the rate constant and its units",
+		"topic": "How fast?",
+		"specRefs": ["5.1.1(c)"],
+		"prerequisites": ["orders-rate-equations"],
+		"questions": []
+	},
+	{
+		"id": "concentration-time-graphs",
+		"title": "Concentration-time graphs and half-life",
+		"topic": "How fast?",
+		"specRefs": ["5.1.1(d)", "5.1.1(e)", "5.1.1(f)", "1.1.3(d)"],
+		"prerequisites": ["rate-constant-units"],
+		"questions": []
+	},
+	{
+		"id": "rate-concentration-graphs",
+		"title": "Rate-concentration graphs",
+		"topic": "How fast?",
+		"specRefs": ["5.1.1(g)", "1.1.3(d)"],
+		"prerequisites": ["rate-constant-units"],
+		"questions": []
+	},
+	{
+		"id": "initial-rates-techniques",
+		"title": "Initial rates experiments and clock reactions",
+		"topic": "How fast?",
+		"specRefs": ["5.1.1(b)", "5.1.1(h)", "1.1.1(a)", "1.1.1(b)", "1.2.2(l)(i)"],
+		"prerequisites": ["orders-rate-equations", "measuring-reaction-rates"],
+		"questions": []
+	},
+	{
+		"id": "continuous-monitoring-colorimetry",
+		"title": "Continuous monitoring, including colorimetry",
+		"topic": "How fast?",
+		"specRefs": ["5.1.1(h)", "1.2.1(g)", "1.2.2(l)(ii)"],
+		"prerequisites": ["concentration-time-graphs", "measuring-reaction-rates"],
+		"questions": []
+	},
+	{
+		"id": "rate-determining-step",
+		"title": "Rate-determining step and reaction mechanisms",
+		"topic": "How fast?",
+		"specRefs": ["5.1.1(a)", "5.1.1(i)"],
+		"prerequisites": ["orders-rate-equations"],
+		"questions": []
+	},
+	{
+		"id": "arrhenius-equation",
+		"title": "Temperature, rate constants and the Arrhenius equation",
+		"topic": "How fast?",
+		"specRefs": ["5.1.1(j)", "5.1.1(k)"],
+		"prerequisites": ["rate-constant-units", "boltzmann-distribution"],
+		"questions": []
+	},
+	{
+		"id": "equilibrium-quantities",
+		"title": "Mole fraction, partial pressure and quantities at equilibrium",
+		"topic": "How far?",
+		"specRefs": ["5.1.2(a)", "5.1.2(b)", "5.1.2(c)"],
+		"prerequisites": ["kc-introduction", "reacting-quantities"],
+		"questions": []
+	},
+	{
+		"id": "kc-kp-calculations",
+		"title": "Kc and Kp expressions, calculations and units",
+		"topic": "How far?",
+		"specRefs": ["5.1.2(d)", "5.1.2(e)"],
+		"prerequisites": ["equilibrium-quantities"],
+		"questions": []
+	},
+	{
+		"id": "equilibrium-constant-factors",
+		"title": "Effect of conditions on equilibrium constants",
+		"topic": "How far?",
+		"specRefs": ["5.1.2(f)", "5.1.2(g)", "5.1.2(h)"],
+		"prerequisites": ["kc-kp-calculations"],
+		"questions": []
+	},
+	{
+		"id": "bronsted-lowry",
+		"title": "Brønsted-Lowry acids, bases, conjugate pairs and ionic equations",
+		"topic": "Acids, bases and buffers",
+		"specRefs": ["5.1.3(a)", "5.1.3(b)"],
+		"prerequisites": ["acids-bases-neutralisation"],
+		"questions": []
+	},
+	{
+		"id": "ka-pka",
+		"title": "The acid dissociation constant Ka and pKa",
+		"topic": "Acids, bases and buffers",
+		"specRefs": ["5.1.3(c)"],
+		"prerequisites": ["bronsted-lowry", "kc-introduction"],
+		"questions": []
+	},
+	{
+		"id": "ph-strong-acids-bases",
+		"title": "pH, Kw and strong acids and bases",
+		"topic": "Acids, bases and buffers",
+		"specRefs": ["5.1.3(d)", "5.1.3(e)", "5.1.3(f)"],
+		"prerequisites": ["bronsted-lowry", "solution-concentration"],
+		"questions": []
+	},
+	{
+		"id": "ph-weak-acids",
+		"title": "pH of weak acids and limitations of approximations",
+		"topic": "Acids, bases and buffers",
+		"specRefs": ["5.1.3(g)", "5.1.3(h)"],
+		"prerequisites": ["ka-pka", "ph-strong-acids-bases"],
+		"questions": []
+	},
+	{
+		"id": "buffer-solutions",
+		"title": "Buffer action, formation and blood pH",
+		"topic": "Acids, bases and buffers",
+		"specRefs": ["5.1.3(i)", "5.1.3(j)", "5.1.3(k)", "5.1.3(m)"],
+		"prerequisites": ["ph-weak-acids", "dynamic-equilibrium-le-chatelier"],
+		"questions": []
+	},
+	{
+		"id": "buffer-calculations",
+		"title": "Buffer pH calculations",
+		"topic": "Acids, bases and buffers",
+		"specRefs": ["5.1.3(l)"],
+		"prerequisites": ["buffer-solutions"],
+		"questions": []
+	},
+	{
+		"id": "titration-curves-indicators",
+		"title": "pH titration curves and indicators",
+		"topic": "Acids, bases and buffers",
+		"specRefs": ["5.1.3(n)", "1.2.2(f)"],
+		"prerequisites": ["ph-weak-acids", "titration-technique"],
+		"questions": []
+	},
+	{
+		"id": "ph-meter-measurement",
+		"title": "Measuring pH with a pH meter",
+		"topic": "Acids, bases and buffers",
+		"specRefs": ["5.1.3(o)", "1.1.4(d)", "1.2.2(c)"],
+		"prerequisites": ["ph-strong-acids-bases"],
+		"questions": []
+	}
+]

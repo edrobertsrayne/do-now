@@ -1,0 +1,58 @@
+[
+	{
+		"id": "transition-element-properties",
+		"title": "Electron configurations and properties of transition elements",
+		"topic": "Transition elements",
+		"specRefs": ["5.3.1(a)", "5.3.1(b)", "5.3.1(c)"],
+		"prerequisites": ["electron-configuration", "oxidation-number", "catalysts"],
+		"questions": []
+	},
+	{
+		"id": "ligands-complex-shapes",
+		"title": "Ligands, complex ions, coordination number and shapes",
+		"topic": "Transition elements",
+		"specRefs": ["5.3.1(d)", "5.3.1(e)"],
+		"prerequisites": ["transition-element-properties", "molecular-shapes"],
+		"questions": []
+	},
+	{
+		"id": "complex-stereoisomerism",
+		"title": "Stereoisomerism in complexes and cis-platin",
+		"topic": "Transition elements",
+		"specRefs": ["5.3.1(f)", "5.3.1(g)"],
+		"prerequisites": ["ligands-complex-shapes", "e-z-isomerism"],
+		"questions": []
+	},
+	{
+		"id": "ligand-substitution",
+		"title": "Ligand substitution and haemoglobin",
+		"topic": "Transition elements",
+		"specRefs": ["5.3.1(h)", "5.3.1(i)"],
+		"prerequisites": ["ligands-complex-shapes", "dynamic-equilibrium-le-chatelier"],
+		"questions": []
+	},
+	{
+		"id": "transition-precipitation",
+		"title": "Precipitation reactions with sodium hydroxide and ammonia",
+		"topic": "Transition elements",
+		"specRefs": ["5.3.1(j)"],
+		"prerequisites": ["ligand-substitution"],
+		"questions": []
+	},
+	{
+		"id": "transition-redox",
+		"title": "Redox reactions of iron, chromium and copper",
+		"topic": "Transition elements",
+		"specRefs": ["5.3.1(k)", "5.3.1(l)"],
+		"prerequisites": ["redox-half-equations", "transition-element-properties"],
+		"questions": []
+	},
+	{
+		"id": "transition-qualitative-analysis",
+		"title": "Identifying anions and cations in unknown compounds",
+		"topic": "Qualitative analysis",
+		"specRefs": ["5.3.2(a)(i)", "5.3.2(a)(ii)", "5.3.1(l)", "1.2.2(d)(iii)"],
+		"prerequisites": ["transition-precipitation", "anion-cation-tests"],
+		"questions": []
+	}
+]

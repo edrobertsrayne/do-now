@@ -1,0 +1,90 @@
+[
+	{
+		"id": "benzene-structure",
+		"title": "Models of benzene and the evidence for delocalisation",
+		"topic": "Aromatic compounds",
+		"specRefs": ["6.1.1(a)", "6.1.1(b)"],
+		"prerequisites": ["alkene-bonding"],
+		"questions": []
+	},
+	{
+		"id": "aromatic-nomenclature",
+		"title": "Naming aromatic compounds",
+		"topic": "Aromatic compounds",
+		"specRefs": ["6.1.1(c)"],
+		"prerequisites": ["organic-nomenclature", "benzene-structure"],
+		"questions": []
+	},
+	{
+		"id": "arene-electrophilic-substitution",
+		"title": "Electrophilic substitution of benzene and its mechanism",
+		"topic": "Aromatic compounds",
+		"specRefs": ["6.1.1(d)", "6.1.1(e)"],
+		"prerequisites": ["benzene-structure", "electrophilic-addition-mechanism"],
+		"questions": []
+	},
+	{
+		"id": "arene-reactivity",
+		"title": "Resistance of benzene to bromination and unfamiliar substitutions",
+		"topic": "Aromatic compounds",
+		"specRefs": ["6.1.1(f)", "6.1.1(g)"],
+		"prerequisites": ["arene-electrophilic-substitution"],
+		"questions": []
+	},
+	{
+		"id": "phenols",
+		"title": "Phenol: weak acidity, substitution and reactivity",
+		"topic": "Aromatic compounds",
+		"specRefs": ["6.1.1(h)", "6.1.1(i)", "6.1.1(j)"],
+		"prerequisites": ["arene-reactivity", "bronsted-lowry"],
+		"questions": []
+	},
+	{
+		"id": "directing-effects",
+		"title": "Directing effects in aromatic substitution",
+		"topic": "Aromatic compounds",
+		"specRefs": ["6.1.1(k)", "6.1.1(l)"],
+		"prerequisites": ["phenols"],
+		"questions": []
+	},
+	{
+		"id": "carbonyl-reactions",
+		"title": "Oxidation and nucleophilic addition of carbonyl compounds",
+		"topic": "Carbonyl compounds",
+		"specRefs": ["6.1.2(a)", "6.1.2(b)", "6.1.2(c)"],
+		"prerequisites": ["alcohol-oxidation", "bond-fission-curly-arrows"],
+		"questions": []
+	},
+	{
+		"id": "carbonyl-tests",
+		"title": "2,4-DNPH and Tollens' reagent tests",
+		"topic": "Carbonyl compounds",
+		"specRefs": ["6.1.2(d)", "6.1.2(e)", "1.2.2(h)"],
+		"prerequisites": ["carbonyl-reactions"],
+		"questions": []
+	},
+	{
+		"id": "carboxylic-acids",
+		"title": "Carboxylic acids: solubility and acid reactions",
+		"topic": "Carboxylic acids and esters",
+		"specRefs": ["6.1.3(a)", "6.1.3(b)"],
+		"prerequisites": ["alcohol-oxidation", "hydrogen-bonding", "bronsted-lowry"],
+		"questions": []
+	},
+	{
+		"id": "esters",
+		"title": "Esterification and ester hydrolysis",
+		"topic": "Carboxylic acids and esters",
+		"specRefs": ["6.1.3(c)", "6.1.3(d)"],
+		"prerequisites": ["carboxylic-acids"],
+		"questions": []
+	},
+	{
+		"id": "acyl-chlorides",
+		"title": "Acyl chlorides and their use in synthesis",
+		"topic": "Carboxylic acids and esters",
+		"specRefs": ["6.1.3(e)", "6.1.3(f)"],
+		"prerequisites": ["esters", "phenols"],
+		"questions": []
+	}
+]

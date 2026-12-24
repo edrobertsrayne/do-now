@@ -1,0 +1,74 @@
+[
+	{
+		"id": "shells-orbitals",
+		"title": "Shells, sub-shells and atomic orbitals",
+		"topic": "Electron structure",
+		"specRefs": ["2.2.1(a)", "2.2.1(b)"],
+		"prerequisites": ["atomic-structure-isotopes"],
+		"questions": []
+	},
+	{
+		"id": "electron-configuration",
+		"title": "Electron configurations of atoms and ions",
+		"topic": "Electron structure",
+		"specRefs": ["2.2.1(c)", "2.2.1(d)"],
+		"prerequisites": ["shells-orbitals"],
+		"questions": []
+	},
+	{
+		"id": "ionic-bonding-lattices",
+		"title": "Ionic bonding and giant ionic lattices",
+		"topic": "Bonding and structure",
+		"specRefs": ["2.2.2(a)", "2.2.2(b)", "2.2.2(c)"],
+		"prerequisites": ["electron-configuration", "ionic-formulae"],
+		"questions": []
+	},
+	{
+		"id": "covalent-bonding",
+		"title": "Covalent and dative covalent bonding, and bond strength",
+		"topic": "Bonding and structure",
+		"specRefs": ["2.2.2(d)", "2.2.2(e)", "2.2.2(f)"],
+		"prerequisites": ["electron-configuration"],
+		"questions": []
+	},
+	{
+		"id": "molecular-shapes",
+		"title": "Shapes of molecules and ions",
+		"topic": "Bonding and structure",
+		"specRefs": ["2.2.2(g)", "2.2.2(h)"],
+		"prerequisites": ["covalent-bonding"],
+		"questions": []
+	},
+	{
+		"id": "electronegativity-polarity",
+		"title": "Electronegativity, bond polarity and polar molecules",
+		"topic": "Bonding and structure",
+		"specRefs": ["2.2.2(i)", "2.2.2(j)"],
+		"prerequisites": ["molecular-shapes"],
+		"questions": []
+	},
+	{
+		"id": "london-dipole-forces",
+		"title": "Permanent and induced dipole-dipole interactions",
+		"topic": "Bonding and structure",
+		"specRefs": ["2.2.2(k)"],
+		"prerequisites": ["electronegativity-polarity"],
+		"questions": []
+	},
+	{
+		"id": "hydrogen-bonding",
+		"title": "Hydrogen bonding and the anomalous properties of water",
+		"topic": "Bonding and structure",
+		"specRefs": ["2.2.2(l)", "2.2.2(m)"],
+		"prerequisites": ["london-dipole-forces"],
+		"questions": []
+	},
+	{
+		"id": "simple-molecular-lattices",
+		"title": "Simple molecular lattices and their physical properties",
+		"topic": "Bonding and structure",
+		"specRefs": ["2.2.2(n)", "2.2.2(o)"],
+		"prerequisites": ["london-dipole-forces", "hydrogen-bonding"],
+		"questions": []
+	}
+]

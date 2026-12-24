@@ -1,0 +1,66 @@
+[
+	{
+		"id": "thin-layer-chromatography",
+		"title": "TLC and Rf values",
+		"topic": "Chromatography and qualitative analysis",
+		"specRefs": ["6.3.1(a)", "1.2.2(i)"],
+		"prerequisites": ["london-dipole-forces"],
+		"questions": []
+	},
+	{
+		"id": "gas-chromatography",
+		"title": "Gas chromatography and calibration curves",
+		"topic": "Chromatography and qualitative analysis",
+		"specRefs": ["6.3.1(b)", "1.1.3(d)"],
+		"prerequisites": ["thin-layer-chromatography"],
+		"questions": []
+	},
+	{
+		"id": "organic-functional-group-tests",
+		"title": "Test-tube identification of organic functional groups",
+		"topic": "Chromatography and qualitative analysis",
+		"specRefs": ["6.3.1(c)", "1.2.2(d)(iii)"],
+		"prerequisites": ["alcohol-oxidation", "haloalkane-hydrolysis-rates", "carbonyl-tests", "carboxylic-acids", "phenols"],
+		"questions": []
+	},
+	{
+		"id": "carbon-13-nmr",
+		"title": "Carbon-13 NMR spectroscopy",
+		"topic": "Spectroscopy",
+		"specRefs": ["6.3.2(a)", "6.3.2(c)"],
+		"prerequisites": ["structural-isomerism"],
+		"questions": []
+	},
+	{
+		"id": "proton-nmr",
+		"title": "Proton NMR: environments, chemical shift and integration",
+		"topic": "Spectroscopy",
+		"specRefs": ["6.3.2(b)(i)", "6.3.2(b)(ii)", "6.3.2(b)(iii)", "6.3.2(b)(v)", "6.3.2(c)"],
+		"prerequisites": ["carbon-13-nmr"],
+		"questions": []
+	},
+	{
+		"id": "nmr-splitting",
+		"title": "Spin-spin splitting and the n + 1 rule",
+		"topic": "Spectroscopy",
+		"specRefs": ["6.3.2(b)(iv)", "6.3.2(b)(v)"],
+		"prerequisites": ["proton-nmr"],
+		"questions": []
+	},
+	{
+		"id": "nmr-techniques",
+		"title": "TMS, deuterated solvents and D2O exchange",
+		"topic": "Spectroscopy",
+		"specRefs": ["6.3.2(d)"],
+		"prerequisites": ["proton-nmr"],
+		"questions": []
+	},
+	{
+		"id": "combined-spectroscopy",
+		"title": "Deducing structures from combined analytical data",
+		"topic": "Spectroscopy",
+		"specRefs": ["6.3.2(e)"],
+		"prerequisites": ["nmr-splitting", "combined-analysis-ir-ms"],
+		"questions": []
+	}
+]

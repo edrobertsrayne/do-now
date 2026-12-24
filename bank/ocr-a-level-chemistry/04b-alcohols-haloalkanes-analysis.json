@@ -1,0 +1,98 @@
+[
+	{
+		"id": "alcohol-properties",
+		"title": "Alcohols: hydrogen bonding and classification",
+		"topic": "Alcohols",
+		"specRefs": ["4.2.1(a)"],
+		"prerequisites": ["functional-groups-homologous-series", "hydrogen-bonding"],
+		"questions": []
+	},
+	{
+		"id": "alcohol-oxidation",
+		"title": "Combustion and oxidation of alcohols",
+		"topic": "Alcohols",
+		"specRefs": ["4.2.1(b)", "4.2.1(c)", "1.2.2(d)(iii)"],
+		"prerequisites": ["alcohol-properties", "redox-reactions"],
+		"questions": []
+	},
+	{
+		"id": "alcohol-elimination-substitution",
+		"title": "Elimination and halide substitution reactions of alcohols",
+		"topic": "Alcohols",
+		"specRefs": ["4.2.1(d)", "4.2.1(e)"],
+		"prerequisites": ["alcohol-properties", "alkene-addition-reactions"],
+		"questions": []
+	},
+	{
+		"id": "haloalkane-hydrolysis",
+		"title": "Hydrolysis of haloalkanes and nucleophilic substitution",
+		"topic": "Haloalkanes",
+		"specRefs": ["4.2.2(a)(i)", "4.2.2(b)", "4.2.2(c)"],
+		"prerequisites": ["alcohol-properties", "bond-fission-curly-arrows"],
+		"questions": []
+	},
+	{
+		"id": "haloalkane-hydrolysis-rates",
+		"title": "Comparing rates of hydrolysis of haloalkanes",
+		"topic": "Haloalkanes",
+		"specRefs": ["4.2.2(a)(ii)", "4.2.2(d)", "1.1.1(b)"],
+		"prerequisites": ["haloalkane-hydrolysis", "halide-ion-tests"],
+		"questions": []
+	},
+	{
+		"id": "cfcs-ozone",
+		"title": "CFCs, radicals and ozone depletion",
+		"topic": "Haloalkanes",
+		"specRefs": ["4.2.2(e)"],
+		"prerequisites": ["radical-substitution"],
+		"questions": []
+	},
+	{
+		"id": "organic-liquid-preparation",
+		"title": "Quickfit apparatus, distillation, reflux and purifying an organic liquid",
+		"topic": "Organic synthesis",
+		"specRefs": ["4.2.3(a)(i)", "4.2.3(a)(ii)", "1.2.2(b)", "1.2.2(d)(ii)", "1.2.2(g)(ii)", "1.2.2(k)"],
+		"prerequisites": ["alcohol-oxidation", "alcohol-elimination-substitution"],
+		"questions": []
+	},
+	{
+		"id": "two-stage-synthesis",
+		"title": "Identifying functional groups and two-stage synthetic routes",
+		"topic": "Organic synthesis",
+		"specRefs": ["4.2.3(b)", "4.2.3(c)"],
+		"prerequisites": ["alcohol-oxidation", "alcohol-elimination-substitution", "haloalkane-hydrolysis"],
+		"questions": []
+	},
+	{
+		"id": "infrared-spectroscopy",
+		"title": "Infrared spectroscopy of organic compounds",
+		"topic": "Analytical techniques",
+		"specRefs": ["4.2.4(a)", "4.2.4(c)", "4.2.4(d)"],
+		"prerequisites": ["functional-groups-homologous-series"],
+		"questions": []
+	},
+	{
+		"id": "infrared-applications",
+		"title": "Infrared absorption, global warming, pollution monitoring and breathalysers",
+		"topic": "Analytical techniques",
+		"specRefs": ["4.2.4(b)", "4.2.4(e)"],
+		"prerequisites": ["infrared-spectroscopy"],
+		"questions": []
+	},
+	{
+		"id": "mass-spectrometry-organic",
+		"title": "Mass spectra: molecular ion and fragmentation peaks",
+		"topic": "Analytical techniques",
+		"specRefs": ["4.2.4(f)", "4.2.4(g)"],
+		"prerequisites": ["mass-spectrometry-isotopes", "functional-groups-homologous-series"],
+		"questions": []
+	},
+	{
+		"id": "combined-analysis-ir-ms",
+		"title": "Deducing structures from elemental analysis, mass and IR spectra",
+		"topic": "Analytical techniques",
+		"specRefs": ["4.2.4(h)"],
+		"prerequisites": ["infrared-spectroscopy", "mass-spectrometry-organic", "empirical-molecular-formulae"],
+		"questions": []
+	}
+]

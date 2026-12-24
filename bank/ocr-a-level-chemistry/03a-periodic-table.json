@@ -1,0 +1,98 @@
+[
+	{
+		"id": "periodic-table-structure",
+		"title": "Periodic table structure, blocks and electron configuration",
+		"topic": "Periodicity",
+		"specRefs": ["3.1.1(a)", "3.1.1(b)"],
+		"prerequisites": ["electron-configuration"],
+		"questions": []
+	},
+	{
+		"id": "ionisation-energy",
+		"title": "First ionisation energy trends",
+		"topic": "Periodicity",
+		"specRefs": ["3.1.1(c)(i)"],
+		"prerequisites": ["periodic-table-structure"],
+		"questions": []
+	},
+	{
+		"id": "successive-ionisation-energies",
+		"title": "Successive ionisation energies",
+		"topic": "Periodicity",
+		"specRefs": ["3.1.1(c)(ii)"],
+		"prerequisites": ["ionisation-energy"],
+		"questions": []
+	},
+	{
+		"id": "metallic-giant-covalent",
+		"title": "Metallic bonding, giant metallic and giant covalent lattices",
+		"topic": "Periodicity",
+		"specRefs": ["3.1.1(d)", "3.1.1(e)", "3.1.1(f)"],
+		"prerequisites": ["covalent-bonding", "periodic-table-structure"],
+		"questions": []
+	},
+	{
+		"id": "periodic-melting-points",
+		"title": "Melting point trends across Periods 2 and 3",
+		"topic": "Periodicity",
+		"specRefs": ["3.1.1(g)"],
+		"prerequisites": ["metallic-giant-covalent", "simple-molecular-lattices"],
+		"questions": []
+	},
+	{
+		"id": "group-2-redox",
+		"title": "Group 2 metals: redox reactions and reactivity trend",
+		"topic": "Group 2",
+		"specRefs": ["3.1.2(a)", "3.1.2(b)", "3.1.2(c)"],
+		"prerequisites": ["redox-reactions", "ionisation-energy"],
+		"questions": []
+	},
+	{
+		"id": "group-2-compounds",
+		"title": "Group 2 oxides, hydroxides, carbonates and their uses",
+		"topic": "Group 2",
+		"specRefs": ["3.1.2(d)", "3.1.2(e)"],
+		"prerequisites": ["group-2-redox", "acids-bases-neutralisation"],
+		"questions": []
+	},
+	{
+		"id": "halogen-properties",
+		"title": "Halogens: physical properties and electron configuration",
+		"topic": "The halogens",
+		"specRefs": ["3.1.3(a)", "3.1.3(b)"],
+		"prerequisites": ["london-dipole-forces", "electron-configuration"],
+		"questions": []
+	},
+	{
+		"id": "halogen-displacement",
+		"title": "Halogen reactivity and displacement reactions",
+		"topic": "The halogens",
+		"specRefs": ["3.1.3(c)", "3.1.3(d)"],
+		"prerequisites": ["halogen-properties", "redox-reactions"],
+		"questions": []
+	},
+	{
+		"id": "disproportionation-chlorine",
+		"title": "Disproportionation and the use of chlorine",
+		"topic": "The halogens",
+		"specRefs": ["3.1.3(e)", "3.1.3(f)"],
+		"prerequisites": ["halogen-displacement"],
+		"questions": []
+	},
+	{
+		"id": "halide-ion-tests",
+		"title": "Halide ions with silver nitrate and ammonia",
+		"topic": "The halogens",
+		"specRefs": ["3.1.3(g)", "3.1.4(a)(i)", "1.2.2(d)(iii)"],
+		"prerequisites": ["balanced-ionic-equations", "halogen-properties"],
+		"questions": []
+	},
+	{
+		"id": "anion-cation-tests",
+		"title": "Tests for carbonate, sulfate, halide and ammonium ions, and their sequence",
+		"topic": "Qualitative analysis",
+		"specRefs": ["3.1.4(a)(i)", "3.1.4(a)(ii)", "1.1.3(a)", "1.2.2(d)(iii)", "1.2.2(k)"],
+		"prerequisites": ["halide-ion-tests", "acids-bases-neutralisation"],
+		"questions": []
+	}
+]
