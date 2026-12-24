@@ -5,7 +5,15 @@
 		"topic": "Chromatography and qualitative analysis",
 		"specRefs": ["6.3.1(a)", "1.2.2(i)"],
 		"prerequisites": ["london-dipole-forces"],
-		"questions": []
+		"questions": [
+			{"id": "thin-layer-chromatography-1", "command": "Define", "prompt": "Define the Rf value of a component in thin-layer chromatography.", "answer": "Distance moved by the component divided by distance moved by the solvent front.", "status": "draft"},
+			{"id": "thin-layer-chromatography-2", "command": "Calculate", "prompt": "Calculate the Rf value of a spot that moves 3.6 cm when the solvent front moves 8.0 cm.", "answer": "0.45", "status": "draft"},
+			{"id": "thin-layer-chromatography-3", "command": "Calculate", "prompt": "Calculate the distance moved by a compound with Rf = 0.60 when the solvent front moves 7.5 cm.", "answer": "4.5 cm", "status": "draft"},
+			{"id": "thin-layer-chromatography-4", "command": "Explain", "prompt": "Explain why the start line on a TLC plate is drawn in pencil.", "answer": "Pencil (graphite) does not dissolve in the solvent; ink would dissolve, separate and interfere.", "status": "draft"},
+			{"id": "thin-layer-chromatography-5", "command": "Explain", "prompt": "Explain why the solvent level must be below the start line when a TLC plate is developed.", "answer": "Otherwise the samples dissolve into the solvent in the beaker instead of moving up the plate.", "status": "draft"},
+			{"id": "thin-layer-chromatography-6", "command": "State", "prompt": "State how a solid stationary phase separates components in TLC.", "answer": "The components adsorb to the solid with different strengths.", "status": "draft"},
+			{"id": "thin-layer-chromatography-7", "command": "State", "prompt": "State one way to show colourless spots on a TLC plate.", "answer": "View under UV light (accept iodine vapour or a suitable locating agent such as ninhydrin).", "status": "draft"}
+		]
 	},
 	{
 		"id": "gas-chromatography",
@@ -13,7 +21,14 @@
 		"topic": "Chromatography and qualitative analysis",
 		"specRefs": ["6.3.1(b)", "1.1.3(d)"],
 		"prerequisites": ["thin-layer-chromatography"],
-		"questions": []
+		"questions": [
+			{"id": "gas-chromatography-1", "command": "Define", "prompt": "Define retention time in gas chromatography.", "answer": "The time taken for a component to travel from injection to the detector.", "status": "draft"},
+			{"id": "gas-chromatography-2", "command": "State", "prompt": "State the type of substance used as the mobile phase in gas chromatography.", "answer": "An inert carrier gas.", "status": "draft"},
+			{"id": "gas-chromatography-3", "command": "State", "prompt": "State what the area under a peak in a gas chromatogram indicates.", "answer": "The relative amount (proportion) of that component in the mixture.", "status": "draft"},
+			{"id": "gas-chromatography-4", "command": "Calculate", "prompt": "A gas chromatogram has two peaks: X with area 30 and Y with area 90. Assuming equal detector response, calculate the percentage of X in the mixture.", "answer": "25%", "status": "draft"},
+			{"id": "gas-chromatography-5", "command": "Describe", "prompt": "Describe how an external calibration curve is made to find the concentration of a compound by gas chromatography.", "answer": "Run standard solutions of known concentration and plot peak area against concentration.", "status": "draft"},
+			{"id": "gas-chromatography-6", "command": "Calculate", "prompt": "Peak area is directly proportional to concentration. A 0.10 mol dm⁻³ standard gives a peak area of 240. Calculate the concentration of a sample with peak area 600.", "answer": "0.25 mol dm⁻³", "status": "draft"}
+		]
 	},
 	{
 		"id": "organic-functional-group-tests",
@@ -21,7 +36,14 @@
 		"topic": "Chromatography and qualitative analysis",
 		"specRefs": ["6.3.1(c)", "1.2.2(d)(iii)"],
 		"prerequisites": ["alcohol-oxidation", "haloalkane-hydrolysis-rates", "carbonyl-tests", "carboxylic-acids", "phenols"],
-		"questions": []
+		"questions": [
+			{"id": "organic-functional-group-tests-1", "command": "Describe", "prompt": "Describe the positive result when an alkene is shaken with bromine water.", "answer": "The orange bromine water is decolourised.", "status": "draft"},
+			{"id": "organic-functional-group-tests-2", "command": "State", "prompt": "State the observation when 2,4-dinitrophenylhydrazine is added to an aldehyde or ketone.", "answer": "An orange (or yellow) precipitate forms.", "status": "draft"},
+			{"id": "organic-functional-group-tests-3", "command": "Name", "prompt": "Name the reagent that gives a silver mirror when warmed with an aldehyde but not with a ketone.", "answer": "Tollens' reagent.", "status": "draft"},
+			{"id": "organic-functional-group-tests-4", "command": "State", "prompt": "State how adding aqueous sodium carbonate distinguishes a carboxylic acid from a phenol.", "answer": "The carboxylic acid effervesces (CO₂ is given off); the phenol does not.", "status": "draft"},
+			{"id": "organic-functional-group-tests-5", "command": "State", "prompt": "State the colour change when a primary alcohol is heated with acidified potassium dichromate(VI).", "answer": "Orange to green.", "status": "draft"},
+			{"id": "organic-functional-group-tests-6", "command": "State", "prompt": "State the reagent and solvent used to test for a haloalkane by forming a precipitate.", "answer": "Aqueous silver nitrate with ethanol (warmed in a water bath).", "status": "draft"}
+		]
 	},
 	{
 		"id": "carbon-13-nmr",
@@ -29,7 +51,14 @@
 		"topic": "Spectroscopy",
 		"specRefs": ["6.3.2(a)", "6.3.2(c)"],
 		"prerequisites": ["structural-isomerism"],
-		"questions": []
+		"questions": [
+			{"id": "carbon-13-nmr-1", "command": "State", "prompt": "State what the number of peaks in a carbon-13 NMR spectrum shows.", "answer": "The number of different carbon environments.", "status": "draft"},
+			{"id": "carbon-13-nmr-2", "command": "State", "prompt": "State the number of peaks in the carbon-13 NMR spectrum of propan-2-ol.", "answer": "2", "status": "draft"},
+			{"id": "carbon-13-nmr-3", "command": "State", "prompt": "State the number of peaks in the carbon-13 NMR spectrum of ethyl ethanoate, CH₃COOCH₂CH₃.", "answer": "4", "status": "draft"},
+			{"id": "carbon-13-nmr-4", "command": "State", "prompt": "State the number of peaks in the carbon-13 NMR spectrum of pentan-3-one, CH₃CH₂COCH₂CH₃.", "answer": "3", "status": "draft"},
+			{"id": "carbon-13-nmr-5", "command": "State", "prompt": "State the number of peaks in the carbon-13 NMR spectrum of methylbenzene, C₆H₅CH₃.", "answer": "5", "status": "draft"},
+			{"id": "carbon-13-nmr-6", "command": "Identify", "prompt": "A carbon-13 NMR spectrum of a compound containing only C, H and O has a peak at δ = 205 ppm. Identify the type of carbon responsible.", "answer": "A C=O carbon in an aldehyde or ketone.", "status": "draft"}
+		]
 	},
 	{
 		"id": "proton-nmr",
@@ -37,7 +66,14 @@
 		"topic": "Spectroscopy",
 		"specRefs": ["6.3.2(b)(i)", "6.3.2(b)(ii)", "6.3.2(b)(iii)", "6.3.2(b)(v)", "6.3.2(c)"],
 		"prerequisites": ["carbon-13-nmr"],
-		"questions": []
+		"questions": [
+			{"id": "proton-nmr-1", "command": "State", "prompt": "State what the relative peak areas (integration trace) in a proton NMR spectrum show.", "answer": "The relative numbers of protons in each environment.", "status": "draft"},
+			{"id": "proton-nmr-2", "command": "State", "prompt": "State the number of proton environments in ethanol, CH₃CH₂OH.", "answer": "3", "status": "draft"},
+			{"id": "proton-nmr-3", "command": "State", "prompt": "State the ratio of peak areas in the proton NMR spectrum of methylpropane, (CH₃)₃CH.", "answer": "9 : 1", "status": "draft"},
+			{"id": "proton-nmr-4", "command": "State", "prompt": "State the number of peaks in the proton NMR spectrum of 1,4-dimethylbenzene.", "answer": "2", "status": "draft"},
+			{"id": "proton-nmr-5", "command": "Identify", "prompt": "Identify the type of proton that gives a peak at δ = 9.7 ppm.", "answer": "An aldehyde proton (CHO).", "status": "draft"},
+			{"id": "proton-nmr-6", "command": "State", "prompt": "State what the chemical shift of a proton NMR peak indicates.", "answer": "The type of chemical environment the proton is in.", "status": "draft"}
+		]
 	},
 	{
 		"id": "nmr-splitting",
@@ -45,7 +81,14 @@
 		"topic": "Spectroscopy",
 		"specRefs": ["6.3.2(b)(iv)", "6.3.2(b)(v)"],
 		"prerequisites": ["proton-nmr"],
-		"questions": []
+		"questions": [
+			{"id": "nmr-splitting-1", "command": "State", "prompt": "State the number of peaks a proton signal is split into by n equivalent protons on an adjacent carbon atom.", "answer": "n + 1", "status": "draft"},
+			{"id": "nmr-splitting-2", "command": "Predict", "prompt": "Predict the splitting pattern of the CH₃ peak in the proton NMR spectrum of CH₃CHCl₂.", "answer": "Doublet.", "status": "draft"},
+			{"id": "nmr-splitting-3", "command": "Predict", "prompt": "Predict the splitting pattern of the CH peak in the proton NMR spectrum of CH₃CHCl₂.", "answer": "Quartet.", "status": "draft"},
+			{"id": "nmr-splitting-4", "command": "Predict", "prompt": "Predict the splitting pattern of the CH peak in the proton NMR spectrum of (CH₃)₂CHBr.", "answer": "Heptet (septet).", "status": "draft"},
+			{"id": "nmr-splitting-5", "command": "Predict", "prompt": "Predict the splitting pattern of the OCH₃ peak in the proton NMR spectrum of CH₃CH₂COOCH₃.", "answer": "Singlet.", "status": "draft"},
+			{"id": "nmr-splitting-6", "command": "Identify", "prompt": "Identify the alkyl group shown by a triplet (relative area 3) together with a quartet (relative area 2).", "answer": "An ethyl group, CH₃CH₂–.", "status": "draft"}
+		]
 	},
 	{
 		"id": "nmr-techniques",
@@ -53,7 +96,13 @@
 		"topic": "Spectroscopy",
 		"specRefs": ["6.3.2(d)"],
 		"prerequisites": ["proton-nmr"],
-		"questions": []
+		"questions": [
+			{"id": "nmr-techniques-1", "command": "Name", "prompt": "Name the standard used to calibrate chemical shifts in NMR spectroscopy.", "answer": "Tetramethylsilane (TMS).", "status": "draft"},
+			{"id": "nmr-techniques-2", "command": "State", "prompt": "State the chemical shift assigned to TMS.", "answer": "δ = 0 ppm.", "status": "draft"},
+			{"id": "nmr-techniques-3", "command": "Explain", "prompt": "Explain why a deuterated solvent such as CDCl₃ is used in proton NMR spectroscopy.", "answer": "Deuterium gives no signal in the proton NMR spectrum, so the solvent does not produce interfering peaks.", "status": "draft"},
+			{"id": "nmr-techniques-4", "command": "State", "prompt": "State what happens to an O–H proton peak when a sample is shaken with D₂O.", "answer": "The peak disappears.", "status": "draft"},
+			{"id": "nmr-techniques-5", "command": "Name", "prompt": "Name the two types of proton that can be identified by shaking a sample with D₂O.", "answer": "O–H and N–H protons.", "status": "draft"}
+		]
 	},
 	{
 		"id": "combined-spectroscopy",
@@ -61,6 +110,12 @@
 		"topic": "Spectroscopy",
 		"specRefs": ["6.3.2(e)"],
 		"prerequisites": ["nmr-splitting", "combined-analysis-ir-ms"],
-		"questions": []
+		"questions": [
+			{"id": "combined-spectroscopy-1", "command": "Identify", "prompt": "A compound C₃H₆O has an IR absorption near 1715 cm⁻¹ and only one peak in its proton NMR spectrum. Identify the compound.", "answer": "Propanone.", "status": "draft"},
+			{"id": "combined-spectroscopy-2", "command": "Identify", "prompt": "A compound C₃H₆O has a proton NMR peak at δ = 9.8 ppm. Identify the compound.", "answer": "Propanal.", "status": "draft"},
+			{"id": "combined-spectroscopy-3", "command": "Identify", "prompt": "A compound C₃H₈O has a broad IR absorption at about 3300 cm⁻¹ and two peaks in its carbon-13 NMR spectrum. Identify the compound.", "answer": "Propan-2-ol.", "status": "draft"},
+			{"id": "combined-spectroscopy-4", "command": "Identify", "prompt": "A compound C₄H₈O₂ has proton NMR peaks at δ 1.3 (triplet, 3H), δ 2.0 (singlet, 3H) and δ 4.1 (quartet, 2H). Identify the compound.", "answer": "Ethyl ethanoate.", "status": "draft"},
+			{"id": "combined-spectroscopy-5", "command": "Identify", "prompt": "A compound C₃H₆O₂ has proton NMR peaks at δ 1.2 (triplet, 3H), δ 2.4 (quartet, 2H) and δ 11.7 (singlet, 1H). Identify the compound.", "answer": "Propanoic acid.", "status": "draft"}
+		]
 	}
 ]
