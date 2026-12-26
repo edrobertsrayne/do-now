@@ -178,6 +178,46 @@ export function generateDoNow(
 	return { state: { lesson, skills, lastUsed }, doNow: { lesson, items, base: taught } };
 }
 
+/** Roll back one item's practice and question rotation, as if it had never been shown. */
+function undoItem(state: ClassState, base: ClassState, old: DoNowItem) {
+	const skills = { ...state.skills };
+	const { [old.question.id]: _shown, ...otherUsed } = state.lastUsed;
+	const lastUsed = otherUsed;
+	// Unticked since generation: roll back the kept history instead.
+	const unticked = { ...state.unticked };
+	const record = skills[old.skillId] ? skills : unticked;
+	const current = record[old.skillId];
+	if (current && old.reason !== 'early' && current.practices === old.priorPractices + 1) {
+		record[old.skillId] = {
+			...current,
+			practices: old.priorPractices,
+			lastPracticed: base.skills[old.skillId]?.lastPracticed ?? current.taughtAt
+		};
+	}
+	const baseUsed = base.lastUsed[old.question.id];
+	if (baseUsed !== undefined) lastUsed[old.question.id] = baseUsed;
+
+	return { skills, unticked, lastUsed, current };
+}
+
+/** Take one question out of a Do Now without swapping another in, rolling back its practice. */
+export function removeItem(
+	state: ClassState,
+	doNow: DoNow,
+	index: number
+): { state: ClassState; doNow: DoNow } {
+	const old = doNow.items[index];
+	if (!old) return { state, doNow };
+	const items = doNow.items.filter((_, i) => i !== index);
+	// Do Nows made before replacement support have nothing to roll back to.
+	if (!doNow.base) return { state, doNow: { ...doNow, items } };
+	const { skills, unticked, lastUsed } = undoItem(state, doNow.base, old);
+	return {
+		state: withUnticked({ ...state, skills, lastUsed }, unticked),
+		doNow: { ...doNow, items }
+	};
+}
+
 /**
  * Replace one question of a generated Do Now with the next-best skill's question.
  * Pure. The removed item's practice is rolled back (practice count, last-practised
@@ -196,24 +236,7 @@ export function replaceItem(
 	const { base, lesson } = doNow;
 	const old = doNow.items[index];
 	if (!base || !old) return null;
-
-	// Undo the old item.
-	const skills = { ...state.skills };
-	const { [old.question.id]: _shown, ...otherUsed } = state.lastUsed;
-	const lastUsed = otherUsed;
-	// Unticked since generation: roll back the kept history instead.
-	const unticked = { ...state.unticked };
-	const record = skills[old.skillId] ? skills : unticked;
-	const current = record[old.skillId];
-	if (current && old.reason !== 'early' && current.practices === old.priorPractices + 1) {
-		record[old.skillId] = {
-			...current,
-			practices: old.priorPractices,
-			lastPracticed: base.skills[old.skillId]?.lastPracticed ?? current.taughtAt
-		};
-	}
-	const baseUsed = base.lastUsed[old.question.id];
-	if (baseUsed !== undefined) lastUsed[old.question.id] = baseUsed;
+	const { skills, unticked, lastUsed, current } = undoItem(state, base, old);
 
 	const dismissed = [...new Set([...(doNow.dismissed ?? []), old.skillId])];
 	const excluded = new Set([...dismissed, ...doNow.items.map((it) => it.skillId)]);

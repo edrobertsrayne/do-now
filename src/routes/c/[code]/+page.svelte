@@ -194,6 +194,16 @@
 											>
 										</form>
 									{/if}
+									<form method="POST" action="?/mute" use:enhance>
+										<input type="hidden" name="question" value={q.id} />
+										<button
+											class="swap"
+											type="submit"
+											aria-label="Mute question {q.n}"
+											title="Never show this class this question again, and flag it for review"
+											>Mute</button
+										>
+									</form>
 								</li>
 							{/each}
 						</ol>
@@ -215,6 +225,23 @@
 						</p>
 					{/if}
 				</section>
+
+				{#if data.muted.length > 0}
+					<details class="card muted-list">
+						<summary>Muted questions ({data.muted.length})</summary>
+						<ul>
+							{#each data.muted as q (q.id)}
+								<li>
+									<span>{q.prompt}</span>
+									<form method="POST" action="?/unmute" use:enhance>
+										<input type="hidden" name="question" value={q.id} />
+										<button class="btn ghost small" type="submit">Unmute</button>
+									</form>
+								</li>
+							{/each}
+						</ul>
+					</details>
+				{/if}
 
 				<QuizCard code={data.code} topics={data.topics} skills={data.skills} />
 			</div>
@@ -564,6 +591,26 @@
 	}
 	.swap:hover {
 		background: rgba(255, 255, 255, 0.15);
+	}
+	.muted-list summary {
+		font-weight: 800;
+		cursor: pointer;
+	}
+	.muted-list ul {
+		list-style: none;
+		margin: 12px 0 0;
+		padding: 0;
+		display: flex;
+		flex-direction: column;
+		gap: 10px;
+	}
+	.muted-list li {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 12px;
+		font-size: 15px;
+		font-weight: 600;
 	}
 	.qs li {
 		display: flex;

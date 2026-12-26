@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { enhance, type SubmitFunction } from '$app/forms';
 	import { goto } from '$app/navigation';
 	import { resolve } from '$app/paths';
 	import { tick, untrack } from 'svelte';
@@ -10,6 +11,7 @@
 		START,
 		advance,
 		back,
+		drop,
 		isDone,
 		isRevealed,
 		quizKey,
@@ -41,6 +43,27 @@
 		round += 1;
 	}
 
+	let muteFailed = $state(false);
+
+	/* Take the muted question out in place, keeping the rest of the running order. */
+	const muteQuestion: SubmitFunction = ({ formData }) => {
+		const id = formData.get('question');
+		muteFailed = false;
+		return async ({ result, update }) => {
+			if (result.type !== 'success') {
+				muteFailed = true;
+				return;
+			}
+			const index = order.findIndex((q) => q.id === id);
+			if (index >= 0) {
+				order = order.filter((_, i) => i !== index);
+				flow = drop(flow, index);
+			}
+			/* Reloads the questions so Reshuffle leaves it out too. */
+			await update({ reset: false });
+		};
+	};
+
 	async function toggleFullscreen() {
 		try {
 			if (document.fullscreenElement) await document.exitFullscreen();
@@ -66,8 +89,8 @@
 
 	function onkey(e: KeyboardEvent) {
 		if (e.ctrlKey || e.metaKey || e.altKey) return;
-		/* Space on the focused exit link must not also move the quiz on. */
-		if (e.key === ' ' && (e.target as Element).closest('.exit')) return;
+		/* Space on the focused exit link or Mute button must not also move the quiz on. */
+		if (e.key === ' ' && (e.target as Element).closest('.exit, .mute')) return;
 		const action = quizKey(e.key);
 		if (!action) return;
 		if (action === 'fullscreen') {
@@ -153,6 +176,13 @@
 				<button class="cta" type="button" onclick={reshuffle}>Reshuffle</button>
 			{:else}
 				<button class="ghost" type="button" onclick={goBack} disabled={flow.pos === 0}>Back</button>
+				{#if current}
+					<form method="POST" action="?/mute" use:enhance={muteQuestion}>
+						<input type="hidden" name="question" value={current.id} />
+						<button class="ghost mute" type="submit">Mute question</button>
+					</form>
+				{/if}
+				{#if muteFailed}<span role="alert">Could not mute. Try again.</span>{/if}
 				<div class="spacer"></div>
 				<span class="keys" aria-hidden="true">
 					<kbd>Space</kbd>{revealed ? 'next question' : 'show me'} <kbd>←</kbd>back

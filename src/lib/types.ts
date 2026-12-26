@@ -94,4 +94,6 @@ export interface ClassDoc {
 	size: number;
 	/** The most recently generated Do Now, so projector/print/key views are stable across reloads. */
 	doNow: DoNow | null;
+	/** Ids of questions this class has muted: never shown to it again until unmuted. */
+	muted?: string[];
 }
