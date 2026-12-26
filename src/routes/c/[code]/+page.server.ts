@@ -1,6 +1,8 @@
 import { fail } from '@sveltejs/kit';
 import { getBank, getCourse, getStore, openClass } from '#lib/server/app.ts';
 import { formString } from '#lib/server/form.ts';
+import { mute, unmute } from '#lib/server/mute.ts';
+import { findQuestion, withoutMuted } from '#lib/mute.ts';
 import { chipColour, topicColours } from '#lib/palette.ts';
 import {
 	DEFAULT_CONFIG,
@@ -32,6 +34,7 @@ export function load({ params }: { params: { code: string } }) {
 	const { code, doc } = openClass(params.code);
 	const bank = getBank(doc.course);
 	const colours = topicColours(bank.skills);
+	const visible = withoutMuted(bank, doc.muted);
 	return {
 		code,
 		course: getCourse(doc.course).name,
@@ -42,11 +45,16 @@ export function load({ params }: { params: { code: string } }) {
 		canReplace: !!doc.doNow?.base,
 		doNowItems: (doc.doNow?.items ?? []).map((it, i) => ({
 			n: i + 1,
+			id: it.question.id,
 			prompt: it.question.prompt,
 			chip: chipColour(i)
 		})),
 		topics: [...colours].map(([name, colour]) => ({ name, ...colour })),
-		skills: bank.skills.map((s) => ({
+		muted: (doc.muted ?? []).flatMap((id) => {
+			const found = findQuestion(bank, id);
+			return found ? [{ id, prompt: found.question.prompt }] : [];
+		}),
+		skills: visible.skills.map((s) => ({
 			id: s.id,
 			title: s.title,
 			topic: s.topic,
@@ -59,6 +67,8 @@ export function load({ params }: { params: { code: string } }) {
 }
 
 export const actions = {
+	mute,
+	unmute,
 	// Each action reads the class only after awaiting the body, so concurrent posts
 	// (e.g. ticking several skills quickly) cannot overwrite each other's changes.
 	toggle: async ({ params, request }: Event) => {
@@ -92,10 +102,14 @@ export const actions = {
 		if (Object.keys(doc.state.skills).length === 0) {
 			return fail(400, { message: 'Tick at least one skill you have taught first.' });
 		}
-		const { state, doNow } = generateDoNow(getBank(doc.course), doc.state, {
+		const bank = withoutMuted(getBank(doc.course), doc.muted);
+		const { state, doNow } = generateDoNow(bank, doc.state, {
 			...DEFAULT_CONFIG,
 			size: doc.size
 		});
+		if (doNow.items.length === 0 && doc.muted?.length) {
+			return fail(400, { message: 'Every question for your ticked skills is muted.' });
+		}
 		getStore().save(code, { ...doc, state, doNow: { ...doNow, title } });
 	},
 	replace: async ({ params, request }: Event) => {
@@ -103,10 +117,13 @@ export const actions = {
 		const { code, doc } = openClass(params.code);
 		if (!doc.doNow || !Number.isInteger(index))
 			return fail(400, { message: 'There is no question to replace.' });
-		const result = replaceItem(getBank(doc.course), doc.state, doc.doNow, index, {
-			...DEFAULT_CONFIG,
-			size: doc.size
-		});
+		const result = replaceItem(
+			withoutMuted(getBank(doc.course), doc.muted),
+			doc.state,
+			doc.doNow,
+			index,
+			{ ...DEFAULT_CONFIG, size: doc.size }
+		);
 		if (!result) return fail(400, { message: 'No other question is available to swap in.' });
 		getStore().save(code, { ...doc, ...result });
 	}

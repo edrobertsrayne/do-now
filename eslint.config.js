@@ -4,7 +4,7 @@ import svelte from 'eslint-plugin-svelte';
 import globals from 'globals';
 
 export default ts.config(
-	{ ignores: ['build/', '.svelte-kit/', 'node_modules/', 'prototypes/', 'bank/'] },
+	{ ignores: ['build/', '.svelte-kit/', 'node_modules/', 'prototypes/', 'bank/', '.worktrees/'] },
 	js.configs.recommended,
 	...ts.configs.strictTypeChecked,
 	...svelte.configs.recommended,

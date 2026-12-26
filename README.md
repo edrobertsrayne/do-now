@@ -26,7 +26,9 @@ npm run bank-editor                        # local question-bank editor at http:
 npm run build && npm start                 # production server (adapter-node)
 ```
 
-Env: `DB_PATH` (default `data/retrieval.db`), `BANK_DIR` (default `bank/`), `PORT`, and `ORIGIN` (required behind a proxy for form posts). `drizzle/` is read from the working directory at startup, so deploy it alongside `build/`.
+Muting: a class can mute a question (Do Now list or Whiteboard Quiz), which hides it from that class and flags it. Review flags at `/review` (any username, password `REVIEW_PASSWORD`; the page is 404 when unset).
+
+Env: `REVIEW_PASSWORD`, `DB_PATH` (default `data/retrieval.db`), `BANK_DIR` (default `bank/`), `PORT`, and `ORIGIN` (required behind a proxy for form posts). `drizzle/` is read from the working directory at startup, so deploy it alongside `build/`.
 
 Requires Node with TypeScript type stripping and `node:sqlite` (Node 24+). TypeScript is pinned to 6.x because SvelteKit 3 needs the TypeScript JS API, which TypeScript 7 does not provide.
 

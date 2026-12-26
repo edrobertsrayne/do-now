@@ -33,6 +33,14 @@ export function back(f: QuizFlow): QuizFlow {
 	return { pos: Math.max(0, f.pos - 1), shown: f.shown };
 }
 
+/** Adjust for the question at `index` being taken out of the quiz. */
+export function drop(f: QuizFlow, index: number): QuizFlow {
+	return {
+		pos: index < f.pos ? f.pos - 1 : f.pos,
+		shown: index < f.shown ? f.shown - 1 : f.shown
+	};
+}
+
 /** Keyboard shortcuts for the quiz. */
 export function quizKey(key: string): 'next' | 'back' | 'fullscreen' | null {
 	if (key === ' ' || key === 'ArrowRight' || key === 'PageDown') return 'next';

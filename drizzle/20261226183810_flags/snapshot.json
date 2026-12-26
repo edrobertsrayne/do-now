@@ -1,0 +1,109 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "id": "a5ef4aa2-b3a5-41d4-b027-c4821b6af02e",
+  "prevIds": [
+    "369f3dff-4350-4d54-af15-4d1a28432a07"
+  ],
+  "ddl": [
+    {
+      "name": "classes",
+      "entityType": "tables"
+    },
+    {
+      "name": "flags",
+      "entityType": "tables"
+    },
+    {
+      "table": "classes",
+      "name": "code",
+      "type": "text",
+      "notNull": false,
+      "autoincrement": false,
+      "default": null,
+      "generated": null,
+      "entityType": "columns"
+    },
+    {
+      "table": "classes",
+      "name": "doc",
+      "type": "text",
+      "notNull": true,
+      "autoincrement": false,
+      "default": null,
+      "generated": null,
+      "entityType": "columns"
+    },
+    {
+      "table": "classes",
+      "name": "updated_at",
+      "type": "integer",
+      "notNull": true,
+      "autoincrement": false,
+      "default": null,
+      "generated": null,
+      "entityType": "columns"
+    },
+    {
+      "table": "flags",
+      "name": "course",
+      "type": "text",
+      "notNull": true,
+      "autoincrement": false,
+      "default": null,
+      "generated": null,
+      "entityType": "columns"
+    },
+    {
+      "table": "flags",
+      "name": "question_id",
+      "type": "text",
+      "notNull": true,
+      "autoincrement": false,
+      "default": null,
+      "generated": null,
+      "entityType": "columns"
+    },
+    {
+      "table": "flags",
+      "name": "class_code",
+      "type": "text",
+      "notNull": true,
+      "autoincrement": false,
+      "default": null,
+      "generated": null,
+      "entityType": "columns"
+    },
+    {
+      "table": "flags",
+      "name": "created_at",
+      "type": "integer",
+      "notNull": true,
+      "autoincrement": false,
+      "default": null,
+      "generated": null,
+      "entityType": "columns"
+    },
+    {
+      "table": "flags",
+      "name": "flags_pk",
+      "columns": [
+        "course",
+        "question_id",
+        "class_code"
+      ],
+      "nameExplicit": false,
+      "entityType": "pks"
+    },
+    {
+      "table": "classes",
+      "name": "classes_pk",
+      "columns": [
+        "code"
+      ],
+      "nameExplicit": false,
+      "entityType": "pks"
+    }
+  ],
+  "renames": []
+}
